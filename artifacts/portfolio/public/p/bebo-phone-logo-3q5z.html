@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Bebo Phone · Logo design proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&family=Cairo:wght@600;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;--navy:#0F1B3D;--teal:#17C3B2;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;flex:none;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote p bdi{font-family:'Cairo',sans-serif;font-style:normal;font-weight:800;font-size:.82em;}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+
+  /* THE SKETCH LOGO */
+  .defs{position:absolute;width:0;height:0;overflow:hidden;}
+  .lk{display:inline-flex;align-items:center;gap:.3em;line-height:1;color:var(--l-ink,#0F1B3D);--acc:var(--l-acc,#17C3B2);}
+  .lk .bm{height:2em;width:1.733em;flex:none;display:block;}
+  .lk .wm{display:flex;flex-direction:column;align-items:flex-start;gap:.1em;}
+  .lk .a{font-family:'Cairo','Inter',sans-serif;font-weight:900;font-size:1em;line-height:1.3;white-space:nowrap;}
+  .lk .e{font-family:'Cairo','Inter',sans-serif;font-weight:900;font-size:.6em;line-height:1;letter-spacing:-.005em;white-space:nowrap;}
+  .lk.v{flex-direction:column;gap:.22em;}
+  .lk.v .bm{height:2.3em;width:1.993em;}
+  .lk.v .wm{align-items:center;}
+  .bm{fill:none;}
+  .only{display:block;color:var(--l-ink,#0F1B3D);--acc:var(--l-acc,#17C3B2);}
+
+  /* END RESULT MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1.25fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .samples .full{grid-column:1 / -1;min-width:0;}
+  .stack{display:flex;flex-direction:column;gap:26px;min-width:0;}
+  .stack>div{min-width:0;}
+  .board{container-type:inline-size;background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .board .stage{aspect-ratio:16/10;background:#F7F5EF;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;}
+  .board .stage .lk{font-size:8.6cqw;}
+  .board .tagx{position:absolute;top:3cqw;left:3cqw;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;background:var(--ink);color:var(--cream);padding:4px 10px;border-radius:99px;}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;padding:12px 16px;border-top:1px solid #ECEAE5;}
+  .chips span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 10px;border-radius:999px;background:#E6E6FF;color:var(--blue);}
+  .chips span.g{background:#E3F2E7;color:#2C7540;}
+  .chips span.n{background:var(--card);color:var(--ink-soft);}
+  .vers{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+  .ver{container-type:inline-size;min-width:0;}
+  .ver .in{aspect-ratio:4/3;border-radius:16px;display:flex;align-items:center;justify-content:center;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .ver .lk{font-size:9.4cqw;}
+  .ver .only{height:44cqw;width:38.1cqw;}
+  .ver small{display:block;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:8px;}
+  /* shopfront at night */
+  .shop{container-type:inline-size;}
+  .shop .in{aspect-ratio:16/9;position:relative;overflow:hidden;border-radius:22px;background:linear-gradient(#050814 0%,#0C1226 58%,#17151C 100%);}
+  .shop .star{position:absolute;width:.35cqw;height:.35cqw;border-radius:50%;background:#fff;opacity:.55;}
+  .shop .bld{position:absolute;left:7%;right:7%;top:11%;bottom:11%;background:#1C1F29;border-radius:1cqw 1cqw 0 0;display:flex;flex-direction:column;box-shadow:0 0 0 .25cqw #262A36;}
+  .shop .sign{height:36%;margin:3cqw 3cqw 0;background:var(--navy);border-radius:1.2cqw;display:flex;align-items:center;justify-content:center;font-size:5.4cqw;box-shadow:0 0 0 .3cqw #2A3F80,0 0 5cqw rgba(23,195,178,.5),0 0 12cqw rgba(120,160,255,.28);flex:none;}
+  .shop .sign .lk{--l-ink:#fff;--l-acc:#3FF0DD;filter:drop-shadow(0 0 .7cqw rgba(255,255,255,.7));}
+  .shop .front{flex:1;display:grid;grid-template-columns:1fr .52fr 1fr;gap:2cqw;padding:2.6cqw 3cqw 0;min-height:0;}
+  .shop .win{background:linear-gradient(#FFF3D2,#F6C877);border-radius:.8cqw .8cqw 0 0;position:relative;display:flex;align-items:flex-end;justify-content:space-around;padding:0 2cqw 2.6cqw;box-shadow:0 0 5cqw rgba(255,214,130,.3);}
+  .shop .win i{display:block;width:2.8cqw;height:5.4cqw;border-radius:.6cqw;background:#101A33;position:relative;z-index:1;}
+  .shop .win i:nth-child(even){height:4.6cqw;background:#27386B;}
+  .shop .win:after{content:"";position:absolute;left:6%;right:6%;bottom:2cqw;height:.45cqw;background:rgba(16,26,51,.55);}
+  .shop .door{background:linear-gradient(#FFF8E2,#F9D58F);border-radius:.8cqw .8cqw 0 0;position:relative;display:flex;align-items:center;justify-content:center;box-shadow:0 0 5cqw rgba(255,214,130,.3);}
+  .shop .door .only{height:6cqw;width:5.2cqw;--l-ink:#0F1B3D;--l-acc:#0F1B3D;opacity:.85;}
+  .shop .door:after{content:"";position:absolute;right:1.4cqw;top:52%;width:.6cqw;height:3.4cqw;border-radius:9px;background:#101A33;}
+  .shop .pave{position:absolute;left:0;right:0;bottom:0;height:11%;background:radial-gradient(60% 140% at 50% 0%,rgba(255,214,130,.38),rgba(255,214,130,0) 70%),linear-gradient(#26232A,#131218);}
+  /* phone with WhatsApp */
+  .ph{container-type:inline-size;max-width:330px;margin:0 auto;}
+  .ph .in{background:#111;border-radius:11cqw;padding:3cqw;}
+  .ph .scr{border-radius:8.4cqw;overflow:hidden;background:#ECE5DD;}
+  .ph .wh{background:#075E54;color:#fff;display:flex;align-items:center;gap:3cqw;padding:8cqw 4cqw 3.6cqw;}
+  .ph .av{width:12.5cqw;height:12.5cqw;border-radius:50%;background:var(--navy);display:flex;align-items:center;justify-content:center;flex:none;}
+  .ph .av .only{height:7.4cqw;width:6.4cqw;--l-ink:#fff;--l-acc:#3FF0DD;}
+  .ph .wh div{min-width:0;}
+  .ph .wh b{display:block;font-size:4.5cqw;font-weight:700;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .ph .wh b bdi{font-family:'Cairo',sans-serif;font-weight:800;}
+  .ph .wh small{display:block;font-size:3.2cqw;opacity:.8;line-height:1.3;}
+  .ph .chat{padding:4cqw 4cqw 5cqw;}
+  .ph .bb{max-width:80%;width:fit-content;padding:2.4cqw 3.2cqw;border-radius:2.6cqw;font-size:3.7cqw;line-height:1.4;margin-bottom:2.4cqw;background:#fff;color:#111;}
+  .ph .bb.me{background:#DCF8C6;margin-left:auto;}
+  .ph .bb.cat{padding:1.4cqw;width:80%;}
+  .ph .cover{aspect-ratio:16/8;background:var(--navy);border-radius:1.8cqw;display:flex;align-items:center;justify-content:center;font-size:4.6cqw;}
+  .ph .cover .lk{--l-ink:#fff;--l-acc:#3FF0DD;}
+  .ph .bb.cat span{display:block;padding:2cqw 1.8cqw 1.2cqw;font-weight:700;}
+  .ph .bb.cat em{display:block;padding:0 1.8cqw 1.4cqw;font-style:normal;color:#667;font-size:3.2cqw;}
+  .sizes{display:flex;align-items:flex-end;justify-content:center;gap:22px;margin-top:22px;flex-wrap:wrap;}
+  .sizes div{text-align:center;}
+  .sizes .c{border-radius:50%;background:var(--navy);display:flex;align-items:center;justify-content:center;margin:0 auto;}
+  .sizes .c .only{--l-ink:#fff;--l-acc:#3FF0DD;height:58%;width:50.3%;}
+  .sizes small{display:block;font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted);margin-top:8px;letter-spacing:.08em;}
+  /* WhatsApp Business kit strip */
+  .kit3{display:grid;grid-template-columns:.62fr 1.6fr 1.6fr;gap:14px;align-items:start;}
+  .kit3>div{container-type:inline-size;min-width:0;}
+  .kit3 .t{border-radius:16px;overflow:hidden;background:var(--navy);display:flex;align-items:center;justify-content:center;border:1px solid rgba(10,10,10,.1);}
+  .kit3 .t.sq{aspect-ratio:1;border-radius:50%;}
+  .kit3 .t.sq .only{height:54cqw;width:46.8cqw;--l-ink:#fff;--l-acc:#3FF0DD;}
+  .kit3 .t.cv{aspect-ratio:16/9;font-size:9cqw;position:relative;}
+  .kit3 .t.cv .lk{--l-ink:#fff;--l-acc:#3FF0DD;}
+  .kit3 .t.ch{aspect-ratio:16/9;background:#F7F5EF;font-size:5.2cqw;justify-content:space-between;padding:0 7cqw;gap:4cqw;}
+  .kit3 .t.ch b{font-family:'Cairo','Inter',sans-serif;font-weight:900;font-size:7.4cqw;color:var(--navy);line-height:1.2;text-align:right;}
+  .kit3 .t.ch b small{display:block;font-family:'Inter',sans-serif;font-weight:700;font-size:3.6cqw;color:#0E8F83;letter-spacing:.08em;text-transform:uppercase;}
+  .kit3 small.c{display:block;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:8px;}
+
+  .tscroll{overflow-x:auto;}
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;line-height:1.15;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide b{color:var(--cream);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .note{margin-top:28px;font-size:15px;color:var(--muted);max-width:820px;}
+  .note b{color:var(--ink);font-weight:600;}
+  .ms{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:30px;max-width:820px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .close .cta{margin-top:40px;}
+  .close .pill{white-space:normal;text-align:center;max-width:100%;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);line-height:1.7;}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .pains,.get,.yes,.tiers,.ms{grid-template-columns:1fr;}
+    .yes .wide{grid-column:auto;}
+    .tier.feat{transform:none;}
+    .tier .who{min-height:0;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div{padding:26px;}
+    .tier{padding:28px 26px;}
+    .roinote{padding:28px;}
+    .topbar .pill.client{white-space:normal;text-align:center;}
+    .close{padding:36px 24px;}
+    .close .cta .pill{width:100%;}
+    .kit3{grid-template-columns:1fr 1fr;}
+    .kit3>div:first-child{grid-column:1 / -1;max-width:120px;}
+    .shop .in{aspect-ratio:4/3;}
+    .f2{display:none;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .tiers{grid-template-columns:repeat(3,1fr)!important;}
+    .pains,.get{grid-template-columns:repeat(3,1fr)!important;}
+    .yes,.ms{grid-template-columns:repeat(2,1fr)!important;}
+    .samples{grid-template-columns:1.25fr 1fr!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .tier.feat{transform:none;}
+    section{padding:34px 0;break-inside:avoid;}
+    .tier,.find,.roinote,.phone,.board,.ver,.shop,.ph,.kit3,.get>div,.yes>div,.ms>div{break-inside:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+</style>
+</head>
+<body>
+
+<svg class="defs" aria-hidden="true" focusable="false">
+  <symbol id="bm" viewBox="0 0 104 120">
+    <rect x="12" y="10" width="34" height="100" rx="11" fill="none" stroke="currentColor" stroke-width="9"/>
+    <line x1="24.5" y1="96" x2="33.5" y2="96" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+    <path d="M60 14 H66 A18 18 0 0 1 66 50 H60" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M60 62 H70 A22 22 0 0 1 70 106 H60" fill="none" stroke="var(--acc, currentColor)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Available to start this week</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Proposal for Abanoub Khairy · Bebo Phone logo design</span>
+    <h1>Two scripts.<br>One shop sign.<br>Get a <span class="serif blue">bilingual logo</span>,<br>that <span class="serif coral">reads from the street</span>.</h1>
+    <p class="subhead">Hi Abanoub. You asked for a logo that is <strong>professional, modern, simple and memorable</strong> for <bdi lang="ar" dir="rtl" style="font-family:'Cairo',sans-serif;font-weight:800;color:var(--ink)">بيبو فون</bdi> (Bebo Phone). I have already drawn a <strong>first sketch</strong> for you, further down this page: one symbol, with the Arabic and English names set to the same weight so they read as <strong>one logo, not two</strong>. It is shown on a lit shop sign and as a WhatsApp profile picture, the two places a phone shop logo works hardest.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">See the first sketch</a>
+      <a class="pill ghost" href="#invest">See the three options</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">3</div><div class="l">logo directions to choose from on the recommended option, each in Arabic and English</div></div>
+    <div class="stat"><div class="n">2</div><div class="l">scripts in one logo, drawn to the same weight and height</div></div>
+    <div class="stat"><div class="n">24px</div><div class="l">the smallest size every direction is tested at, the size of a chat avatar</div></div>
+    <div class="stat"><div class="n">5 days</div><div class="l">from your reply to final SVG, PDF and PNG files on the recommended option</div></div>
+  </div>
+
+  <div class="divider"><span>بيبو فون · BEBO PHONE · SIGN · AVATAR · FILES</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Your problem</span>
+    <h2>One name, <span class="serif coral">two alphabets</span>, many sizes.</h2>
+    <div class="quote">
+      <p>"I need a professional, modern logo for my mobile phone shop, "<bdi lang="ar" dir="rtl">بيبو فون</bdi>" (Bebo Phone). The logo should be simple, memorable, and appropriate for a mobile phone retail store."</p>
+      <span>Your post, Behance</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Pain 01</div>
+        <h3>Arabic and English that look like two logos</h3>
+        <p>Your name is "provided in Arabic and English transliteration". When each script is set in a different font, one line looks heavy and the other thin, and the logo reads as two names placed side by side.</p>
+        <div class="cost">Cost today: <b>a sign that looks pieced together</b>, which is the opposite of the "professional" you asked for.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 02</div>
+        <h3>A logo that only works at one size</h3>
+        <p>A phone shop logo has to read on a lit sign from across the street and inside a small round WhatsApp or Facebook picture. Fine detail and thin lines disappear in both.</p>
+        <div class="cost">Cost today: <b>people walk past without reading the name</b>, and the profile picture is a blur in the chat list.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 03</div>
+        <h3>Final files that fail at the sign maker</h3>
+        <p>You asked for "final logo files suitable for use across mobile phone store branding". A single PNG cannot be enlarged for a sign, cannot be cut in one colour and breaks on a dark background.</p>
+        <div class="cost">Cost today: <b>the sign maker redraws your logo their own way</b>, and it stops matching everything else.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · The fix</span>
+    <h2>One pain, <span class="serif blue">one answer</span>, no extras.</h2>
+    <div class="fix">
+      <div class="frow h"><div>What hurts</div><div></div><div>What removes it</div></div>
+      <div class="frow"><div class="p">Two scripts, two logos<small>Pain 01</small></div><div class="ar">→</div><div class="s"><b>One bilingual lockup, drawn together.</b> The Arabic and the English are matched in stroke weight, height and width, then locked to the symbol in two layouts: horizontal for the sign, stacked for square spaces.</div></div>
+      <div class="frow"><div class="p">Works at one size only<small>Pain 02</small></div><div class="ar">→</div><div class="s"><b>A simple symbol, tested small and large.</b> Thick strokes, no fine detail. Every direction is checked at 24px as a chat avatar and on a lit sign mockup before you see it. A symbol-only mark covers the round profile picture.</div></div>
+      <div class="frow"><div class="p">Files that fail at the sign maker<small>Pain 03</small></div><div class="ar">→</div><div class="s"><b>A complete file set.</b> Vector SVG and PDF that scale to any sign size, PNG with a transparent background, plus one-colour and reversed versions for cut vinyl, dark backgrounds and stamps.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>FIRST SKETCH · DIRECTION A</span></div>
+
+  <section id="result">
+    <span class="label">04 · The end result</span>
+    <h2>A first sketch, drawn <span class="serif blue">for Bebo Phone</span>.</h2>
+    <p class="lede">This is a <strong>first sketch made for this proposal</strong>, not the final logo. The symbol is a phone outline with two signal waves, and together they form the letter <strong>B</strong>. The colours and lettering are a starting point. On the recommended option you see <strong>three directions</strong> like this one and choose.</p>
+
+    <div class="samples">
+      <div class="stack">
+        <div>
+          <div class="mockcap">The logo · stacked lockup · first sketch</div>
+          <div class="board">
+            <div class="stage">
+              <span class="tagx">First sketch</span>
+              <span class="lk v"><svg class="bm" viewBox="0 0 104 120"><use href="#bm"/></svg><span class="wm"><span class="a" lang="ar" dir="rtl">بيبو فون</span><span class="e">Bebo Phone</span></span></span>
+            </div>
+            <div class="chips"><span>Phone + signal = B</span><span>Arabic and English, same weight</span><span class="g">Reads right to left and left to right</span><span class="n">Midnight #0F1B3D · Signal #17C3B2</span></div>
+          </div>
+        </div>
+        <div>
+          <div class="mockcap">Versions in the file set · colour, one-colour, reversed, symbol</div>
+          <div class="vers">
+            <div class="ver"><div class="in" style="background:#fff"><span class="lk"><svg class="bm" viewBox="0 0 104 120"><use href="#bm"/></svg><span class="wm"><span class="a" lang="ar" dir="rtl">بيبو فون</span><span class="e">Bebo Phone</span></span></span></div><small>Horizontal · full colour</small></div>
+            <div class="ver"><div class="in" style="background:#fff"><span class="lk" style="--l-ink:#0A0A0A;--l-acc:#0A0A0A"><svg class="bm" viewBox="0 0 104 120"><use href="#bm"/></svg><span class="wm"><span class="a" lang="ar" dir="rtl">بيبو فون</span><span class="e">Bebo Phone</span></span></span></div><small>One colour · for cut vinyl and stamps</small></div>
+            <div class="ver"><div class="in" style="background:#0F1B3D"><span class="lk" style="--l-ink:#fff;--l-acc:#3FF0DD"><svg class="bm" viewBox="0 0 104 120"><use href="#bm"/></svg><span class="wm"><span class="a" lang="ar" dir="rtl">بيبو فون</span><span class="e">Bebo Phone</span></span></span></div><small>Reversed · for dark backgrounds</small></div>
+            <div class="ver"><div class="in" style="background:#17C3B2"><svg class="only" style="--l-ink:#0F1B3D;--l-acc:#fff" viewBox="0 0 104 120"><use href="#bm"/></svg></div><small>Symbol only · for round and small spaces</small></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stack">
+        <div>
+          <div class="mockcap">WhatsApp · profile picture and chat header</div>
+          <div class="ph">
+            <div class="in"><div class="scr">
+              <div class="wh">
+                <span class="av"><svg class="only" viewBox="0 0 104 120"><use href="#bm"/></svg></span>
+                <div><b>Bebo Phone · <bdi lang="ar" dir="rtl">بيبو فون</bdi></b><small>Business account</small></div>
+              </div>
+              <div class="chat">
+                <div class="bb me">Hello, do you have screen protectors?</div>
+                <div class="bb">Yes, we do. Send your phone model and I will check.</div>
+                <div class="bb cat">
+                  <div class="cover"><span class="lk"><svg class="bm" viewBox="0 0 104 120"><use href="#bm"/></svg><span class="wm"><span class="a" lang="ar" dir="rtl">بيبو فون</span><span class="e">Bebo Phone</span></span></span></div>
+                  <span>Bebo Phone catalogue</span><em>Tap to view items</em>
+                </div>
+                <div class="bb me">Thank you.</div>
+              </div>
+            </div></div>
+          </div>
+          <div class="sizes">
+            <div><div class="c" style="width:96px;height:96px"><svg class="only" viewBox="0 0 104 120"><use href="#bm"/></svg></div><small>96px</small></div>
+            <div><div class="c" style="width:48px;height:48px"><svg class="only" viewBox="0 0 104 120"><use href="#bm"/></svg></div><small>48px</small></div>
+            <div><div class="c" style="width:24px;height:24px"><svg class="only" viewBox="0 0 104 120"><use href="#bm"/></svg></div><small>24px</small></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="full">
+        <div class="mockcap">Shop sign at night · lit, reversed logo · concept mockup, not your real shopfront</div>
+        <div class="shop"><div class="in">
+          <span class="star" style="left:9%;top:6%"></span><span class="star" style="left:31%;top:4%"></span><span class="star" style="left:58%;top:7%"></span><span class="star" style="left:83%;top:5%"></span><span class="star" style="left:95%;top:14%"></span>
+          <div class="bld">
+            <div class="sign"><span class="lk"><svg class="bm" viewBox="0 0 104 120"><use href="#bm"/></svg><span class="wm"><span class="a" lang="ar" dir="rtl">بيبو فون</span><span class="e">Bebo Phone</span></span></span></div>
+            <div class="front">
+              <div class="win"><i></i><i></i><i></i><i></i></div>
+              <div class="door"><svg class="only" viewBox="0 0 104 120"><use href="#bm"/></svg></div>
+              <div class="win"><i></i><i></i><i></i><i></i></div>
+            </div>
+          </div>
+          <div class="pave"></div>
+        </div></div>
+      </div>
+
+      <div class="full">
+        <div class="mockcap">Free on the recommended option · WhatsApp Business profile kit</div>
+        <div class="kit3">
+          <div><div class="t sq"><svg class="only" viewBox="0 0 104 120"><use href="#bm"/></svg></div><small class="c">Avatar</small></div>
+          <div><div class="t cv"><span class="lk"><svg class="bm" viewBox="0 0 104 120"><use href="#bm"/></svg><span class="wm"><span class="a" lang="ar" dir="rtl">بيبو فون</span><span class="e">Bebo Phone</span></span></span></div><small class="c">Cover image</small></div>
+          <div><div class="t ch"><svg class="only" style="height:26cqw;width:22.5cqw;flex:none" viewBox="0 0 104 120"><use href="#bm"/></svg><b lang="ar" dir="rtl">بيبو فون<small lang="en" dir="ltr">Catalogue</small></b></div><small class="c">Catalogue header</small></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tscroll">
+    <div class="roi">
+      <div class="rrow h"><div>What changes</div><div>A quick logo</div><div>The shop logo set</div></div>
+      <div class="rrow"><div class="m">Arabic and English<small>How the two names sit together</small></div><div class="rv was">Two fonts</div><div class="rv now">One lockup<span>SAME WEIGHT, HEIGHT AND WIDTH</span></div></div>
+      <div class="rrow"><div class="m">The shop sign<small>Read from across the street, at night</small></div><div class="rv was">Not tested</div><div class="rv now">Mocked up<span>LIT SIGN MOCKUP BEFORE YOU PRINT</span></div></div>
+      <div class="rrow"><div class="m">The profile picture<small>WhatsApp and Facebook, 24px and up</small></div><div class="rv was">Cropped logo</div><div class="rv now">Own symbol<span>DRAWN FOR A ROUND, SMALL SPACE</span></div></div>
+      <div class="rrow"><div class="m">Files for the sign maker<small>Any size, any background</small></div><div class="rv was">One PNG</div><div class="rv now">Full set<span>SVG, PDF, PNG · COLOUR, ONE-COLOUR, REVERSED</span></div></div>
+      <div class="rrow"><div class="m">Your choice<small>Before anything is final</small></div><div class="rv was">1 option</div><div class="rv now">3 directions<span>YOU PICK, THEN I REFINE</span></div></div>
+    </div>
+    </div>
+    <div class="roinote">
+      <div class="k">The maths against your own budget</div>
+      <p>You posted a budget of <b>under US$100</b>. The recommended option is <b>$85</b>, inside it. That covers three directions, the bilingual lockups, the symbol, one-colour and reversed versions, the sign mockup, the social avatar and the full file set, plus the WhatsApp Business profile kit at no extra cost. A sign is printed once and stays up for years, so it is worth checking the logo on the sign <b>before</b> the sign maker starts.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">You get 01</div><b>One logo in two scripts</b><p>Arabic and English drawn as a single lockup, in a horizontal and a stacked layout, with a symbol that works alone.</p></div>
+      <div><div class="k">You get 02</div><b>Proof it works where you use it</b><p>The chosen logo shown on a lit shop sign and as a WhatsApp and Facebook avatar, so you see it in place before you approve it.</p></div>
+      <div><div class="k">You get 03</div><b>Files any printer can open</b><p>SVG, PDF and PNG in colour, one colour and reversed. Lettering is converted to outlines, so nothing changes on another computer.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · How the work runs</span>
+    <h2>Three steps, <span class="serif blue">five working days</span>.</h2>
+    <p class="lede">Timings are for the recommended option and start when you reply with your choice. <strong>You approve each step</strong> before the next one begins.</p>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Days 1 to 2 · three directions</h3>
+        <p>I ask four short questions (colours you like or dislike, what the shop sells most, your sign shape, any logos you admire), then draw three different directions.</p>
+        <ul>
+          <li><b>Three logo directions</b>, each with Arabic and English</li>
+          <li>Each shown <b>large, at 24px and on a sign</b>, so you compare them fairly</li>
+          <li>The sketch on this page can be one of the three, if you like it</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Days 3 to 4 · your logo, refined</h3>
+        <p>You pick one direction. I refine the symbol, the lettering and the colours with you, with two rounds of changes included.</p>
+        <ul>
+          <li><b>Horizontal and stacked</b> bilingual lockups</li>
+          <li><b>Symbol-only mark</b> for round and small spaces</li>
+          <li><b>One-colour and reversed</b> versions</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>Day 5 · files and mockups</h3>
+        <p>You receive one folder with everything named clearly, ready to send to a sign maker or upload to your pages.</p>
+        <ul>
+          <li><b>SVG, PDF and PNG</b> files of every version</li>
+          <li><b>Shop sign mockup</b> and <b>WhatsApp and Facebook avatar</b></li>
+          <li><b>WhatsApp Business profile kit</b>: avatar, cover and catalogue header (free)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>DIRECTIONS · REFINE · FILES</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Why this is an easy yes</span>
+    <h2>Low risk by <span class="serif blue">design</span>, not by promise.</h2>
+    <div class="yes">
+      <div><div class="k">The value maths</div><b>The full set, inside your budget</b><p>$85 against a budget of under $100. You get the logo, every version a shop needs and the mockups, without a second order later for a one-colour version or a profile picture.</p></div>
+      <div><div class="k">What you keep</div><b>The logo and every file are yours</b><p>Full ownership of the final logo and all source files once the work is complete. The files are vector, so any sign maker or printer can use them without me.</p></div>
+      <div><div class="k">The order removes the risk</div><b>You see three directions first</b><p>The first milestone is $35 and covers the three directions. The larger part is released only when the final files are in your hands.</p></div>
+      <div><div class="k">The stop rule</div><b>Stop after milestone one if none fits</b><p>If none of the three directions is right for Bebo Phone and you would rather not continue, we stop there. Nothing further is due.</p></div>
+      <div class="wide"><div class="k">Free on the recommended option</div><b>A WhatsApp Business profile kit</b><p>Choose the shop logo set and I add a ready-to-upload profile kit at no extra cost: the avatar, a cover image and a catalogue header, sized for WhatsApp Business and matched to your new logo. You have already seen the start of it: the sketch on this page was drawn for Bebo Phone before you hired anyone. More of my work is at behance.net/emeraldjnr and denvernocode.com.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Investment</span>
+    <h2>Three ways to do it. <span class="serif coral">Most people pick the middle.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Option 01</div>
+        <h3>Logo</h3>
+        <div class="who">One logo for the shop, in both scripts, with final files.</div>
+        <div class="amt">$40</div>
+        <div class="cur">USD · fixed price</div>
+        <ul>
+          <li>One logo in Arabic + English</li>
+          <li>Final files</li>
+          <li class="no">Three directions to choose from</li>
+          <li class="no">Horizontal and stacked lockups, symbol-only mark</li>
+          <li class="no">One-colour and reversed versions</li>
+          <li class="no">Shop sign mockup and social avatar</li>
+          <li class="no">WhatsApp Business profile kit</li>
+        </ul>
+        <a class="btn" href="#next">Choose Logo</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Option 02 · Recommended</div>
+        <h3>The shop logo set</h3>
+        <div class="who">Everything a phone shop needs from its logo, inside your budget.</div>
+        <div class="amt">$85</div>
+        <div class="cur">USD · fixed price · two milestones</div>
+        <ul>
+          <li>3 logo directions to choose from</li>
+          <li>The chosen logo as bilingual horizontal and stacked lockups</li>
+          <li>Symbol-only mark</li>
+          <li>One-colour and reversed versions</li>
+          <li>Shop sign mockup</li>
+          <li>WhatsApp and Facebook avatar</li>
+          <li>SVG, PDF and PNG files</li>
+          <li>Free: WhatsApp Business profile kit (avatar, cover, catalogue header)</li>
+        </ul>
+        <a class="btn" href="#next">Choose the shop logo set</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Option 03</div>
+        <h3>Logo + shop kit</h3>
+        <div class="who">The shop logo set, plus the artwork for the sign and the counter.</div>
+        <div class="amt">$160</div>
+        <div class="cur">USD · fixed price</div>
+        <ul>
+          <li>Everything in the shop logo set</li>
+          <li>Print-ready shop sign artwork, at your sign's size</li>
+          <li>Business card design</li>
+          <li>Bag design</li>
+          <li>Sticker design</li>
+        </ul>
+        <a class="btn" href="#next">Choose Logo + shop kit</a>
+      </div>
+    </div>
+    <p class="note">All prices are fixed. <b>The recommended option is split into two milestones</b>, each released after you have seen the work:</p>
+    <div class="ms">
+      <div><div class="k">MILESTONE 1 · $35</div><b>Three directions</b><p>Three logo directions in Arabic and English, each shown large, small and on a sign. You choose one.</p></div>
+      <div><div class="k">MILESTONE 2 · $50</div><b>Final logo set and files</b><p>The refined logo, all lockups and versions, the sign mockup, the avatar, the WhatsApp Business kit and the SVG, PDF and PNG files.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Next step</span>
+    <h2>Tell me what you think of <span class="serif" style="color:var(--yellow)">the sketch</span>.</h2>
+    <p>Reply on Behance with the option you want and one line on the sketch: keep it, change it, or start fresh. Add any colours you already use in the shop. <b>The three directions come back within two working days.</b></p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/577825/Professional-Modern-Logo-Design-for-Bebo-Phone-Mobile-Shop" target="_blank" rel="noopener">Reply on Behance</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Valid 14 days · All amounts in USD · Updated 2 December 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>

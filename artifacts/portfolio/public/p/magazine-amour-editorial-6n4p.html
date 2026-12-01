@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Malika Bictogo · Magazine d'amour éditorial · Proposition</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask>div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;line-height:1.15;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide b{color:var(--cream);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .note{margin-top:28px;font-size:15px;color:var(--muted);max-width:820px;}
+  .note b{color:var(--ink);font-weight:600;}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .close .cta{margin-top:40px;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+
+  h1{font-size:clamp(40px,6.4vw,84px);}
+  /* MAGAZINE MOCKUPS */
+  .mk{--bx:#6E0F2C;--pk:#FF4F8B;--cr:#F7F0E6;--sf:#F2C230;--nk:#14110F;}
+  .mrow1{display:grid;grid-template-columns:1fr 2fr;gap:22px;margin-top:50px;align-items:start;}
+  .mrow2{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px;align-items:start;}
+  .mrow1>div,.mrow2>div{min-width:0;}
+  .mag{container-type:inline-size;min-width:0;}
+  .pg{position:relative;overflow:hidden;border-radius:10px;box-shadow:0 12px 32px rgba(10,10,10,.16);aspect-ratio:210/297;}
+  .pg *{position:absolute;}
+  .mono{font-family:'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;}
+  .ed{font-family:'Instrument Serif',Georgia,serif;font-weight:400;}
+  /* cover */
+  .cv{background:linear-gradient(165deg,#8E1438 0%,#6E0F2C 45%,#3D0718 100%);color:var(--cr);}
+  .cv .top{top:4.5cqw;left:6cqw;right:6cqw;display:flex;justify-content:space-between;font-size:2.2cqw;}
+  .cv .top span{position:static;}
+  .cv .ttl{top:8cqw;left:0;right:0;text-align:center;font-size:29cqw;line-height:.9;letter-spacing:-.02em;z-index:1;}
+  .cv .ph{left:21cqw;right:21cqw;top:31cqw;bottom:0;border-radius:29cqw 29cqw 0 0;background:linear-gradient(180deg,rgba(255,79,139,.55),rgba(242,194,48,.28));border:.4cqw dashed rgba(247,240,230,.7);border-bottom:0;z-index:2;}
+  .cv .ph span{left:0;right:0;top:20cqw;text-align:center;font-size:2.1cqw;line-height:1.5;}
+  .cv .l1{left:6cqw;bottom:31cqw;width:44cqw;z-index:3;}
+  .cv .l1 *{position:static;display:block;}
+  .cv .l1 small{font-size:2.1cqw;color:var(--sf);margin-bottom:1.6cqw;}
+  .cv .l1 b{font-weight:900;font-size:6.4cqw;line-height:.95;letter-spacing:-.04em;}
+  .cv .l2{right:6cqw;bottom:50cqw;width:31cqw;text-align:right;font-style:italic;font-size:5cqw;line-height:1.02;color:var(--sf);z-index:3;}
+  .cv .l3{left:6cqw;bottom:7cqw;background:var(--pk);color:var(--nk);font-size:2cqw;font-weight:700;border-radius:99px;padding:1.3cqw 2.8cqw;z-index:3;}
+  .cv .stk{right:6cqw;bottom:6cqw;width:19cqw;height:19cqw;border-radius:50%;background:var(--sf);color:var(--nk);transform:rotate(12deg);z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;}
+  .cv .stk *{position:static;}
+  .cv .stk b{font-weight:900;font-size:7cqw;line-height:.9;letter-spacing:-.04em;}
+  .cv .stk small{font-size:1.9cqw;margin-top:.6cqw;}
+  /* spread */
+  .sp{aspect-ratio:420/297;background:var(--cr);color:var(--nk);}
+  .sp:after{content:"";position:absolute;top:0;bottom:0;left:calc(50% - 3cqw);width:6cqw;background:linear-gradient(90deg,rgba(20,17,15,0),rgba(20,17,15,.13) 50%,rgba(20,17,15,0));pointer-events:none;z-index:9;}
+  .sp .h1{left:4cqw;top:4.5cqw;white-space:nowrap;font-weight:900;font-size:6.2cqw;line-height:.9;letter-spacing:-.045em;color:var(--bx);}
+  .sp .h2{left:4cqw;top:10.6cqw;font-style:italic;font-size:6.8cqw;line-height:1;color:var(--pk);white-space:nowrap;}
+  .pol{background:#fff;box-shadow:0 1.2cqw 2.6cqw rgba(20,17,15,.22);}
+  .pol i{left:1cqw;right:1cqw;top:1cqw;bottom:4cqw;}
+  .pol span{left:0;right:0;bottom:1.1cqw;text-align:center;font-size:1.35cqw;color:#6b645c;}
+  .sp .p1{left:5cqw;top:25cqw;width:17cqw;height:22cqw;transform:rotate(-5deg);}
+  .sp .p1 i{background:linear-gradient(150deg,#FF4F8B,#F2C230);}
+  .sp .p2{left:25cqw;top:29cqw;width:19cqw;height:25cqw;transform:rotate(4deg);}
+  .sp .p2 i{background:linear-gradient(200deg,#2B2BD9,#FF4F8B 80%);}
+  .tape{width:9cqw;height:2.6cqw;background:rgba(242,194,48,.78);z-index:3;}
+  .sp .t1{left:8cqw;top:23.6cqw;transform:rotate(-9deg);}
+  .sp .t2{left:31cqw;top:27.6cqw;transform:rotate(7deg);background:rgba(255,79,139,.6);}
+  .sp .txt{left:5cqw;top:50.5cqw;width:17cqw;font-size:1.5cqw;line-height:1.45;color:#4a443e;}
+  .sp .txt b{position:static;display:block;font-size:1.3cqw;color:var(--pk);margin-bottom:.6cqw;font-weight:700;}
+  .sp .f1,.sp .f2{bottom:2cqw;font-size:1.25cqw;color:#6b645c;}
+  .sp .f1{left:4cqw;} .sp .f2{right:4cqw;}
+  .sp .no{right:3.5cqw;top:2cqw;font-weight:900;font-size:15cqw;line-height:1;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:.3cqw var(--bx);}
+  .sp .torn{left:54cqw;top:6cqw;width:21cqw;height:27cqw;background:var(--bx);clip-path:polygon(0 3%,8% 0,19% 4%,33% 1%,47% 5%,62% 0,78% 4%,91% 1%,100% 5%,98% 96%,88% 100%,74% 95%,60% 99%,45% 95%,30% 100%,16% 96%,4% 100%,0 95%);}
+  .sp .torn span{left:2.4cqw;right:2.4cqw;top:4.4cqw;font-style:italic;font-size:3.5cqw;line-height:1.05;color:var(--cr);}
+  .sp .circ{left:72cqw;top:20cqw;width:22cqw;height:22cqw;border-radius:50%;background:linear-gradient(140deg,#F2C230,#FF4F8B);border:1cqw solid #fff;box-shadow:0 1.2cqw 2.6cqw rgba(20,17,15,.2);z-index:2;}
+  .sp .circ span{left:0;right:0;top:9cqw;text-align:center;font-size:1.35cqw;color:var(--nk);}
+  .sp .hrt{left:60cqw;top:37cqw;width:10cqw;height:10cqw;transform:rotate(-14deg);z-index:3;}
+  .sp .tick{left:55cqw;top:51cqw;width:25cqw;background:var(--sf);border:.3cqw dashed var(--nk);border-radius:1.2cqw;transform:rotate(-3deg);}
+  .sp .tick *{position:static;display:block;}
+  .sp .tick{padding:1.6cqw 2cqw;}
+  .sp .tick small{font-size:1.25cqw;}
+  .sp .tick b{font-weight:900;font-size:2.7cqw;letter-spacing:-.03em;line-height:1.05;margin-top:.5cqw;}
+  .sp .hand{left:82.5cqw;top:47cqw;width:13.5cqw;font-style:italic;font-size:2.5cqw;line-height:1.05;color:var(--bx);transform:rotate(3deg);}
+  /* quiz */
+  .qz{background:var(--cr);color:var(--nk);}
+  .qz .col{inset:8cqw 8cqw 0 8cqw;display:flex;flex-direction:column;}
+  .qz .col *{position:static;}
+  .qz .kk2{font-size:2.5cqw;color:var(--pk);font-weight:700;}
+  .qz .q1{font-weight:900;font-size:10.5cqw;line-height:.92;letter-spacing:-.045em;color:var(--bx);margin-top:3.5cqw;}
+  .qz .q2{font-style:italic;font-size:13cqw;line-height:.95;color:var(--pk);}
+  .qz .qq{display:grid;grid-template-columns:9cqw 1fr;gap:2cqw;margin-top:5.4cqw;align-items:start;}
+  .qz .qq .n{font-size:9cqw;line-height:.85;color:var(--bx);}
+  .qz .qq b{display:block;font-size:3.7cqw;font-weight:800;letter-spacing:-.02em;line-height:1.2;}
+  .qz .op{display:flex;gap:1.6cqw;margin-top:2.2cqw;flex-wrap:wrap;}
+  .qz .op span{font-size:2.5cqw;font-weight:600;border:.35cqw solid var(--nk);border-radius:99px;padding:.9cqw 2.4cqw;white-space:nowrap;}
+  .qz .op span.on{background:var(--sf);}
+  .qz .sc{left:0;right:0;bottom:0;background:var(--bx);color:var(--cr);padding:4.6cqw 8cqw 5cqw;display:flex;justify-content:space-between;align-items:center;gap:3cqw;}
+  .qz .sc *{position:static;}
+  .qz .sc b{font-weight:900;font-size:5.4cqw;letter-spacing:-.03em;white-space:nowrap;}
+  .qz .sc span{font-style:italic;font-size:3.6cqw;line-height:1.05;text-align:right;color:var(--sf);}
+  /* crossword */
+  .cw{background:var(--sf);color:var(--nk);}
+  .cw .col{inset:8cqw 8cqw 6cqw 8cqw;display:flex;flex-direction:column;}
+  .cw .col *{position:static;}
+  .cw .kk2{font-size:2.5cqw;font-weight:700;}
+  .cw .q1{white-space:nowrap;font-weight:900;font-size:10.5cqw;line-height:.9;letter-spacing:-.05em;margin-top:3.5cqw;}
+  .cw .q2{font-style:italic;font-size:10cqw;line-height:1;color:var(--bx);}
+  .cw .grid{display:grid;grid-template-columns:repeat(7,1fr);width:60cqw;margin:5cqw auto 0;border:.5cqw solid var(--nk);background:var(--nk);gap:.35cqw;}
+  .cw .grid i{aspect-ratio:1;background:#fff;font-style:normal;font-family:'JetBrains Mono',monospace;font-size:2cqw;font-weight:700;line-height:1;padding:.6cqw 0 0 .8cqw;display:block;}
+  .cw .grid i.k{background:var(--nk);}
+  .cw .cl{display:grid;grid-template-columns:1fr 1fr;gap:4cqw;margin-top:5cqw;}
+  .cw .cl small{display:block;font-size:2.1cqw;font-weight:700;margin-bottom:1.2cqw;color:var(--bx);}
+  .cw .cl p{font-size:2.6cqw;line-height:1.35;margin:0 0 .8cqw;}
+  /* poster */
+  .po{background:var(--bx);color:var(--cr);}
+  .po .perf{top:0;left:0;right:0;padding:2.6cqw 6cqw;border-bottom:.4cqw dashed rgba(247,240,230,.6);font-size:2cqw;display:flex;justify-content:space-between;}
+  .po .perf span{position:static;}
+  .po .hrt{left:10cqw;top:26cqw;width:80cqw;height:80cqw;}
+  .po .w1{left:0;right:0;top:44cqw;text-align:center;font-weight:900;font-size:21cqw;line-height:.86;letter-spacing:-.055em;z-index:2;}
+  .po .w2{left:0;right:0;top:63cqw;text-align:center;font-style:italic;font-size:19cqw;line-height:1;color:var(--sf);z-index:2;}
+  .po .dt{left:6cqw;bottom:13cqw;right:6cqw;text-align:center;font-size:2.4cqw;z-index:2;}
+  .po .ft{left:6cqw;right:6cqw;bottom:5cqw;display:flex;justify-content:space-between;font-size:2cqw;color:rgba(247,240,230,.7);}
+  .po .ft span{position:static;}
+  .mnote{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px;}
+  .mnote span{font-family:'JetBrains Mono',monospace;font-size:10.5px;padding:4px 11px;border-radius:999px;background:#fff;border:1px solid rgba(10,10,10,.1);color:var(--ink-soft);}
+  .mnote span b{color:var(--ink);font-weight:700;}
+  .ms.two{grid-template-columns:repeat(2,1fr);max-width:820px;}
+  .rv{overflow-wrap:anywhere;}
+  .close .pill{white-space:normal;text-align:center;}
+  .priv{margin-top:32px;border:1.5px solid var(--ink);border-radius:22px;padding:28px 32px;max-width:900px;}
+  .priv .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .priv p{font-size:16px;color:var(--ink-soft);}
+  .priv b{color:var(--ink);font-weight:700;}
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .ask{grid-template-columns:1fr 1fr;}
+    .pains,.get,.yes,.tiers,.ms,.ms.two{grid-template-columns:1fr;}
+    .yes .wide{grid-column:auto;}
+    .tier.feat{transform:none;}
+    .tier .who{min-height:0;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+    .mrow1{grid-template-columns:1fr;}
+    .mrow1>div:first-child{max-width:420px;width:100%;margin:0 auto;}
+  }
+  @media(max-width:700px){
+    .mrow2{grid-template-columns:1fr;}
+    .mrow2>div{max-width:420px;width:100%;margin:0 auto;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.ask>div{padding:26px;}
+    .tier{padding:28px 26px;}
+    .roinote,.priv{padding:28px;}
+    .topbar .pill.client{white-space:normal;text-align:center;}
+    .ask{grid-template-columns:1fr;}
+    .f2{display:none;}
+    .cta .pill{white-space:normal;text-align:center;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .tiers{grid-template-columns:repeat(3,1fr)!important;}
+    .pains,.yes,.ms.two{grid-template-columns:repeat(2,1fr)!important;}
+    .get{grid-template-columns:repeat(3,1fr)!important;}
+    .ask{grid-template-columns:repeat(4,1fr)!important;}
+    .mrow1{grid-template-columns:1fr 2fr!important;}
+    .mrow2{grid-template-columns:repeat(3,1fr)!important;}
+    .mrow1>div,.mrow2>div{max-width:none!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .tier.feat{transform:none;}
+    section{padding:34px 0;break-inside:avoid;}
+    .tier,.find,.roinote,.priv,.mag,.phone,.board,.get>div,.yes>div,.ask>div,.ms>div{break-inside:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Disponible dès cette semaine</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Proposition pour Malika Bictogo · Magazine d'amour éditorial</span>
+    <h1>Votre histoire.<br>Un seul numéro.<br>Faites-en un <span class="serif blue">vrai magazine</span>,<br>qui <span class="serif coral">ne ressemble qu'à vous</span>.</h1>
+    <p class="subhead">Bonjour Malika. Vous ne cherchez pas quelqu'un qui remplit un modèle&nbsp;: vous cherchez <strong>une vraie direction artistique</strong>, pensée pour votre histoire, et vous voulez <strong>valider les pages au fur et à mesure</strong>. Voici ma façon de faire&nbsp;: d'abord la direction, la couverture et une première double page, validées par vous. Ensuite le reste du magazine, par petits lots, avec <strong>un point écrit chaque jour, en français</strong>. Vos photos et vos textes restent privés du début à la fin.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">Voir les maquettes</a>
+      <a class="pill ghost" href="#invest">Voir les trois formules</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">25</div><div class="l">pages au maximum, couverture comprise, chacune mise en page sur mesure</div></div>
+    <div class="stat"><div class="n">3</div><div class="l">pages interactives&nbsp;: le quiz, les mots croisés et le bingo, avec votre contenu</div></div>
+    <div class="stat"><div class="n">1</div><div class="l">poster détachable, conçu comme une pièce graphique à part entière</div></div>
+    <div class="stat"><div class="n">0</div><div class="l">photo ou texte montré ailleurs sans votre accord écrit</div></div>
+  </div>
+
+  <div class="ask">
+    <div><div class="k">Vous demandez · Une vision</div><b>Une direction, pas un modèle</b><p>Un moodboard construit à partir de vos inspirations&nbsp;: palette, typographies, style de collage. Vous le validez avant la première page.</p></div>
+    <div><div class="k">Vous demandez · Participer</div><b>Validation page par page</b><p>Les pages arrivent par petits lots. Vous commentez, j'ajuste, puis on passe au lot suivant.</p></div>
+    <div><div class="k">Vous demandez · Le français</div><b>Tout en français, par écrit</b><p>Le magazine et nos échanges sont en français. Pendant la production, vous recevez un point écrit chaque jour.</p></div>
+    <div class="straight"><div class="k">La part honnête</div><b>Pas encore de magazine imprimé à mon nom</b><p>Mon portfolio réunit 47 projets&nbsp;: identités de marque, interfaces, visuels et une collection de mode. C'est pour cela que le premier jalon vous montre la direction, la couverture et une double page avant d'aller plus loin.</p></div>
+  </div>
+
+  <div class="divider"><span>COLLAGES · TYPO · QUIZ · MOTS CROISÉS · BINGO · POSTER</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Votre besoin</span>
+    <h2>Un magazine intime, <span class="serif coral">pas un gabarit</span> rempli.</h2>
+    <div class="quote">
+      <p>«&nbsp;Je recherche un professionnel capable de proposer une véritable direction artistique, de comprendre mes inspirations et de faire preuve de créativité et d’initiative, plutôt que de simplement appliquer un modèle de mise en page.&nbsp;»</p>
+      <span>Votre annonce, Behance</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Point 01</div>
+        <h3>Le risque du modèle tout fait</h3>
+        <p>Vous voulez «&nbsp;une forte vision artistique&nbsp;» et «&nbsp;des mises en page originales&nbsp;». Un gabarit de magazine donne des pages propres, mais identiques à mille autres, où vos photos sont posées dans des cases prévues pour quelqu'un d'autre.</p>
+        <div class="cost">Ce que cela coûte&nbsp;: <b>un magazine qui pourrait raconter n'importe quelle histoire</b>, alors qu'il n'en existe qu'une comme la vôtre.</div>
+      </div>
+      <div class="find">
+        <div class="k">Point 02</div>
+        <h3>Tout découvrir à la fin</h3>
+        <p>Vous souhaitez «&nbsp;participer au processus créatif, échanger sur les propositions et valider progressivement les pages&nbsp;». Quand les 25 pages arrivent d'un seul coup, une direction qui ne vous plaît pas se voit trop tard.</p>
+        <div class="cost">Ce que cela coûte&nbsp;: <b>des pages entières à refaire</b>, du temps perdu et un résultat de compromis.</div>
+      </div>
+      <div class="find">
+        <div class="k">Point 03</div>
+        <h3>Des jeux qui cassent le ton</h3>
+        <p>Vous prévoyez des «&nbsp;quiz amoureux, des mots croisés, un bingo&nbsp;». Mal traitées, ces pages ressemblent à un cahier d'activités glissé dans un magazine de mode. Et une grille de mots croisés doit vraiment fonctionner avec vos mots.</p>
+        <div class="cost">Ce que cela coûte&nbsp;: <b>trois pages qui sortent de l'univers</b>, ou une grille impossible à remplir.</div>
+      </div>
+      <div class="find">
+        <div class="k">Point 04</div>
+        <h3>Un PDF qui trahit à l'impression</h3>
+        <p>Vous attendez un «&nbsp;fichier PDF haute résolution, prêt à imprimer&nbsp;», un format source éditable et un poster pensé «&nbsp;comme une véritable pièce graphique indépendante&nbsp;». Sans fonds perdus ni marges de sécurité, l'imprimeur coupe dans vos photos.</p>
+        <div class="cost">Ce que cela coûte&nbsp;: <b>un tirage à refaire</b>, des visages trop près du bord et un poster abîmé par la pliure.</div>
+      </div>
+    </div>
+    <div class="priv">
+      <div class="k">Parce que c'est personnel</div>
+      <p>Ce magazine parle de votre histoire. <b>Vos photos et vos textes restent privés.</b> Ils ne servent qu'à ce projet, ne sont partagés avec personne, et rien n'apparaît dans mon portfolio sans votre accord écrit. Si vous préférez que le projet ne soit jamais montré, il ne le sera jamais.</p>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · La réponse</span>
+    <h2>Un besoin, <span class="serif blue">une réponse</span>, rien de plus.</h2>
+    <div class="fix">
+      <div class="frow h"><div>Ce qui inquiète</div><div></div><div>Ce qui le règle</div></div>
+      <div class="frow"><div class="p">Le modèle tout fait<small>Point 01</small></div><div class="ar">→</div><div class="s"><b>Une direction artistique avant la première page.</b> Un moodboard né de vos inspirations&nbsp;: palette, duo de typographies, style de collage, traitement des photos. Chaque double page est ensuite composée à la main autour de vos images et de vos mots.</div></div>
+      <div class="frow"><div class="p">Tout découvrir à la fin<small>Point 02</small></div><div class="ar">→</div><div class="s"><b>Une validation par lots.</b> D'abord la couverture et une double page. Puis le magazine par lots de 4 à 6 pages, avec un point écrit chaque jour pendant la production. Rien n'avance sans votre accord.</div></div>
+      <div class="frow"><div class="p">Des jeux qui cassent le ton<small>Point 03</small></div><div class="ar">→</div><div class="s"><b>Des pages de jeu traitées comme des pages de mode.</b> Le quiz, les mots croisés et le bingo reprennent la typographie et les couleurs du magazine. La grille est construite avec vos mots, vérifiée case par case, et livrée avec sa solution.</div></div>
+      <div class="frow"><div class="p">Un PDF qui trahit à l'impression<small>Point 04</small></div><div class="ar">→</div><div class="s"><b>Des fichiers préparés pour l'imprimeur.</b> PDF haute résolution avec fonds perdus et marges de sécurité, poster livré dans son propre fichier, pliure prise en compte. Et le fichier source éditable, pour changer un texte ou une photo plus tard.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>UN SEUL NUMÉRO · LE VÔTRE</span></div>
+
+  <section id="result">
+    <span class="label">04 · Le résultat</span>
+    <h2>À quoi cela peut ressembler, <span class="serif blue">en vrai</span>.</h2>
+    <p class="lede">Les maquettes ci-dessous sont <strong>des esquisses faites pour cette proposition</strong>, sans aucune photo réelle. Le titre «&nbsp;NOUS&nbsp;», les questions et les textes sont provisoires. La vraie direction se construit avec vos inspirations, et elle peut être très différente&nbsp;: c'est justement l'objet du premier jalon.</p>
+
+    <div class="mrow1 mk">
+      <div>
+        <div class="mockcap">Couverture · titre provisoire</div>
+        <div class="mag"><div class="pg cv">
+          <div class="top mono"><span>Numéro unique</span><span>Édition privée</span></div>
+          <div class="ttl ed">NOUS</div>
+          <div class="ph"><span class="mono">Votre photo<br>de couverture</span></div>
+          <div class="l1"><small class="mono">À la une</small><b>Notre histoire, en 25 pages</b></div>
+          <div class="l2 ed">Le grand quiz&nbsp;: qui connaît le mieux l'autre&nbsp;?</div>
+          <div class="l3 mono">Poster détachable</div>
+          <div class="stk"><b>N°1</b><small class="mono">et unique</small></div>
+        </div></div>
+      </div>
+      <div>
+        <div class="mockcap">Double page collage · esprit scrapbook · textes provisoires</div>
+        <div class="mag"><div class="pg sp">
+          <div class="h1">LE JOUR OÙ</div>
+          <div class="h2 ed">tout a commencé</div>
+          <div class="tape t1"></div><div class="tape t2"></div>
+          <div class="pol p1"><i></i><span class="mono">Photo 01</span></div>
+          <div class="pol p2"><i></i><span class="mono">Photo 02</span></div>
+          <div class="txt"><b class="mono">Chapitre 1</b>Ici, votre récit, avec vos mots. Le texte suit la forme des photos au lieu de rester dans une colonne.</div>
+          <div class="f1 mono">Nous · 06</div>
+          <div class="no">01</div>
+          <div class="torn"><span class="ed">«&nbsp;Votre phrase préférée, en très grand.&nbsp;»</span></div>
+          <div class="circ"><span class="mono">Photo 03</span></div>
+          <svg class="hrt" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 88 C18 62 6 44 6 28 C6 14 17 6 28 6 C38 6 46 12 50 20 C54 12 62 6 72 6 C83 6 94 14 94 28 C94 44 82 62 50 88 Z" fill="#FF4F8B"/></svg>
+          <div class="tick"><small class="mono">Souvenir collé</small><b>Le billet de votre premier voyage</b></div>
+          <div class="hand ed">un mot écrit à la main, scanné</div>
+          <div class="f2 mono">07 · Nous</div>
+        </div></div>
+      </div>
+    </div>
+
+    <div class="mrow2 mk">
+      <div>
+        <div class="mockcap">Page quiz · questions provisoires</div>
+        <div class="mag"><div class="pg qz">
+          <div class="col">
+            <div class="kk2 mono">Le grand quiz</div>
+            <div class="q1">Qui connaît le mieux</div>
+            <div class="q2 ed">l'autre&nbsp;?</div>
+            <div class="qq"><div class="n ed">1</div><div><b>Notre premier rendez-vous, c'était où&nbsp;?</b><div class="op"><span>A · Réponse</span><span class="on">B · Réponse</span><span>C · Réponse</span></div></div></div>
+            <div class="qq"><div class="n ed">2</div><div><b>Qui a dit «&nbsp;je t'aime&nbsp;» en premier&nbsp;?</b><div class="op"><span class="on">A · Toi</span><span>B · Moi</span><span>C · Ensemble</span></div></div></div>
+            <div class="qq"><div class="n ed">3</div><div><b>Notre chanson, c'est laquelle&nbsp;?</b><div class="op"><span>A · Réponse</span><span>B · Réponse</span><span class="on">C · Réponse</span></div></div></div>
+          </div>
+          <div class="sc"><b>Score&nbsp;: __ / 10</b><span class="ed">Les réponses sont page 24</span></div>
+        </div></div>
+      </div>
+      <div>
+        <div class="mockcap">Mots croisés · grille construite avec vos mots</div>
+        <div class="mag"><div class="pg cw">
+          <div class="col">
+            <div class="kk2 mono">À deux, au stylo</div>
+            <div class="q1">Mots croisés</div>
+            <div class="q2 ed">de nous deux</div>
+            <div class="grid"><i>1</i><i></i><i>2</i><i></i><i>3</i><i class="k"></i><i class="k"></i><i></i><i class="k"></i><i></i><i class="k"></i><i></i><i class="k"></i><i>5</i><i>4</i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="k"></i><i></i><i class="k"></i><i class="k"></i><i class="k"></i><i></i><i>6</i><i></i><i></i><i></i><i class="k"></i><i>7</i><i></i><i class="k"></i><i class="k"></i><i></i><i class="k"></i><i class="k"></i><i></i><i class="k"></i><i>8</i><i></i><i></i><i></i><i></i><i></i><i class="k"></i></div>
+            <div class="cl">
+              <div><small class="mono">Horizontal</small><p>1. La ville de notre premier voyage</p><p>4. Ton plat préféré</p></div>
+              <div><small class="mono">Vertical</small><p>1. Le mois de notre rencontre</p><p>2. Ton surnom</p></div>
+            </div>
+          </div>
+        </div></div>
+      </div>
+      <div>
+        <div class="mockcap">Poster détachable · slogan provisoire</div>
+        <div class="mag"><div class="pg po">
+          <div class="perf mono"><span>Détacher ici</span><span>Détacher ici</span></div>
+          <svg class="hrt" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 88 C18 62 6 44 6 28 C6 14 17 6 28 6 C38 6 46 12 50 20 C54 12 62 6 72 6 C83 6 94 14 94 28 C94 44 82 62 50 88 Z" fill="#FF4F8B"/></svg>
+          <div class="w1">ENCORE</div>
+          <div class="w2 ed">et encore</div>
+          <div class="dt mono">Depuis le __ . __ . ____</div>
+          <div class="ft mono"><span>Nous · le poster</span><span>Pièce indépendante</span></div>
+        </div></div>
+      </div>
+    </div>
+    <div class="mnote"><span><b>Même univers&nbsp;:</b> palette, typographies et papier communs à toutes les pages</span><span><b>Aucune photo réelle&nbsp;:</b> formes de couleur à la place de vos images</span><span><b>Bingo&nbsp;:</b> traité dans le même esprit que le quiz</span></div>
+
+    <div class="roi">
+      <div class="rrow h"><div>Ce qui change</div><div>Avec un modèle</div><div>Avec cette méthode</div></div>
+      <div class="rrow"><div class="m">La mise en page<small>Couverture, doubles pages, collages</small></div><div class="rv was">Des cases</div><div class="rv now">Sur mesure<span>COMPOSÉE AUTOUR DE VOS PHOTOS</span></div></div>
+      <div class="rrow"><div class="m">Votre place dans le projet<small>Échanges et validations</small></div><div class="rv was">À la fin</div><div class="rv now">Chaque jour<span>UN POINT ÉCRIT, UN LOT À VALIDER</span></div></div>
+      <div class="rrow"><div class="m">Les pages interactives<small>Quiz, mots croisés, bingo</small></div><div class="rv was">À part</div><div class="rv now">Dans l'univers<span>GRILLE VÉRIFIÉE, SOLUTION FOURNIE</span></div></div>
+      <div class="rrow"><div class="m">Le poster<small>Détachable, au centre du magazine</small></div><div class="rv was">Une page</div><div class="rv now">Une affiche<span>SON PROPRE FICHIER D'IMPRESSION</span></div></div>
+      <div class="rrow"><div class="m">L'impression<small>Ce que reçoit l'imprimeur</small></div><div class="rv was">Un export</div><div class="rv now">Prêt à tirer<span>FONDS PERDUS ET MARGES DE SÉCURITÉ</span></div></div>
+      <div class="rrow"><div class="m">Plus tard<small>Changer un texte, une photo, une date</small></div><div class="rv was">Figé</div><div class="rv now">Éditable<span>LE FICHIER SOURCE VOUS APPARTIENT</span></div></div>
+    </div>
+    <div class="roinote">
+      <div class="k">Le calcul, face à votre budget</div>
+      <p>Votre annonce indique <b>250 à 500 $</b>. La formule recommandée est à <b>480 $</b>, donc dans votre budget. Elle couvre toute votre liste&nbsp;: <b>la direction artistique, la couverture, jusqu'à 25 pages, les trois pages interactives, le poster détachable, le PDF prêt à imprimer et le fichier source</b>. Avec 25 pages et le poster, cela revient à moins de 20 $ par page composée à la main.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">Vous recevez 01</div><b>Un magazine fini, prêt à imprimer</b><p>Le PDF haute résolution avec fonds perdus, plus une version légère à lire sur écran pour le relire tranquillement.</p></div>
+      <div><div class="k">Vous recevez 02</div><b>Un poster à part entière</b><p>Dans l'univers du magazine, mais pensé pour tenir seul au mur, avec son propre fichier d'impression.</p></div>
+      <div><div class="k">Vous recevez 03</div><b>Vos fichiers source</b><p>Le fichier éditable et la direction artistique validée. Vous pouvez modifier un texte ou une photo sans repasser par moi.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · Comment on avance</span>
+    <h2>Trois étapes, <span class="serif blue">validées</span> par vous.</h2>
+    <p class="lede">Comptez <strong>environ 16 jours</strong> entre votre accord et les fichiers finaux, selon le rythme de vos retours. Tous nos échanges se font <strong>par écrit, en français</strong>, avec un point chaque jour pendant la production.</p>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Jours 1 à 4 · la direction, la couverture, une double page</h3>
+        <p>Vous m'envoyez vos inspirations, vos photos et vos textes, même en vrac. Je reviens avec une direction claire, puis je la mets à l'épreuve sur deux vraies pages.</p>
+        <ul>
+          <li><b>Moodboard de direction artistique</b>&nbsp;: palette, typographies, style de collage, traitement photo</li>
+          <li><b>La couverture</b>, avec votre titre et votre photo</li>
+          <li><b>Une première double page</b> en collage, avec votre contenu</li>
+          <li><b>Le chemin de fer</b>&nbsp;: le plan des 25 pages, à ajuster ensemble</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Jours 5 à 12 · les pages, par lots</h3>
+        <p>Une fois la direction validée, le magazine avance par lots de 4 à 6 pages. Vous commentez chaque lot, j'ajuste, on passe au suivant.</p>
+        <ul>
+          <li><b>Les pages de récit</b>&nbsp;: collages, compositions typographiques, storytelling</li>
+          <li><b>Les trois pages interactives</b>&nbsp;: quiz, mots croisés et bingo, avec vos questions et vos mots</li>
+          <li><b>Un point écrit chaque jour</b>&nbsp;: ce qui est fait, ce qui attend votre avis</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>Jours 13 à 16 · le poster et les fichiers d'impression</h3>
+        <p>Le poster se dessine quand l'univers est posé, pour qu'il soit cohérent sans être une page de plus. Puis je prépare tout pour l'imprimeur.</p>
+        <ul>
+          <li><b>Le poster détachable</b>, conçu comme une pièce indépendante</li>
+          <li><b>Relecture complète</b>&nbsp;: coquilles, accents, noms, dates</li>
+          <li><b>PDF prêt à imprimer</b> avec fonds perdus, et fichier source éditable</li>
+          <li><b>La page «&nbsp;kit magazine&nbsp;»</b> offerte avec la formule recommandée</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>DIRECTION · PAGES · POSTER · IMPRESSION</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Pourquoi c'est un oui facile</span>
+    <h2>Peu de risque, <span class="serif blue">par construction</span>.</h2>
+    <div class="yes">
+      <div><div class="k">Le calcul</div><b>Toute votre liste, dans votre budget</b><p>À 480 $, vous avez la direction artistique, la couverture, jusqu'à 25 pages, les trois pages interactives, le poster et les fichiers d'impression. Une seule personne, un seul univers.</p></div>
+      <div><div class="k">Ce que vous gardez</div><b>Tous les fichiers sont à vous</b><p>Le moodboard, le PDF, le fichier source et le poster vous appartiennent dès qu'ils sont livrés. Vos photos et vos textes restent privés, et rien n'est montré sans votre accord écrit.</p></div>
+      <div><div class="k">La règle d'arrêt</div><b>Le premier jalon fait la preuve</b><p>Avec 200 $ engagés, vous voyez la direction, la couverture et une double page sur votre vrai contenu. Si cela ne vous ressemble pas, vous arrêtez là et vous gardez tout ce qui a été livré.</p></div>
+      <div><div class="k">La preuve, sans exagérer</div><b>Un travail visible avant de décider</b><p>47 projets sur behance.net/emeraldjnr, dont une collection de mode en lin avec ses planches (denvernocode.com/p/the-long-afternoon.html). Les maquettes de cette page ont été faites pour vous, avant le premier échange.</p></div>
+      <div class="wide"><div class="k">Offert avec la formule recommandée</div><b>La page «&nbsp;kit magazine&nbsp;»</b><p>Une page de stickers et de cadres tirés de vos collages&nbsp;: cœurs, étiquettes, rubans adhésifs, cadres photo. Vous pouvez la découper, la réimprimer et la réutiliser pour une carte, un album ou un prochain numéro. Elle est à vous, même si vous vous arrêtez au premier jalon.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Investissement</span>
+    <h2>Trois formules. <span class="serif coral">La plupart choisissent celle du milieu.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Formule 01</div>
+        <h3>L'essentiel</h3>
+        <div class="who">Un numéro court&nbsp;: 12 pages et le poster.</div>
+        <div class="amt">300 $</div>
+        <div class="cur">USD · prix fixe</div>
+        <ul>
+          <li>12 pages mises en page, couverture comprise</li>
+          <li>Collages photo et typographie</li>
+          <li>Le poster détachable</li>
+          <li>PDF haute résolution prêt à imprimer</li>
+          <li>Validation progressive des pages</li>
+          <li class="no">Pages 13 à 25</li>
+          <li class="no">Les 3 pages interactives&nbsp;: quiz, mots croisés, bingo</li>
+          <li class="no">Moodboard de direction artistique</li>
+          <li class="no">La page «&nbsp;kit magazine&nbsp;» offerte</li>
+        </ul>
+        <a class="btn" href="#next">Choisir L'essentiel</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Formule 02 · Recommandée</div>
+        <h3>Le magazine complet</h3>
+        <div class="who">Tout ce que demande votre annonce, plus la page «&nbsp;kit magazine&nbsp;».</div>
+        <div class="amt">480 $</div>
+        <div class="cur">USD · prix fixe · en deux jalons</div>
+        <ul>
+          <li>Moodboard de direction artistique</li>
+          <li>La couverture</li>
+          <li>Jusqu'à 25 pages, avec collages et typographie</li>
+          <li>Les 3 pages interactives (quiz, mots croisés, bingo), dessinées et remplies avec votre contenu</li>
+          <li>Le poster détachable</li>
+          <li>PDF prêt à imprimer, avec fonds perdus</li>
+          <li>Fichier source éditable</li>
+          <li>Validation par lots, un point écrit chaque jour</li>
+          <li>La page «&nbsp;kit magazine&nbsp;»&nbsp;: stickers et cadres réutilisables (offerte)</li>
+        </ul>
+        <a class="btn" href="#next">Choisir Le magazine complet</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Formule 03</div>
+        <h3>Le coffret</h3>
+        <div class="who">Le magazine complet, sa version à feuilleter sur écran et la papeterie assortie.</div>
+        <div class="amt">900 $</div>
+        <div class="cur">USD · prix fixe</div>
+        <ul>
+          <li>Tout ce que contient Le magazine complet</li>
+          <li>Une édition numérique cliquable, à lire et à partager en privé</li>
+          <li>Une carte assortie au magazine</li>
+          <li>Une enveloppe assortie</li>
+          <li>Fichiers d'impression pour la carte et l'enveloppe</li>
+        </ul>
+        <a class="btn" href="#next">Choisir Le coffret</a>
+      </div>
+    </div>
+    <p class="note">Chaque formule est à prix fixe, en dollars américains. <b>Le magazine complet se règle en deux jalons</b>, chacun après que vous avez vu et validé le travail&nbsp;:</p>
+    <div class="ms two">
+      <div><div class="k">JALON 1 · 200 $</div><b>La direction, la couverture, une double page</b><p>Moodboard de direction artistique, couverture et première double page, validés par vous sur votre vrai contenu.</p></div>
+      <div><div class="k">JALON 2 · 280 $</div><b>Le reste du magazine et le poster</b><p>Les autres pages, les trois pages interactives, le poster détachable, le PDF prêt à imprimer et le fichier source.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Prochaine étape</span>
+    <h2>Envoyez-moi vos <span class="serif" style="color:var(--yellow)">inspirations</span>.</h2>
+    <p>Répondez sur Behance avec la formule choisie et deux ou trois images qui vous inspirent&nbsp;: une couverture, un collage, une typographie. Vous recevez <b>le moodboard, la couverture et une première double page</b> dans les quatre premiers jours, à valider avant d'aller plus loin.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/577647/Creative-Editorial-Designer-for-a-Luxury-Inspired-Interactive-Love-Magazine" target="_blank" rel="noopener">Répondre sur Behance</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Valable 14 jours · Tous les montants en USD · Mis à jour le 2 décembre 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>
