@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Vasyl Yarema · Rental listing video proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;flex:none;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(44px,7.4vw,96px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .hello{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:24px;color:var(--ink);margin-top:34px;}
+  .subhead{max-width:690px;margin-top:10px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask>div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+
+  /* END RESULT MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1.6fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .samples .full{grid-column:1 / -1;}
+  .stack{display:flex;flex-direction:column;gap:28px;min-width:0;}
+  .stack>div{min-width:0;}
+  .duo{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start;}
+  .duo>div{min-width:0;}
+  svg{display:block;width:100%;height:auto;}
+  /* video player */
+  .player{background:#111010;border-radius:22px;overflow:hidden;border:1px solid rgba(10,10,10,.2);}
+  .player .scr{position:relative;}
+  .pbar{padding:12px 16px 14px;color:#C9C4BB;font-family:'JetBrains Mono',monospace;font-size:10.5px;}
+  .pbar .top{display:flex;align-items:center;gap:12px;}
+  .pbar .play{width:26px;height:26px;border-radius:50%;background:#fff;flex:none;position:relative;}
+  .pbar .play:after{content:"";position:absolute;left:10px;top:7px;border-left:9px solid #111;border-top:6px solid transparent;border-bottom:6px solid transparent;}
+  .pbar .tl{flex:1;display:flex;gap:3px;height:6px;min-width:0;}
+  .pbar .tl i{border-radius:4px;background:#3A3734;}
+  .pbar .tl i.done{background:#fff;}
+  .pbar .tl i.now{background:linear-gradient(90deg,#fff 55%,#3A3734 55%);}
+  .pbar .tm{white-space:nowrap;}
+  .pbar .ch{display:flex;flex-wrap:wrap;gap:6px;margin-top:11px;}
+  .pbar .ch span{padding:2px 9px;border-radius:999px;border:1px solid #3A3734;color:#A39D95;}
+  .pbar .ch span.on{background:var(--yellow);border-color:var(--yellow);color:#111;font-weight:700;}
+  /* key facts end card */
+  .facts{border-radius:22px;overflow:hidden;border:1px solid rgba(10,10,10,.2);}
+  /* phone */
+  .phonewrap{display:flex;justify-content:center;}
+  .phone{width:100%;max-width:290px;background:#0A0A0A;border-radius:38px;padding:10px;box-shadow:0 24px 50px rgba(10,10,10,.22);}
+  .phone .scr{border-radius:29px;overflow:hidden;position:relative;background:#222;}
+  .files{background:#151312;border-radius:16px;padding:14px 16px;font-family:'JetBrains Mono',monospace;font-size:11px;color:#A39D95;}
+  .files .hd{color:#fff;font-weight:700;margin-bottom:8px;letter-spacing:.06em;}
+  .files .r{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-top:1px solid #2A2725;}
+  .files .r b{color:#E8E5DE;font-weight:500;overflow-wrap:anywhere;}
+  .files .r span{white-space:nowrap;}
+  /* floor plan */
+  .plan{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .kbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .kbar b{font-size:14px;font-weight:800;}
+  .kbar span{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .plan .pv{padding:18px;background:#F7F5F0;}
+  .spec{display:flex;flex-wrap:wrap;gap:6px;padding:10px 14px;border-top:1px solid #ECEAE5;}
+  .spec span{font-family:'JetBrains Mono',monospace;font-size:9.5px;padding:2px 8px;border-radius:999px;background:#E6E6FF;color:var(--blue);}
+  .spec span.g{background:#E3F2E7;color:#2C7540;}
+  /* shot list */
+  .shots{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .shots ol{list-style:none;padding:6px 18px 10px;}
+  .shots li{display:grid;grid-template-columns:20px 1fr auto;gap:12px;align-items:start;padding:11px 0;border-bottom:1px solid #F0EEE9;}
+  .shots li:last-child{border-bottom:0;}
+  .shots li i{width:18px;height:18px;border-radius:5px;border:1.5px solid #C9C4BB;margin-top:2px;position:relative;}
+  .shots li.ok i{background:var(--blue);border-color:var(--blue);}
+  .shots li.ok i:after{content:"";position:absolute;left:5px;top:1.5px;width:4px;height:8px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg);}
+  .shots li b{display:block;font-size:13.5px;font-weight:700;line-height:1.3;}
+  .shots li small{display:block;font-size:12px;color:var(--ink-soft);line-height:1.4;margin-top:2px;}
+  .shots li em{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:9.5px;color:var(--muted);background:var(--card);border-radius:999px;padding:2px 8px;white-space:nowrap;margin-top:2px;}
+
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;line-height:1.15;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide b{color:var(--cream);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .note{margin-top:28px;font-size:15px;color:var(--muted);max-width:820px;}
+  .note b{color:var(--ink);font-weight:600;}
+  .ms{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:30px;max-width:820px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .close .cta{margin-top:40px;}
+  .close .pill{white-space:normal;text-align:center;max-width:100%;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);line-height:1.7;}
+  @media(max-width:980px){
+    .samples,.duo{grid-template-columns:1fr;}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .ask{grid-template-columns:1fr 1fr;}
+    .pains,.get,.yes,.tiers,.ms{grid-template-columns:1fr;}
+    .yes .wide{grid-column:auto;}
+    .tier.feat{transform:none;}
+    .tier .who{min-height:0;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.ask>div{padding:26px;}
+    .tier{padding:28px 26px;}
+    .roinote{padding:28px;}
+    .close{padding:36px 24px;}
+    .topbar .pill.client{white-space:normal;text-align:center;}
+    .ask{grid-template-columns:1fr;}
+    .plan .pv{padding:10px;}
+    .shots ol{padding:4px 14px 8px;}
+    .shots li{grid-template-columns:20px 1fr;}
+    .shots li em{grid-column:2;justify-self:start;}
+    .f2{display:none;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .tiers{grid-template-columns:repeat(3,1fr)!important;}
+    .pains,.yes,.ms,.duo{grid-template-columns:repeat(2,1fr)!important;}
+    .get{grid-template-columns:repeat(3,1fr)!important;}
+    .ask{grid-template-columns:repeat(4,1fr)!important;}
+    .samples{grid-template-columns:1.6fr 1fr!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .tier.feat{transform:none;}
+    section{padding:34px 0;break-inside:avoid;}
+    .tier,.find,.roinote,.player,.facts,.phone,.plan,.shots,.files,.get>div,.yes>div,.ask>div,.ms>div{break-inside:avoid;}
+    .phone{box-shadow:none;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Available to start this week</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Proposal for Vasyl Yarema · Rental House or Flat Video Creation</span>
+    <h1>Photos show rooms.<br>Video shows a home.<br>Get a <span class="serif blue">listing video</span><br>that <span class="serif coral">answers tenants</span>.</h1>
+    <p class="hello">Добрий день, Василю.</p>
+    <p class="subhead">You need a video that presents your rental <strong>clearly and attractively for prospective tenants</strong>, as a file that is ready to upload. Here is how I make it: I send you a <strong>one-page phone shot list</strong>, you film a steady walk-through in about half an hour, and I edit it into a listing video with <strong>smooth motion, room labels, an animated floor plan, key facts, music and captions</strong>. You get the main video, a vertical version and a short cut, each sized for where a listing is shared.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">See what you receive</a>
+      <a class="pill ghost" href="#invest">See the three options</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">24h</div><div class="l">from your go-ahead to the phone shot list and filming guide</div></div>
+    <div class="stat"><div class="n">30 min</div><div class="l">of filming on your own phone, roughly, for a flat. No crew, no equipment</div></div>
+    <div class="stat"><div class="n">3</div><div class="l">cuts from one shoot on the recommended option: 16:9, 9:16 and a 30-second short</div></div>
+    <div class="stat"><div class="n">5 days</div><div class="l">working days from your footage to the final pack, including your changes</div></div>
+  </div>
+
+  <div class="ask">
+    <div><div class="k">You asked · A rental video</div><b>The whole property, room by room</b><p>One walk-through in a natural order, from the front door to the last room, with each room named on screen.</p></div>
+    <div><div class="k">You asked · Ready for a listing</div><b>Files sized for where they go</b><p>MP4 in 16:9 for the listing page, 9:16 for Reels, TikTok and Stories, plus a thumbnail image.</p></div>
+    <div><div class="k">Two things I need to know</div><b>Where is it, and where will it be listed?</b><p>Your post does not name the city or the listing site. Both decide the length, the file size and the caption language.</p></div>
+    <div class="straight"><div class="k">The honest part</div><b>I edit remotely. You film.</b><p>I am based in Lagos and I do not travel to film. The video is made from your own phone footage and photos, filmed with my shot list. That is also why it fits your budget.</p></div>
+  </div>
+
+  <div class="divider"><span>WALK-THROUGH · FLOOR PLAN · KEY FACTS · CAPTIONS</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Your problem</span>
+    <h2>A listing has seconds to <span class="serif coral">win a viewing</span>.</h2>
+    <div class="quote">
+      <p>"The video should present the property clearly and attractively for prospective tenants."</p>
+      <span>Your post, Behance · Rental House or Flat Video Creation</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Pain 01 · "Clearly"</div>
+        <h3>Photos do not show how the rooms connect</h3>
+        <p>A set of photos shows each room on its own. A tenant still cannot tell where the kitchen is from the living room, or how big the place really feels when you walk through it.</p>
+        <div class="cost">Cost today: <b>viewings with people who would have known from a video</b> that the layout is not for them.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 02 · "Attractively"</div>
+        <h3>Raw phone footage makes a good flat look worse</h3>
+        <p>Unplanned phone video is shaky, filmed against the window and too fast to follow. The rooms look darker and smaller than they are, and people scroll past.</p>
+        <div class="cost">Cost today: <b>a property that looks below its rent</b> next to listings with a clean video.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 03 · "For prospective tenants"</div>
+        <h3>The facts tenants want are not in the video</h3>
+        <p>Tenants decide on size, number of rooms, rent and the move-in date. If the video only shows pictures, every one of those becomes a message you answer by hand.</p>
+        <div class="cost">Cost today: <b>the same four questions, answered again and again</b>, and tenants who never ask and move on.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 04 · "Ready for use in a rental listing"</div>
+        <h3>One file does not fit every place a listing goes</h3>
+        <p>You asked for a "final video file ready for use in a rental listing". Listing sites want a horizontal video under a size limit. Social feeds and stories want vertical. One export cannot do both well.</p>
+        <div class="cost">Cost today: <b>a cropped or rejected upload</b>, or a video that only works in one place.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · The fix</span>
+    <h2>One pain, <span class="serif blue">one answer</span>, no extras.</h2>
+    <div class="fix">
+      <div class="frow h"><div>What hurts</div><div></div><div>What removes it</div></div>
+      <div class="frow"><div class="p">Photos do not show the layout<small>Pain 01</small></div><div class="ar">→</div><div class="s"><b>A walk-through in order, with an animated floor plan.</b> The video follows the route a visitor would walk. Each room is labelled, and the floor plan lights up to show where you are standing. I redraw the plan from your sketch or the agent's drawing.</div></div>
+      <div class="frow"><div class="p">Raw footage looks worse than the flat<small>Pain 02</small></div><div class="ar">→</div><div class="s"><b>A shot list before you film, then a proper edit.</b> The shot list covers light, height, speed and angle for each room, so the footage is good before I touch it. I then stabilise it, balance the light and colour, and cut it to music.</div></div>
+      <div class="frow"><div class="p">The facts are missing<small>Pain 03</small></div><div class="ar">→</div><div class="s"><b>A key facts overlay and captions.</b> Size, rooms, rent and availability appear on screen in the first seconds and again on the end card. Captions carry the details for people watching without sound.</div></div>
+      <div class="frow"><div class="p">One file does not fit everywhere<small>Pain 04</small></div><div class="ar">→</div><div class="s"><b>A pack, not a single file.</b> A 16:9 main video for the listing page, a 9:16 version for Reels, TikTok and Stories, a 30-second short and a thumbnail, each exported to the limits of the site you name.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>ONE SHOOT · THREE CUTS</span></div>
+
+  <section id="result">
+    <span class="label">04 · The end result</span>
+    <h2>What the listing pack <span class="serif blue">looks like</span>.</h2>
+    <p class="lede">These are drawn mockups, made for this proposal. The flat, the room sizes and the figures are <strong>examples only</strong>. Your video uses your own footage, your real measurements and <strong>your rent and move-in date</strong>.</p>
+
+    <div class="samples">
+      <div class="stack">
+        <div>
+          <div class="mockcap">Main video · 16:9 · room label on screen</div>
+          <div class="player">
+            <div class="scr">
+              <svg viewBox="0 0 640 360" role="img" aria-label="Video frame of a living room with a room label">
+                <defs>
+                  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BFDDF2"/><stop offset="1" stop-color="#EAF4FA"/></linearGradient>
+                  <linearGradient id="flr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C8A277"/><stop offset="1" stop-color="#B58C60"/></linearGradient>
+                  <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".5"/></linearGradient>
+                </defs>
+                <rect width="640" height="360" fill="#EDE6D8"/>
+                <polygon points="0,0 70,30 70,236 0,300" fill="#E0D8C8"/>
+                <polygon points="640,0 570,30 570,236 640,300" fill="#E4DCCD"/>
+                <polygon points="70,236 570,236 640,300 640,360 0,360 0,300" fill="url(#flr)"/>
+                <g stroke="#A67E55" stroke-width="1" opacity=".55"><line x1="150" y1="236" x2="60" y2="360"/><line x1="236" y1="236" x2="190" y2="360"/><line x1="320" y1="236" x2="320" y2="360"/><line x1="404" y1="236" x2="450" y2="360"/><line x1="490" y1="236" x2="580" y2="360"/></g>
+                <rect x="70" y="230" width="500" height="6" fill="#F7F3EA"/>
+                <!-- window -->
+                <rect x="330" y="52" width="190" height="140" rx="3" fill="#F7F3EA"/>
+                <rect x="337" y="59" width="176" height="126" fill="url(#sky)"/>
+                <rect x="423" y="59" width="4" height="126" fill="#F7F3EA"/>
+                <rect x="337" y="120" width="176" height="3" fill="#F7F3EA"/>
+                <polygon points="337,185 380,150 410,172 450,140 513,185" fill="#9DBF9A" opacity=".7"/>
+                <rect x="316" y="44" width="22" height="160" rx="4" fill="#D9CDB6"/>
+                <rect x="512" y="44" width="22" height="160" rx="4" fill="#D9CDB6"/>
+                <rect x="306" y="42" width="238" height="5" rx="2" fill="#8A7A62"/>
+                <polygon points="340,236 520,236 600,330 300,330" fill="#FFF6DC" opacity=".28"/>
+                <!-- picture -->
+                <rect x="112" y="70" width="86" height="64" rx="2" fill="#F7F3EA" stroke="#8A7A62" stroke-width="2"/>
+                <circle cx="140" cy="98" r="14" fill="#E85445" opacity=".85"/><rect x="150" y="96" width="36" height="26" fill="#2F4A6B" opacity=".85"/>
+                <!-- rug -->
+                <polygon points="150,286 470,286 520,344 100,344" fill="#EDE3CF"/>
+                <polygon points="166,292 454,292 494,338 126,338" fill="none" stroke="#C9B48F" stroke-width="2"/>
+                <!-- sofa -->
+                <rect x="96" y="176" width="210" height="64" rx="12" fill="#56705F"/>
+                <rect x="84" y="196" width="30" height="62" rx="10" fill="#4A6253"/>
+                <rect x="288" y="196" width="30" height="62" rx="10" fill="#4A6253"/>
+                <rect x="104" y="222" width="194" height="34" rx="9" fill="#637F6D"/>
+                <rect x="200" y="222" width="2" height="34" fill="#4A6253"/>
+                <rect x="120" y="190" width="42" height="34" rx="8" fill="#E9C46A"/>
+                <rect x="244" y="190" width="42" height="34" rx="8" fill="#F1EEE7"/>
+                <rect x="100" y="256" width="6" height="12" fill="#3B2F25"/><rect x="296" y="256" width="6" height="12" fill="#3B2F25"/>
+                <!-- table -->
+                <ellipse cx="300" cy="300" rx="62" ry="13" fill="#6B4A33"/>
+                <rect x="296" y="300" width="8" height="24" fill="#4E3524"/>
+                <ellipse cx="300" cy="326" rx="26" ry="5" fill="#4E3524"/>
+                <rect x="276" y="288" width="26" height="6" rx="1" fill="#F1EEE7"/><circle cx="326" cy="292" r="6" fill="#E85445"/>
+                <!-- lamp -->
+                <rect x="552" y="120" width="3" height="150" fill="#3B2F25"/>
+                <polygon points="534,90 574,90 584,126 524,126" fill="#F5E3B5"/>
+                <ellipse cx="553.5" cy="272" rx="18" ry="4" fill="#3B2F25"/>
+                <!-- plant -->
+                <rect x="34" y="258" width="34" height="38" rx="4" fill="#C9744F"/>
+                <path d="M51 258 C30 220 26 196 40 170 C48 200 52 226 51 258Z" fill="#4A9F5F"/>
+                <path d="M51 258 C66 222 80 204 92 186 C84 222 72 240 51 258Z" fill="#3D8950"/>
+                <path d="M51 258 C44 214 52 186 62 160 C66 196 62 228 51 258Z" fill="#5BB172"/>
+                <rect width="640" height="360" fill="url(#shade)"/>
+                <!-- label -->
+                <rect x="24" y="24" width="64" height="22" rx="11" fill="#0A0A0A" opacity=".72"/>
+                <text x="56" y="39" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#fff">02 / 06</text>
+                <rect x="24" y="286" width="6" height="50" fill="#F5C842"/>
+                <text x="42" y="310" font-family="Inter, sans-serif" font-weight="900" font-size="27" letter-spacing="-1" fill="#fff">Living room</text>
+                <text x="42" y="331" font-family="JetBrains Mono, monospace" font-size="12" fill="#fff" opacity=".9">24 m² · window faces south</text>
+                <rect x="412" y="304" width="204" height="30" rx="6" fill="#0A0A0A" opacity=".78"/>
+                <text x="514" y="324" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600" font-size="13" fill="#fff">Light all afternoon.</text>
+              </svg>
+            </div>
+            <div class="pbar">
+              <div class="top">
+                <span class="play"></span>
+                <div class="tl"><i class="done" style="flex:1"></i><i class="now" style="flex:2"></i><i style="flex:1.6"></i><i style="flex:1.6"></i><i style="flex:1"></i><i style="flex:1"></i><i style="flex:.7"></i></div>
+                <span class="tm">0:18 / 1:12</span>
+              </div>
+              <div class="ch"><span>Entrance</span><span class="on">Living room</span><span>Kitchen</span><span>Bedroom</span><span>Bathroom</span><span>Balcony</span><span>Key facts</span></div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="mockcap">Key facts overlay · opening seconds and end card</div>
+          <div class="facts">
+            <svg viewBox="0 0 640 300" role="img" aria-label="Key facts overlay with size, rooms, rent and availability">
+              <rect width="640" height="300" fill="#1C2A24"/>
+              <polygon points="0,210 640,210 640,300 0,300" fill="#24352D"/>
+              <rect x="430" y="40" width="150" height="120" rx="3" fill="#2E4439"/>
+              <rect x="504" y="40" width="3" height="120" fill="#1C2A24"/>
+              <rect x="60" y="150" width="190" height="70" rx="12" fill="#2E4439"/>
+              <rect width="640" height="300" fill="#0A0A0A" opacity=".45"/>
+              <text x="36" y="52" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="2" fill="#F5C842">FOR RENT · EXAMPLE</text>
+              <text x="36" y="92" font-family="Inter, sans-serif" font-weight="900" font-size="34" letter-spacing="-1.4" fill="#fff">2-room flat, 3rd floor</text>
+              <g font-family="Inter, sans-serif">
+                <rect x="36" y="124" width="134" height="92" rx="12" fill="#fff" opacity=".1"/>
+                <text x="52" y="150" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1.5" fill="#C9C4BB">SIZE</text>
+                <text x="52" y="194" font-weight="900" font-size="30" letter-spacing="-1" fill="#fff">58 m²</text>
+                <rect x="181" y="124" width="134" height="92" rx="12" fill="#fff" opacity=".1"/>
+                <text x="197" y="150" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1.5" fill="#C9C4BB">ROOMS</text>
+                <text x="197" y="194" font-weight="900" font-size="26" letter-spacing="-1" fill="#fff">2 rooms</text>
+                <rect x="326" y="124" width="134" height="92" rx="12" fill="#fff" opacity=".1"/>
+                <text x="342" y="150" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1.5" fill="#C9C4BB">RENT / MONTH</text>
+                <text x="342" y="192" font-weight="900" font-size="24" letter-spacing="-1" fill="#F5C842">Your rent</text>
+                <rect x="471" y="124" width="134" height="92" rx="12" fill="#fff" opacity=".1"/>
+                <text x="487" y="150" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1.5" fill="#C9C4BB">AVAILABLE</text>
+                <text x="487" y="192" font-weight="900" font-size="24" letter-spacing="-1" fill="#fff">Your date</text>
+              </g>
+              <text x="36" y="256" font-family="Inter, sans-serif" font-weight="600" font-size="14" fill="#fff">Balcony · fitted kitchen · lift · parking</text>
+              <text x="36" y="277" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#C9C4BB">Message the owner through the listing to book a viewing</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="stack">
+        <div>
+          <div class="mockcap">9:16 version · on a listing app screen</div>
+          <div class="phonewrap">
+            <div class="phone">
+              <div class="scr">
+                <svg viewBox="0 0 270 540" role="img" aria-label="Vertical video of a bedroom on a phone, with a listing card below">
+                  <defs>
+                    <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BFDDF2"/><stop offset="1" stop-color="#EAF4FA"/></linearGradient>
+                    <linearGradient id="sh2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".2" stop-color="#000" stop-opacity="0"/><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></linearGradient>
+                  </defs>
+                  <rect width="270" height="540" fill="#E6E0EA"/>
+                  <polygon points="0,300 270,300 270,540 0,540" fill="#C8A277"/>
+                  <g stroke="#A67E55" stroke-width="1" opacity=".5"><line x1="70" y1="300" x2="20" y2="540"/><line x1="135" y1="300" x2="135" y2="540"/><line x1="200" y1="300" x2="250" y2="540"/></g>
+                  <rect x="0" y="296" width="270" height="5" fill="#F7F3EA"/>
+                  <!-- window -->
+                  <rect x="150" y="96" width="96" height="130" rx="3" fill="#F7F3EA"/>
+                  <rect x="156" y="102" width="84" height="118" fill="url(#sky2)"/>
+                  <rect x="196" y="102" width="3" height="118" fill="#F7F3EA"/>
+                  <rect x="138" y="88" width="16" height="150" rx="4" fill="#CFC3D6"/>
+                  <rect x="242" y="88" width="16" height="150" rx="4" fill="#CFC3D6"/>
+                  <!-- shelf -->
+                  <rect x="22" y="130" width="84" height="5" fill="#8A7A62"/>
+                  <rect x="30" y="108" width="10" height="22" fill="#E85445"/><rect x="42" y="112" width="8" height="18" fill="#2F4A6B"/><rect x="52" y="104" width="9" height="26" fill="#E9C46A"/>
+                  <circle cx="88" cy="120" r="9" fill="#4A9F5F"/>
+                  <!-- bed -->
+                  <rect x="20" y="226" width="150" height="70" rx="10" fill="#8A6E5A"/>
+                  <polygon points="20,290 170,290 214,400 -10,400" fill="#F4F0E8"/>
+                  <polygon points="-2,352 206,352 222,410 -14,410" fill="#7C8FB3"/>
+                  <rect x="36" y="264" width="54" height="30" rx="9" fill="#fff"/>
+                  <rect x="98" y="264" width="54" height="30" rx="9" fill="#fff"/>
+                  <polygon points="-14,410 222,410 222,430 -14,430" fill="#6B4A33"/>
+                  <!-- bedside -->
+                  <rect x="200" y="284" width="50" height="56" rx="4" fill="#6B4A33"/>
+                  <rect x="206" y="304" width="38" height="3" fill="#4E3524"/>
+                  <rect x="223" y="262" width="3" height="22" fill="#3B2F25"/>
+                  <polygon points="212,242 238,242 244,264 206,264" fill="#F5E3B5"/>
+                  <rect width="270" height="540" fill="url(#sh2)"/>
+                  <!-- app chrome -->
+                  <circle cx="26" cy="34" r="13" fill="#fff" opacity=".92"/>
+                  <path d="M29 28 L23 34 L29 40" fill="none" stroke="#0A0A0A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <rect x="196" y="22" width="56" height="24" rx="12" fill="#0A0A0A" opacity=".7"/>
+                  <text x="224" y="38" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#fff">VIDEO</text>
+                  <g><rect x="52" y="62" width="50" height="3" rx="2" fill="#fff"/><rect x="106" y="62" width="50" height="3" rx="2" fill="#fff"/><rect x="160" y="62" width="50" height="3" rx="2" fill="#fff" opacity=".4"/></g>
+                  <!-- label + caption -->
+                  <rect x="18" y="346" width="5" height="34" fill="#F5C842"/>
+                  <text x="30" y="362" font-family="Inter, sans-serif" font-weight="900" font-size="19" letter-spacing="-.6" fill="#fff">Bedroom</text>
+                  <text x="30" y="378" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#fff">14 m² · fits a double bed</text>
+                  <!-- listing card -->
+                  <rect x="12" y="420" width="246" height="108" rx="18" fill="#fff"/>
+                  <text x="28" y="446" font-family="Inter, sans-serif" font-weight="800" font-size="14" letter-spacing="-.3" fill="#0A0A0A">2-room flat · 58 m²</text>
+                  <text x="28" y="463" font-family="Inter, sans-serif" font-size="10.5" fill="#7B7770">3rd floor · balcony · available: your date</text>
+                  <text x="28" y="504" font-family="Inter, sans-serif" font-weight="900" font-size="17" letter-spacing="-.5" fill="#0A0A0A">Your rent</text>
+                  <text x="28" y="517" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#7B7770">PER MONTH</text>
+                  <rect x="136" y="484" width="108" height="32" rx="16" fill="#1B1BFF"/>
+                  <text x="190" y="504" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="11" fill="#fff">Message owner</text>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="mockcap">The files you download</div>
+          <div class="files">
+            <div class="hd">LISTING PACK · EXAMPLE</div>
+            <div class="r"><b>flat_main_16x9.mp4</b><span>1:12 · 1080p</span></div>
+            <div class="r"><b>flat_vertical_9x16.mp4</b><span>1:12 · 1080p</span></div>
+            <div class="r"><b>flat_short_30s.mp4</b><span>0:30</span></div>
+            <div class="r"><b>flat_thumbnail.jpg</b><span>cover</span></div>
+            <div class="r"><b>flat_captions.srt</b><span>text</span></div>
+            <div class="r"><b>shot_list.pdf</b><span>guide</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="full">
+        <div class="duo">
+          <div>
+            <div class="mockcap">Animated floor plan · shows where you are</div>
+            <div class="plan">
+              <div class="kbar"><b>Floor plan · 58 m²</b><span>Redrawn from your sketch · example</span></div>
+              <div class="pv">
+                <svg viewBox="0 0 440 300" role="img" aria-label="Floor plan with a route through the rooms and the living room highlighted">
+                  <rect x="20" y="20" width="400" height="240" fill="#fff"/>
+                  <rect x="20" y="20" width="220" height="150" fill="#E6E6FF">
+                    <animate attributeName="opacity" values="1;.45;1" dur="2.4s" repeatCount="indefinite"/>
+                  </rect>
+                  <rect x="20" y="20" width="400" height="240" fill="none" stroke="#0A0A0A" stroke-width="6"/>
+                  <g stroke="#0A0A0A" stroke-width="4" fill="none">
+                    <line x1="240" y1="20" x2="240" y2="96"/><line x1="240" y1="136" x2="240" y2="170"/>
+                    <line x1="20" y1="170" x2="120" y2="170"/><line x1="160" y1="170" x2="262" y2="170"/><line x1="302" y1="170" x2="420" y2="170"/>
+                    <line x1="150" y1="170" x2="150" y2="260"/>
+                    <line x1="290" y1="170" x2="290" y2="196"/><line x1="290" y1="236" x2="290" y2="260"/>
+                  </g>
+                  <!-- balcony -->
+                  <rect x="60" y="6" width="140" height="14" fill="#F1EEE7" stroke="#0A0A0A" stroke-width="2"/>
+                  <!-- windows -->
+                  <g stroke="#fff" stroke-width="6"><line x1="290" y1="20" x2="370" y2="20"/><line x1="420" y1="60" x2="420" y2="120"/><line x1="50" y1="260" x2="110" y2="260"/></g>
+                  <g stroke="#7FB6E0" stroke-width="2"><line x1="290" y1="20" x2="370" y2="20"/><line x1="420" y1="60" x2="420" y2="120"/><line x1="50" y1="260" x2="110" y2="260"/></g>
+                  <!-- entrance gap -->
+                  <line x1="200" y1="260" x2="240" y2="260" stroke="#fff" stroke-width="7"/>
+                  <!-- door arcs -->
+                  <g fill="none" stroke="#A39D95" stroke-width="1.2" stroke-dasharray="3 3">
+                    <path d="M240 96 A40 40 0 0 1 280 136"/><path d="M120 170 A40 40 0 0 0 160 210"/><path d="M262 170 A40 40 0 0 1 302 130"/><path d="M290 196 A40 40 0 0 0 250 236"/>
+                  </g>
+                  <!-- furniture hints -->
+                  <g fill="none" stroke="#C9C4BB" stroke-width="1.5">
+                    <rect x="34" y="34" width="84" height="30" rx="6"/><rect x="34" y="118" width="60" height="38" rx="4"/>
+                    <rect x="330" y="40" width="74" height="60" rx="5"/><rect x="34" y="216" width="100" height="30" rx="3"/>
+                    <rect x="340" y="206" width="62" height="40" rx="14"/>
+                  </g>
+                  <g font-family="Inter, sans-serif" font-weight="800" font-size="13" fill="#0A0A0A">
+                    <text x="130" y="96" text-anchor="middle" fill="#1B1BFF">Living room</text>
+                    <text x="330" y="140" text-anchor="middle">Bedroom</text>
+                    <text x="85" y="200" text-anchor="middle">Kitchen</text>
+                    <text x="220" y="204" text-anchor="middle">Hall</text>
+                    <text x="355" y="194" text-anchor="middle">Bath</text>
+                  </g>
+                  <g font-family="JetBrains Mono, monospace" font-size="10" fill="#7B7770">
+                    <text x="130" y="112" text-anchor="middle" fill="#1B1BFF">24 m²</text>
+                    <text x="330" y="156" text-anchor="middle">14 m²</text>
+                    <text x="85" y="212" text-anchor="middle">11 m²</text>
+                    <text x="220" y="218" text-anchor="middle">4 m²</text>
+                    <text x="130" y="16" text-anchor="middle" font-size="8.5">BALCONY</text>
+                    <text x="220" y="284" text-anchor="middle">ENTRANCE</text>
+                    <text x="386" y="284" text-anchor="middle">BATH 5 m²</text>
+                  </g>
+                  <!-- route -->
+                  <path id="route" d="M220 262 L220 190 L190 140 L130 130 L90 60 L130 26" fill="none" stroke="#1B1BFF" stroke-width="2.5" stroke-dasharray="2 7" stroke-linecap="round"/>
+                  <circle r="8" fill="#1B1BFF" opacity=".25" cx="130" cy="130"/>
+                  <circle r="5.5" fill="#1B1BFF" stroke="#fff" stroke-width="2" cx="130" cy="130"/>
+                  <circle r="5" fill="#F5C842" stroke="#0A0A0A" stroke-width="1.5">
+                    <animateMotion dur="7s" repeatCount="indefinite" path="M220 262 L220 190 L190 140 L130 130 L90 60 L130 26"/>
+                  </circle>
+                </svg>
+              </div>
+              <div class="spec"><span>Room lights up as the video enters it</span><span>Sizes from your measurements</span><span class="g">Sits in the corner of the frame</span></div>
+            </div>
+          </div>
+          <div>
+            <div class="mockcap">Phone shot list · sent before you film</div>
+            <div class="shots">
+              <div class="kbar"><b>Shot list · your flat</b><span>1 page · about 30 minutes</span></div>
+              <ol>
+                <li class="ok"><i></i><div><b>Set up the phone</b><small>Horizontal, lens wiped, 4K or 1080p at 30 fps, back camera at 1x.</small></div><em>2 min</em></li>
+                <li class="ok"><i></i><div><b>Set up the light</b><small>Film in daylight. Curtains open, every lamp on, window behind you.</small></div><em>5 min</em></li>
+                <li class="ok"><i></i><div><b>Entrance walk-in</b><small>Start outside the front door. Walk in slowly, phone at chest height, elbows tucked in.</small></div><em>1 take</em></li>
+                <li><i></i><div><b>Each room: one slow pan</b><small>Stand in the doorway corner. Pan left to right over 10 seconds. Do not zoom.</small></div><em>10 s each</em></li>
+                <li><i></i><div><b>Each room: one walk to the window</b><small>Door to window in a straight line, then hold still for 3 seconds.</small></div><em>8 s each</em></li>
+                <li><i></i><div><b>Details tenants ask about</b><small>Kitchen appliances, shower, storage, heating, balcony view. Hold each for 5 seconds.</small></div><em>6 clips</em></li>
+                <li><i></i><div><b>Outside</b><small>Building entrance, stairs or lift, parking, the street in both directions.</small></div><em>4 clips</em></li>
+                <li><i></i><div><b>Photos and the plan</b><small>One wide photo per room from a corner, and a floor plan or hand sketch with sizes.</small></div><em>10 min</em></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="roi">
+      <div class="rrow h"><div>What changes</div><div>Photos or raw phone video</div><div>With the listing pack</div></div>
+      <div class="rrow"><div class="m">How the layout comes across<small>Where each room is, and how they connect</small></div><div class="rv was">Guesswork</div><div class="rv now">Walked through<span>IN ORDER, WITH A FLOOR PLAN</span></div></div>
+      <div class="rrow"><div class="m">How the footage looks<small>Light, steadiness and pace</small></div><div class="rv was">Shaky, dark</div><div class="rv now">Steady, bright<span>PLANNED SHOTS, STABILISED AND GRADED</span></div></div>
+      <div class="rrow"><div class="m">Size, rooms, rent, move-in date<small>What a tenant decides on</small></div><div class="rv was">Asked by message</div><div class="rv now">On screen<span>KEY FACTS OVERLAY AND END CARD</span></div></div>
+      <div class="rrow"><div class="m">Watching without sound<small>How most people scroll</small></div><div class="rv was">Nothing to read</div><div class="rv now">Captions<span>IN THE LANGUAGE OF YOUR LISTING</span></div></div>
+      <div class="rrow"><div class="m">Where the video can be used<small>Listing site, social, messages</small></div><div class="rv was">One file</div><div class="rv now">3 cuts<span>16:9, 9:16 AND A 30-SECOND SHORT</span></div></div>
+      <div class="rrow"><div class="m">Getting it made<small>Who has to be at the property</small></div><div class="rv was">A film crew</div><div class="rv now">You, 30 min<span>YOUR PHONE AND A ONE-PAGE SHOT LIST</span></div></div>
+    </div>
+    <div class="roinote">
+      <div class="k">The maths against your own budget</div>
+      <p>You posted <b>US$500 to 1,000</b>. The recommended option is <b>$550</b>, at the low end of that range, and it is a pack of <b>three cuts, a floor plan, a facts overlay, captions and a thumbnail</b>, not one file. There is no travel or crew cost in the price, because you film and I edit. I cannot promise how quickly a property rents. What I can say is that the pack is yours to reuse <b>every time this property comes back on the market</b>: I only need the new rent and date to update the end card.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">You get 01</div><b>A video tenants can follow</b><p>One clear route through the property, each room named and sized, with the floor plan showing where they are.</p></div>
+      <div><div class="k">You get 02</div><b>The facts, on screen</b><p>Size, rooms, rent and availability in the first seconds and on the end card, plus captions for silent viewing.</p></div>
+      <div><div class="k">You get 03</div><b>Files that upload first time</b><p>16:9, 9:16 and a 30-second short, exported to the limits of the listing site and the social apps you name.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · How the work runs</span>
+    <h2>Three steps, <span class="serif blue">about a week</span> end to end.</h2>
+    <p class="lede">The timings below are for the recommended option. The only part that depends on you is the filming day, and the shot list is written so that it takes <strong>about half an hour</strong>.</p>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Shot list and filming · day 1, then your filming day</h3>
+        <p>You tell me the city, the listing site and the number of rooms. Within 24 hours you have a shot list written for your property.</p>
+        <ul>
+          <li><b>Phone shot list and filming guide</b>, one page, in plain steps</li>
+          <li><b>You film</b> the walk-through and take one wide photo per room</li>
+          <li><b>You send</b> the clips, the photos, a floor plan or hand sketch, and the key facts</li>
+          <li><b>I check the footage</b> the same day and tell you if any shot needs a quick retake</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>First cut · 3 working days after your footage arrives</h3>
+        <p>You see the full main video before the second milestone, with everything in place except the final polish.</p>
+        <ul>
+          <li><b>16:9 main video</b>, 60 to 90 seconds, in walk-through order</li>
+          <li><b>Stabilised and colour balanced</b>, cut to licensed music</li>
+          <li><b>Room labels, floor plan and key facts</b> in position for you to check</li>
+          <li><b>AI tools used only to clean up</b>: steadier motion, better light, caption timing. Never to add furniture or change how the property looks</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>Final pack · 2 working days after your notes</h3>
+        <p>You send your changes on the first cut. I apply them and export every version.</p>
+        <ul>
+          <li><b>Final 16:9 video</b> with your changes applied</li>
+          <li><b>9:16 version</b>, reframed shot by shot, not just cropped</li>
+          <li><b>30-second short cut</b> and a <b>thumbnail</b></li>
+          <li><b>Captions in the listing language</b>. You confirm the wording if it is not English</li>
+          <li><b>Download link</b> to all files, named and ready to upload</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>SHOT LIST · FIRST CUT · FINAL PACK</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Why this is an easy yes</span>
+    <h2>Low risk by <span class="serif blue">design</span>, not by promise.</h2>
+    <div class="yes">
+      <div><div class="k">The value maths</div><b>A full pack at the low end of your range</b><p>$550 against a posted budget of US$500 to 1,000. You get three cuts, the floor plan, the facts overlay, captions and a thumbnail, with no travel or crew cost added.</p></div>
+      <div><div class="k">What you keep</div><b>Every file, and your footage</b><p>All exports, the thumbnail, the caption file and the redrawn floor plan are yours. Your raw footage stays yours. Relist next year and the same video works with a new rent and date.</p></div>
+      <div><div class="k">The milestone order</div><b>You see the video before the larger part</b><p>Milestone one covers the shot list and the first cut. The second milestone is only due once you have watched the full main video and sent your notes.</p></div>
+      <div><div class="k">The stop rule</div><b>Stop after the first cut if it is not right</b><p>If the first cut is not what you wanted, you stop there. You keep the shot list and the first cut, and the second milestone is never released.</p></div>
+      <div><div class="k">Real proof</div><b>I run a property listing platform</b><p>I built and run Cashout, an AI property listing platform in Singapore, so I work with what renters look for in a listing every day. My AI video ads and video editing reel are on behance.net/emeraldjnr, among 47 projects.</p></div>
+      <div><div class="k">The honest limit</div><b>The footage decides the ceiling</b><p>I do not film on site, so the result depends on the clips. That is the reason the shot list comes first, and why I check your footage the day it arrives and ask for a retake if a room needs one.</p></div>
+      <div class="wide"><div class="k">Included free in every option</div><b>The phone shot list and filming guide</b><p>Whichever option you pick, you get the one-page shot list and filming guide written for your property: which rooms, in what order, how to hold the phone, where the light should be and how long each shot runs. It is yours to reuse for every property you list after this one.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Investment</span>
+    <h2>Three ways to do it. <span class="serif coral">Most people pick the middle.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Option 01</div>
+        <h3>Listing video</h3>
+        <div class="who">One horizontal video from your footage and photos.</div>
+        <div class="amt">$280</div>
+        <div class="cur">USD · fixed · one property</div>
+        <ul>
+          <li>One 60-second 16:9 video</li>
+          <li>Edited from your footage and photos</li>
+          <li>Room labels on screen</li>
+          <li>Licensed music</li>
+          <li>Phone shot list and filming guide (free)</li>
+          <li class="no">9:16 version for Reels, TikTok and Stories</li>
+          <li class="no">30-second short cut</li>
+          <li class="no">Animated floor plan</li>
+          <li class="no">Key facts overlay and captions</li>
+          <li class="no">Thumbnail</li>
+        </ul>
+        <a class="btn" href="#next">Choose Listing video</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Option 02 · Recommended</div>
+        <h3>The listing pack</h3>
+        <div class="who">Everything a listing needs, in every format, from one shoot.</div>
+        <div class="amt">$550</div>
+        <div class="cur">USD · fixed · one property · 2 milestones</div>
+        <ul>
+          <li>60-90s 16:9 main video</li>
+          <li>9:16 version for Reels, TikTok and Stories</li>
+          <li>30-second short cut</li>
+          <li>Animated floor plan</li>
+          <li>Key facts overlay: size, rooms, rent, availability</li>
+          <li>Captions in the listing language</li>
+          <li>Thumbnail</li>
+          <li>Room labels and licensed music</li>
+          <li>Phone shot list and filming guide up front (free)</li>
+        </ul>
+        <a class="btn" href="#next">Choose the listing pack</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Option 03</div>
+        <h3>Multi-property</h3>
+        <div class="who">For two properties, with a template that makes later listings quick.</div>
+        <div class="amt">$950</div>
+        <div class="cur">USD · fixed · two properties</div>
+        <ul>
+          <li>The listing pack for 2 properties</li>
+          <li>Reusable branded template: your labels, colours, intro and end card</li>
+          <li>Later listings are quick, because the design is already done</li>
+          <li>One shot list that works for every property</li>
+          <li>Phone shot list and filming guide (free)</li>
+        </ul>
+        <a class="btn" href="#next">Choose Multi-property</a>
+      </div>
+    </div>
+    <p class="note">All three are fixed prices. <b>The listing pack is released in two milestones</b>, and you see the full main video before the second one:</p>
+    <div class="ms">
+      <div><div class="k">MILESTONE 1 · $250</div><b>Shot list and first cut</b><p>Phone shot list within 24 hours, footage check, then the first cut of the 16:9 main video 3 working days after your footage arrives.</p></div>
+      <div><div class="k">MILESTONE 2 · $300</div><b>Final pack</b><p>Your changes applied, then the 9:16 version, the 30-second short, floor plan, key facts, captions and thumbnail, 2 working days after your notes.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Next step</span>
+    <h2>Tell me the city and <span class="serif" style="color:var(--yellow)">the listing site</span>.</h2>
+    <p>Reply on Behance with the option you want and three details: <b>where the property is, where it will be listed, and how many rooms it has</b>. The phone shot list reaches you within 24 hours, and the first cut follows 3 working days after your footage.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/575941/Rental-House-or-Flat-Video-Creation" target="_blank" rel="noopener">Reply on Behance</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Valid 14 days · All amounts in USD · Updated 28 November 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>

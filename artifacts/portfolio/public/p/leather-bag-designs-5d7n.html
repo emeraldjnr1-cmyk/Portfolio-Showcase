@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Nada Sherif · Leather bag designs proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask>div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+
+
+  /* END RESULT MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1.15fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .samples>div{min-width:0;}
+  .samples .full{grid-column:1 / -1;}
+  .board{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .kbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .kbar b{font-size:14px;font-weight:800;}
+  .kbar span{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .kk{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:10px;display:block;}
+  svg.flat{display:block;width:100%;height:auto;stroke:#0A0A0A;stroke-width:1.5;fill:none;stroke-linejoin:round;stroke-linecap:round;}
+  .flat .ts{stroke-dasharray:3 3;stroke-width:1;}
+  .flat .thin{stroke-width:1;}
+  .flat .brass{fill:#C9A24B;}
+  .flat .dimline{stroke:#1B1BFF;stroke-width:1;}
+  .flat .dimtx{fill:#1B1BFF;stroke:none;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;}
+  .flat .cl{stroke:#E85445;stroke-width:1;}
+  .flat .cb{fill:#E85445;stroke:none;}
+  .flat .ct{fill:#fff;stroke:none;font-family:'Inter',sans-serif;font-size:10.5px;font-weight:800;text-anchor:middle;}
+  /* range line-up */
+  .lineup{display:grid;grid-template-columns:repeat(5,1fr);}
+  .piece{padding:18px 16px 20px;border-right:1px solid #ECEAE5;min-width:0;}
+  .piece:last-child{border-right:0;}
+  .piece .stage{background:#F6F3EC;border-radius:14px;padding:6px;}
+  .piece .no{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.1em;color:var(--blue);margin-top:14px;}
+  .piece b{display:block;font-size:15.5px;font-weight:800;letter-spacing:-.02em;line-height:1.2;margin-top:3px;}
+  .piece small{display:block;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);margin-top:5px;}
+  .piece p{font-size:12.5px;color:var(--ink-soft);line-height:1.4;margin-top:7px;}
+  .cw{display:flex;gap:5px;margin-top:10px;}
+  .cw i{width:15px;height:15px;border-radius:50%;border:1px solid rgba(10,10,10,.18);display:block;}
+  .shared{display:flex;flex-wrap:wrap;gap:6px;padding:12px 16px;border-top:1px solid #ECEAE5;background:#FAF9F6;}
+  .shared span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 10px;border-radius:999px;background:#fff;border:1px solid rgba(10,10,10,.1);color:var(--ink-soft);}
+  .shared span b{color:var(--ink);font-weight:700;}
+  /* spec sheet */
+  .specgrid{display:grid;grid-template-columns:1.05fr 1fr;}
+  .specgrid>div{min-width:0;padding:20px;}
+  .specgrid .draw{border-right:1px solid #ECEAE5;}
+  .views{display:grid;grid-template-columns:1.6fr 1fr;gap:6px;align-items:end;background:#F6F3EC;border-radius:14px;padding:10px;}
+  .views figure{min-width:0;}
+  .views figcaption{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:center;padding-top:4px;}
+  .legend{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:7px 16px;margin-top:16px;}
+  .legend li{display:grid;grid-template-columns:20px 1fr;gap:8px;font-size:12.5px;color:var(--ink-soft);line-height:1.35;}
+  .legend li i{width:20px;height:20px;border-radius:50%;background:var(--coral);color:#fff;font-style:normal;font-weight:800;font-size:10.5px;display:flex;align-items:center;justify-content:center;}
+  .legend li b{color:var(--ink);font-weight:700;}
+  .tw{overflow-x:auto;}
+  table.pl{width:100%;border-collapse:collapse;font-size:12.5px;}
+  table.pl th{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:500;text-align:left;padding:0 8px 7px 0;border-bottom:1.5px solid var(--ink);white-space:nowrap;}
+  table.pl td{padding:7px 8px 7px 0;border-bottom:1px solid #ECEAE5;color:var(--ink-soft);vertical-align:top;}
+  table.pl td:first-child{color:var(--ink);font-weight:700;}
+  table.pl .n{font-family:'JetBrains Mono',monospace;font-size:11.5px;white-space:nowrap;}
+  .kv{display:grid;grid-template-columns:92px 1fr;gap:0 12px;margin-top:18px;}
+  .kv dt{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);padding:8px 0;border-bottom:1px solid #ECEAE5;}
+  .kv dd{font-size:12.5px;color:var(--ink-soft);padding:7px 0;border-bottom:1px solid #ECEAE5;line-height:1.4;}
+  .kv dd b{color:var(--ink);font-weight:700;}
+  .sfoot{padding:11px 18px;border-top:1px solid #ECEAE5;background:#FAF9F6;font-size:12px;color:var(--muted);line-height:1.45;}
+  /* four views */
+  .four{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:16px;}
+  .four figure{background:#F6F3EC;border-radius:12px;padding:8px 8px 10px;min-width:0;}
+  .four figcaption{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:center;}
+  .four figcaption b{color:var(--ink);font-weight:700;}
+  /* swatch card */
+  .sw{padding:18px;}
+  .sws{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;}
+  .sws div{min-width:0;}
+  .sws i{display:block;height:62px;border-radius:10px;border:1px solid rgba(10,10,10,.1);background-image:radial-gradient(rgba(255,255,255,.09) 1px,transparent 1.4px),radial-gradient(rgba(0,0,0,.08) 1px,transparent 1.4px);background-size:5px 5px,7px 7px;background-position:0 0,2px 3px;}
+  .sws b{display:block;font-size:11.5px;font-weight:700;margin-top:6px;line-height:1.2;}
+  .sws small{display:block;font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--muted);line-height:1.35;margin-top:2px;}
+  .hw{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:6px;}
+  .hw div{background:#F6F3EC;border-radius:12px;padding:10px 8px;text-align:center;min-width:0;}
+  .hw svg{width:44px;height:44px;display:block;margin:0 auto 4px;}
+  .hw b{display:block;font-size:11.5px;font-weight:700;line-height:1.2;}
+  .hw small{display:block;font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--muted);margin-top:2px;line-height:1.35;}
+  .sw .kk{margin-top:18px;}
+  .sw .kk:first-child{margin-top:0;}
+  .fin{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+  .fin div{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:center;background:#F6F3EC;border-radius:12px;padding:10px;min-width:0;}
+  .fin i{height:34px;border-radius:8px;display:block;}
+  .fin b{display:block;font-size:11.5px;font-weight:700;line-height:1.2;}
+  .fin small{display:block;font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--muted);margin-top:2px;line-height:1.35;}
+  .ms.two{grid-template-columns:repeat(2,1fr);max-width:820px;}
+  .close .pill{white-space:normal;text-align:center;}
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;line-height:1.15;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide b{color:var(--cream);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .note{margin-top:28px;font-size:15px;color:var(--muted);max-width:820px;}
+  .note b{color:var(--ink);font-weight:600;}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .close .cta{margin-top:40px;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+    .specgrid{grid-template-columns:1fr;}
+    .specgrid .draw{border-right:0;border-bottom:1px solid #ECEAE5;}
+    .lineup{grid-template-columns:repeat(3,1fr);}
+    .piece{border-bottom:1px solid #ECEAE5;}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .ask{grid-template-columns:1fr 1fr;}
+    .pains,.get,.yes,.tiers,.ms,.ms.two{grid-template-columns:1fr;}
+    .yes .wide{grid-column:auto;}
+    .tier.feat{transform:none;}
+    .tier .who{min-height:0;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.ask>div{padding:26px;}
+    .tier{padding:28px 26px;}
+    .roinote{padding:28px;}
+    .topbar .pill.client{white-space:normal;text-align:center;}
+    .ask{grid-template-columns:1fr;}
+    .lineup{grid-template-columns:1fr 1fr;}
+    .piece{padding:14px 12px 16px;}
+    .piece:nth-child(even){border-right:0;}
+    .specgrid>div{padding:14px;}
+    .legend{grid-template-columns:1fr;}
+    .sws{grid-template-columns:repeat(5,1fr);gap:5px;}
+    .sws i{height:46px;}
+    .hw{grid-template-columns:1fr 1fr;}
+    .fin{grid-template-columns:1fr;}
+    .four{padding:12px;gap:8px;}
+    .close .pill{display:block;width:100%;}
+    .f2{display:none;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .tiers{grid-template-columns:repeat(3,1fr)!important;}
+    .pains,.yes,.ms.two{grid-template-columns:repeat(2,1fr)!important;}
+    .get{grid-template-columns:repeat(3,1fr)!important;}
+    .ask{grid-template-columns:repeat(4,1fr)!important;}
+    .samples{grid-template-columns:1.15fr 1fr!important;}
+    .lineup{grid-template-columns:repeat(5,1fr)!important;}
+    .specgrid{grid-template-columns:1.05fr 1fr!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .tier.feat{transform:none;}
+    section{padding:34px 0;}
+    .tiers,.tier,.find,.roinote,.board,.phone,.get>div,.yes>div,.ask>div,.ms>div,.sys,.rrow,.frow{break-inside:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Available to start this week</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Proposal for Nada Sherif · Leather Bag Designs for a New Startup Business</span>
+    <h1>A sketch is not<br>a brief. Give your<br>workshop a <span class="serif blue">spec sheet</span>,<br>so the maker <span class="serif coral">never guesses</span>.</h1>
+    <p class="subhead">Hi Nada. You asked for two things: <strong>original leather bag design concepts</strong>, and <strong>detailed specifications suitable for product development</strong>. The second one decides how your first sample turns out. A leather workshop cannot build from a drawing alone. It needs dimensions, a panel list, the leather and its thickness, the edge finish, the stitching, the hardware and the lining. So every bag I design for you comes as <strong>a concept plus a spec sheet</strong>, and the five bags are designed as <strong>one range</strong> for your launch.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">See the flats and spec sheet</a>
+      <a class="pill ghost" href="#invest">See the three options</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">5</div><div class="l">original bag designs on the recommended option, planned as one launch range</div></div>
+    <div class="stat"><div class="n">4</div><div class="l">flat views per bag: front, side, back and top, drawn to measure</div></div>
+    <div class="stat"><div class="n">8</div><div class="l">spec sections per design, from dimensions and panel list to lining and pockets</div></div>
+    <div class="stat"><div class="n">$240</div><div class="l">for the recommended option, inside the US$100 to 250 you posted</div></div>
+  </div>
+
+  <div class="ask">
+    <div><div class="k">You asked · Design concepts</div><b>Original bags, designed for you</b><p>Each design starts from your brief: your customer, your price point and the look you want. Nothing is reused from a template.</p></div>
+    <div><div class="k">You asked · Specifications</div><b>A spec sheet per design</b><p>Dimensions, panel list, leather type and thickness, edge paint, stitch per inch, hardware, lining and interior pockets.</p></div>
+    <div><div class="k">You asked · Bags for sale</div><b>One range, not five strangers</b><p>The bags share leather, hardware and details, so they sit together in your shop and you buy materials once.</p></div>
+    <div class="straight"><div class="k">The honest part</div><b>No bags of mine are in production yet</b><p>My proof is a linen collection sample with technical flats and a tech pack, plus 3D product renders on Behance. Same discipline, new material. Links are in section 06.</p></div>
+  </div>
+
+  <div class="divider"><span>CONCEPT · FLATS · PANELS · LEATHER · HARDWARE · SPEC</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Your problem</span>
+    <h2>A drawing the workshop <span class="serif coral">cannot build from</span>.</h2>
+    <div class="quote">
+      <p>"I’m launching a new startup business and need original leather bag designs that can support the brand’s product offering. The designs should be suitable for developing leather bags for sale."</p>
+      <span>Your post, Behance, November 2026</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Pain 01</div>
+        <h3>A concept sketch alone cannot go to a leather workshop</h3>
+        <p>You asked for specifications "suitable for product development". A sketch shows the look. It does not say how wide the bag is, how thick the leather is, or how the handle is fixed. Whatever the drawing leaves out, the maker decides.</p>
+        <div class="cost">Cost today: <b>a sample that comes back wrong</b>, and a re-make you cover in leather, hardware and workshop time.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 02</div>
+        <h3>Separate bags are not yet a product offering</h3>
+        <p>You want designs that "support the brand’s product offering". Five bags designed one at a time end up with five leathers, five hardware finishes and five different handles.</p>
+        <div class="cost">Cost today: <b>small orders of many materials</b>, and a first collection that does not look like one brand.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 03</div>
+        <h3>"Original" has to hold up once the bags are on sale</h3>
+        <p>You asked for "original leather bag design concepts". A new brand that launches with shapes borrowed from well-known bags has nothing of its own for customers to recognise.</p>
+        <div class="cost">Cost today: <b>a launch range that looks like someone else's</b>, with no detail a customer can point to as yours.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 04</div>
+        <h3>Every new bag gets briefed from scratch</h3>
+        <p>A startup adds styles as it grows. If each new bag reaches the workshop in a different format, each one brings the same questions and the same gaps.</p>
+        <div class="cost">Cost today: <b>repeat questions from the maker</b> on every new style, and details that change from bag to bag.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · The fix</span>
+    <h2>One pain, <span class="serif blue">one answer</span>, no extras.</h2>
+    <div class="fix">
+      <div class="frow h"><div>What hurts</div><div></div><div>What removes it</div></div>
+      <div class="frow"><div class="p">A sketch cannot go to a workshop<small>Pain 01</small></div><div class="ar">→</div><div class="s"><b>A spec sheet per design.</b> Front, side, back and top flats drawn to measure, then dimensions, a panel list with cut sizes, leather type and thickness, edge paint, stitch per inch, hardware, lining and interior pockets. The maker reads it and builds.</div></div>
+      <div class="frow"><div class="p">Separate bags, no offering<small>Pain 02</small></div><div class="ar">→</div><div class="s"><b>A range plan before any flat is drawn.</b> For example a tote, a crossbody, a shoulder bag, a mini bag and a card holder or clutch, sharing one leather family, one hardware finish and one signature detail, with colourways planned across all five.</div></div>
+      <div class="frow"><div class="p">Original has to hold up<small>Pain 03</small></div><div class="ar">→</div><div class="s"><b>Designs drawn from your brief.</b> Milestone one is a set of sketches made for your customer and price point. You choose and adjust before anything is finalised, and the finished designs and source files are yours.</div></div>
+      <div class="frow"><div class="p">Every new bag from scratch<small>Pain 04</small></div><div class="ar">→</div><div class="s"><b>A reusable spec sheet template.</b> The same blank sheet I use for your five bags, handed over so every future bag is briefed the same way. Free on the recommended option.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>ONE RANGE · FIVE BAGS · FIVE SPECS</span></div>
+
+  <section id="result">
+    <span class="label">04 · The end result</span>
+    <h2>What you send to the <span class="serif blue">workshop</span>.</h2>
+    <p class="lede">Everything below is a <strong>concept drawn for this proposal</strong> to show the format. These are not your final designs, and every number is an example. Your real bags start from your brief, and the measurements are <strong>set with you and checked against the leather your workshop uses</strong>.</p>
+
+    <div class="samples">
+      <div class="full">
+        <div class="mockcap">Range line-up · five bags planned as one launch range</div>
+        <div class="board">
+          <div class="kbar"><b>Launch range · line-up</b><span>Concept · working names · sizes in cm</span></div>
+          <div class="lineup">
+            <div class="piece">
+              <div class="stage"><svg viewBox="0 0 200 220" class="flat" aria-label="Tote bag, front flat">
+                <path d="M62,82 C62,-6 138,-6 138,82 L124,82 C124,18 76,18 76,82 Z" fill="#8F5A2E"/>
+                <path d="M34,80 L166,80 L176,198 L24,198 Z" fill="#B8763E"/>
+                <path class="ts" d="M36,88 L164,88"/>
+                <path d="M26,174 L174,174"/><path class="ts" d="M27,168 L173,168"/>
+                <rect x="60" y="80" width="18" height="24" fill="#8F5A2E"/><rect x="122" y="80" width="18" height="24" fill="#8F5A2E"/>
+                <circle class="brass" cx="69" cy="95" r="3"/><circle class="brass" cx="131" cy="95" r="3"/>
+              </svg></div>
+              <div class="no">LB-01</div><b>The Day Tote</b><small>36 x 28 x 12</small>
+              <p>Open top, magnetic snap, rolled handles, one zip pocket inside.</p>
+              <div class="cw"><i style="background:#B8763E"></i><i style="background:#4A2E20"></i><i style="background:#1E1B19"></i></div>
+            </div>
+            <div class="piece">
+              <div class="stage"><svg viewBox="0 0 200 220" class="flat" aria-label="Crossbody bag, front flat">
+                <path d="M48,104 C30,4 170,4 152,104" stroke-width="7"/><path d="M48,104 C30,4 170,4 152,104" stroke="#6B4530" stroke-width="4"/>
+                <rect x="40" y="98" width="120" height="96" rx="14" fill="#4A2E20"/>
+                <path d="M40,112 Q40,98 54,98 L146,98 Q160,98 160,112 L160,142 Q100,172 40,142 Z" fill="#5C3A28"/>
+                <path class="ts" d="M46,140 Q100,166 154,140" stroke="#C9A98E"/>
+                <rect class="brass" x="91" y="148" width="18" height="13" rx="3"/>
+                <circle class="brass" cx="47" cy="103" r="4"/><circle class="brass" cx="153" cy="103" r="4"/>
+              </svg></div>
+              <div class="no">LB-02</div><b>The Crossbody</b><small>22 x 16 x 7</small>
+              <p>Curved flap, turn lock, adjustable strap, slip pocket at the back.</p>
+              <div class="cw"><i style="background:#4A2E20"></i><i style="background:#B8763E"></i><i style="background:#6B6A45"></i></div>
+            </div>
+            <div class="piece">
+              <div class="stage"><svg viewBox="0 0 200 220" class="flat" aria-label="Half-moon shoulder bag, front flat">
+                <path d="M36,112 C50,16 150,16 164,112" stroke-width="9"/><path d="M36,112 C50,16 150,16 164,112" stroke="#85845A" stroke-width="6"/>
+                <path d="M28,112 L172,112 Q174,198 100,198 Q26,198 28,112 Z" fill="#6B6A45"/>
+                <path class="ts" d="M32,120 L168,120" stroke="#D9D7B4"/>
+                <path class="ts" d="M36,128 Q38,188 100,189 Q162,188 164,128" stroke="#D9D7B4"/>
+                <circle class="brass" cx="36" cy="112" r="5"/><circle class="brass" cx="164" cy="112" r="5"/>
+                <rect class="brass" x="140" y="113" width="12" height="6" rx="2"/>
+              </svg></div>
+              <div class="no">LB-03</div><b>The Half-Moon</b><small>30 x 18 x 8</small>
+              <p>Zip top, short shoulder strap, soft curved base, lined.</p>
+              <div class="cw"><i style="background:#6B6A45"></i><i style="background:#B8763E"></i><i style="background:#E6DCCB"></i></div>
+            </div>
+            <div class="piece">
+              <div class="stage"><svg viewBox="0 0 200 220" class="flat" aria-label="Mini top-handle bag, front flat">
+                <path d="M74,112 C74,52 126,52 126,112" stroke-width="9"/><path d="M74,112 C74,52 126,52 126,112" stroke="#CFC2AC" stroke-width="6"/>
+                <rect x="54" y="110" width="92" height="82" rx="8" fill="#E6DCCB"/>
+                <path d="M54,118 Q54,110 62,110 L138,110 Q146,110 146,118 L146,144 L54,144 Z" fill="#DBCFBA"/>
+                <path class="ts" d="M58,139 L142,139"/>
+                <circle class="brass" cx="100" cy="144" r="6"/>
+                <circle class="brass" cx="74" cy="112" r="3.5"/><circle class="brass" cx="126" cy="112" r="3.5"/>
+              </svg></div>
+              <div class="no">LB-04</div><b>The Mini</b><small>18 x 14 x 7</small>
+              <p>Top handle, straight flap, press stud, optional long strap.</p>
+              <div class="cw"><i style="background:#E6DCCB"></i><i style="background:#B8763E"></i><i style="background:#1E1B19"></i></div>
+            </div>
+            <div class="piece">
+              <div class="stage"><svg viewBox="0 0 200 220" class="flat" aria-label="Card holder, front flat">
+                <rect x="50" y="118" width="100" height="72" rx="6" fill="#2A2623"/>
+                <path d="M50,134 L150,134 M50,150 L150,150" stroke="#8A827A" stroke-width="1.2"/>
+                <path d="M88,118 Q100,130 112,118" stroke="#8A827A" stroke-width="1.2"/>
+                <path class="ts" d="M55,184 L145,184 M55,140 L55,184 M145,140 L145,184" stroke="#8A827A"/>
+              </svg></div>
+              <div class="no">LB-05</div><b>The Card Holder</b><small>10 x 7.5</small>
+              <p>Four card slots and a centre pocket, cut from the range offcuts.</p>
+              <div class="cw"><i style="background:#1E1B19"></i><i style="background:#B8763E"></i><i style="background:#4A2E20"></i></div>
+            </div>
+          </div>
+          <div class="shared"><span><b>Shared leather:</b> one vegetable-tanned family</span><span><b>Shared hardware:</b> antique brass</span><span><b>Shared detail:</b> same handle tab and stitch on every bag</span><span><b>Colourways:</b> five colours across the range</span></div>
+        </div>
+      </div>
+
+      <div class="full">
+        <div class="mockcap">Spec sheet excerpt · LB-01 The Day Tote · dimensions and callouts</div>
+        <div class="board">
+          <div class="kbar"><b>LB-01 · The Day Tote · spec sheet</b><span>Page 1 of 2 · v1 · example values</span></div>
+          <div class="specgrid">
+            <div class="draw">
+              <div class="views">
+                <figure><svg viewBox="0 0 320 334" class="flat" aria-label="Tote front view with dimensions and callouts">
+                  <path d="M104,154 C104,3 216,3 216,154 L206,154 C206,19 114,19 114,154 Z" fill="#D9C3A3"/>
+                  <path d="M70,152 L250,152 L258,292 L62,292 Z" fill="#EBDCC4"/>
+                  <path class="ts" d="M72,160 L248,160"/>
+                  <path d="M63.5,266 L256.5,266"/><path class="ts" d="M64,260 L256,260"/>
+                  <rect x="100" y="152" width="18" height="28" fill="#D9C3A3"/><rect x="202" y="152" width="18" height="28" fill="#D9C3A3"/>
+                  <circle class="brass" cx="109" cy="170" r="3.2"/><circle class="brass" cx="211" cy="170" r="3.2"/>
+                  <path class="dimline" d="M62,310 L258,310 M62,304 L62,316 M258,304 L258,316"/><text class="dimtx" x="160" y="328" text-anchor="middle">W 36 cm</text>
+                  <path class="dimline" d="M38,152 L38,292 M32,152 L44,152 M32,292 L44,292"/><text class="dimtx" transform="translate(28,222) rotate(-90)" text-anchor="middle">H 28 cm</text>
+                  <path class="dimline" d="M284,41 L284,152 M278,41 L290,41 M278,152 L290,152"/><text class="dimtx" transform="translate(304,97) rotate(-90)" text-anchor="middle">DROP 22 cm</text>
+                  <path class="cl" d="M76,62 L115,82"/><circle class="cb" cx="70" cy="58" r="10"/><text class="ct" x="70" y="62">A</text>
+                  <path class="cl" d="M146,200 L113,173"/><circle class="cb" cx="152" cy="206" r="10"/><text class="ct" x="152" y="210">B</text>
+                  <path class="cl" d="M222,196 L226,161"/><circle class="cb" cx="221" cy="206" r="10"/><text class="ct" x="221" y="210">C</text>
+                  <path class="cl" d="M160,246 L160,265"/><circle class="cb" cx="160" cy="238" r="10"/><text class="ct" x="160" y="242">D</text>
+                  <path class="cl" d="M270,236 L255,236"/><circle class="cb" cx="280" cy="236" r="10"/><text class="ct" x="280" y="240">E</text>
+                </svg><figcaption>Front</figcaption></figure>
+                <figure><svg viewBox="0 0 200 334" class="flat" aria-label="Tote side view with depth">
+                  <path d="M95,154 L95,48 Q100,38 105,48 L105,154 Z" fill="#D9C3A3"/>
+                  <path d="M78,152 L122,152 L130,292 L70,292 Z" fill="#EBDCC4"/>
+                  <path class="ts" d="M100,160 L100,264"/>
+                  <path d="M71.5,266 L128.5,266"/>
+                  <path class="dimline" d="M70,310 L130,310 M70,304 L70,316 M130,304 L130,316"/><text class="dimtx" x="100" y="328" text-anchor="middle">D 12 cm</text>
+                  <path class="cl" d="M150,128 L112,152"/><circle class="cb" cx="158" cy="122" r="10"/><text class="ct" x="158" y="126">F</text>
+                </svg><figcaption>Side</figcaption></figure>
+              </div>
+              <ul class="legend">
+                <li><i>A</i><span><b>Handle:</b> rolled, 2 cm wide, 22 cm drop</span></li>
+                <li><i>B</i><span><b>Handle tab:</b> 9 mm double-cap rivet</span></li>
+                <li><i>C</i><span><b>Top stitch:</b> 7 stitches per inch</span></li>
+                <li><i>D</i><span><b>Base:</b> reinforced, seam 5 cm up</span></li>
+                <li><i>E</i><span><b>Edges:</b> painted, 3 coats, matched</span></li>
+                <li><i>F</i><span><b>Closure:</b> 18 mm magnetic snap</span></li>
+              </ul>
+            </div>
+            <div>
+              <span class="kk">Panel list · cut sizes include 1 cm seam allowance</span>
+              <div class="tw">
+              <table class="pl">
+                <thead><tr><th>Panel</th><th>Qty</th><th>Cut, cm</th><th>Material</th><th>Thick.</th></tr></thead>
+                <tbody>
+                  <tr><td>Front and back</td><td class="n">2</td><td class="n">38 x 31</td><td>Body leather</td><td class="n">1.8 mm</td></tr>
+                  <tr><td>Side gusset</td><td class="n">2</td><td class="n">14 x 31</td><td>Body leather</td><td class="n">1.8 mm</td></tr>
+                  <tr><td>Base</td><td class="n">1</td><td class="n">38 x 14</td><td>Body leather</td><td class="n">1.8 mm</td></tr>
+                  <tr><td>Handles</td><td class="n">2</td><td class="n">60 x 4.5</td><td>Body leather</td><td class="n">1.4 mm</td></tr>
+                  <tr><td>Top facing</td><td class="n">2</td><td class="n">50 x 5</td><td>Body leather</td><td class="n">1.2 mm</td></tr>
+                  <tr><td>Lining set</td><td class="n">1</td><td class="n">To pattern</td><td>Cotton twill</td><td class="n">n/a</td></tr>
+                </tbody>
+              </table>
+              </div>
+              <dl class="kv">
+                <dt>Leather</dt><dd><b>Full-grain vegetable-tanned cowhide</b>, 1.8 to 2.0 mm, natural grain</dd>
+                <dt>Edges</dt><dd>Sanded and painted, <b>3 coats</b>, colour matched to the leather</dd>
+                <dt>Stitching</dt><dd><b>7 stitches per inch</b>, bonded polyester thread, tone on tone</dd>
+                <dt>Hardware</dt><dd><b>Antique brass:</b> 4 rivets, 1 magnetic snap, 1 metal zip for the pocket</dd>
+                <dt>Lining</dt><dd>Cotton twill, bone colour, dropped in and stitched at the facing</dd>
+                <dt>Interior</dt><dd><b>1 zip pocket</b> 20 x 14, <b>1 slip pocket</b> 14 x 12, leather brand patch</dd>
+              </dl>
+            </div>
+          </div>
+          <div class="sfoot">Example values, shown to explain the format. On your project every figure is agreed with you, and the leather and thickness are matched to what your workshop can source.</div>
+        </div>
+      </div>
+
+      <div>
+        <div class="mockcap">Technical flats · LB-02 The Crossbody · four views</div>
+        <div class="board">
+          <div class="kbar"><b>LB-02 · four views</b><span>22 x 16 x 7 cm</span></div>
+          <div class="four">
+            <figure><svg viewBox="0 0 160 124" class="flat" aria-label="Crossbody front view">
+              <rect x="25" y="20" width="110" height="80" rx="11" fill="#EBDCC4"/>
+              <path d="M25,31 Q25,20 36,20 L124,20 Q135,20 135,31 L135,56 Q80,82 25,56 Z" fill="#DFCBAC"/>
+              <path class="ts" d="M30,55 Q80,77 130,55"/>
+              <rect class="brass" x="72" y="62" width="16" height="11" rx="2.5"/>
+              <circle class="brass" cx="31" cy="24" r="3.4"/><circle class="brass" cx="129" cy="24" r="3.4"/>
+            </svg><figcaption><b>Front</b> · flap and turn lock</figcaption></figure>
+            <figure><svg viewBox="0 0 160 124" class="flat" aria-label="Crossbody side view">
+              <rect x="62" y="20" width="36" height="80" rx="8" fill="#EBDCC4"/>
+              <path class="ts" d="M80,34 L80,96"/>
+              <path d="M62,56 L98,56" class="thin"/>
+              <rect x="74" y="14" width="12" height="16" rx="2" fill="#DFCBAC"/>
+              <circle cx="80" cy="11" r="6" stroke="#C9A24B" stroke-width="2.4"/>
+            </svg><figcaption><b>Side</b> · gusset and D-ring</figcaption></figure>
+            <figure><svg viewBox="0 0 160 124" class="flat" aria-label="Crossbody back view">
+              <rect x="25" y="20" width="110" height="80" rx="11" fill="#EBDCC4"/>
+              <path d="M25,34 L135,34" class="thin"/>
+              <path d="M38,52 L122,52"/><path class="ts" d="M38,56 L122,56 M38,56 L38,94 M122,56 L122,94"/>
+              <circle class="brass" cx="31" cy="24" r="3.4"/><circle class="brass" cx="129" cy="24" r="3.4"/>
+            </svg><figcaption><b>Back</b> · slip pocket</figcaption></figure>
+            <figure><svg viewBox="0 0 160 124" class="flat" aria-label="Crossbody top view">
+              <rect x="25" y="40" width="110" height="36" rx="14" fill="#EBDCC4"/>
+              <path d="M25,58 L135,58" class="thin"/>
+              <path class="ts" d="M34,52 L126,52"/>
+              <circle cx="20" cy="58" r="6" stroke="#C9A24B" stroke-width="2.4"/><circle cx="140" cy="58" r="6" stroke="#C9A24B" stroke-width="2.4"/>
+            </svg><figcaption><b>Top</b> · flap fold and rings</figcaption></figure>
+          </div>
+          <div class="sfoot">Every design on the recommended option gets these four views, as vector files a pattern maker can measure.</div>
+        </div>
+      </div>
+
+      <div>
+        <div class="mockcap">Leather and hardware swatch card · one per range</div>
+        <div class="board">
+          <div class="kbar"><b>Leather and hardware card</b><span>Shared by all five bags</span></div>
+          <div class="sw">
+            <span class="kk">Leather colourways · vegetable-tanned, 1.8 to 2.0 mm</span>
+            <div class="sws">
+              <div><i style="background-color:#B8763E"></i><b>Tan</b><small>Core</small></div>
+              <div><i style="background-color:#4A2E20"></i><b>Espresso</b><small>Core</small></div>
+              <div><i style="background-color:#1E1B19"></i><b>Black</b><small>Core</small></div>
+              <div><i style="background-color:#6B6A45"></i><b>Olive</b><small>Seasonal</small></div>
+              <div><i style="background-color:#E6DCCB"></i><b>Bone</b><small>Seasonal</small></div>
+            </div>
+            <span class="kk">Hardware · antique brass finish</span>
+            <div class="hw">
+              <div><svg viewBox="0 0 44 44" fill="none" stroke="#C9A24B" stroke-width="3.2" stroke-linecap="round"><path d="M12,12 L12,32 M12,12 Q34,12 34,22 Q34,32 12,32"/></svg><b>D-ring</b><small>20 mm</small></div>
+              <div><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="11" fill="#C9A24B"/><circle cx="22" cy="22" r="6" fill="none" stroke="#A8842F" stroke-width="1.6"/></svg><b>Rivet</b><small>9 mm cap</small></div>
+              <div><svg viewBox="0 0 44 44"><rect x="8" y="12" width="28" height="20" rx="5" fill="#C9A24B"/><rect x="18" y="16" width="8" height="12" rx="4" fill="#A8842F"/></svg><b>Turn lock</b><small>30 x 20 mm</small></div>
+              <div><svg viewBox="0 0 44 44" fill="none" stroke="#C9A24B" stroke-linecap="round"><path d="M6,14 L38,14" stroke-width="3" stroke-dasharray="2 3"/><rect x="18" y="10" width="8" height="8" rx="2" fill="#C9A24B" stroke="none"/><path d="M22,18 L22,34" stroke-width="4"/></svg><b>Metal zip</b><small>No. 5</small></div>
+            </div>
+            <span class="kk">Finishes</span>
+            <div class="fin">
+              <div><i style="background:linear-gradient(#B8763E 0 38%,#5A3418 38% 62%,#B8763E 62%)"></i><span><b>Edge paint</b><small>3 coats, one shade darker</small></span></div>
+              <div><i style="background:repeating-linear-gradient(90deg,#E9D9C2 0 5px,#B8763E 5px 8px)"></i><span><b>Thread</b><small>Bonded polyester, 7 SPI</small></span></div>
+              <div><i style="background:#E6DCCB;border:1px solid rgba(10,10,10,.12)"></i><span><b>Lining</b><small>Cotton twill, bone</small></span></div>
+              <div><i style="background:#B8763E;box-shadow:inset 0 0 0 3px #B8763E,inset 0 0 0 4px rgba(255,255,255,.55)"></i><span><b>Brand patch</b><small>Blind deboss, your logo</small></span></div>
+            </div>
+          </div>
+          <div class="sfoot">The card goes to the workshop with the specs, so leather and hardware are ordered once for the whole range.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="roi">
+      <div class="rrow h"><div>What changes</div><div>Concept sketch only</div><div>Concept plus spec</div></div>
+      <div class="rrow"><div class="m">What the workshop receives<small>The file you send to the maker</small></div><div class="rv was">A drawing</div><div class="rv now">A spec sheet<span>FLATS, PANELS, MATERIALS, FINISHES</span></div></div>
+      <div class="rrow"><div class="m">Views of each bag<small>What the pattern maker can measure</small></div><div class="rv was">1 view</div><div class="rv now">4 views<span>FRONT, SIDE, BACK AND TOP</span></div></div>
+      <div class="rrow"><div class="m">Leather, thickness and hardware<small>Who decides them</small></div><div class="rv was">The maker</div><div class="rv now">You<span>WRITTEN ON THE SHEET BEFORE SAMPLING</span></div></div>
+      <div class="rrow"><div class="m">The five bags together<small>How they sit in your shop</small></div><div class="rv was">Five bags</div><div class="rv now">One range<span>SHARED LEATHER, HARDWARE AND DETAIL</span></div></div>
+      <div class="rrow"><div class="m">Checking the sample<small>When it comes back from the workshop</small></div><div class="rv was">By eye</div><div class="rv now">Line by line<span>AGAINST THE SHEET YOU BOTH HAVE</span></div></div>
+      <div class="rrow"><div class="m">Briefing the next bag<small>Style six and onward</small></div><div class="rv was">From scratch</div><div class="rv now">Template<span>SAME SHEET, NEW NUMBERS</span></div></div>
+    </div>
+    <div class="roinote">
+      <div class="k">The maths against your own budget</div>
+      <p>You posted <b>US$100 to 250</b>. The recommended option is <b>$240</b>, inside that range, for <b>five designs with a full spec sheet each</b>. That is <b>$48 per bag</b>, drawn in four views and specified to the last rivet. Every sample a workshop has to re-make costs you a second round of leather, hardware and labour, so a spec that removes the guessing is the cheapest part of developing a bag.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">You get 01</div><b>Five original designs, one range</b><p>A planned launch range with shared leather, hardware and details, and colourways mapped across all five bags.</p></div>
+      <div><div class="k">You get 02</div><b>A spec sheet per bag</b><p>Four flat views, dimensions, panel list, leather and thickness, edge paint, stitching, hardware, lining and pockets.</p></div>
+      <div><div class="k">You get 03</div><b>A hero render and a template</b><p>A 3D-style render of your hero bag for your launch visuals, plus the blank spec sheet template for every future bag.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · How the work runs</span>
+    <h2>Three steps, about <span class="serif blue">two weeks</span>.</h2>
+    <p class="lede">Timing is for the recommended option and starts when I have your brief. You approve <strong>each step before the next one begins</strong>, so nothing is drawn in detail until you like the direction.</p>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Days 1 to 4 · brief, range plan and sketches</h3>
+        <p>I send a short brief form: your customer, your price point, bags you admire, colours you want, and what your workshop can make and source.</p>
+        <ul>
+          <li><b>Range plan:</b> which five bags, their sizes, and what they share</li>
+          <li><b>Concept sketches</b> for all five, with two directions for the hero bag</li>
+          <li><b>Leather and hardware direction:</b> a first swatch card to react to</li>
+          <li><b>One round of changes</b> on the sketches before flats begin</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Days 5 to 10 · technical flats and spec sheets</h3>
+        <p>The approved sketches become measured drawings and the sheets your workshop builds from.</p>
+        <ul>
+          <li><b>Front, side, back and top flats</b> for each of the five designs</li>
+          <li><b>A full spec sheet per design:</b> dimensions, panel list, leather type and thickness, edge paint, stitch per inch, hardware, lining and interior pockets</li>
+          <li><b>One round of changes</b> on the flats and specs</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>Days 11 to 14 · colourways, hero render and handover</h3>
+        <p>The range is finished as a set and packed so you can send it straight to a workshop.</p>
+        <ul>
+          <li><b>Colourways</b> mapped across the five bags</li>
+          <li><b>3D-style render</b> of the hero bag</li>
+          <li><b>Reusable spec sheet template</b> for future bags</li>
+          <li><b>Handover folder:</b> PDFs for the workshop and editable vector source files for you</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>SKETCH · FLATS · SPEC · HANDOVER</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Why this is an easy yes</span>
+    <h2>Low risk by <span class="serif blue">design</span>, not by promise.</h2>
+    <div class="yes">
+      <div><div class="k">The value maths</div><b>Five specified bags, inside your budget</b><p>$240 sits inside the US$100 to 250 you posted and comes to $48 per bag, each with four flat views and a full spec sheet. You brief one designer once and get a whole launch range.</p></div>
+      <div><div class="k">What you keep</div><b>Every design and every source file</b><p>The designs are made for your brand and they are yours. You get the workshop PDFs and the editable vector files, so any pattern maker or factory can pick them up later.</p></div>
+      <div><div class="k">Milestone order</div><b>You see all five bags for $100</b><p>Milestone one is the range plan and the sketches. You judge the designs themselves before the larger part of the budget goes into flats and specs.</p></div>
+      <div><div class="k">The stop rule</div><b>Stop after the sketches if they are wrong</b><p>If the sketches are not right for your brand after the round of changes, you stop there. You keep the range plan and the sketches, and the second milestone is never released.</p></div>
+      <div><div class="k">Honest proof</div><b>Flats and a tech pack, not yet bags</b><p>I have no bags in production yet. What you can check today is a linen collection sample with technical flats and a full tech pack at denvernocode.com/p/the-long-afternoon.html, and 3D product renders at behance.net/emeraldjnr. The spec discipline is the same. The material is new, which is why every figure is agreed with you and your workshop.</p></div>
+      <div><div class="k">How the files are made</div><b>Vector flats a maker can measure</b><p>Your post is tagged AI-assisted. I use AI tools for early concept exploration and the hero render. The flats and spec sheets are measured vector drawings and written figures, because a workshop needs numbers.</p></div>
+      <div class="wide"><div class="k">Free on the recommended option</div><b>A reusable spec sheet template</b><p>You get the blank version of the sheet used for your five bags: the same sections, the same panel table and the same callout system. When you add bag six, you or any designer fill it in, and your workshop receives it in a format it already knows.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Investment</span>
+    <h2>Three ways to start. <span class="serif coral">Most people pick the middle.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Option 01</div>
+        <h3>Two designs</h3>
+        <div class="who">Two bags to test the idea, with a basic spec for each.</div>
+        <div class="amt">$120</div>
+        <div class="cur">USD · fixed · about 1 week</div>
+        <ul>
+          <li>2 original bag concepts</li>
+          <li>Front and side flats for each</li>
+          <li>Basic spec: dimensions, leather and hardware</li>
+          <li class="no">Back and top flats</li>
+          <li class="no">Panel list, edge paint, stitching, lining and pockets</li>
+          <li class="no">Range plan and colourways</li>
+          <li class="no">3D-style render of the hero bag</li>
+          <li class="no">Reusable spec sheet template</li>
+        </ul>
+        <a class="btn" href="#next">Choose Two designs</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Option 02 · Recommended</div>
+        <h3>The first range</h3>
+        <div class="who">Five original designs as one launch range, each ready for a workshop.</div>
+        <div class="amt">$240</div>
+        <div class="cur">USD · fixed · about 2 weeks</div>
+        <ul>
+          <li>5 original designs as one range, for example tote, crossbody, shoulder bag, mini bag, and a card holder or clutch</li>
+          <li>Front, side, back and top flats for each</li>
+          <li>Full spec sheet per design: dimensions, panel list, leather type and thickness, edge paint, stitch per inch, hardware, lining and interior pockets</li>
+          <li>Colourways across the range</li>
+          <li>3D-style render of the hero bag</li>
+          <li>Reusable spec sheet template (free)</li>
+          <li>Workshop PDFs and editable source files</li>
+        </ul>
+        <a class="btn" href="#next">Choose The first range</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Option 03</div>
+        <h3>Range + sampling support</h3>
+        <div class="who">A wider range, plus help when the first samples come back.</div>
+        <div class="amt">$450</div>
+        <div class="cur">USD · fixed · about 3 weeks, plus sample review</div>
+        <ul>
+          <li>Everything in The first range</li>
+          <li>8 designs in place of 5</li>
+          <li>One sample-review round: you send workshop photos, I return numbered corrections against the spec</li>
+          <li>A line sheet of the full range for stockists and wholesale buyers</li>
+        </ul>
+        <a class="btn" href="#next">Choose Range + sampling</a>
+      </div>
+    </div>
+    <p class="note">All three are fixed prices. <b>The recommended option is released in two milestones</b>, each one after you have seen and approved the work:</p>
+    <div class="ms two">
+      <div><div class="k">MILESTONE 1 · $100</div><b>Sketches and range plan</b><p>The five-bag range plan, concept sketches for every design and the first leather and hardware card. Days 1 to 4.</p></div>
+      <div><div class="k">MILESTONE 2 · $140</div><b>Flats and specs</b><p>Four flat views and a full spec sheet per design, then colourways, the hero render, the template and the handover folder. Days 5 to 14.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Next step</span>
+    <h2>Tell me the five bags you want to <span class="serif" style="color:var(--yellow)">launch with</span>.</h2>
+    <p>Reply on Behance with the option you want and a few lines about your brand: who the bags are for, the price you plan to sell at, and any bags you admire. If you already have a workshop, tell me what leather it works with. <b>The range plan and first sketches</b> come back within four days of your brief.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/576495/Leather-Bag-Designs-for-a-New-Startup-Business" target="_blank" rel="noopener">Reply on Behance</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Valid 14 days · All amounts in USD · Updated 28 November 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>
