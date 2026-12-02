@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>TECHMAN AI · Creatives and automation proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+
+  /* END RESULT MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .samples .full{grid-column:1 / -1;}
+
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  .yes .wide b{color:var(--cream);}
+  .wrow .s{font-size:15px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+    .rq{grid-template-columns:1fr;}
+    .rq .doc{max-width:320px;}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .pains,.get,.yes,.proof,.report{grid-template-columns:1fr;}
+    .yes .wide,.pf.main{grid-column:auto;}
+    .pf .cols{grid-template-columns:1fr;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h,.prow.h,.mrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+    .prow{grid-template-columns:1fr;gap:6px;}
+    .mrow{grid-template-columns:1fr;gap:6px;}
+    .wrow{grid-template-columns:44px 1fr;gap:6px 16px;}
+    .wrow .s{grid-column:2;}
+    .rq .sig{grid-template-columns:1fr;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.pf{padding:26px;}
+    .roinote,.report{padding:28px;}
+    .erow{grid-template-columns:28px 1fr 60px;gap:12px;}
+    .erow .usd{display:none;}
+    .erow.h .usd-h{display:none;}
+    .rq{padding:18px;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .pains,.yes,.proof{grid-template-columns:repeat(2,1fr)!important;}
+    .get{grid-template-columns:repeat(3,1fr)!important;}
+    .samples{grid-template-columns:1.1fr 1fr!important;}
+    .rq{grid-template-columns:230px 1fr!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h,.prow.h,.mrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .report{grid-template-columns:1fr 1.3fr!important;}
+    section{padding:34px 0;}
+    .find,.roinote,.sl,.wd,.rq,.get>div,.yes>div,.pf,.sys,.frow,.rrow,.prow,.erow,.mrow,.wrow,.report,.close,.quote{break-inside:avoid;}
+    h2,.sub h3,.label{break-after:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  @media(max-width:900px){.tiers,.ms{grid-template-columns:1fr;}.tier.feat{transform:none;}.tier .who{min-height:0;}}
+  @media(max-width:600px){.tier{padding:28px 26px;}}
+  @media print{.tiers,.ms{grid-template-columns:repeat(3,1fr)!important;}.tier.feat{transform:none;}.tier,.ms>div{break-inside:avoid;}}
+  .ms div div{border-top:0;padding-top:0;}
+  .ask .straight div{color:var(--yellow);}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+  @media(max-width:900px){.ask{grid-template-columns:1fr 1fr;}}
+  @media(max-width:600px){.ask{grid-template-columns:1fr;}.ask div{padding:22px;}}
+  @media print{.ask{grid-template-columns:repeat(4,1fr)!important;}.ask div{break-inside:avoid;}}
+  .ask div div{background:none;padding:0;border-radius:0;}
+
+  /* ===== TECHMAN AI mockups ===== */
+  :root{--t1:#0B1020;--t2:#1B1BFF;--t3:#7CF5C4;--t4:#F3F5FA;--t5:#141B34;}
+  .note{margin-top:28px;font-size:15px;color:var(--muted);max-width:820px;}
+  .note b{color:var(--ink);font-weight:600;}
+  .samples{grid-template-columns:340px 1fr;}
+  .samples>div{min-width:0;}
+  .right{display:flex;flex-direction:column;gap:26px;min-width:0;}
+  .extag{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.1em;background:var(--ink);color:var(--yellow);padding:3px 9px;border-radius:999px;margin-left:8px;vertical-align:1px;}
+  /* Ad creatives */
+  .ads{display:grid;grid-template-columns:1fr 1fr .72fr;gap:18px;align-items:end;}
+  .ad{container-type:inline-size;min-width:0;}
+  .ad .in{position:relative;overflow:hidden;border-radius:14px;display:flex;flex-direction:column;justify-content:space-between;padding:8cqw;}
+  .ad .sz{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);margin-top:10px;letter-spacing:.04em;line-height:1.5;}
+  .ad .wm{font-weight:900;letter-spacing:-.02em;font-size:5cqw;display:flex;align-items:center;gap:2cqw;position:relative;z-index:1;}
+  .ad .wm i{width:3.4cqw;height:3.4cqw;border-radius:50%;background:var(--t3);display:block;}
+  .ad .hd{font-weight:900;letter-spacing:-.04em;line-height:.98;font-size:11.5cqw;position:relative;z-index:1;}
+  .ad .hd span{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.01em;}
+  .ad .sb2{font-size:4.4cqw;line-height:1.35;margin-top:4cqw;position:relative;z-index:1;opacity:.82;}
+  .ad .btm{display:flex;justify-content:space-between;align-items:center;gap:3cqw;position:relative;z-index:1;}
+  .ad .go{font-size:4.2cqw;font-weight:700;border-radius:99px;padding:2.6cqw 5cqw;white-space:nowrap;}
+  .ad .tg{font-family:'JetBrains Mono',monospace;font-size:3cqw;letter-spacing:.08em;text-transform:uppercase;opacity:.7;}
+  .ad.a1 .in{aspect-ratio:1/1;background:var(--t1);color:var(--t4);}
+  .ad.a1 .hd span{color:var(--t3);}
+  .ad.a1 .go{background:var(--t3);color:var(--t1);}
+  .ad.a1 .in:before{content:"";position:absolute;right:-18cqw;top:-18cqw;width:60cqw;height:60cqw;border-radius:50%;border:1px solid rgba(124,245,196,.35);}
+  .ad.a1 .in:after{content:"";position:absolute;right:-6cqw;top:-6cqw;width:36cqw;height:36cqw;border-radius:50%;border:1px solid rgba(124,245,196,.2);}
+  .ad.a2 .in{aspect-ratio:4/5;background:var(--t2);color:#fff;}
+  .ad.a2 .hd span{color:var(--yellow);}
+  .ad.a2 .go{background:#fff;color:var(--t2);}
+  .ad.a2 .nodes{display:flex;align-items:center;gap:2cqw;margin-top:6cqw;position:relative;z-index:1;}
+  .ad.a2 .nodes b{font-size:3.4cqw;font-weight:700;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);border-radius:2cqw;padding:2cqw 3cqw;white-space:nowrap;}
+  .ad.a2 .nodes i{flex:1;height:1px;background:rgba(255,255,255,.6);min-width:2cqw;}
+  .ad.a3 .in{aspect-ratio:9/16;background:linear-gradient(180deg,var(--t5),var(--t1));color:var(--t4);padding:22cqw 9cqw 28cqw;}
+  .ad.a3 .hd{font-size:15cqw;}
+  .ad.a3 .hd span{color:var(--t3);}
+  .ad.a3 .sb2{font-size:6cqw;}
+  .ad.a3 .wm{font-size:7cqw;}
+  .ad.a3 .wm i{width:4.6cqw;height:4.6cqw;}
+  .ad.a3 .go{background:var(--t3);color:var(--t1);font-size:6cqw;padding:3.4cqw 7cqw;}
+  .ad.a3 .safe{position:absolute;left:6cqw;right:6cqw;top:14cqw;bottom:20cqw;border:1px dashed rgba(245,200,66,.7);border-radius:3cqw;}
+  .ad.a3 .safe:after{content:"SAFE ZONE";position:absolute;right:2cqw;top:1.6cqw;font-family:'JetBrains Mono',monospace;font-size:3.4cqw;color:rgba(245,200,66,.9);letter-spacing:.08em;}
+  /* Flow diagram */
+  .flow{background:#fff;border-radius:20px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .flow .bar,.dash .bar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 20px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .flow .bar b,.dash .bar b{font-size:14.5px;font-weight:800;}
+  .flow .bar small,.dash .bar small{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .flow .steps{display:grid;grid-template-columns:1fr 22px 1fr 22px 1fr 22px 1fr;gap:10px;align-items:stretch;padding:24px 20px;}
+  .flow .nd{border:1.5px solid #E2DFD8;border-radius:14px;padding:16px 14px;min-width:0;background:#FDFCFA;}
+  .flow .nd.trg{border-color:var(--blue);background:#F1F1FF;}
+  .flow .nd.out{border-color:var(--green);background:#EEF7F0;}
+  .flow .nd .ty{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;}
+  .flow .nd.trg .ty{color:var(--blue);} .flow .nd.out .ty{color:#2C7540;}
+  .flow .nd b{display:block;font-size:14.5px;font-weight:800;letter-spacing:-.02em;line-height:1.25;margin-bottom:6px;}
+  .flow .nd p{font-size:12.5px;color:var(--ink-soft);line-height:1.45;}
+  .flow .nd .app{display:inline-block;margin-top:10px;font-family:'JetBrains Mono',monospace;font-size:9.5px;padding:3px 8px;border-radius:999px;background:#ECEAE5;color:var(--ink-soft);}
+  .flow .aw{display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:16px;}
+  .flow .ft{display:flex;gap:6px;flex-wrap:wrap;padding:12px 20px;border-top:1px solid #ECEAE5;background:#FAF9F6;}
+  .flow .ft span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 8px;border-radius:999px;background:#ECEAE5;color:var(--ink-soft);}
+  .chip{font-family:'JetBrains Mono',monospace;font-size:9.5px;font-weight:700;letter-spacing:.06em;padding:2px 7px;border-radius:999px;white-space:nowrap;flex:none;}
+  .chip.ok{background:#E3F2E7;color:#2C7540;}
+  .chip.wait{background:#FCF1CF;color:#8A6A07;}
+  .chip.ty{background:#E6E6FF;color:var(--blue);}
+  /* Phone + WhatsApp */
+  .ph{background:var(--ink);border-radius:42px;padding:12px;max-width:340px;margin:0 auto;box-shadow:0 30px 60px -30px rgba(10,10,10,.45);}
+  .ph .scr{background:#ECE5DD;border-radius:32px;overflow:hidden;}
+  .ph .sb{display:flex;justify-content:space-between;align-items:center;padding:10px 22px 6px;font-size:11px;font-weight:700;background:#fff;}
+  .ph .sb i{width:70px;height:18px;background:var(--ink);border-radius:99px;display:block;}
+  .wa .hd{display:flex;align-items:center;gap:10px;padding:8px 14px 12px;background:#fff;border-bottom:1px solid #E4E0D8;}
+  .wa .av{width:36px;height:36px;border-radius:50%;background:var(--t1);color:var(--t3);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:13px;flex:none;}
+  .wa .hd b{display:block;font-size:13.5px;line-height:1.2;}
+  .wa .hd small{font-size:10.5px;color:var(--muted);}
+  .wa .th{padding:14px 12px 18px;display:flex;flex-direction:column;gap:9px;min-height:360px;}
+  .wa .dt{align-self:center;font-family:'JetBrains Mono',monospace;font-size:9px;background:rgba(255,255,255,.8);color:var(--muted);padding:3px 9px;border-radius:8px;}
+  .wa .sys2{align-self:center;text-align:center;font-size:10.5px;line-height:1.4;background:#FCF1CF;color:#6B5206;padding:6px 10px;border-radius:8px;max-width:90%;}
+  .wa .m{max-width:86%;font-size:12.5px;line-height:1.45;padding:8px 10px 6px;border-radius:10px;color:var(--ink);}
+  .wa .m.in{align-self:flex-start;background:#fff;border-top-left-radius:2px;}
+  .wa .m.me{align-self:flex-end;background:#D9FDD3;border-top-right-radius:2px;}
+  .wa .m time{display:block;text-align:right;font-size:9px;color:var(--muted);margin-top:3px;font-family:'JetBrains Mono',monospace;}
+  .wa .m b{font-weight:700;}
+  .phcap{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);text-align:center;margin-top:14px;letter-spacing:.04em;line-height:1.5;}
+  /* Dashboard card */
+  .dash{background:#fff;border-radius:20px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .dash .kp{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid #F0EEE9;}
+  .dash .kp div{padding:16px 20px;border-right:1px solid #F0EEE9;min-width:0;}
+  .dash .kp div:last-child{border-right:0;}
+  .dash .kp small{display:block;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  .dash .kp b{display:block;font-size:28px;font-weight:900;letter-spacing:-.04em;line-height:1.1;margin-top:6px;}
+  .dash .bars{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;align-items:end;height:150px;padding:18px 20px 0;}
+  .dash .bars div{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;gap:5px;min-width:0;}
+  .dash .bars span{font-size:11px;font-weight:700;}
+  .dash .bars i{display:block;width:100%;max-width:34px;border-radius:5px 5px 0 0;background:var(--blue);}
+  .dash .days{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;padding:7px 20px 16px;border-top:1px solid #ECEAE5;margin-top:0;}
+  .dash .days span{text-align:center;font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted);}
+  .dash .sum{padding:14px 20px;border-top:1px solid #ECEAE5;background:#FAF9F6;font-size:13px;color:var(--ink-soft);line-height:1.5;}
+  .dash .sum b{color:var(--ink);}
+  /* Run guide */
+  .guide{background:var(--ink);color:var(--cream);border-radius:20px;padding:22px 24px;}
+  .guide .k{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--yellow);}
+  .guide h4{font-size:17px;font-weight:800;letter-spacing:-.02em;margin:5px 0 12px;line-height:1.25;}
+  .guide .ck{display:grid;gap:8px;}
+  .guide .ck div{display:grid;grid-template-columns:22px 1fr;gap:9px;font-size:13px;color:rgba(232,229,222,.85);line-height:1.45;}
+  .guide .ck div i{font-style:normal;width:20px;height:20px;border-radius:50%;background:rgba(245,200,66,.18);color:var(--yellow);font-size:10.5px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:1px;}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+    .flow .steps{grid-template-columns:1fr;gap:6px;}
+    .flow .aw{transform:rotate(90deg);height:18px;}
+  }
+  @media(max-width:600px){
+    .ads{grid-template-columns:1fr 1fr;gap:12px;}
+    .ad.a3{grid-column:1 / -1;max-width:62%;margin:0 auto;width:100%;}
+    .ph{max-width:310px;}
+    .dash .kp div{padding:14px 12px;}
+    .dash .kp b{font-size:22px;}
+    .dash .bars,.dash .days{gap:6px;padding-left:14px;padding-right:14px;}
+    .flow .steps{padding:18px 14px;}
+    .flow .bar,.dash .bar{padding:12px 14px;}
+    .guide{padding:20px;}
+  }
+  @media print{
+    .samples{grid-template-columns:340px 1fr!important;}
+    .flow .steps{grid-template-columns:1fr 22px 1fr 22px 1fr 22px 1fr!important;}
+    .flow .aw{transform:none!important;height:auto!important;}
+    .ads{grid-template-columns:1fr 1fr .72fr!important;}
+    .ph,.flow,.dash,.guide,.ad{break-inside:avoid;}
+  }
+  .tiers + .note{margin-top:44px;}
+  h2 + .sys{margin-top:40px;}
+  .close .cta{margin-top:40px;}
+  .close .pill{white-space:normal;text-align:center;max-width:100%;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  .topbar .pill.client{white-space:normal;max-width:100%;}
+  @media(max-width:600px){.f2{display:none;}.pill{padding:13px 22px;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Available to start this week</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Proposal for TECHMAN AI · Ad creatives and workflow automation</span>
+    <h1>The ad brings the lead.<br>Give it a <span class="serif blue">working automation</span>,<br>that <span class="serif coral">replies before you see it</span>.</h1>
+    <p class="subhead">Mohammadh, you asked for two specialists in one post: a designer for posters and ad creatives, and an AI automation builder. I do both. This plan gives TECHMAN AI <strong>8 posters and ad creatives in three sizes</strong> and <strong>one workflow automation built in your own account, tested end to end</strong>, with a one-page guide so anyone on your team can run it. Straight answer first: a full automation system does not fit under US$100, so I have scoped the one automation that earns its place first, and mapped the next three for free.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">See the creatives and the automation</a>
+      <a class="pill ghost" href="#invest">See the three options</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">8</div><div class="l">posters and ad creatives on the recommended option, designed as one set</div></div>
+    <div class="stat"><div class="n">3</div><div class="l">sizes for every key creative: 1:1 feed, 4:5 feed and 9:16 story</div></div>
+    <div class="stat"><div class="n">1</div><div class="l">working automation in your n8n, Make or Zapier account, tested end to end</div></div>
+    <div class="stat"><div class="n">$90</div><div class="l">for both jobs, inside the under US$100 budget on your post</div></div>
+  </div>
+
+  <div class="ask">
+    <div><div class="k">You asked · Graphic design</div><b>Designer first</b><p>47 projects on behance.net/emeraldjnr: brand work, AI video ads, dashboards and app interfaces. Your creatives are built as one set in Figma, not eight unrelated posts.</p></div>
+    <div><div class="k">You asked · AI automation</div><b>Automation is my core work</b><p>On my Behance: Switchyard AI agent dashboard, Tidewell AI inbox, Parley AI helpdesk, Reachwell AI lead generation automation and four n8n AI automation concepts. I also built and run Cashout, an AI property platform in Singapore.</p></div>
+    <div><div class="k">Tools</div><b>Built where you already work</b><p>n8n, Make or Zapier, with Claude or OpenAI, Google Sheets, gmail and the WhatsApp Business API. I build inside your account, so nothing lives on mine.</p></div>
+    <div class="straight"><div class="k">The honest part</div><b>One automation, not a whole system</b><p>Your post says "systems". At this budget I will not promise that. You get one automation that works and is tested, plus a map of what to build next. Your post does not name the business or the workflow, so I ask before I build.</p></div>
+  </div>
+
+  <div class="divider"><span>POSTERS · AD CREATIVES · AUTOMATION · RUN GUIDE</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Your problem</span>
+    <h2>Two specialist jobs, <span class="serif coral">one small budget</span>.</h2>
+    <div class="quote">
+      <p>"I need a professional graphic designer to create social media posters and advertising creatives, alongside an AI automation specialist to build business workflow automation systems."</p>
+      <span>Your post, Behance</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Pain 01</div>
+        <h3>Two hires for one outcome</h3>
+        <p>Your post asks for "professional graphic design expertise and AI automation specialization". Hired separately, that is two briefs, two timelines and two people who never see each other's work.</p>
+        <div class="cost">Cost today: <b>a budget under US$100 split across two freelancers</b>, and creatives that do not match the automation behind them.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 02</div>
+        <h3>Creatives with nothing behind them</h3>
+        <p>You want "promotional visual assets" and "automations that support business operations" in the same job. A poster only does its work when the person who responds to it gets an answer.</p>
+        <div class="cost">Cost today: <b>every enquiry waits for someone to see it and reply by hand</b>.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 03</div>
+        <h3>"Systems" is bigger than the budget</h3>
+        <p>"Business workflow automation systems" can mean weeks of work. Squeezed under US$100, it usually arrives half built: a workflow that ran once in a demo and stops on the first real case.</p>
+        <div class="cost">Cost today: <b>the risk of an automation nobody on your team can run or fix</b>.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 04</div>
+        <h3>The workflow is not named yet</h3>
+        <p>Your post does not say which business operation to automate, or which tools you use today. Anyone who starts building from that is guessing.</p>
+        <div class="cost">Cost today: <b>a real chance of automating the wrong step first</b>.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · The fix</span>
+    <h2>One pain, <span class="serif blue">one answer</span>, no extras.</h2>
+    <div class="fix">
+      <div class="frow h"><div>What hurts</div><div></div><div>What removes it</div></div>
+      <div class="frow"><div class="p">Two hires for one outcome<small>Pain 01</small></div><div class="ar">→</div><div class="s"><b>One person, one brief.</b> I design the creatives and build the automation, so the call to action on the poster and the reply the lead receives are written together.</div></div>
+      <div class="frow"><div class="p">Creatives with nothing behind them<small>Pain 02</small></div><div class="ar">→</div><div class="s"><b>8 creatives plus one live automation.</b> Posters and ad creatives in 1:1, 4:5 and 9:16, and one workflow behind them. The example below saves each new lead and sends a reply without anyone opening a laptop.</div></div>
+      <div class="frow"><div class="p">"Systems" is bigger than the budget<small>Pain 03</small></div><div class="ar">→</div><div class="s"><b>One automation, finished properly.</b> Built in your n8n, Make or Zapier account, tested end to end with real test entries, and handed over with a one-page run guide: what it does, how to pause it, what to check if it stops.</div></div>
+      <div class="frow"><div class="p">The workflow is not named yet<small>Pain 04</small></div><div class="ar">→</div><div class="s"><b>Five questions, then a free automation map.</b> You answer five short questions before I build. On the recommended option you also get a map of your whole workflow showing the next three automations worth building.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>TRIGGER · STEPS · OUTPUTS</span></div>
+
+  <section id="result">
+    <span class="label">04 · The end result</span>
+    <h2>What you receive, <span class="serif blue">built here</span> so you can judge it.</h2>
+    <p class="lede">Everything below is a <strong>concept made for this proposal</strong>, not past client work. The ad copy and colours are stand-ins until you send your brand. The automation is <strong>one example</strong>, because your post does not name the workflow: you choose the real one. The lead names and figures are example data.</p>
+
+    <div class="samples">
+      <div class="full">
+        <div class="mockcap">Ad creatives · one idea in three sizes · stand-in copy</div>
+        <div class="ads">
+          <div class="ad a1">
+            <div class="in">
+              <div class="wm"><i></i>TECHMAN AI</div>
+              <div><div class="hd">Stop doing it <span>by hand.</span></div><div class="sb2">The repeat work in your business, handed to automation.</div></div>
+              <div class="btm"><span class="go">Free workflow check</span><span class="tg">Stand-in</span></div>
+            </div>
+            <div class="sz">1:1 · feed post and feed ad</div>
+          </div>
+          <div class="ad a2">
+            <div class="in">
+              <div class="wm"><i style="background:var(--yellow)"></i>TECHMAN AI</div>
+              <div><div class="hd">Every new lead, answered <span>while they wait.</span></div><div class="nodes"><b>Lead</b><i></i><b>Sheet</b><i></i><b>Reply</b></div></div>
+              <div class="btm"><span class="go">Message us</span><span class="tg">Stand-in</span></div>
+            </div>
+            <div class="sz">4:5 · tall feed ad</div>
+          </div>
+          <div class="ad a3">
+            <div class="in">
+              <div class="safe"></div>
+              <div class="wm"><i></i>TECHMAN AI</div>
+              <div><div class="hd">Your team's busywork, <span>automated.</span></div><div class="sb2">One workflow at a time.</div></div>
+              <div class="btm"><span class="go">Swipe up</span></div>
+            </div>
+            <div class="sz">9:16 · story and reel ad, text inside the safe zone</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="full">
+        <div class="mockcap">Automation flow · trigger, steps, outputs<span class="extag">EXAMPLE</span></div>
+        <div class="flow">
+          <div class="bar"><b>New ad lead to instant reply</b><small>Example workflow · yours is chosen after five questions</small></div>
+          <div class="steps">
+            <div class="nd trg"><div class="ty">Trigger</div><b>New lead fills your ad form</b><p>Name, phone, gmail address and what they need arrive the moment the form is sent.</p><span class="app">Ad lead form</span></div>
+            <div class="aw">→</div>
+            <div class="nd"><div class="ty">Step 1</div><b>Saved to your sheet</b><p>One row per lead with the time, the source ad and a status column.</p><span class="app">Google Sheets</span></div>
+            <div class="aw">→</div>
+            <div class="nd"><div class="ty">Step 2</div><b>Reply goes out</b><p>A reply in your wording, with their first name, by WhatsApp or gmail.</p><span class="app">WhatsApp Business API · gmail</span></div>
+            <div class="aw">→</div>
+            <div class="nd out"><div class="ty">Output</div><b>Daily summary to you</b><p>One message each evening: leads today, replies sent, anyone still waiting.</p><span class="app">Sheet + summary</span></div>
+          </div>
+          <div class="ft"><span>Built in your n8n, Make or Zapier account</span><span>Tested with real test entries</span><span>One-page run guide included</span></div>
+        </div>
+      </div>
+
+      <div>
+        <div class="mockcap">The reply a new lead receives<span class="extag">EXAMPLE</span></div>
+        <div class="ph">
+          <div class="scr wa">
+            <div class="sb"><span>9:41</span><i></i><span>5G</span></div>
+            <div class="hd"><div class="av">TA</div><div><b>TECHMAN AI</b><small>Business account</small></div></div>
+            <div class="th">
+              <span class="dt">TODAY</span>
+              <div class="sys2">Lead form sent from "Stop doing it by hand" ad · 10:14</div>
+              <div class="m me">Hi <b>Ayaan</b>, thanks for reaching out to TECHMAN AI. We have your request for a <b>free workflow check</b>. A team member will message you here today with two times to choose from.<time>10:14</time></div>
+              <div class="m me">While you wait: which task takes your team the most time each week?<time>10:14</time></div>
+              <div class="m in">Following up on new enquiries. We lose track of them.<time>10:16</time></div>
+              <div class="sys2">Saved to sheet · row 36 · status: Replied</div>
+            </div>
+          </div>
+        </div>
+        <div class="phcap">Example lead and wording. The reply is sent<br>by the automation, in words you approve.</div>
+      </div>
+
+      <div class="right">
+        <div>
+          <div class="mockcap">Leads per day · small dashboard card<span class="extag">EXAMPLE DATA</span></div>
+          <div class="dash">
+            <div class="bar"><b>Leads this week</b><small>Reads from your Google Sheet</small></div>
+            <div class="kp">
+              <div><small>Leads</small><b>35</b></div>
+              <div><small>Replied</small><b>35</b></div>
+              <div><small>Per day</small><b>5</b></div>
+            </div>
+            <div class="bars">
+              <div><span>4</span><i style="height:50px"></i></div>
+              <div><span>6</span><i style="height:75px"></i></div>
+              <div><span>3</span><i style="height:38px"></i></div>
+              <div><span>8</span><i style="height:100px"></i></div>
+              <div><span>5</span><i style="height:63px"></i></div>
+              <div><span>2</span><i style="height:25px"></i></div>
+              <div><span>7</span><i style="height:88px"></i></div>
+            </div>
+            <div class="days"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
+            <div class="sum"><b>Daily summary, 18:00:</b> 7 new leads today, 7 replies sent, 0 waiting. Busiest ad: "Stop doing it by hand".</div>
+          </div>
+        </div>
+        <div>
+          <div class="mockcap">One-page run guide · handed over with the automation</div>
+          <div class="guide">
+            <div class="k">Run guide</div>
+            <h4>Everything your team needs on one page</h4>
+            <div class="ck">
+              <div><i>1</i><span>What the automation does, step by step, in plain words</span></div>
+              <div><i>2</i><span>Where it lives in your account and how to pause it</span></div>
+              <div><i>3</i><span>How to change the reply wording without touching the logic</span></div>
+              <div><i>4</i><span>What to check first if a lead does not get a reply</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="overflow-x:auto">
+    <div class="roi">
+      <div class="rrow h"><div>What changes</div><div>Today</div><div>With this plan</div></div>
+      <div class="rrow"><div class="m">Who does the work<small>Design and automation</small></div><div class="rv was">2 hires</div><div class="rv now">1 person<span>ONE BRIEF, ONE TIMELINE</span></div></div>
+      <div class="rrow"><div class="m">Creatives ready to post<small>Posters and ad creatives</small></div><div class="rv was">None yet</div><div class="rv now">8<span>IN 1:1, 4:5 AND 9:16</span></div></div>
+      <div class="rrow"><div class="m">What happens after the click<small>In the example workflow</small></div><div class="rv was">By hand</div><div class="rv now">Automatic<span>SAVED, REPLIED, SUMMARISED</span></div></div>
+      <div class="rrow"><div class="m">State of the automation<small>At handover</small></div><div class="rv was">An idea</div><div class="rv now">Live<span>TESTED END TO END IN YOUR ACCOUNT</span></div></div>
+      <div class="rrow"><div class="m">Knowing what to build next<small>The rest of your workflow</small></div><div class="rv was">Unclear</div><div class="rv now">3 mapped<span>FREE AUTOMATION MAP</span></div></div>
+      <div class="rrow"><div class="m">Who owns it all<small>Files, account, workflow</small></div><div class="rv was">You</div><div class="rv now">Still you<span>EVERYTHING IN YOUR NAME</span></div></div>
+    </div>
+    </div>
+    <div class="roinote">
+      <div class="k">The maths against your own budget</div>
+      <p>Your post sets the budget at <b>under US$100</b>. The recommended option is <b>$90</b>: <b>$40 for 8 creatives</b>, which is $5 each with the sizes included, and <b>$50 for one automation</b> that is built, tested and documented. A full set of automations is a larger job and I have priced it honestly as the third option instead of pretending it fits here. The tools keep their own running costs: your n8n, Make or Zapier plan, and Meta's charges for WhatsApp Business messages if you use that channel. I will tell you which plan the workflow needs before I build.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">You get 01</div><b>8 posters and ad creatives</b><p>One visual set in your brand, exported in 1:1, 4:5 and 9:16, with the editable Figma file so you can make more.</p></div>
+      <div><div class="k">You get 02</div><b>One automation that runs</b><p>Built in your own account, tested end to end, with a one-page run guide. It keeps working after I am gone.</p></div>
+      <div><div class="k">You get 03</div><b>A free automation map</b><p>Your whole workflow on one page, with the next three automations worth building and what each would save.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · How the work runs</span>
+    <h2>Three steps, <span class="serif blue">about six working days</span>.</h2>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Day 1 · five questions and access</h3>
+        <p>Nothing is designed or built until I know the business and the workflow.</p>
+        <ul>
+          <li>What TECHMAN AI sells, and to whom</li>
+          <li>Your logo, colours and any past posts, or a note that the brand is open</li>
+          <li><b>Which workflow hurts most today</b>: leads, follow-up, reporting or something else</li>
+          <li>Which tools you already use: n8n, Make or Zapier, Google Sheets, WhatsApp Business, gmail</li>
+          <li>Where the creatives will run: Instagram, Facebook, LinkedIn or TikTok</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Days 2 to 3 · the creatives (Milestone 1)</h3>
+        <p>You see two first creatives early, pick the direction, and the rest of the set follows it.</p>
+        <ul>
+          <li>Two direction samples on day 2, you choose one</li>
+          <li><b>8 posters and ad creatives</b> in that direction, in 1:1, 4:5 and 9:16</li>
+          <li>One round of changes on the full set</li>
+          <li>PNG exports and the editable Figma file</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>Days 4 to 6 · the automation, live (Milestone 2)</h3>
+        <p>Built inside your account with access you grant and can remove.</p>
+        <ul>
+          <li>The workflow you chose, built in your n8n, Make or Zapier account</li>
+          <li><b>Tested end to end</b> with real test entries while you watch the results arrive</li>
+          <li>One-page run guide</li>
+          <li>The free automation map with the next three automations</li>
+        </ul>
+        <p style="margin-top:16px">One thing to know: WhatsApp replies need a WhatsApp Business account approved by Meta. If yours is not ready, the reply goes out by gmail first and WhatsApp is switched on once Meta approves it.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>DESIGNED · BUILT · TESTED · YOURS</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Why this is an easy yes</span>
+    <h2>Low risk by <span class="serif blue">design</span>, not by promise.</h2>
+    <div class="yes">
+      <div><div class="k">The value maths</div><b>Both jobs, inside your budget</b><p>$90 covers the designer and the automation builder your post asks for. The creatives come to $5 each. The automation is a one-time build that keeps running on every lead after it.</p></div>
+      <div><div class="k">What you keep</div><b>Everything, in your name</b><p>The creatives, the Figma file, the workflow inside your own account, the Google Sheet, the run guide and the automation map. I work through access you grant and can remove at any time.</p></div>
+      <div><div class="k">Milestone order</div><b>Creatives first, automation second</b><p>Milestone 1 is $40 for the creatives. You see my design work and how I communicate before the automation milestone is opened.</p></div>
+      <div><div class="k">The stop rule</div><b>Stop after Milestone 1 if you wish</b><p>If the creatives are not what you wanted, you stop there. You keep the 8 creatives and the Figma file, and the $50 automation milestone is never opened.</p></div>
+      <div class="wide"><div class="k">Bonus on the recommended option</div><b>A free automation map of your whole workflow</b><p>Choose Creatives + one automation and you also get your workflow drawn on one page, from first enquiry to delivery, with the next three automations worth building, in order. It is yours to use with me or with anyone else.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Investment</span>
+    <h2>Three ways to start. <span class="serif coral">Most people pick the middle.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Option 01</div>
+        <h3>Creatives</h3>
+        <div class="who">For when you only need the visuals now and will automate later.</div>
+        <div class="amt">$45</div>
+        <div class="cur">USD · fixed</div>
+        <ul>
+          <li>6 social posters / ad creatives</li>
+          <li>One round of changes</li>
+          <li>PNG exports and the editable file</li>
+          <li class="no">No workflow automation</li>
+          <li class="no">No run guide</li>
+          <li class="no">No automation map</li>
+        </ul>
+        <a class="btn" href="#next">Choose Creatives</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Option 02 · Recommended</div>
+        <h3>Creatives + one automation</h3>
+        <div class="who">Both halves of your post: the visuals, and one automation that works.</div>
+        <div class="amt">$90</div>
+        <div class="cur">USD · fixed · 2 milestones</div>
+        <ul>
+          <li>8 posters and ad creatives</li>
+          <li>Sizes: 1:1, 4:5 and 9:16</li>
+          <li>One working workflow automation</li>
+          <li>Built in your n8n, Make or Zapier account</li>
+          <li>Tested end to end</li>
+          <li>One-page run guide</li>
+          <li>Free automation map: the next 3 automations worth building (bonus)</li>
+        </ul>
+        <a class="btn" href="#next">Choose Creatives + one automation</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Option 03</div>
+        <h3>Growth kit</h3>
+        <div class="who">For when you want the "systems" in your post: steady creatives and three automations.</div>
+        <div class="amt">$180</div>
+        <div class="cur">USD · per month</div>
+        <ul>
+          <li>16 creatives a month</li>
+          <li>3 automations</li>
+          <li>Lead capture automation</li>
+          <li>Follow-up automation</li>
+          <li>Reporting automation</li>
+          <li>Run guide for each automation</li>
+        </ul>
+        <a class="btn" href="#next">Choose Growth kit</a>
+      </div>
+    </div>
+    <p class="note">Milestone split <b>shown for the recommended option</b>. Each milestone is released only after you have seen its work. Running costs of the tools themselves (your n8n, Make or Zapier plan and any WhatsApp Business message charges from Meta) stay with your own accounts.</p>
+    <div class="ms">
+      <div><div class="k">START · $0</div><b>Five questions and access</b><p>You tell me the business, the brand and the workflow. Nothing is charged for this step.</p></div>
+      <div><div class="k">MILESTONE 1 · $40</div><b>Creatives</b><p>8 posters and ad creatives in 1:1, 4:5 and 9:16, one round of changes, files handed over.</p></div>
+      <div><div class="k">MILESTONE 2 · $50</div><b>Automation live</b><p>One workflow built in your account, tested end to end, run guide and the free automation map.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Next step</span>
+    <h2>Pick an option and name <span class="serif" style="color:var(--yellow)">the one workflow</span>.</h2>
+    <p>Reply on Behance with the option you want, what TECHMAN AI sells, and the one task you most want off your team's hands. I send back the five questions the same day, and <b>two direction samples for the creatives follow on day 2</b>.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/577525/Social-Media-Advertising-Creatives-and-Business-Workflow-Automation-Systems" target="_blank" rel="noopener">Reply on Behance</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Valid 14 days · All amounts in USD · Updated 2 December 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Elite Legal Marketing · Law firm web design proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask>div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+
+  /* END RESULT MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1fr;gap:38px;margin-top:50px;}
+  .samples>div{min-width:0;}
+  .lf{--n:#14213D;--p:#F7F4EE;--g:#C9A227;--s:#5B6475;--l:#E2DCCF;}
+  .web{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .wbar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;}
+  .wbar i{width:9px;height:9px;border-radius:50%;background:#DAD7D0;flex:none;}
+  .wbar span{margin-left:10px;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);background:#fff;border:1px solid #ECEAE5;border-radius:99px;padding:2px 12px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-width:0;}
+  .spec{display:flex;flex-wrap:wrap;gap:6px;padding:10px 14px;border-top:1px solid #ECEAE5;background:#fff;}
+  .spec span{font-family:'JetBrains Mono',monospace;font-size:9.5px;padding:2px 8px;border-radius:999px;background:#E6E6FF;color:var(--blue);}
+  .spec span.g{background:#E3F2E7;color:#2C7540;}
+  /* homepage */
+  .wpage{container-type:inline-size;background:var(--p);color:var(--n);}
+  .wtop{background:var(--n);color:var(--p);display:flex;justify-content:space-between;gap:2cqw;padding:1cqw 4cqw;font-size:1.35cqw;}
+  .wtop b{color:var(--g);font-weight:700;}
+  .wp{padding:0 4cqw 4cqw;}
+  .wnav{display:flex;align-items:center;justify-content:space-between;padding:2.2cqw 0;gap:2cqw;}
+  .wlogo{font-family:'Instrument Serif',Georgia,serif;font-size:2.9cqw;line-height:1;letter-spacing:-.01em;}
+  .wlogo small{display:block;font-family:'JetBrains Mono',monospace;font-size:.95cqw;letter-spacing:.2em;color:var(--s);margin-top:.5cqw;}
+  .wnav .lk{display:flex;gap:2.4cqw;font-size:1.4cqw;font-weight:600;}
+  .wnav .ob{background:var(--g);color:var(--n);font-size:1.45cqw;font-weight:800;border-radius:.8cqw;padding:1cqw 2cqw;white-space:nowrap;}
+  .whero{display:grid;grid-template-columns:1.35fr 1fr;gap:4cqw;align-items:center;background:var(--n);color:var(--p);border-radius:1.8cqw;padding:4.4cqw;}
+  .whero small{font-family:'JetBrains Mono',monospace;font-size:1.15cqw;letter-spacing:.16em;color:var(--g);}
+  .whero .hh{font-family:'Instrument Serif',Georgia,serif;font-size:5.4cqw;line-height:1;margin-top:1.4cqw;letter-spacing:-.01em;}
+  .whero p{font-size:1.55cqw;line-height:1.5;margin-top:1.8cqw;color:rgba(247,244,238,.78);max-width:44ch;}
+  .whero .bt{display:flex;gap:1.2cqw;margin-top:2.4cqw;flex-wrap:wrap;}
+  .whero .bt span{font-size:1.5cqw;font-weight:800;border-radius:.8cqw;padding:1.2cqw 2.2cqw;border:1.5px solid rgba(247,244,238,.5);white-space:nowrap;}
+  .whero .bt span.p{background:var(--g);border-color:var(--g);color:var(--n);}
+  .whero .tr{display:flex;gap:2cqw;margin-top:2.4cqw;font-size:1.25cqw;color:rgba(247,244,238,.7);flex-wrap:wrap;}
+  .whero .tr i{display:inline-block;width:.9cqw;height:.9cqw;border-radius:50%;background:var(--g);margin-right:.7cqw;}
+  .wform{background:var(--p);color:var(--n);border-radius:1.4cqw;padding:2.6cqw;}
+  .wform b{display:block;font-size:1.9cqw;font-weight:800;letter-spacing:-.02em;}
+  .wform em{display:block;font-style:normal;font-size:1.25cqw;color:var(--s);margin:.5cqw 0 1.4cqw;}
+  .wform u{display:block;text-decoration:none;border:1px solid var(--l);background:#fff;border-radius:.7cqw;padding:1cqw 1.2cqw;font-size:1.25cqw;color:#9AA0AB;margin-bottom:.9cqw;}
+  .wform u.ta{padding-bottom:3.2cqw;}
+  .wform span{display:block;text-align:center;background:var(--n);color:var(--p);font-weight:800;font-size:1.45cqw;border-radius:.7cqw;padding:1.2cqw;}
+  .wstat{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6cqw;margin-top:2.4cqw;}
+  .wstat div{background:#fff;border:1px solid var(--l);border-radius:1.2cqw;padding:1.8cqw 2cqw;min-width:0;}
+  .wstat b{display:block;font-family:'Instrument Serif',Georgia,serif;font-size:3.4cqw;line-height:1;}
+  .wstat span{display:block;font-size:1.2cqw;color:var(--s);margin-top:.7cqw;line-height:1.35;}
+  .wsec{display:flex;justify-content:space-between;align-items:baseline;gap:2cqw;margin:3cqw 0 1.4cqw;}
+  .wsec b{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:2.8cqw;line-height:1.05;}
+  .wsec span{font-size:1.25cqw;font-weight:700;color:var(--s);white-space:nowrap;}
+  .wpa{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4cqw;}
+  .wpa div{background:#fff;border:1px solid var(--l);border-left:.5cqw solid var(--g);border-radius:1cqw;padding:1.6cqw 1.8cqw;min-width:0;}
+  .wpa b{display:block;font-size:1.6cqw;font-weight:800;}
+  .wpa span{display:block;font-size:1.2cqw;color:var(--s);margin-top:.4cqw;line-height:1.35;}
+  @container (max-width:560px){
+    .wtop{font-size:2.6cqw;padding:2cqw 4cqw;}
+    .wtop span:first-child{display:none;}
+    .wnav .lk{display:none;}
+    .wnav{padding:3.4cqw 0;}
+    .wlogo{font-size:5.6cqw;}
+    .wlogo small{font-size:1.9cqw;}
+    .wnav .ob{font-size:2.9cqw;padding:2cqw 3.2cqw;border-radius:1.4cqw;}
+    .whero{grid-template-columns:1fr;padding:6cqw;border-radius:3cqw;gap:6cqw;}
+    .whero small{font-size:2.3cqw;}
+    .whero .hh{font-size:9.6cqw;}
+    .whero p{font-size:3.5cqw;}
+    .whero .bt span{font-size:3.2cqw;padding:2.4cqw 4cqw;border-radius:1.4cqw;}
+    .whero .tr{font-size:2.8cqw;gap:3cqw;}
+    .whero .tr i{width:1.8cqw;height:1.8cqw;margin-right:1.2cqw;}
+    .wform{padding:5cqw;border-radius:2.4cqw;}
+    .wform b{font-size:4.4cqw;}
+    .wform em,.wform u{font-size:3cqw;}
+    .wform u{padding:2.2cqw 2.6cqw;border-radius:1.4cqw;margin-bottom:1.8cqw;}
+    .wform u.ta{padding-bottom:6cqw;}
+    .wform span{font-size:3.3cqw;padding:2.6cqw;border-radius:1.4cqw;}
+    .wstat{grid-template-columns:1fr 1fr;gap:2.4cqw;margin-top:4cqw;}
+    .wstat div{padding:3.4cqw;border-radius:2cqw;}
+    .wstat b{font-size:7.4cqw;}
+    .wstat span{font-size:2.8cqw;}
+    .wsec{margin:6cqw 0 3cqw;}
+    .wsec b{font-size:6cqw;}
+    .wsec span{display:none;}
+    .wpa{grid-template-columns:1fr 1fr;gap:2.4cqw;}
+    .wpa div{padding:3cqw;border-radius:2cqw;border-left-width:1cqw;}
+    .wpa b{font-size:3.4cqw;}
+    .wpa span{font-size:2.7cqw;}
+  }
+  /* before and after */
+  .ba{display:grid;grid-template-columns:1fr 1.15fr;gap:20px;align-items:start;}
+  .ba>div{min-width:0;}
+  .bcard{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .bhead{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:11px 16px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;}
+  .bhead b{font-size:13px;font-weight:800;}
+  .bhead span{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;padding:2px 9px;border-radius:999px;}
+  .bhead span.bad{background:#FBE1DD;color:#A8301F;}
+  .bhead span.good{background:#E3F2E7;color:#2C7540;}
+  .bbody{padding:20px 20px 22px;color:#14213D;}
+  .bbody h4{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:23px;line-height:1.1;margin-bottom:12px;}
+  .wall p{font-size:11.5px;line-height:1.5;color:#5C5C5C;text-align:justify;}
+  .wall p + p{margin-top:9px;}
+  .bfoot{display:flex;flex-wrap:wrap;gap:6px;padding:10px 16px;border-top:1px solid #ECEAE5;}
+  .bfoot span{font-family:'JetBrains Mono',monospace;font-size:9.5px;padding:2px 8px;border-radius:999px;background:#F3F1EC;color:var(--ink-soft);}
+  .bfoot span.g{background:#E3F2E7;color:#2C7540;}
+  .bfoot span.r{background:#FBE1DD;color:#A8301F;}
+  .blk{margin-top:12px;}
+  .tagk{font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.12em;text-transform:uppercase;color:#1B1BFF;display:block;margin-bottom:5px;}
+  .ans{background:#F7F4EE;border-left:3px solid #C9A227;border-radius:0 10px 10px 0;padding:11px 14px;font-size:12.5px;line-height:1.45;}
+  .ans b{font-weight:800;}
+  .chk{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:6px;}
+  .chk li{display:flex;gap:8px;align-items:flex-start;background:#fff;border:1px solid #E2DCCF;border-radius:9px;padding:8px 10px;font-size:11.5px;line-height:1.35;font-weight:600;}
+  .chk li i{flex:none;width:15px;height:15px;border-radius:4px;background:#14213D;position:relative;margin-top:1px;}
+  .chk li i:after{content:"";position:absolute;left:5px;top:2px;width:3px;height:7px;border:solid #C9A227;border-width:0 2px 2px 0;transform:rotate(45deg);}
+  .tl3{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;}
+  .tl3 div{border-top:3px solid #14213D;padding-top:7px;min-width:0;}
+  .tl3 b{display:block;font-size:11.5px;font-weight:800;}
+  .tl3 span{display:block;font-size:10.5px;color:#5B6475;line-height:1.35;margin-top:2px;}
+  .cmp{border:1px solid #E2DCCF;border-radius:10px;overflow:hidden;font-size:11px;}
+  .cmp div{display:grid;grid-template-columns:1fr 1fr 1fr;}
+  .cmp div + div{border-top:1px solid #E2DCCF;}
+  .cmp span{padding:7px 9px;line-height:1.3;min-width:0;}
+  .cmp span + span{border-left:1px solid #E2DCCF;}
+  .cmp .hd span{background:#14213D;color:#F7F4EE;font-weight:700;}
+  .cmp span:first-child{font-weight:700;}
+  .acc div{display:flex;justify-content:space-between;gap:10px;align-items:center;border-bottom:1px solid #E2DCCF;padding:8px 2px;font-size:12px;font-weight:700;}
+  .acc div em{font-style:normal;color:#C9A227;font-weight:800;font-size:15px;line-height:1;}
+  .band{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;background:#14213D;color:#F7F4EE;border-radius:10px;padding:11px 14px;font-size:12.5px;font-weight:700;}
+  .band span{background:#C9A227;color:#14213D;border-radius:7px;padding:6px 12px;font-weight:800;font-size:12px;white-space:nowrap;}
+  /* phone and library */
+  .pl{display:grid;grid-template-columns:290px 1fr;gap:28px;align-items:start;}
+  .pl>div{min-width:0;}
+  .phone{width:100%;max-width:290px;margin:0 auto;background:#0A0A0A;border-radius:38px;padding:9px;}
+  .pscr{position:relative;aspect-ratio:9/18.5;background:#F7F4EE;border-radius:30px;overflow:hidden;color:#14213D;display:flex;flex-direction:column;}
+  .pnotch{position:absolute;top:8px;left:50%;transform:translateX(-50%);width:74px;height:18px;border-radius:99px;background:#0A0A0A;z-index:3;}
+  .ptop{background:#14213D;color:#F7F4EE;padding:34px 14px 10px;display:flex;justify-content:space-between;align-items:center;}
+  .ptop b{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:16px;}
+  .ptop i{display:block;width:18px;height:2px;background:#F7F4EE;box-shadow:0 5px 0 #F7F4EE,0 -5px 0 #F7F4EE;}
+  .pin{padding:14px 14px 0;flex:1;overflow:hidden;}
+  .pin small{font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:.14em;color:#5B6475;}
+  .pin h5{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:22px;line-height:1.05;margin:5px 0 10px;}
+  .pin .ans{font-size:11px;padding:9px 11px;}
+  .pin .chk{grid-template-columns:1fr;margin-top:9px;}
+  .pin .chk li{font-size:10.5px;padding:7px 9px;}
+  .pcall{display:grid;grid-template-columns:1.2fr 1fr;gap:7px;padding:9px 10px 14px;background:#fff;border-top:1px solid #E2DCCF;box-shadow:0 -6px 16px rgba(20,33,61,.12);}
+  .pcall span{text-align:center;border-radius:9px;padding:10px 4px;font-size:11.5px;font-weight:800;white-space:nowrap;}
+  .pcall .c{background:#C9A227;color:#14213D;}
+  .pcall .r{background:#14213D;color:#F7F4EE;}
+  .prules{list-style:none;margin-top:16px;max-width:290px;margin-left:auto;margin-right:auto;}
+  .prules li{position:relative;padding-left:16px;font-size:13px;color:var(--ink-soft);line-height:1.45;margin-bottom:7px;}
+  .prules li:before{content:"";position:absolute;left:0;top:9px;width:8px;height:1.5px;background:var(--blue);}
+  .prules li b{color:var(--ink);}
+  .lib{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .libbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .libbar b{font-size:14px;font-weight:800;}
+  .libbar span{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .libgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:14px;background:#F6F5F2;}
+  .bt1{background:#fff;border:1px solid #E6E3DC;border-radius:11px;padding:10px;min-width:0;}
+  .bt1 .wf{height:58px;border-radius:7px;background:#F7F4EE;padding:8px;display:flex;flex-direction:column;justify-content:center;gap:4px;overflow:hidden;}
+  .bt1 .wf.row{flex-direction:row;align-items:center;gap:4px;}
+  .wf i{display:block;height:4px;border-radius:9px;background:#CFC8B8;}
+  .wf i.n{background:#14213D;} .wf i.g{background:#C9A227;}
+  .wf i.box{height:100%;flex:1;border-radius:5px;background:#fff;border:1px solid #E2DCCF;}
+  .wf i.col{height:100%;flex:1;border-radius:0;background:transparent;border-top:3px solid #14213D;}
+  .wf i.dot{width:9px;height:9px;flex:none;border-radius:3px;background:#14213D;}
+  .wf .r{display:flex;align-items:center;gap:5px;}
+  .wf .r i{flex:1;}
+  .wf .r i.dot{flex:none;}
+  .wf .r i.plus{flex:none;width:8px;height:2px;background:#C9A227;}
+  .wf .r i.btn{flex:none;width:34%;height:12px;border-radius:4px;background:#C9A227;}
+  .bt1 b{display:block;font-size:12px;font-weight:800;margin-top:8px;line-height:1.2;}
+  .bt1 small{display:block;font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--muted);margin-top:3px;line-height:1.3;}
+  .more{display:flex;flex-wrap:wrap;gap:6px;padding:12px 14px 14px;border-top:1px solid #ECEAE5;}
+  .more em{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);width:100%;margin-bottom:2px;}
+  .more span{font-size:11.5px;font-weight:600;padding:3px 10px;border-radius:999px;background:#F3F1EC;color:var(--ink-soft);}
+
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;line-height:1.15;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide b{color:var(--cream);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .note{margin-top:28px;font-size:15px;color:var(--muted);max-width:820px;}
+  .note b{color:var(--ink);font-weight:600;}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .close .cta{margin-top:40px;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  .ms.two{grid-template-columns:repeat(2,1fr);max-width:860px;}
+  .close .pill{white-space:normal;text-align:center;}
+  .scrollx{overflow-x:auto;}
+  @media(max-width:980px){
+    .ba,.pl{grid-template-columns:1fr;}
+    .libgrid{grid-template-columns:repeat(3,1fr);}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .ask{grid-template-columns:1fr 1fr;}
+    .pains,.get,.yes,.tiers,.ms,.ms.two{grid-template-columns:1fr;}
+    .yes .wide{grid-column:auto;}
+    .tier.feat{transform:none;}
+    .tier .who{min-height:0;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.ask>div{padding:26px;}
+    .tier{padding:28px 26px;}
+    .roinote{padding:28px;}
+    .topbar .pill.client{white-space:normal;text-align:center;}
+    .cta .pill{white-space:normal;text-align:center;}
+    .ask{grid-template-columns:1fr;}
+    .libgrid{grid-template-columns:1fr 1fr;gap:8px;padding:10px;}
+    .chk{grid-template-columns:1fr;}
+    .bbody{padding:16px;}
+    .cmp{font-size:10px;}
+    .cmp span{padding:6px;overflow-wrap:anywhere;}
+    .f2{display:none;}
+    h1{overflow-wrap:break-word;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .tiers{grid-template-columns:repeat(3,1fr)!important;}
+    .pains,.yes{grid-template-columns:repeat(2,1fr)!important;}
+    .get{grid-template-columns:repeat(3,1fr)!important;}
+    .ms.two{grid-template-columns:repeat(2,1fr)!important;}
+    .ask,.libgrid{grid-template-columns:repeat(4,1fr)!important;}
+    .ba{grid-template-columns:1fr 1.15fr!important;}
+    .pl{grid-template-columns:290px 1fr!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .tier.feat{transform:none;}
+    section{padding:34px 0;break-inside:avoid;}
+    .tier,.find,.roinote,.phone,.board,.web,.bcard,.lib,.get>div,.yes>div,.ask>div,.ms>div{break-inside:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Available to start this week</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Proposal for Elite Legal Marketing · Senior Web Designer for US Law Firm Websites</span>
+    <h1>Deep content.<br>No walls of text.<br>Give every firm a <span class="serif blue">block library</span>,<br>so long pages <span class="serif coral">get the call</span>.</h1>
+    <p class="subhead">Hi David. Your post names the hard part exactly: law firm pages need a lot of content to rank, and most agencies stack it as walls of text. My answer is a <strong>law-firm template set plus a library of 25+ scannable content blocks</strong>. Your SEO team keeps every word. The blocks turn those words into stat strips, step timelines, checklists, comparison tables and FAQ sections, with <strong>a way to call the firm always in reach</strong>. Designed in Figma with components and dev specs, and proven on <strong>one pilot firm first</strong>.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">See the page mockups</a>
+      <a class="pill ghost" href="#invest">See the three options</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">9</div><div class="l">page templates: home, practice area, location, attorney bio, case results, reviews, FAQ, contact, blog post</div></div>
+    <div class="stat"><div class="n">25+</div><div class="l">scannable content blocks that turn long SEO copy into sections people read</div></div>
+    <div class="stat"><div class="n">1</div><div class="l">pilot firm, so the system is proven on real content before it rolls out</div></div>
+    <div class="stat"><div class="n">$2,250</div><div class="l">for the recommended option, inside the US$1,000 to 2,500 you posted</div></div>
+  </div>
+
+  <div class="ask">
+    <div><div class="k">You asked · Website layouts</div><b>A full law-firm template set</b><p>Nine page types designed as one system, so every client site starts from proven pages, not a blank file.</p></div>
+    <div><div class="k">You asked · Sections people read</div><b>25+ blocks for long content</b><p>Each block is a rule for one kind of content: a process, a deadline, a comparison, a list of questions.</p></div>
+    <div><div class="k">You asked · Ready for development</div><b>Responsive Figma, with specs</b><p>Desktop and mobile for every template, built from components with spacing, type and color tokens marked.</p></div>
+    <div class="straight"><div class="k">The honest part</div><b>No law firm sites in my portfolio yet</b><p>My closest work is a content-heavy clinic website in WordPress. What I bring is the system for long content, and I also build sites in code and WordPress, so the layouts I hand over are ones that can ship.</p></div>
+  </div>
+
+  <div class="divider"><span>STAT STRIPS · TIMELINES · CHECKLISTS · FAQ · CALL BAR</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Your problem</span>
+    <h2>Content that ranks, <span class="serif coral">pages nobody reads</span>.</h2>
+    <div class="quote">
+      <p>"Law firm sites need a lot of content to rank. Most agencies handle that by stacking walls of text, and the result is ugly and doesn’t convert."</p>
+      <span>Your post, Behance · Senior Web Designer for US Law Firm Websites</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Pain 01</div>
+        <h3>Long pages rank, then lose the reader</h3>
+        <p>You need "deep, SEO-driven content" turned into "sections people actually read: scannable, visual". A practice-area page with thousands of words and no structure brings the visitor in from Google, then gives them nothing to scan.</p>
+        <div class="cost">Cost today: <b>organic visits your SEO team earned</b> that leave before reaching the phone number.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 02</div>
+        <h3>The call is buried under the content</h3>
+        <p>You want pages "built to move a visitor toward calling the firm". On a long page, one button in the header and one form at the bottom leaves most of the scroll with no next step, and on a phone the header is gone after the first swipe.</p>
+        <div class="cost">Cost today: <b>fewer calls per page</b> from the same rankings, most of all on mobile.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 03</div>
+        <h3>Every client site is designed from scratch</h3>
+        <p>You are hiring for "client websites and the full set of templates behind them". Without a shared set, each new firm means solving the home page, the practice page and the bio page again, and quality depends on who had time that week.</p>
+        <div class="cost">Cost today: <b>design hours repeated on every launch</b>, and sites that vary from client to client.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 04</div>
+        <h3>Structure for Google and AI search is left to chance</h3>
+        <p>You want sites "built to rank in both Google and AI search". When the design has no fixed place for a direct answer, a question heading or an FAQ, that structure only appears when a writer or developer remembers to add it.</p>
+        <div class="cost">Cost today: <b>good content that is harder to parse</b> for search engines and AI answers than it needs to be.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · The fix</span>
+    <h2>One pain, <span class="serif blue">one answer</span>, no extras.</h2>
+    <div class="fix">
+      <div class="frow h"><div>What hurts</div><div></div><div>What removes it</div></div>
+      <div class="frow"><div class="p">Long pages lose the reader<small>Pain 01</small></div><div class="ar">→</div><div class="s"><b>A library of 25+ content blocks.</b> Stat strips, step timelines, comparison tables, "what to do after an accident" checklists, answer boxes and FAQ accordions. The copy stays the same length. It is placed into blocks a visitor can scan in seconds.</div></div>
+      <div class="frow"><div class="p">The call is buried<small>Pain 02</small></div><div class="ar">→</div><div class="s"><b>A call path designed into every template.</b> A sticky call bar on mobile, an inline call band between long sections, and a short case-review form near the top. The visitor is never more than one screen from the firm's number.</div></div>
+      <div class="frow"><div class="p">Every site from scratch<small>Pain 03</small></div><div class="ar">→</div><div class="s"><b>One template set, themed per firm.</b> Nine page templates built from shared Figma components. A new client gets its own colors, type and photography on top of the same proven layouts, so launches start from page one already solved.</div></div>
+      <div class="frow"><div class="p">Search structure left to chance<small>Pain 04</small></div><div class="ar">→</div><div class="s"><b>Structure built into the blocks.</b> Each block has a fixed heading level, a short direct answer first, and question-and-answer pairs laid out so your developers can add FAQ schema without redesigning. The dev specs note it block by block.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>SAME WORDS · NEW SECTIONS</span></div>
+
+  <section id="result">
+    <span class="label">04 · The end result</span>
+    <h2>What the template system <span class="serif blue">looks like</span>.</h2>
+    <p class="lede">Everything below is a <strong>concept made for this proposal</strong>, not client work. "Calder &amp; Wynn Injury Lawyers" and the city of Rivermont are <strong>invented stand-ins</strong>, and the figures on the mock pages are placeholders. The real system is themed for your pilot firm, with its real results and reviews.</p>
+
+    <div class="samples">
+      <div>
+        <div class="mockcap">Homepage template · personal injury · stand-in firm</div>
+        <div class="web lf">
+          <div class="wbar"><i></i><i></i><i></i><span>calderwynn.example</span></div>
+          <div class="wpage">
+            <div class="wtop"><span>Free case review · Available 24/7</span><span>Call <b>(555) 010-0142</b></span></div>
+            <div class="wp">
+              <div class="wnav"><div class="wlogo">Calder &amp; Wynn<small>INJURY LAWYERS</small></div><div class="lk"><span>Practice areas</span><span>Results</span><span>Attorneys</span><span>Reviews</span><span>Locations</span></div><span class="ob">Call (555) 010-0142</span></div>
+              <div class="whero">
+                <div>
+                  <small>RIVERMONT CAR ACCIDENT AND INJURY LAWYERS</small>
+                  <div class="hh">Hurt in a crash? Talk to a lawyer today.</div>
+                  <p>Tell us what happened. A lawyer reviews your case for free and explains your options in plain words.</p>
+                  <div class="bt"><span class="p">Call (555) 010-0142</span><span>Start a free case review</span></div>
+                  <div class="tr"><span><i></i>No fee unless we win</span><span><i></i>Free case review</span><span><i></i>Se habla español</span></div>
+                </div>
+                <div class="wform"><b>Free case review</b><em>Takes about one minute</em><u>Your name</u><u>Phone number</u><u class="ta">What happened?</u><span>Send my case details</span></div>
+              </div>
+              <div class="wstat"><div><b>$00M</b><span>recovered for clients (placeholder)</span></div><div><b>0,000</b><span>cases handled (placeholder)</span></div><div><b>4.9</b><span>average review score (placeholder)</span></div><div><b>24/7</b><span>calls answered by the firm</span></div></div>
+              <div class="wsec"><b>What kind of case do you have?</b><span>All practice areas</span></div>
+              <div class="wpa"><div><b>Car accidents</b><span>Crashes, rear-end hits, rideshare</span></div><div><b>Truck accidents</b><span>Commercial and delivery vehicles</span></div><div><b>Motorcycle accidents</b><span>Injuries and insurance disputes</span></div><div><b>Slip and fall</b><span>Stores, rentals, workplaces</span></div><div><b>Dog bites</b><span>Owner and insurer claims</span></div><div><b>Wrongful death</b><span>Support for families</span></div></div>
+            </div>
+          </div>
+          <div class="spec"><span>H1 with city and practice</span><span>Call button in nav and hero</span><span>3-field form above the fold</span><span>Stat strip block</span><span class="g">Themed per firm: color, type, photos</span></div>
+        </div>
+      </div>
+
+      <div>
+        <div class="mockcap">Practice-area page · one long SEO section · before and after</div>
+        <div class="ba">
+          <div class="bcard">
+            <div class="bhead"><b>Before · wall of text</b><span class="bad">Hard to scan</span></div>
+            <div class="bbody wall">
+              <h4>What to Do After a Car Accident in Rivermont</h4>
+              <p>If you have been involved in a car accident in Rivermont, the steps you take in the hours and days that follow can have a significant effect on your health and on any claim you later decide to bring. First and foremost, you should make sure that you and anyone else involved are safe and call 911 so that police and medical responders can attend the scene and an official report can be made, which will often become an important piece of evidence later on. You should then, if you are able to do so safely, take photographs of the vehicles, the road, any visible injuries and the surrounding area, and collect the names, contact details and insurance information of the other drivers and of any witnesses who saw what happened.</p>
+              <p>It is also very important to see a doctor as soon as possible, even if you feel fine, because some injuries do not show symptoms right away and a medical record made soon after the crash helps connect your injuries to the accident. In the days after, you should notify your own insurance company but be careful about giving a recorded statement to the other driver's insurer or accepting a quick settlement offer before you understand the full extent of your injuries, your medical bills and your lost income, since early offers are frequently lower than what a claim may be worth.</p>
+              <p>Many people wonder whether they need a lawyer at all, how long a claim takes and what it costs, and the answer depends on the facts of each case, the deadlines that apply in your state and the insurance policies involved, which is why it is generally advisable to speak with a car accident lawyer who can review your situation, explain the process and handle the insurance company on your behalf while you focus on your recovery.</p>
+            </div>
+            <div class="bfoot"><span class="r">3 paragraphs</span><span class="r">0 subheads</span><span class="r">0 ways to call</span></div>
+          </div>
+          <div class="bcard">
+            <div class="bhead"><b>After · same content, six blocks</b><span class="good">Scannable</span></div>
+            <div class="bbody">
+              <h4>What to do after a car accident in Rivermont</h4>
+              <div class="blk"><span class="tagk">Block · answer box</span><div class="ans"><b>Short answer:</b> get safe, call 911, see a doctor, and do not accept a quick insurance offer before you know what your claim covers.</div></div>
+              <div class="blk"><span class="tagk">Block · after-accident checklist</span><ul class="chk"><li><i></i>Get safe and call 911</li><li><i></i>Photograph vehicles, road and injuries</li><li><i></i>Collect driver, insurer and witness details</li><li><i></i>See a doctor, even if you feel fine</li><li><i></i>Tell your own insurer</li><li><i></i>Hold off on recorded statements</li></ul></div>
+              <div class="blk"><span class="tagk">Block · step timeline</span><div class="tl3"><div><b>At the scene</b><span>Safety, police report, photos</span></div><div><b>First days</b><span>Doctor, your insurer, records</span></div><div><b>Before you settle</b><span>Know your bills and lost income</span></div></div></div>
+              <div class="blk"><span class="tagk">Block · comparison table</span><div class="cmp"><div class="hd"><span></span><span>Quick offer</span><span>Reviewed claim</span></div><div><span>Timing</span><span>Before injuries are clear</span><span>After the full picture</span></div><div><span>Covers</span><span>What the insurer proposes</span><span>Bills, lost income, more</span></div></div></div>
+              <div class="blk"><span class="tagk">Block · FAQ accordion</span><div class="acc"><div>Do I need a lawyer after a car accident?<em>+</em></div><div>How long does a claim take?<em>+</em></div><div>What does a car accident lawyer cost?<em>+</em></div></div></div>
+              <div class="blk"><span class="tagk">Block · inline call band</span><div class="band">Not sure what your claim covers?<span>Call (555) 010-0142</span></div></div>
+            </div>
+            <div class="bfoot"><span class="g">Same topics and keywords</span><span class="g">6 blocks</span><span class="g">Question headings</span><span class="g">1 call band</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="pl">
+          <div>
+            <div class="mockcap">Mobile · sticky call bar</div>
+            <div class="phone"><div class="pscr lf">
+              <span class="pnotch"></span>
+              <div class="ptop"><b>Calder &amp; Wynn</b><i></i></div>
+              <div class="pin">
+                <small>CAR ACCIDENTS · RIVERMONT</small>
+                <h5>What to do after a car accident</h5>
+                <div class="ans"><b>Short answer:</b> get safe, call 911, see a doctor, and wait before accepting an offer.</div>
+                <ul class="chk"><li><i></i>Get safe and call 911</li><li><i></i>Photograph vehicles and injuries</li><li><i></i>Collect driver and witness details</li><li><i></i>See a doctor, even if you feel fine</li><li><i></i>Tell your own insurer</li></ul>
+              </div>
+              <div class="pcall"><span class="c">Call now</span><span class="r">Free review</span></div>
+            </div></div>
+            <ul class="prules"><li><b>Always in reach:</b> stays at the bottom while the page scrolls</li><li><b>Tap to call:</b> one tap opens the dialer</li><li><b>Steps aside:</b> hides while the case-review form is on screen</li></ul>
+          </div>
+          <div>
+            <div class="mockcap">Block library sheet · 25+ blocks · Figma components</div>
+            <div class="lib">
+              <div class="libbar"><b>Content block library · law firm set</b><span>Figma · desktop and mobile variants</span></div>
+              <div class="libgrid">
+                <div class="bt1"><div class="wf"><i class="g" style="width:30%"></i><i class="n" style="width:92%"></i><i style="width:70%"></i></div><b>Answer box</b><small>Direct answer first</small></div>
+                <div class="bt1"><div class="wf row"><i class="box"></i><i class="box"></i><i class="box"></i></div><b>Stat strip</b><small>Results and numbers</small></div>
+                <div class="bt1"><div class="wf row"><i class="col"></i><i class="col"></i><i class="col"></i></div><b>Step timeline</b><small>What happens, in order</small></div>
+                <div class="bt1"><div class="wf"><div class="r"><i class="n"></i><i class="n"></i><i class="n"></i></div><div class="r"><i></i><i></i><i></i></div><div class="r"><i></i><i></i><i></i></div></div><b>Comparison table</b><small>Option A against B</small></div>
+                <div class="bt1"><div class="wf"><div class="r"><i class="dot"></i><i></i></div><div class="r"><i class="dot"></i><i></i></div><div class="r"><i class="dot"></i><i></i></div></div><b>Accident checklist</b><small>What to do next</small></div>
+                <div class="bt1"><div class="wf"><div class="r"><i class="n"></i><i class="plus"></i></div><div class="r"><i class="n"></i><i class="plus"></i></div><div class="r"><i class="n"></i><i class="plus"></i></div></div><b>FAQ accordion</b><small>Schema-friendly pairs</small></div>
+                <div class="bt1"><div class="wf" style="justify-content:flex-end"><i style="width:80%"></i><i style="width:55%"></i><div class="r" style="margin-top:4px"><i class="btn" style="width:56%"></i><i class="btn" style="width:40%;background:#14213D"></i></div></div><b>Sticky call bar</b><small>Mobile, tap to call</small></div>
+                <div class="bt1"><div class="wf" style="background:#14213D"><div class="r"><i style="background:#F7F4EE"></i><i class="btn"></i></div></div><b>Inline call band</b><small>Between long sections</small></div>
+                <div class="bt1"><div class="wf"><i class="g" style="width:46%;height:9px"></i><i class="n" style="width:80%"></i><i style="width:60%"></i></div><b>Case result card</b><small>Amount, case type, year</small></div>
+                <div class="bt1"><div class="wf row"><i class="box"></i><i class="box"></i></div><b>Review row</b><small>Client words, source</small></div>
+                <div class="bt1"><div class="wf"><div class="r"><i class="dot" style="width:22px;height:22px;border-radius:50%"></i><i class="n"></i></div><i style="width:86%"></i></div><b>Attorney intro</b><small>Who handles the case</small></div>
+                <div class="bt1"><div class="wf"><i class="n" style="width:40%"></i><div class="r"><i class="plus"></i><i></i></div><div class="r"><i class="plus"></i><i></i></div></div><b>Key takeaways</b><small>Summary at the top</small></div>
+              </div>
+              <div class="more"><em>Also in the library</em><span>Table of contents</span><span>Deadline callout</span><span>Damages grid</span><span>Myth and fact</span><span>What happens next</span><span>Pull quote</span><span>Location and directions</span><span>Related practice areas</span><span>Case-review form</span><span>Trust badge row</span><span>Plain-words definition</span><span>Video block</span><span>Author and reviewed-by line</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="roi">
+      <div class="rrow h"><div>What changes</div><div>Walls of text</div><div>The template system</div></div>
+      <div class="rrow"><div class="m">A long SEO section<small>For example, 600 words on what to do after a crash</small></div><div class="rv was">Paragraphs</div><div class="rv now">Blocks<span>SAME WORDS, PLACED INTO SECTIONS</span></div></div>
+      <div class="rrow"><div class="m">Ways to call on a long page<small>Phone and case-review form</small></div><div class="rv was">Top and bottom</div><div class="rv now">Every screen<span>STICKY BAR, CALL BANDS, SHORT FORM</span></div></div>
+      <div class="rrow"><div class="m">Starting a new client site<small>Home, practice, location, bio and the rest</small></div><div class="rv was">Blank file</div><div class="rv now">9 templates<span>THEMED WITH THE FIRM'S BRAND</span></div></div>
+      <div class="rrow"><div class="m">Structure for Google and AI search<small>Headings, direct answers, FAQ pairs</small></div><div class="rv was">If remembered</div><div class="rv now">Built in<span>EVERY BLOCK HAS A FIXED STRUCTURE</span></div></div>
+      <div class="rrow"><div class="m">Handing a page to development<small>What your developers receive</small></div><div class="rv was">Flat mockup</div><div class="rv now">Components<span>RESPONSIVE FIGMA WITH DEV SPECS</span></div></div>
+      <div class="rrow"><div class="m">Briefing your SEO writers<small>How content arrives for design</small></div><div class="rv was">One long doc</div><div class="rv now">Block by block<span>WITH THE CONVERSION GUIDE</span></div></div>
+    </div>
+    <div class="roinote">
+      <div class="k">The maths against your own budget</div>
+      <p>You posted <b>US$1,000 to 2,500</b>. The recommended option is <b>$2,250</b>, inside that range. It is paid once and reused on every law firm site you launch after the pilot: on the second client the nine templates and 25+ blocks are already designed, so the design work per site drops to theming and content. A system built once keeps serving every client you launch on it, for as long as you run it.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">You get 01</div><b>Nine page templates</b><p>Home, practice area, location, attorney bio, case results, reviews, FAQ, contact and blog post, each in desktop and mobile.</p></div>
+      <div><div class="k">You get 02</div><b>25+ content blocks</b><p>Figma components with variants, so your team can drop a checklist, a timeline or an FAQ into any page and it stays on system.</p></div>
+      <div><div class="k">You get 03</div><b>Dev specs and a pilot site design</b><p>Spacing, type and color tokens marked for your developers, and the whole system applied to one pilot client firm.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · How the work runs</span>
+    <h2>Pilot pages first, <span class="serif blue">then the full set</span>.</h2>
+    <p class="lede">Timings are for the recommended option and start when I have the pilot firm's brand files and <strong>one real practice-area page of SEO content</strong>. The work is reviewed in Figma comments, in writing, at each step.</p>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Week 1 · pilot homepage, practice page and 10 blocks</h3>
+        <p>I take the pilot firm's real content and prove the approach on the two pages that matter most.</p>
+        <ul>
+          <li><b>Content read-through</b> of the pilot firm's current site and one long practice-area page</li>
+          <li><b>Pilot homepage and practice-area page</b>, desktop and mobile</li>
+          <li><b>First 10 content blocks</b>, including the answer box, checklist, step timeline, FAQ accordion and sticky call bar</li>
+          <li><b>Your review</b>: this is Milestone 1, and the point where you decide whether to continue</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Weeks 2 to 3 · the full template set and library</h3>
+        <p>With the direction approved, the two pilot pages grow into the whole system.</p>
+        <ul>
+          <li><b>Seven more templates</b>: location page, attorney bio, case results, reviews, FAQ, contact and blog post</li>
+          <li><b>The library grows to 25+ blocks</b>, each with desktop and mobile variants</li>
+          <li><b>Shared components and tokens</b> for color, type and spacing, so a new firm can be themed without redrawing pages</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>Week 4 · dev specs, pilot rollout and the writers' guide</h3>
+        <p>The system is prepared for the people who use it next: your developers and your SEO writers.</p>
+        <ul>
+          <li><b>Dev specs</b> on every template and block: spacing, breakpoints, heading levels, and where FAQ schema applies</li>
+          <li><b>The system applied to the pilot client</b> across all nine page types</li>
+          <li><b>The "wall of text to sections" guide</b> for your SEO writers</li>
+          <li><b>Handover</b>: this is Milestone 2, with every file in your Figma workspace</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>PILOT · TEMPLATES · LIBRARY · SPECS</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Why this is an easy yes</span>
+    <h2>Low risk by <span class="serif blue">design</span>, not by promise.</h2>
+    <div class="yes">
+      <div><div class="k">The value maths</div><b>Designed once, used on every client</b><p>$2,250 buys the system, not one site. Each firm you launch after the pilot starts from nine finished templates and 25+ blocks, so the cost of the system is spread across every site that follows.</p></div>
+      <div><div class="k">What you keep</div><b>Every file, in your Figma</b><p>Templates, components, tokens, dev specs and the writers' guide live in Elite's own workspace from day one. If we stop, all of it stays with you and your team can keep building on it.</p></div>
+      <div><div class="k">The order removes the risk</div><b>Milestone 1 proves it on real content</b><p>The first $900 covers a real homepage and a real practice-area page for your pilot firm, plus 10 blocks. You see your own long content turned into sections before the larger part of the work begins.</p></div>
+      <div><div class="k">The stop rule</div><b>Stop after Milestone 1 if it is not right</b><p>If the pilot pages are not the standard you want, you stop there. You keep the two pages and the 10 blocks, and nothing more is due.</p></div>
+      <div><div class="k">Real proof, stated plainly</div><b>Content-heavy sites, not law firms yet</b><p>I have not designed a law firm site before. I designed and built the Center for Vocal Health website, a content-heavy clinic site in WordPress, and I built and run Cashout, a property platform in Singapore. There are 47 projects on behance.net/emeraldjnr, and my own site is denvernocode.com.</p></div>
+      <div><div class="k">No guesswork for developers</div><b>Designed by someone who builds</b><p>I build in code and in WordPress, so every block is drawn with its real behavior in mind: how the accordion opens, where the sticky bar hides, how the table reads on a phone.</p></div>
+      <div class="wide"><div class="k">Included free with the recommended option</div><b>The "wall of text to sections" conversion guide</b><p>A short guide your SEO writers can follow: which block fits which kind of content, how long each part should be, and how to mark a draft so it arrives ready for design. It means the system keeps working on pages I never touch.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Investment</span>
+    <h2>Three ways to start. <span class="serif coral">Most people pick the middle.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Option 01</div>
+        <h3>Two templates</h3>
+        <div class="who">The two pages that carry the most traffic, for one pilot firm.</div>
+        <div class="amt">$1,250</div>
+        <div class="cur">USD · fixed · one pilot firm</div>
+        <ul>
+          <li>Homepage template</li>
+          <li>Practice-area page template</li>
+          <li>Desktop and mobile for both</li>
+          <li>Delivered in Figma</li>
+          <li class="no">Location, bio, results, reviews, FAQ, contact and blog templates</li>
+          <li class="no">Library of 25+ content blocks</li>
+          <li class="no">Components and dev specs</li>
+          <li class="no">Conversion guide for your SEO writers</li>
+        </ul>
+        <a class="btn" href="#next">Choose Two templates</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Option 02 · Recommended</div>
+        <h3>The template system</h3>
+        <div class="who">The full law-firm template set and block library, applied to one pilot client.</div>
+        <div class="amt">$2,250</div>
+        <div class="cur">USD · fixed · two milestones</div>
+        <ul>
+          <li>Full template set: home, practice area, location page, attorney bio, case results, reviews, FAQ, contact, blog post</li>
+          <li>Library of 25+ scannable content blocks that turn long SEO copy into sections</li>
+          <li>Stat strips, step timelines, comparison tables and "what to do after an accident" checklists</li>
+          <li>FAQ accordions with schema-friendly structure</li>
+          <li>Sticky call bar</li>
+          <li>Responsive Figma with components and dev specs</li>
+          <li>Applied to one pilot client</li>
+          <li>Free "wall of text to sections" conversion guide for your SEO writers</li>
+        </ul>
+        <a class="btn" href="#next">Choose the template system</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Option 03</div>
+        <h3>System + build</h3>
+        <div class="who">The template system, plus two more client sites taken all the way to live.</div>
+        <div class="amt">$4,200</div>
+        <div class="cur">USD · fixed · staged</div>
+        <ul>
+          <li>Everything in the template system</li>
+          <li>Two more client sites themed from the system</li>
+          <li>Both sites built in code or WordPress</li>
+          <li>Built by the person who designed the blocks, so live pages match the Figma</li>
+        </ul>
+        <a class="btn" href="#next">Choose System + build</a>
+      </div>
+    </div>
+    <p class="note">All three are fixed amounts. <b>The recommended option is released in two milestones</b>, each one after you have reviewed the work:</p>
+    <div class="ms two">
+      <div><div class="k">MILESTONE 1 · $900</div><b>Pilot homepage, practice page and 10 blocks</b><p>The pilot firm's homepage and practice-area page in desktop and mobile, plus the first 10 content blocks. Your decision point.</p></div>
+      <div><div class="k">MILESTONE 2 · $1,350</div><b>Full template set and library</b><p>The remaining seven templates, the library taken to 25+ blocks, components, dev specs, the pilot rollout and the writers' guide.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Next step</span>
+    <h2>Send me one page you call a <span class="serif" style="color:var(--yellow)">wall of text</span>.</h2>
+    <p>Reply on Behance with the option you want and the pilot firm you have in mind. Send its brand files and one long practice-area page, and <b>the pilot homepage, the practice page and the first 10 blocks</b> come back in the first week for your review.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/578007/Senior-Web-Designer-for-US-Law-Firm-Websites" target="_blank" rel="noopener">Reply on Behance</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Valid 14 days · All amounts in USD · Updated 2 December 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>BRIIIDG HomeHUB · 3D product experience proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;flex:none;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(44px,7.4vw,96px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask>div{background:var(--card);border-radius:20px;padding:24px;min-width:0;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+
+  /* END RESULT MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1.25fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .samples>div{min-width:0;}
+  .samples .full{grid-column:1 / -1;}
+  .web{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .wbar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;}
+  .wbar i{width:9px;height:9px;border-radius:50%;background:#DAD7D0;flex:none;}
+  .wbar span{margin-left:10px;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);background:#fff;border:1px solid #ECEAE5;border-radius:99px;padding:2px 12px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-width:0;}
+  .states{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:#000;}
+  .state{min-width:0;background:#0B0C0F;position:relative;}
+  .state svg{display:block;width:100%;height:auto;aspect-ratio:320/210;}
+  .state .cap{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 14px 12px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#8E929B;border-top:1px solid #1C1E24;}
+  .state .cap b{color:#E8E5DE;font-weight:700;}
+  .state .bar{height:3px;background:#1C1E24;}
+  .state .bar i{display:block;height:100%;background:var(--yellow);}
+  .spec{display:flex;flex-wrap:wrap;gap:6px;padding:10px 14px;border-top:1px solid #ECEAE5;}
+  .spec span{font-family:'JetBrains Mono',monospace;font-size:9.5px;padding:2px 8px;border-radius:999px;background:#E6E6FF;color:var(--blue);}
+  .spec span.g{background:#E3F2E7;color:#2C7540;}
+  .spec span.y{background:#FBF0C9;color:#6B5200;}
+  /* contact sheet */
+  .sheet{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .shbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .shbar b{font-size:14px;font-weight:800;}
+  .shbar span{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:14px;}
+  .tile{min-width:0;}
+  .tile svg{display:block;width:100%;height:auto;aspect-ratio:4/3;border-radius:10px;}
+  .tile small{display:block;font-family:'JetBrains Mono',monospace;font-size:9.5px;color:var(--muted);margin-top:6px;line-height:1.35;}
+  .tile small b{color:var(--ink);font-weight:700;}
+  .standin{padding:10px 18px 14px;font-size:12.5px;color:var(--ink-soft);border-top:1px solid #ECEAE5;line-height:1.45;}
+  .standin b{color:var(--coral);font-weight:700;}
+  /* performance card */
+  .perf{background:var(--ink);color:var(--cream);border-radius:18px;padding:22px 24px;}
+  .perf .ph{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px;}
+  .perf .ph b{font-size:15px;font-weight:800;}
+  .perf .ph span{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--yellow);letter-spacing:.1em;text-transform:uppercase;}
+  .prow{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:baseline;padding:14px 0;border-top:1px solid rgba(232,229,222,.14);}
+  .prow .v{font-weight:900;font-size:26px;letter-spacing:-.04em;line-height:1;min-width:92px;}
+  .prow .d{font-size:13px;color:rgba(232,229,222,.75);line-height:1.45;}
+  .prow .d b{color:var(--cream);font-weight:700;}
+  .perf .fn{font-family:'JetBrains Mono',monospace;font-size:10px;color:rgba(232,229,222,.5);margin-top:10px;line-height:1.5;}
+  /* pipeline */
+  .pipe{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);padding:20px;}
+  .pflow{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;}
+  .pn{min-width:0;background:var(--card);border-radius:14px;padding:16px 14px;position:relative;}
+  .pn .st{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.12em;color:var(--muted);}
+  .pn b{display:block;font-size:15.5px;font-weight:800;letter-spacing:-.02em;margin:6px 0 6px;line-height:1.2;}
+  .pn p{font-size:12.5px;color:var(--ink-soft);line-height:1.45;}
+  .pn .tg{display:inline-block;margin-top:10px;font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:700;letter-spacing:.06em;padding:2px 8px;border-radius:999px;}
+  .tg.lock{background:#E6E6FF;color:var(--blue);}
+  .tg.ai{background:#FBF0C9;color:#6B5200;}
+  .tg.hand{background:#E3F2E7;color:#2C7540;}
+  .pn.ai{background:#151312;color:var(--cream);}
+  .pn.ai .st{color:var(--yellow);}
+  .pn.ai p{color:rgba(232,229,222,.78);}
+  .pn:not(:last-child):after{content:"→";position:absolute;right:-11px;top:50%;transform:translateY(-50%);width:12px;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--blue);z-index:1;}
+  .prule{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;}
+  .prule span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 10px;border-radius:999px;background:var(--card);color:var(--ink-soft);}
+  .prule span b{color:var(--ink);font-weight:700;}
+
+  .tscroll{overflow-x:auto;}
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow>div{min-width:0;}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(20px,2.6vw,28px);color:var(--muted);}
+  .rv.now{font-size:clamp(22px,3vw,36px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;line-height:1.4;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;line-height:1.15;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide b{color:var(--cream);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;min-width:0;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .note{margin-top:28px;font-size:15px;color:var(--muted);max-width:820px;}
+  .note b{color:var(--ink);font-weight:600;}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(28px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .close .cta{margin-top:40px;}
+  .close .cta .pill{white-space:normal;text-align:center;max-width:100%;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);line-height:1.7;}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+    .pflow{grid-template-columns:1fr;}
+    .pn:not(:last-child):after{content:"↓";right:auto;left:50%;top:auto;bottom:-12px;transform:translateX(-50%);}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .ask{grid-template-columns:1fr 1fr;}
+    .pains,.get,.yes,.tiers,.ms{grid-template-columns:1fr;}
+    .yes .wide{grid-column:auto;}
+    .tier.feat{transform:none;}
+    .tier .who{min-height:0;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+    .states{grid-template-columns:1fr;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.ask>div{padding:26px;}
+    .tier{padding:28px 26px;}
+    .roinote{padding:28px;}
+    .topbar .pill.client{white-space:normal;text-align:center;}
+    .ask{grid-template-columns:1fr;}
+    .tiles{grid-template-columns:repeat(2,1fr);}
+    .pipe{padding:14px;}
+    .perf{padding:20px 18px;}
+    .prow .v{min-width:76px;font-size:22px;}
+    .f2{display:none;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .tiers{grid-template-columns:repeat(3,1fr)!important;}
+    .pains,.yes{grid-template-columns:repeat(2,1fr)!important;}
+    .ms,.get,.states,.tiles{grid-template-columns:repeat(3,1fr)!important;}
+    .ask{grid-template-columns:repeat(4,1fr)!important;}
+    .pflow{grid-template-columns:repeat(5,1fr)!important;}
+    .samples{grid-template-columns:1.25fr 1fr!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .tier.feat{transform:none;}
+    section{padding:34px 0;break-inside:avoid;}
+    .tier,.find,.roinote,.web,.sheet,.perf,.pipe,.phone,.board,.get>div,.yes>div,.ask>div,.ms>div,.close,.quote{break-inside:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+</style>
+</head>
+<body>
+
+<!-- Shared stand-in device shapes. Abstract on purpose: the real HomeHUB CAD replaces them. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="gA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5B616C"/><stop offset=".45" stop-color="#2B2F37"/><stop offset="1" stop-color="#14161A"/></linearGradient>
+    <linearGradient id="gAs" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1A1C21"/><stop offset="1" stop-color="#0C0D10"/></linearGradient>
+    <linearGradient id="gB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".5" stop-color="#D5D8DD"/><stop offset="1" stop-color="#9EA3AB"/></linearGradient>
+    <linearGradient id="gBs" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9197A0"/><stop offset="1" stop-color="#6C727B"/></linearGradient>
+    <linearGradient id="gGlow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5C842"/><stop offset="1" stop-color="#E85445"/></linearGradient>
+    <radialGradient id="gSpot" cx=".5" cy=".35" r=".7"><stop offset="0" stop-color="#2A2E38"/><stop offset="1" stop-color="#0B0C0F"/></radialGradient>
+    <radialGradient id="gWarm" cx=".5" cy=".3" r=".8"><stop offset="0" stop-color="#F3ECE0"/><stop offset="1" stop-color="#CFC6B6"/></radialGradient>
+    <radialGradient id="gCool" cx=".3" cy=".3" r=".9"><stop offset="0" stop-color="#3A4458"/><stop offset="1" stop-color="#10131A"/></radialGradient>
+    <symbol id="devA" viewBox="0 0 100 150">
+      <rect x="4" y="4" width="92" height="142" rx="16" fill="url(#gA)"/>
+      <rect x="4.5" y="4.5" width="91" height="141" rx="15.5" fill="none" stroke="#8A909B" stroke-opacity=".5"/>
+      <rect x="16" y="18" width="68" height="84" rx="8" fill="#0E1013"/>
+      <rect x="46" y="26" width="8" height="68" rx="4" fill="url(#gGlow)"/>
+      <circle cx="50" cy="124" r="9" fill="none" stroke="#9BA1AC" stroke-width="2"/>
+      <circle cx="50" cy="124" r="3" fill="#F5C842"/>
+    </symbol>
+    <symbol id="devB" viewBox="0 0 100 150">
+      <rect x="4" y="4" width="92" height="142" rx="16" fill="url(#gB)"/>
+      <rect x="4.5" y="4.5" width="91" height="141" rx="15.5" fill="none" stroke="#FFFFFF" stroke-opacity=".7"/>
+      <rect x="16" y="18" width="68" height="84" rx="8" fill="#23262C"/>
+      <rect x="24" y="30" width="52" height="6" rx="3" fill="#4A9F5F"/>
+      <rect x="24" y="44" width="36" height="6" rx="3" fill="#5B616C"/>
+      <rect x="24" y="58" width="44" height="6" rx="3" fill="#5B616C"/>
+      <circle cx="50" cy="124" r="9" fill="none" stroke="#6C727B" stroke-width="2"/>
+      <circle cx="50" cy="124" r="3" fill="#1B1BFF"/>
+    </symbol>
+    <symbol id="devA3" viewBox="0 0 120 150">
+      <polygon points="88,10 114,20 114,136 88,146" fill="url(#gAs)"/>
+      <rect x="4" y="4" width="86" height="142" rx="15" fill="url(#gA)"/>
+      <rect x="4.5" y="4.5" width="85" height="141" rx="14.5" fill="none" stroke="#8A909B" stroke-opacity=".5"/>
+      <rect x="15" y="18" width="64" height="84" rx="8" fill="#0E1013"/>
+      <rect x="43" y="26" width="8" height="68" rx="4" fill="url(#gGlow)"/>
+      <circle cx="47" cy="124" r="9" fill="none" stroke="#9BA1AC" stroke-width="2"/>
+      <circle cx="47" cy="124" r="3" fill="#F5C842"/>
+      <rect x="98" y="60" width="8" height="30" rx="3" fill="#2B2F37"/>
+    </symbol>
+    <symbol id="devB3" viewBox="0 0 120 150">
+      <polygon points="32,10 6,20 6,136 32,146" fill="url(#gBs)"/>
+      <rect x="30" y="4" width="86" height="142" rx="15" fill="url(#gB)"/>
+      <rect x="30.5" y="4.5" width="85" height="141" rx="14.5" fill="none" stroke="#FFFFFF" stroke-opacity=".7"/>
+      <rect x="41" y="18" width="64" height="84" rx="8" fill="#23262C"/>
+      <rect x="49" y="30" width="48" height="6" rx="3" fill="#4A9F5F"/>
+      <rect x="49" y="44" width="32" height="6" rx="3" fill="#5B616C"/>
+      <rect x="49" y="58" width="40" height="6" rx="3" fill="#5B616C"/>
+      <circle cx="73" cy="124" r="9" fill="none" stroke="#6C727B" stroke-width="2"/>
+      <circle cx="73" cy="124" r="3" fill="#1B1BFF"/>
+      <rect x="14" y="60" width="8" height="30" rx="3" fill="#565C66"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Available to start this week</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Proposal for SKYNEST · BRIIIDG® HomeHUB® · AI-Augmented 3D Artist and Creative Technologist</span>
+    <h1>Two devices.<br>One scroll.<br>Built on your <span class="serif blue">locked CAD</span>,<br>so AI <span class="serif coral">never redraws</span> the product.</h1>
+    <p class="subhead">Hi Chux. Phase 01 is a cinematic HomeHUB® experience: two photorealistic devices enter from opposite sides, approach the viewer and rotate as the page scrolls. I build both halves of that myself: <strong>the renders in Blender and the real-time 3D in three.js</strong>. Your CAD is the only source of the product's shape from the first render to the live page. AI is used around it, for <strong>environment plates, material and lighting exploration, upscaling and variants</strong>, never to redraw the device.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">See the experience mockups</a>
+      <a class="pill ghost" href="#invest">See the three options</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">2</div><div class="l">devices entering from opposite sides, approaching and rotating on scroll, in the browser</div></div>
+    <div class="stat"><div class="n">10</div><div class="l">photoreal stills of both devices on the recommended option, rendered from your CAD</div></div>
+    <div class="stat"><div class="n">30 to 45s</div><div class="l">cinematic product film, cut from the same scenes and lighting as the stills</div></div>
+    <div class="stat"><div class="n">0</div><div class="l">pixels of the product drawn by AI. Geometry comes from your CAD in every frame</div></div>
+  </div>
+
+  <div class="ask">
+    <div><div class="k">You asked · Photoreal rendering</div><b>Look-dev on your real CAD first</b><p>Materials, lighting and reflections are built on your own models in Blender, and signed off by you before the stills and film are rendered.</p></div>
+    <div><div class="k">You asked · Browser real-time 3D</div><b>Scroll-controlled three.js</b><p>The two-device entrance, approach and rotation run as real-time 3D tied to scroll position, with spec hotspots on the final pose.</p></div>
+    <div><div class="k">You asked · AI as a multiplier</div><b>A documented pipeline you keep</b><p>ComfyUI workflows with FLUX and ControlNet for plates, material and lighting options, upscaling and variants, written down so your team can rerun them.</p></div>
+    <div class="straight"><div class="k">The honest part</div><b>My renders are not at the TRESDE level yet</b><p>My published render work is good, but it is not yet at that benchmark. That is why milestone one is a look-dev proof on your real CAD. You judge the quality on your own product before the larger part is committed.</p></div>
+  </div>
+
+  <div class="divider"><span>CAD · LOOK-DEV · PLATES · RENDER · SCROLL · WEB</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Your problem</span>
+    <h2>Benchmark quality, <span class="serif coral">accurate geometry</span>, one pair of hands.</h2>
+    <div class="quote">
+      <p>"We are not looking for an AI prompt artist without established 3D capabilities. Original industrial design geometry must remain accurate throughout all production processes."</p>
+      <span>Your post, Behance · AI-Augmented 3D Artist and Creative Technologist</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Pain 01</div>
+        <h3>AI speeds up production, and it also changes the product</h3>
+        <p>You want "twofold to threefold improvements in production output", and you also need the geometry to "remain accurate throughout all production processes". An image model that is allowed to touch the device will move edges, ports and proportions, a little differently each time.</p>
+        <div class="cost">Cost today: <b>launch images of a product you do not make</b>, and an engineering team that has to check every frame.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 02</div>
+        <h3>The render and the web build are usually two different people</h3>
+        <p>Your benchmarks are a render artist (Santi Sánchez, TRESDE) and a product website (Meta's Ray-Ban Display). A film-quality model is far too heavy for a browser, and when the web build is handed to someone else, the lighting and materials you approved do not survive the handover.</p>
+        <div class="cost">Cost today: <b>two hires to manage</b>, and a live page that does not look like the stills.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 03</div>
+        <h3>You have to choose an artist before seeing your own product rendered</h3>
+        <p>You asked for "your strongest photorealistic rendering projects". A portfolio shows other people's products under other people's lighting. It does not show how your devices, your finishes and your brand direction will look.</p>
+        <div class="cost">Cost today: <b>a US$5,000 to 10,000 commitment made on someone else's product</b>.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 04</div>
+        <h3>Phase 02 and 03 start from zero if Phase 01 is a one-off</h3>
+        <p>You have three phases planned: HomeHUB®, PowerPOD® and Virtual Twins. If the scenes, the AI workflows and the web code from Phase 01 stay in the artist's head, none of that speed carries over to the next product.</p>
+        <div class="cost">Cost today: <b>the same setup work repeated</b> for PowerPOD® and again for the virtual twins.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · The fix</span>
+    <h2>One pain, <span class="serif blue">one answer</span>, no extras.</h2>
+    <div class="fix">
+      <div class="frow h"><div>What hurts</div><div></div><div>What removes it</div></div>
+      <div class="frow"><div class="p">AI changes the product<small>Pain 01</small></div><div class="ar">→</div><div class="s"><b>A geometry lock.</b> The device is always rendered from your CAD in Blender. AI generates what sits around it: environment plates, material and lighting options to choose from, upscaling, and background or colour variants. The rendered product is composited on top with a mask, so no AI pass ever touches its pixels.</div></div>
+      <div class="frow"><div class="p">Render and web are two people<small>Pain 02</small></div><div class="ar">→</div><div class="s"><b>One person, one scene.</b> I do the look-dev and renders in Blender and write the three.js experience in code. The web models are optimised GLB files with Draco compression, exported from the same scene, with the approved lighting baked in so the live page matches the stills.</div></div>
+      <div class="frow"><div class="p">Choosing before you see your product<small>Pain 03</small></div><div class="ar">→</div><div class="s"><b>Milestone one is the proof.</b> Look-dev, 2 hero stills and a working scroll prototype, all on your real CAD, for $2,000. You see your own devices rendered and moving in a browser before the stills, film and full build begin.</div></div>
+      <div class="frow"><div class="p">Later phases start from zero<small>Pain 04</small></div><div class="ar">→</div><div class="s"><b>A pipeline you own.</b> The Blender scenes, the ComfyUI workflow files, the web code and a written runbook are handed over. PowerPOD® can go through the same steps, by me or by anyone on your team.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>ENTER · APPROACH · ROTATE</span></div>
+
+  <section id="result">
+    <span class="label">04 · The end result</span>
+    <h2>What Phase 01 looks like, <span class="serif blue">on screen</span>.</h2>
+    <p class="lede">The device shape in these mockups is an <strong>abstract stand-in drawn for this proposal</strong>. It is not HomeHUB® and it is not a render. Your CAD replaces it at milestone one. What the mockups do show accurately is the structure: the three scroll states, the stills set, the pipeline and the performance targets.</p>
+
+    <div class="samples">
+      <div class="full">
+        <div class="mockcap">The scroll experience · three states of one continuous animation</div>
+        <div class="web">
+          <div class="wbar"><i></i><i></i><i></i><span>your-domain/homehub · real-time 3D, three.js</span></div>
+          <div class="states">
+            <div class="state">
+              <svg viewBox="0 0 320 210" role="img" aria-label="Scroll state one: two devices entering from the left and right edges">
+                <rect width="320" height="210" fill="url(#gSpot)"/>
+                <ellipse cx="160" cy="176" rx="150" ry="10" fill="#000" opacity=".5"/>
+                <use href="#devA" x="-22" y="62" width="64" height="96"/>
+                <use href="#devB" x="278" y="62" width="64" height="96"/>
+                <path d="M54 110h44m-9-7 9 7-9 7" fill="none" stroke="#F5C842" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M266 110h-44m9-7-9 7 9 7" fill="none" stroke="#F5C842" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <text x="160" y="44" text-anchor="middle" font-family="Inter,sans-serif" font-weight="900" font-size="17" fill="#E8E5DE" letter-spacing="-.5">HomeHUB®</text>
+                <text x="160" y="60" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="7.5" fill="#8E929B" letter-spacing="1">SCROLL TO BEGIN</text>
+              </svg>
+              <div class="bar"><i style="width:8%"></i></div>
+              <div class="cap"><span><b>01</b> · Enter</span><span>Scroll 0 to 30%</span></div>
+            </div>
+            <div class="state">
+              <svg viewBox="0 0 320 210" role="img" aria-label="Scroll state two: both devices larger and closer to the viewer">
+                <rect width="320" height="210" fill="url(#gSpot)"/>
+                <ellipse cx="160" cy="186" rx="130" ry="11" fill="#000" opacity=".55"/>
+                <use href="#devA" x="62" y="34" width="96" height="144"/>
+                <use href="#devB" x="162" y="34" width="96" height="144"/>
+                <path d="M24 22v-8h8M296 22v-8h-8M24 188v8h8M296 188v8h-8" fill="none" stroke="#8E929B" stroke-width="1.2"/>
+                <text x="160" y="22" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="7.5" fill="#8E929B" letter-spacing="1">CAMERA PUSH · DEPTH OF FIELD</text>
+              </svg>
+              <div class="bar"><i style="width:52%"></i></div>
+              <div class="cap"><span><b>02</b> · Approach</span><span>Scroll 30 to 65%</span></div>
+            </div>
+            <div class="state">
+              <svg viewBox="0 0 320 210" role="img" aria-label="Scroll state three: both devices rotated to a three-quarter view with numbered spec hotspots">
+                <rect width="320" height="210" fill="url(#gSpot)"/>
+                <ellipse cx="160" cy="186" rx="130" ry="11" fill="#000" opacity=".55"/>
+                <use href="#devA3" x="50" y="40" width="108" height="135"/>
+                <use href="#devB3" x="162" y="40" width="108" height="135"/>
+                <g font-family="JetBrains Mono,monospace" font-size="8" fill="#E8E5DE">
+                  <path d="M92 86 46 60" stroke="#F5C842" stroke-width="1"/>
+                  <circle cx="92" cy="86" r="5.5" fill="#F5C842"/><text x="92" y="89" text-anchor="middle" fill="#0A0A0A" font-weight="700" font-size="7.5">1</text>
+                  <text x="12" y="52">Spec 01</text>
+                  <path d="M92 150 48 172" stroke="#F5C842" stroke-width="1"/>
+                  <circle cx="92" cy="150" r="5.5" fill="#F5C842"/><text x="92" y="153" text-anchor="middle" fill="#0A0A0A" font-weight="700" font-size="7.5">2</text>
+                  <text x="12" y="184">Spec 02</text>
+                  <path d="M228 78 274 54" stroke="#F5C842" stroke-width="1"/>
+                  <circle cx="228" cy="78" r="5.5" fill="#F5C842"/><text x="228" y="81" text-anchor="middle" fill="#0A0A0A" font-weight="700" font-size="7.5">3</text>
+                  <text x="272" y="46">Spec 03</text>
+                  <path d="M228 150 276 172" stroke="#F5C842" stroke-width="1"/>
+                  <circle cx="228" cy="150" r="5.5" fill="#F5C842"/><text x="228" y="153" text-anchor="middle" fill="#0A0A0A" font-weight="700" font-size="7.5">4</text>
+                  <text x="272" y="184">Spec 04</text>
+                </g>
+                <text x="160" y="22" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="7.5" fill="#8E929B" letter-spacing="1">ROTATE · TAP A HOTSPOT</text>
+              </svg>
+              <div class="bar"><i style="width:100%"></i></div>
+              <div class="cap"><span><b>03</b> · Rotate + specs</span><span>Scroll 65 to 100%</span></div>
+            </div>
+          </div>
+          <div class="spec"><span>three.js · real-time</span><span>Scroll position drives the timeline</span><span>Hotspot text from your spec sheet</span><span class="y">Bonus: colourway switch preview</span><span class="g">Mobile fallback video</span></div>
+        </div>
+      </div>
+
+      <div>
+        <div class="mockcap">Stills contact sheet · six of the ten frames</div>
+        <div class="sheet">
+          <div class="shbar"><b>HomeHUB® stills · contact sheet</b><span>4K · PNG + layered EXR</span></div>
+          <div class="tiles">
+            <div class="tile">
+              <svg viewBox="0 0 160 120" role="img" aria-label="Stand-in still: dark device, hero front view"><rect width="160" height="120" fill="url(#gSpot)"/><ellipse cx="80" cy="106" rx="46" ry="5" fill="#000" opacity=".6"/><use href="#devA" x="50" y="14" width="60" height="90"/></svg>
+              <small><b>01</b> Hero front · dark studio</small>
+            </div>
+            <div class="tile">
+              <svg viewBox="0 0 160 120" role="img" aria-label="Stand-in still: light device, three-quarter view"><rect width="160" height="120" fill="url(#gWarm)"/><ellipse cx="84" cy="106" rx="46" ry="5" fill="#000" opacity=".22"/><use href="#devB3" x="46" y="16" width="72" height="90"/></svg>
+              <small><b>02</b> Three-quarter · soft daylight</small>
+            </div>
+            <div class="tile">
+              <svg viewBox="0 0 160 120" role="img" aria-label="Stand-in still: close detail of the light bar"><rect width="160" height="120" fill="#0B0C0F"/><use href="#devA" x="-40" y="-50" width="240" height="360"/><rect width="160" height="120" fill="url(#gCool)" opacity=".25"/></svg>
+              <small><b>03</b> Detail macro · light bar</small>
+            </div>
+            <div class="tile">
+              <svg viewBox="0 0 160 120" role="img" aria-label="Stand-in still: both devices side by side"><rect width="160" height="120" fill="url(#gCool)"/><ellipse cx="80" cy="106" rx="64" ry="5" fill="#000" opacity=".55"/><use href="#devA3" x="18" y="22" width="66" height="82"/><use href="#devB3" x="78" y="22" width="66" height="82"/></svg>
+              <small><b>04</b> The pair · cool rim light</small>
+            </div>
+            <div class="tile">
+              <svg viewBox="0 0 160 120" role="img" aria-label="Stand-in still: device in an AI-generated environment plate"><rect width="160" height="120" fill="#D9D2C4"/><rect y="84" width="160" height="36" fill="#B9B0A0"/><rect x="0" y="0" width="52" height="84" fill="#C9C1B2"/><rect x="108" y="10" width="40" height="52" rx="2" fill="#EFE9DD"/><path d="M108 36h40M128 10v52" stroke="#C9C1B2" stroke-width="1.5"/><ellipse cx="70" cy="100" rx="30" ry="4" fill="#000" opacity=".22"/><use href="#devB" x="48" y="30" width="46" height="69"/></svg>
+              <small><b>05</b> In context · AI plate behind, CAD render in front</small>
+            </div>
+            <div class="tile">
+              <svg viewBox="0 0 160 120" role="img" aria-label="Stand-in still: dark device lit from above"><rect width="160" height="120" fill="#060709"/><polygon points="60,0 100,0 132,120 28,120" fill="#FFFFFF" opacity=".07"/><ellipse cx="80" cy="108" rx="40" ry="5" fill="#F5C842" opacity=".12"/><use href="#devA3" x="44" y="18" width="72" height="90"/></svg>
+              <small><b>06</b> Top light · reflections study</small>
+            </div>
+          </div>
+          <div class="standin"><b>Labelled stand-in.</b> These tiles are flat SVG shapes that show framing and lighting intent only. The delivered stills are photoreal renders of your CAD.</div>
+        </div>
+      </div>
+
+      <div>
+        <div class="mockcap">Performance card · targets for the live page</div>
+        <div class="perf">
+          <div class="ph"><b>HomeHUB® web experience</b><span>Targets, confirmed on your CAD at milestone one</span></div>
+          <div class="prow"><div class="v">≤ 5 MB</div><div class="d"><b>Per device, as GLB.</b> Draco-compressed geometry and compressed textures, reduced from the CAD without changing the silhouette.</div></div>
+          <div class="prow"><div class="v">60 fps</div><div class="d"><b>Desktop target.</b> 30 fps is the floor on a mid-range phone. Below that, the page switches to the fallback.</div></div>
+          <div class="prow"><div class="v">Fallback</div><div class="d"><b>Mobile video.</b> The same choreography as a scroll-scrubbed film for phones and browsers that cannot run the 3D smoothly.</div></div>
+          <div class="prow"><div class="v">Static</div><div class="d"><b>Reduced motion.</b> Visitors who turn animation off get the hero stills and the spec list in place of the moving scene.</div></div>
+          <div class="fn">These are targets, not measurements. The real numbers depend on the detail in your CAD and are reported with the milestone one prototype.</div>
+        </div>
+      </div>
+
+      <div class="full">
+        <div class="mockcap">The AI-augmented pipeline · where AI is used and where it is locked out</div>
+        <div class="pipe">
+          <div class="pflow">
+            <div class="pn"><span class="st">STEP 01</span><b>Your CAD</b><p>Import, clean up and convert to render meshes. Dimensions and silhouette are checked against your source files.</p><span class="tg lock">GEOMETRY LOCKED</span></div>
+            <div class="pn"><span class="st">STEP 02</span><b>Look-dev</b><p>Materials, finishes and lighting built in Blender to your brand direction. AI gives quick material and lighting references to choose from.</p><span class="tg hand">BY HAND · AI FOR REFERENCE</span></div>
+            <div class="pn ai"><span class="st">STEP 03</span><b>AI plates</b><p>ComfyUI with FLUX. ControlNet reads the depth pass from the render camera, so the generated environment matches the device's perspective.</p><span class="tg ai">AI · BACKGROUND ONLY</span></div>
+            <div class="pn"><span class="st">STEP 04</span><b>Render</b><p>The device is rendered from the CAD and composited over the plate with a mask. AI upscaling and variants are applied to the background layer.</p><span class="tg lock">PRODUCT PIXELS FROM CAD</span></div>
+            <div class="pn"><span class="st">STEP 05</span><b>Web</b><p>Optimised GLB with Draco, baked lighting, and the scroll-controlled three.js scene, with hotspots and a mobile fallback.</p><span class="tg hand">CODE YOU KEEP</span></div>
+          </div>
+          <div class="prule"><span><b>AI is used for:</b> environment plates, material and lighting references, upscaling, variants</span><span><b>AI is never used for:</b> the shape, edges, ports or proportions of the device</span><span><b>Check:</b> each final frame is overlaid on a plain CAD render before delivery</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tscroll">
+    <div class="roi">
+      <div class="rrow h"><div>What changes</div><div>The usual route</div><div>This proposal</div></div>
+      <div class="rrow"><div class="m">Where the product's shape comes from<small>In every still, film frame and web model</small></div><div class="rv was">Model + AI edits</div><div class="rv now">Your CAD only<span>AI WORKS ON THE BACKGROUND LAYER</span></div></div>
+      <div class="rrow"><div class="m">Renders and web build<small>Who carries the look from still to browser</small></div><div class="rv was">Two specialists</div><div class="rv now">One person<span>ONE BLENDER SCENE FEEDS BOTH</span></div></div>
+      <div class="rrow"><div class="m">When you first see your own devices<small>Rendered and moving on scroll</small></div><div class="rv was">Near the end</div><div class="rv now">Milestone one<span>$2,000, ABOUT TWO WEEKS IN</span></div></div>
+      <div class="rrow"><div class="m">A new background or colour variant<small>After the first stills are approved</small></div><div class="rv was">New scene build</div><div class="rv now">Workflow rerun<span>SAME CAMERA, SAME DEVICE RENDER</span></div></div>
+      <div class="rrow"><div class="m">Phones and slower browsers<small>Visitors who cannot run the 3D</small></div><div class="rv was">Stutter or blank</div><div class="rv now">Fallback video<span>SAME CHOREOGRAPHY, NO WEBGL NEEDED</span></div></div>
+      <div class="rrow"><div class="m">Starting PowerPOD®<small>Phase 02, when you commission it</small></div><div class="rv was">From zero</div><div class="rv now">Same pipeline<span>SCENES, WORKFLOWS AND CODE ALREADY YOURS</span></div></div>
+    </div>
+    </div>
+    <div class="roinote">
+      <div class="k">The maths against your own budget</div>
+      <p>You posted <b>US$5,000 to 10,000</b> for Phase 01. The recommended option is <b>$7,500</b>, in the middle of that range. It covers the look-dev, <b>10 stills, a 30 to 45 second film, the full scroll experience, the web assets, the mobile fallback and the documented pipeline</b>. The first release is <b>$2,000</b>, and it puts your own devices on screen, rendered and scrolling, before the remaining $5,500 is committed.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">You get 01</div><b>A launch-ready HomeHUB® page</b><p>The two-device scroll experience live in the browser, with spec hotspots, a mobile fallback and a reduced-motion version.</p></div>
+      <div><div class="k">You get 02</div><b>Stills and a film from one scene</b><p>10 photoreal stills and a 30 to 45 second product film that share lighting and materials with the web experience.</p></div>
+      <div><div class="k">You get 03</div><b>The pipeline, written down</b><p>Blender scenes, ComfyUI workflow files, GLB assets, web code and a runbook, so the next product does not start from zero.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · How the work runs</span>
+    <h2>Three milestones, about <span class="serif blue">eight weeks</span>.</h2>
+    <p class="lede">The clock starts when your CAD files and brand direction arrive. Each milestone ends with something you can open and judge, and <strong>nothing moves on until you approve it</strong>.</p>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Weeks 1 to 2 · look-dev proof on your CAD</h3>
+        <p>The quality question gets answered first, on your real product.</p>
+        <ul>
+          <li><b>CAD import and clean-up</b> for both devices, checked against your source dimensions</li>
+          <li><b>Look-dev</b>: materials, finishes, lighting and reflections to your brand direction</li>
+          <li><b>2 hero stills</b>, one per device, at final quality</li>
+          <li><b>Scroll prototype</b> in three.js: the two-device entrance, running on a private link</li>
+          <li><b>Performance report</b>: real GLB sizes and frame rates measured on your models</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Weeks 3 to 5 · stills and film</h3>
+        <p>With the look approved, the full image set and the film are produced from the same scene.</p>
+        <ul>
+          <li><b>8 more stills</b>, 10 in total: hero, three-quarter, details, the pair and in-context frames</li>
+          <li><b>AI environment plates</b> generated to the render camera, with the CAD render composited on top</li>
+          <li><b>30 to 45 second cinematic film</b>: storyboard for your sign-off, then animation, render and grade</li>
+          <li><b>Geometry check</b> on every final frame against a plain CAD render</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>Weeks 6 to 8 · web experience live and handed over</h3>
+        <p>The prototype becomes the finished page, tested on real devices and passed to you.</p>
+        <ul>
+          <li><b>Full scroll experience</b>: enter from opposite sides, approach, rotate, spec hotspots</li>
+          <li><b>Optimised GLB and Draco assets</b>, mobile fallback video and reduced-motion version</li>
+          <li><b>Configurator preview</b>: a colourway switch on the devices (the bonus)</li>
+          <li><b>Handover</b>: code repository, Blender scenes, ComfyUI workflows and the pipeline runbook, in your accounts</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>PROOF · STILLS · FILM · LIVE</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Why this is an easy yes</span>
+    <h2>Low risk by <span class="serif blue">design</span>, not by promise.</h2>
+    <div class="yes">
+      <div><div class="k">The value maths</div><b>Stills, film and web inside one budget</b><p>$7,500 sits in the middle of your posted range and covers three things that are often commissioned separately: the photoreal stills, the product film and the interactive web build. One scene feeds all three, which is where the saving comes from.</p></div>
+      <div><div class="k">What you keep</div><b>Every file, in your accounts</b><p>Clean render meshes, Blender scenes, layered stills, the film master, GLB assets, the web code, the ComfyUI workflow files and the runbook. All of it is yours and can be reused by your own team.</p></div>
+      <div><div class="k">The stop rule</div><b>Milestone one decides it</b><p>After the first $2,000 you have your look-dev, 2 hero stills and a working scroll prototype of your own devices. If the quality is not where you need it, you stop there and keep everything delivered. Nothing further is owed.</p></div>
+      <div><div class="k">Real proof</div><b>Both halves, already built by me</b><p>I build real-time 3D for the browser in three.js, including 3D story videos and a 3D game, "Mac vs the Rex", written in code. I make product and concept renders in Blender, and my 3D product renders and AI video ads are on behance.net/emeraldjnr. I also build full websites in code, including denvernocode.com.</p></div>
+      <div class="wide"><div class="k">Bonus on the recommended option</div><b>A real-time configurator preview, free</b><p>Pick the Phase 01 experience and the live page also gets a colourway switch on the devices: one tap changes the finish in real time, using the colours from your brand direction. It is a working preview of the configurator a virtual-twin showroom would need, built on assets you already own.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Investment</span>
+    <h2>Three ways to commission it. <span class="serif coral">Most people pick the middle.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Option 01</div>
+        <h3>Stills + scroll prototype</h3>
+        <div class="who">The look and a working proof of the entrance, without the film or the finished page.</div>
+        <div class="amt">$3,900</div>
+        <div class="cur">USD · fixed</div>
+        <ul>
+          <li>Look-dev on your CAD</li>
+          <li>6 photoreal stills of both devices</li>
+          <li>Scroll-controlled three.js prototype of the two-device entrance</li>
+          <li class="no">30 to 45s cinematic product film</li>
+          <li class="no">Full web experience with approach, rotation and spec hotspots</li>
+          <li class="no">Optimised GLB/Draco assets and mobile fallback video</li>
+          <li class="no">Documented AI-augmented pipeline</li>
+          <li class="no">Configurator preview</li>
+        </ul>
+        <a class="btn" href="#next">Choose Stills + prototype</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Option 02 · Recommended</div>
+        <h3>The Phase 01 experience</h3>
+        <div class="who">Everything Phase 01 asks for: stills, film and the live interactive page.</div>
+        <div class="amt">$7,500</div>
+        <div class="cur">USD · fixed · three milestones</div>
+        <ul>
+          <li>Look-dev on your CAD</li>
+          <li>10 photoreal stills</li>
+          <li>30 to 45s cinematic product film</li>
+          <li>Full scroll-controlled web experience in three.js: both devices enter from opposite sides, approach and rotate</li>
+          <li>Hotspots for specs</li>
+          <li>Optimised GLB/Draco assets</li>
+          <li>Mobile fallback video</li>
+          <li>Documented AI-augmented production pipeline you keep</li>
+          <li>Real-time configurator preview: colourway switch (bonus)</li>
+        </ul>
+        <a class="btn" href="#next">Choose the Phase 01 experience</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Option 03</div>
+        <h3>Phase 01 + 02 groundwork</h3>
+        <div class="who">Phase 01 in full, with a head start on PowerPOD® and the virtual twins.</div>
+        <div class="amt">$14,500</div>
+        <div class="cur">USD · fixed</div>
+        <ul>
+          <li>Everything in the Phase 01 experience</li>
+          <li>A PowerPOD® experience, built on the same pipeline</li>
+          <li>A virtual-twin showroom prototype</li>
+        </ul>
+        <a class="btn" href="#next">Choose Phase 01 + 02</a>
+      </div>
+    </div>
+    <p class="note">Every option is a fixed price. <b>The recommended option is released in three milestones</b>, each one after you have seen and approved the work:</p>
+    <div class="ms">
+      <div><div class="k">MILESTONE 1 · $2,000</div><b>Look-dev proof</b><p>Look-dev, 2 hero stills and the scroll prototype, all on your CAD. Weeks 1 to 2.</p></div>
+      <div><div class="k">MILESTONE 2 · $3,000</div><b>Stills and film</b><p>The full set of 10 stills and the 30 to 45 second cinematic film. Weeks 3 to 5.</p></div>
+      <div><div class="k">MILESTONE 3 · $2,500</div><b>Web experience live</b><p>The finished scroll experience, live and handed over with all files. Weeks 6 to 8.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Next step</span>
+    <h2>Send the CAD. See your devices <span class="serif" style="color:var(--yellow)">rendered first</span>.</h2>
+    <p>Reply on Behance with the option you want. Share the HomeHUB® CAD files and your brand direction, and <b>the look-dev, 2 hero stills and the scroll prototype</b> come back in about two weeks. You decide on the rest once you have seen them.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/577981/AI-Augmented-3D-Artist-and-Creative-Technologist" target="_blank" rel="noopener">Reply on Behance</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Valid 14 days · All amounts in USD · Updated 2 December 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>
