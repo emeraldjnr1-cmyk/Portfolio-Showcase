@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Campervan Brands · Event T-shirt proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask>div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+
+  /* END RESULT MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .pains.three{grid-template-columns:repeat(3,1fr);}
+  .tees{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;}
+  .teecard{background:#fff;border:1px solid rgba(10,10,10,.1);border-radius:20px;padding:14px 10px 12px;min-width:0;}
+  .teecard svg{display:block;width:100%;height:auto;}
+  .teecard .cap{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:center;margin-top:8px;line-height:1.4;}
+  .teecard .cap b{display:block;color:var(--ink);font-weight:700;}
+  .teecard.was{background:transparent;border-style:dashed;}
+  .teecard.was .cap b{color:var(--coral);}
+  .blockgap{margin-top:50px;}
+  .samples{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:34px;align-items:start;}
+  .samples>div{min-width:0;}
+  .board{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .bbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .bbar b{font-size:14px;font-weight:800;}
+  .bbar span{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .board .in{padding:18px;}
+  .plates,.concepts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+  .plates>div,.concepts>div{min-width:0;}
+  .plates svg{display:block;width:100%;height:auto;border:1px solid #DAD7D0;border-radius:8px;}
+  .concepts svg{display:block;width:100%;height:auto;}
+  .pcap{display:flex;align-items:center;gap:7px;margin-top:9px;font-size:12px;font-weight:700;line-height:1.25;}
+  .pcap i{width:14px;height:14px;border-radius:50%;flex:none;border:1px solid rgba(10,10,10,.15);}
+  .pcap small{display:block;font-family:'JetBrains Mono',monospace;font-weight:400;font-size:9.5px;color:var(--muted);}
+  .ccap{margin-top:9px;font-size:12.5px;font-weight:700;line-height:1.3;}
+  .ccap small{display:block;font-weight:400;font-size:11.5px;color:var(--muted);margin-top:2px;}
+  .tw{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+  .sheet{width:100%;min-width:430px;border-collapse:collapse;font-size:12.5px;}
+  .sheet th{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:left;font-weight:500;padding:0 8px 8px 0;border-bottom:1.5px solid var(--ink);}
+  .sheet td{padding:10px 8px 10px 0;border-bottom:1px solid #ECEAE5;color:var(--ink-soft);vertical-align:top;line-height:1.35;}
+  .sheet td:first-child{color:var(--ink);font-weight:700;}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;}
+  .chips span{display:inline-flex;align-items:center;gap:7px;font-family:'JetBrains Mono',monospace;font-size:10px;padding:4px 10px 4px 5px;border-radius:999px;background:var(--card);color:var(--ink-soft);}
+  .chips span i{width:14px;height:14px;border-radius:50%;border:1px solid rgba(10,10,10,.15);}
+  .rules{list-style:none;margin-top:16px;}
+  .rules li{position:relative;padding-left:16px;font-size:12.5px;color:var(--ink-soft);line-height:1.45;margin-bottom:6px;}
+  .rules li:before{content:"";position:absolute;left:0;top:8px;width:7px;height:1.5px;background:var(--blue);}
+  .rules li b{color:var(--ink);}
+  .fine{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted);margin-top:14px;line-height:1.5;}
+
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;line-height:1.15;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide b{color:var(--cream);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .note{margin-top:28px;font-size:15px;color:var(--muted);max-width:820px;}
+  .note b{color:var(--ink);font-weight:600;}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .close .cta{margin-top:40px;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+
+  .ms.two{grid-template-columns:repeat(2,1fr);max-width:820px;}
+  .close .pill{white-space:normal;text-align:center;max-width:100%;}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .ask{grid-template-columns:1fr 1fr;}
+    .pains,.pains.three,.get,.yes,.tiers,.ms,.ms.two{grid-template-columns:1fr;}
+    .yes .wide{grid-column:auto;}
+    .tier.feat{transform:none;}
+    .tier .who{min-height:0;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+    .tees{grid-template-columns:repeat(2,1fr);}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.ask>div{padding:26px;}
+    .tier{padding:28px 26px;}
+    .roinote{padding:28px;}
+    .topbar .pill.client{white-space:normal;text-align:center;}
+    .ask{grid-template-columns:1fr;}
+    .tees{gap:10px;}
+    .board .in{padding:14px;}
+    .plates,.concepts{gap:8px;}
+    .cta .pill{white-space:normal;text-align:center;}
+    .f2{display:none;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .tiers{grid-template-columns:repeat(3,1fr)!important;}
+    .pains{grid-template-columns:repeat(2,1fr)!important;}
+    .pains.three,.get{grid-template-columns:repeat(3,1fr)!important;}
+    .yes{grid-template-columns:repeat(2,1fr)!important;}
+    .ms.two{grid-template-columns:repeat(2,1fr)!important;}
+    .ask,.tees{grid-template-columns:repeat(4,1fr)!important;}
+    .samples{grid-template-columns:1fr 1fr!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .tier.feat{transform:none;}
+    section{padding:34px 0;break-inside:avoid;}
+    .tier,.find,.roinote,.board,.teecard,.phone,.get>div,.yes>div,.ask>div,.ms>div{break-inside:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Available to start this week</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Proposal for Campervan Brands · Themed event T-shirt design</span>
+    <h1>The logo is done.<br>Make it a <span class="serif blue">themed tee</span>,<br>that people <span class="serif coral">wear again</span>.</h1>
+    <p class="subhead">Hi Mark. You have an event logo and a concept, and you need them turned into <strong>one cohesive T-shirt design that is ready for production</strong>. My way of doing that: the logo becomes one part of a themed design across the <strong>front chest, a large back print and the sleeve</strong>, drawn in spot colours your printer can run, in <strong>two tee colours</strong>, with a spec sheet that tells the printer the size and position of every print.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">See the sample tee</a>
+      <a class="pill ghost" href="#invest">See the three options</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">3</div><div class="l">themed concepts from your logo and concept, before any final artwork is drawn</div></div>
+    <div class="stat"><div class="n">3</div><div class="l">print placements designed as one set: front chest, back and sleeve</div></div>
+    <div class="stat"><div class="n">2</div><div class="l">tee colourways, each with its own ink set, so the print works on light and dark</div></div>
+    <div class="stat"><div class="n">7 days</div><div class="l">working days from your logo and concept to print files, on the recommended option</div></div>
+  </div>
+
+  <div class="ask">
+    <div><div class="k">I need from you · 01</div><b>The event and the theme</b><p>Your post does not name the event or the theme. Send the name, the date, the audience and the concept in a few lines.</p></div>
+    <div><div class="k">I need from you · 02</div><b>The logo as a vector file</b><p>AI, EPS, SVG or PDF. If you only have a PNG, send it and I will tell you on day one whether it needs a redraw.</p></div>
+    <div><div class="k">I need from you · 03</div><b>The printer and the method</b><p>Screen print, DTG or DTF, the tee colours you have in mind and a rough quantity. They set the ink count and the file format.</p></div>
+    <div class="straight"><div class="k">The honest part</div><b>Samples, not event merch clients</b><p>I have not designed merchandise for an event client before. What I can show is apparel sample work with flats and print specs, linked in section 06, and the sample tee on this page.</p></div>
+  </div>
+
+  <div class="divider"><span>FRONT · BACK · SLEEVE · SPOT COLOURS · SPEC SHEET</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Your problem</span>
+    <h2>A logo is not yet <span class="serif coral">a T-shirt</span>.</h2>
+    <div class="quote">
+      <p>"I need a designer to transform an existing event logo and concept into a cohesive themed T-shirt design. The final artwork should translate the event identity clearly for apparel use."</p>
+      <span>Your post on Behance</span>
+    </div>
+    <div class="pains three">
+      <div class="find">
+        <div class="k">Pain 01</div>
+        <h3>A logo on a tee reads as a staff shirt</h3>
+        <p>You asked for a "cohesive themed" design, not the logo on a shirt. When the logo is placed on the chest and nothing else is designed around it, the result looks like a uniform, and guests leave it in a drawer after the event.</p>
+        <div class="cost">Cost today: <b>shirts that are worn for one day</b>, and an event identity nobody sees again.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 02</div>
+        <h3>The file is not ready for the press</h3>
+        <p>You need an "apparel design file suitable for production". Artwork often reaches the printer in RGB, with gradients, too many colours, or thin lines and small type that fill in when printed on fabric.</p>
+        <div class="cost">Cost today: <b>a printer who sends the file back</b>, or redraws it and charges for the time.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 03</div>
+        <h3>Size and placement are left to a guess</h3>
+        <p>"Print-ready" also means the printer knows where each print goes. Without written sizes and positions for the front, back and sleeve, the print shop decides, and the shirt may not match the mockup you approved.</p>
+        <div class="cost">Cost today: <b>a chest print that sits too low or a back print that is too small</b>, found after the run.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · The fix</span>
+    <h2>One pain, <span class="serif blue">one answer</span>, no extras.</h2>
+    <div class="fix">
+      <div class="frow h"><div>What hurts</div><div></div><div>What removes it</div></div>
+      <div class="frow"><div class="p">Logo on a tee reads as a staff shirt<small>Pain 01</small></div><div class="ar">→</div><div class="s"><b>Three themed concepts built around your logo.</b> Each one takes your concept and turns it into illustration, lettering and layout for the front, back and sleeve. Your logo keeps its place and its shape. You pick one concept and I take it to final.</div></div>
+      <div class="frow"><div class="p">File not ready for the press<small>Pain 02</small></div><div class="ar">→</div><div class="s"><b>Vector artwork in spot colours, with separations.</b> A set number of inks, no gradients, minimum line widths and type sizes checked on every colour, and one separation per ink. Delivered as AI, PDF and SVG, plus PNG for mockups.</div></div>
+      <div class="frow"><div class="p">Size and placement guessed<small>Pain 03</small></div><div class="ar">→</div><div class="s"><b>A placement and size spec for the printer.</b> One page with the width, height and position of each print, the ink colours per tee colour, and the print order. The mockups you approve and the printer's instructions come from the same file.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>ONE LOGO · ONE THEME · ONE TEE</span></div>
+
+  <section id="result">
+    <span class="label">04 · The end result</span>
+    <h2>What the event tee looks like, <span class="serif blue">on a sample</span>.</h2>
+    <p class="lede">Everything below is a <strong>sample drawn for this proposal</strong>. "Dusty Roads Van Meet" is an invented stand-in event, not yours and not client work, and the dashed box marks where <strong>your real logo</strong> goes. The point is to show the deliverables: the placements, the two colourways, the separations and the spec sheet.</p>
+
+    <div class="blockgap">
+      <div class="mockcap">Sample tee · stand-in event · front chest, back and sleeve · 2 colourways</div>
+      <div class="tees">
+        <div class="teecard"><svg viewBox="0 0 420 322" role="img" aria-label="Bone tee, front, with chest print and sleeve mark">
+<path d="M110,40 L160,22 Q210,48 260,22 L310,40 L360,100 L312,128 L300,112 L300,300 L120,300 L120,112 L108,128 L60,100 Z" fill="#EDE6D6" stroke="#2B2B2B" stroke-width="3" stroke-linejoin="round"/>
+<path d="M160,22 Q210,60 260,22" fill="none" stroke="#2B2B2B" stroke-width="3"/>
+<g transform="translate(232,84)">
+<rect x="0" y="0" width="52" height="18" rx="3" fill="none" stroke="#1E2A4A" stroke-width="1.4" stroke-dasharray="3 2"/>
+<text x="26" y="11.6" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="6" textLength="38" lengthAdjust="spacingAndGlyphs" fill="#1E2A4A">YOUR LOGO</text>
+<text x="26" y="27" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="5" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#C4552D">VAN MEET · 2027</text>
+</g>
+<g transform="translate(86,90)">
+<circle cx="0" cy="0" r="10" fill="#E3A62B"/><polygon points="-9,4 -3,-5 1,0 5,-7 9,4" fill="#C4552D"/>
+</g>
+</svg><div class="cap"><b>Bone · front</b>Left chest + sleeve mark</div></div>
+        <div class="teecard"><svg viewBox="0 0 420 322" role="img" aria-label="Bone tee, back, with large themed print">
+<path d="M110,40 L160,22 Q210,34 260,22 L310,40 L360,100 L312,128 L300,112 L300,300 L120,300 L120,112 L108,128 L60,100 Z" fill="#EDE6D6" stroke="#2B2B2B" stroke-width="3" stroke-linejoin="round"/>
+<path d="M160,22 Q210,44 260,22" fill="none" stroke="#2B2B2B" stroke-width="1.6" opacity=".55"/>
+<g transform="translate(145,62)"><rect x="40" y="0" width="50" height="15" rx="3" fill="none" stroke="#1E2A4A" stroke-width="1.2" stroke-dasharray="3 2"/>
+<text x="65" y="9.8" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="4.6" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#1E2A4A">YOUR EVENT LOGO</text>
+<circle cx="65" cy="72" r="42" fill="#E3A62B"/>
+<rect x="20" y="86" width="90" height="3" fill="#EDE6D6"/><rect x="20" y="93" width="90" height="3.5" fill="#EDE6D6"/><rect x="20" y="101" width="90" height="4" fill="#EDE6D6"/><rect x="20" y="109" width="90" height="5.5" fill="#EDE6D6"/>
+<polygon points="24,86 46,50 57,66 74,40 106,86" fill="#C4552D"/>
+<rect x="44" y="75" width="38" height="7" rx="2" fill="#1E2A4A"/>
+<rect x="38" y="80" width="56" height="22" rx="5" fill="#1E2A4A"/>
+<rect x="43" y="84" width="12" height="8" rx="1.5" fill="#EDE6D6"/><rect x="58" y="84" width="12" height="8" rx="1.5" fill="#EDE6D6"/><rect x="73" y="84" width="16" height="8" rx="1.5" fill="#EDE6D6"/>
+<rect x="38" y="95" width="56" height="1.5" fill="#EDE6D6"/>
+<circle cx="51" cy="103" r="6" fill="#1E2A4A"/><circle cx="51" cy="103" r="2.2" fill="#EDE6D6"/>
+<circle cx="82" cy="103" r="6" fill="#1E2A4A"/><circle cx="82" cy="103" r="2.2" fill="#EDE6D6"/>
+<text x="65" y="139" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="19" textLength="124" lengthAdjust="spacingAndGlyphs" fill="#1E2A4A">DUSTY ROADS</text>
+<text x="65" y="151" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="7" textLength="108" lengthAdjust="spacingAndGlyphs" fill="#C4552D">VAN MEET · SUMMER 2027</text>
+<rect x="3" y="157" width="124" height="1.6" fill="#C4552D"/>
+<text x="65" y="168" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="5.2" textLength="124" lengthAdjust="spacingAndGlyphs" fill="#1E2A4A">THREE DAYS · ONE FIELD · EVERY KIND OF VAN</text></g>
+</svg><div class="cap"><b>Bone · back</b>Main print · 3 inks</div></div>
+        <div class="teecard"><svg viewBox="0 0 420 322" role="img" aria-label="Navy tee, front, with chest print and sleeve mark">
+<path d="M110,40 L160,22 Q210,48 260,22 L310,40 L360,100 L312,128 L300,112 L300,300 L120,300 L120,112 L108,128 L60,100 Z" fill="#1E2A4A" stroke="#2B2B2B" stroke-width="3" stroke-linejoin="round"/>
+<path d="M160,22 Q210,60 260,22" fill="none" stroke="#2B2B2B" stroke-width="3"/>
+<g transform="translate(232,84)">
+<rect x="0" y="0" width="52" height="18" rx="3" fill="none" stroke="#EDE6D6" stroke-width="1.4" stroke-dasharray="3 2"/>
+<text x="26" y="11.6" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="6" textLength="38" lengthAdjust="spacingAndGlyphs" fill="#EDE6D6">YOUR LOGO</text>
+<text x="26" y="27" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="5" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#DB6A3F">VAN MEET · 2027</text>
+</g>
+<g transform="translate(86,90)">
+<circle cx="0" cy="0" r="10" fill="#E3A62B"/><polygon points="-9,4 -3,-5 1,0 5,-7 9,4" fill="#DB6A3F"/>
+</g>
+</svg><div class="cap"><b>Navy · front</b>Left chest + sleeve mark</div></div>
+        <div class="teecard"><svg viewBox="0 0 420 322" role="img" aria-label="Navy tee, back, with large themed print">
+<path d="M110,40 L160,22 Q210,34 260,22 L310,40 L360,100 L312,128 L300,112 L300,300 L120,300 L120,112 L108,128 L60,100 Z" fill="#1E2A4A" stroke="#2B2B2B" stroke-width="3" stroke-linejoin="round"/>
+<path d="M160,22 Q210,44 260,22" fill="none" stroke="#2B2B2B" stroke-width="1.6" opacity=".55"/>
+<g transform="translate(145,62)"><rect x="40" y="0" width="50" height="15" rx="3" fill="none" stroke="#EDE6D6" stroke-width="1.2" stroke-dasharray="3 2"/>
+<text x="65" y="9.8" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="4.6" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#EDE6D6">YOUR EVENT LOGO</text>
+<circle cx="65" cy="72" r="42" fill="#E3A62B"/>
+<rect x="20" y="86" width="90" height="3" fill="#1E2A4A"/><rect x="20" y="93" width="90" height="3.5" fill="#1E2A4A"/><rect x="20" y="101" width="90" height="4" fill="#1E2A4A"/><rect x="20" y="109" width="90" height="5.5" fill="#1E2A4A"/>
+<polygon points="24,86 46,50 57,66 74,40 106,86" fill="#DB6A3F"/>
+<rect x="44" y="75" width="38" height="7" rx="2" fill="#EDE6D6"/>
+<rect x="38" y="80" width="56" height="22" rx="5" fill="#EDE6D6"/>
+<rect x="43" y="84" width="12" height="8" rx="1.5" fill="#1E2A4A"/><rect x="58" y="84" width="12" height="8" rx="1.5" fill="#1E2A4A"/><rect x="73" y="84" width="16" height="8" rx="1.5" fill="#1E2A4A"/>
+<rect x="38" y="95" width="56" height="1.5" fill="#1E2A4A"/>
+<circle cx="51" cy="103" r="6" fill="#EDE6D6"/><circle cx="51" cy="103" r="2.2" fill="#1E2A4A"/>
+<circle cx="82" cy="103" r="6" fill="#EDE6D6"/><circle cx="82" cy="103" r="2.2" fill="#1E2A4A"/>
+<text x="65" y="139" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="19" textLength="124" lengthAdjust="spacingAndGlyphs" fill="#EDE6D6">DUSTY ROADS</text>
+<text x="65" y="151" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="7" textLength="108" lengthAdjust="spacingAndGlyphs" fill="#DB6A3F">VAN MEET · SUMMER 2027</text>
+<rect x="3" y="157" width="124" height="1.6" fill="#DB6A3F"/>
+<text x="65" y="168" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="5.2" textLength="124" lengthAdjust="spacingAndGlyphs" fill="#EDE6D6">THREE DAYS · ONE FIELD · EVERY KIND OF VAN</text></g>
+</svg><div class="cap"><b>Navy · back</b>Same art · inks swapped</div></div>
+      </div>
+    </div>
+
+    <div class="samples">
+      <div>
+        <div class="mockcap">Milestone 1 · three concepts from one logo</div>
+        <div class="board">
+          <div class="bbar"><b>Concept sheet · back print</b><span>Sample · pick one</span></div>
+          <div class="in">
+            <div class="concepts">
+              <div><svg viewBox="0 0 150 196" role="img" aria-label="Concept A, sunset badge"><rect width="150" height="196" rx="10" fill="#EDE6D6"/><g transform="translate(10,14)"><rect x="40" y="0" width="50" height="15" rx="3" fill="none" stroke="#1E2A4A" stroke-width="1.2" stroke-dasharray="3 2"/>
+<text x="65" y="9.8" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="4.6" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#1E2A4A">YOUR EVENT LOGO</text>
+<circle cx="65" cy="72" r="42" fill="#E3A62B"/>
+<rect x="20" y="86" width="90" height="3" fill="#EDE6D6"/><rect x="20" y="93" width="90" height="3.5" fill="#EDE6D6"/><rect x="20" y="101" width="90" height="4" fill="#EDE6D6"/><rect x="20" y="109" width="90" height="5.5" fill="#EDE6D6"/>
+<polygon points="24,86 46,50 57,66 74,40 106,86" fill="#C4552D"/>
+<rect x="44" y="75" width="38" height="7" rx="2" fill="#1E2A4A"/>
+<rect x="38" y="80" width="56" height="22" rx="5" fill="#1E2A4A"/>
+<rect x="43" y="84" width="12" height="8" rx="1.5" fill="#EDE6D6"/><rect x="58" y="84" width="12" height="8" rx="1.5" fill="#EDE6D6"/><rect x="73" y="84" width="16" height="8" rx="1.5" fill="#EDE6D6"/>
+<rect x="38" y="95" width="56" height="1.5" fill="#EDE6D6"/>
+<circle cx="51" cy="103" r="6" fill="#1E2A4A"/><circle cx="51" cy="103" r="2.2" fill="#EDE6D6"/>
+<circle cx="82" cy="103" r="6" fill="#1E2A4A"/><circle cx="82" cy="103" r="2.2" fill="#EDE6D6"/>
+<text x="65" y="139" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="19" textLength="124" lengthAdjust="spacingAndGlyphs" fill="#1E2A4A">DUSTY ROADS</text>
+<text x="65" y="151" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="7" textLength="108" lengthAdjust="spacingAndGlyphs" fill="#C4552D">VAN MEET · SUMMER 2027</text>
+<rect x="3" y="157" width="124" height="1.6" fill="#C4552D"/>
+<text x="65" y="168" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="5.2" textLength="124" lengthAdjust="spacingAndGlyphs" fill="#1E2A4A">THREE DAYS · ONE FIELD · EVERY KIND OF VAN</text></g></svg><div class="ccap">A · Sunset badge<small>Illustration led</small></div></div>
+              <div><svg viewBox="0 0 150 196" role="img" aria-label="Concept B, route map"><rect width="150" height="196" rx="10" fill="#EDE6D6"/>
+<rect x="50" y="14" width="50" height="15" rx="3" fill="none" stroke="#1E2A4A" stroke-width="1.2" stroke-dasharray="3 2"/><text x="75.0" y="23.3" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="4.6" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#1E2A4A">YOUR EVENT LOGO</text>
+<path d="M30,52 C80,40 122,62 80,84 S28,112 76,124 S126,136 112,150" fill="none" stroke="#C4552D" stroke-width="2.6" stroke-dasharray="1 6" stroke-linecap="round"/>
+<circle cx="30" cy="52" r="6" fill="#E3A62B" stroke="#1E2A4A" stroke-width="1.6"/><circle cx="80" cy="84" r="6" fill="#E3A62B" stroke="#1E2A4A" stroke-width="1.6"/><circle cx="76" cy="124" r="6" fill="#E3A62B" stroke="#1E2A4A" stroke-width="1.6"/>
+<polygon points="112,140 118,156 106,156" fill="#1E2A4A"/>
+<text x="42" y="50" font-family="Inter, sans-serif" font-weight="700" font-size="5.4" fill="#1E2A4A">GATES OPEN</text>
+<text x="92" y="92" font-family="Inter, sans-serif" font-weight="700" font-size="5.4" fill="#1E2A4A">CAMP</text>
+<text x="20" y="134" font-family="Inter, sans-serif" font-weight="700" font-size="5.4" fill="#1E2A4A">MAIN FIELD</text>
+<text x="75" y="180" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="15" textLength="120" lengthAdjust="spacingAndGlyphs" fill="#1E2A4A">DUSTY ROADS 2027</text>
+</svg><div class="ccap">B · Route map<small>The event as a journey</small></div></div>
+              <div><svg viewBox="0 0 150 196" role="img" aria-label="Concept C, type stack"><rect width="150" height="196" rx="10" fill="#EDE6D6"/>
+<path d="M45,52 A30,30 0 0 1 105,52 Z" fill="#E3A62B"/>
+<rect x="15" y="56" width="120" height="2" fill="#C4552D"/>
+<text x="75" y="92" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="36" textLength="120" lengthAdjust="spacingAndGlyphs" fill="#1E2A4A">DUSTY</text>
+<text x="75" y="124" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="36" textLength="120" lengthAdjust="spacingAndGlyphs" fill="#C4552D">ROADS</text>
+<text x="75" y="144" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="15" textLength="120" lengthAdjust="spacingAndGlyphs" fill="#1E2A4A">VAN MEET 2027</text>
+<rect x="50" y="160" width="50" height="15" rx="3" fill="none" stroke="#1E2A4A" stroke-width="1.2" stroke-dasharray="3 2"/><text x="75.0" y="169.3" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="4.6" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#1E2A4A">YOUR EVENT LOGO</text>
+</svg><div class="ccap">C · Type stack<small>Lettering led</small></div></div>
+            </div>
+            <p class="fine">Each concept keeps the logo area intact. The one you choose is developed into the front, back and sleeve set above.</p>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="mockcap">Before · what this replaces</div>
+        <div class="tees" style="grid-template-columns:1fr 1fr">
+          <div class="teecard was"><svg viewBox="0 0 420 322" role="img" aria-label="Before: a logo centred on a plain tee">
+<path d="M110,40 L160,22 Q210,48 260,22 L310,40 L360,100 L312,128 L300,112 L300,300 L120,300 L120,112 L108,128 L60,100 Z" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="3" stroke-linejoin="round"/>
+<path d="M160,22 Q210,60 260,22" fill="none" stroke="#2B2B2B" stroke-width="3"/>
+<rect x="160" y="110" width="100" height="56" rx="6" fill="none" stroke="#7B7770" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="210" y="142" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="11" fill="#7B7770">YOUR LOGO</text>
+</svg><div class="cap"><b>Logo dropped on a tee</b>One print, no theme</div></div>
+          <div class="teecard"><svg viewBox="0 0 420 322" role="img" aria-label="The themed back print again, for comparison">
+<path d="M110,40 L160,22 Q210,34 260,22 L310,40 L360,100 L312,128 L300,112 L300,300 L120,300 L120,112 L108,128 L60,100 Z" fill="#EDE6D6" stroke="#2B2B2B" stroke-width="3" stroke-linejoin="round"/>
+<path d="M160,22 Q210,44 260,22" fill="none" stroke="#2B2B2B" stroke-width="1.6" opacity=".55"/>
+<g transform="translate(145,62)"><rect x="40" y="0" width="50" height="15" rx="3" fill="none" stroke="#1E2A4A" stroke-width="1.2" stroke-dasharray="3 2"/>
+<text x="65" y="9.8" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="4.6" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#1E2A4A">YOUR EVENT LOGO</text>
+<circle cx="65" cy="72" r="42" fill="#E3A62B"/>
+<rect x="20" y="86" width="90" height="3" fill="#EDE6D6"/><rect x="20" y="93" width="90" height="3.5" fill="#EDE6D6"/><rect x="20" y="101" width="90" height="4" fill="#EDE6D6"/><rect x="20" y="109" width="90" height="5.5" fill="#EDE6D6"/>
+<polygon points="24,86 46,50 57,66 74,40 106,86" fill="#C4552D"/>
+<rect x="44" y="75" width="38" height="7" rx="2" fill="#1E2A4A"/>
+<rect x="38" y="80" width="56" height="22" rx="5" fill="#1E2A4A"/>
+<rect x="43" y="84" width="12" height="8" rx="1.5" fill="#EDE6D6"/><rect x="58" y="84" width="12" height="8" rx="1.5" fill="#EDE6D6"/><rect x="73" y="84" width="16" height="8" rx="1.5" fill="#EDE6D6"/>
+<rect x="38" y="95" width="56" height="1.5" fill="#EDE6D6"/>
+<circle cx="51" cy="103" r="6" fill="#1E2A4A"/><circle cx="51" cy="103" r="2.2" fill="#EDE6D6"/>
+<circle cx="82" cy="103" r="6" fill="#1E2A4A"/><circle cx="82" cy="103" r="2.2" fill="#EDE6D6"/>
+<text x="65" y="139" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="19" textLength="124" lengthAdjust="spacingAndGlyphs" fill="#1E2A4A">DUSTY ROADS</text>
+<text x="65" y="151" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="7" textLength="108" lengthAdjust="spacingAndGlyphs" fill="#C4552D">VAN MEET · SUMMER 2027</text>
+<rect x="3" y="157" width="124" height="1.6" fill="#C4552D"/>
+<text x="65" y="168" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="5.2" textLength="124" lengthAdjust="spacingAndGlyphs" fill="#1E2A4A">THREE DAYS · ONE FIELD · EVERY KIND OF VAN</text></g>
+</svg><div class="cap"><b>The event tee</b>Logo inside a themed design</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="samples">
+      <div>
+        <div class="mockcap">Screen-print separations · one plate per ink</div>
+        <div class="board">
+          <div class="bbar"><b>Back print · 3 spot colours</b><span>Bone colourway · sample</span></div>
+          <div class="in">
+            <div class="plates">
+              <div><svg viewBox="0 0 150 200" role="img" aria-label="Separation plate 1"><rect width="150" height="200" fill="#fff"/><g transform="translate(9,9)" stroke="#141414" stroke-width=".8" fill="none"><circle r="3.2"/><path d="M-5.5,0 H5.5 M0,-5.5 V5.5"/></g><g transform="translate(141,9)" stroke="#141414" stroke-width=".8" fill="none"><circle r="3.2"/><path d="M-5.5,0 H5.5 M0,-5.5 V5.5"/></g><g transform="translate(9,191)" stroke="#141414" stroke-width=".8" fill="none"><circle r="3.2"/><path d="M-5.5,0 H5.5 M0,-5.5 V5.5"/></g><g transform="translate(141,191)" stroke="#141414" stroke-width=".8" fill="none"><circle r="3.2"/><path d="M-5.5,0 H5.5 M0,-5.5 V5.5"/></g><g transform="translate(10,16)"><rect x="40" y="0" width="50" height="15" rx="3" fill="none" stroke="#141414" stroke-width="1.2" stroke-dasharray="3 2"/>
+<text x="65" y="9.8" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="4.6" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#141414">YOUR EVENT LOGO</text>
+<circle cx="65" cy="72" r="42" fill="#fff"/>
+<rect x="20" y="86" width="90" height="3" fill="#fff"/><rect x="20" y="93" width="90" height="3.5" fill="#fff"/><rect x="20" y="101" width="90" height="4" fill="#fff"/><rect x="20" y="109" width="90" height="5.5" fill="#fff"/>
+<polygon points="24,86 46,50 57,66 74,40 106,86" fill="#fff"/>
+<rect x="44" y="75" width="38" height="7" rx="2" fill="#141414"/>
+<rect x="38" y="80" width="56" height="22" rx="5" fill="#141414"/>
+<rect x="43" y="84" width="12" height="8" rx="1.5" fill="#fff"/><rect x="58" y="84" width="12" height="8" rx="1.5" fill="#fff"/><rect x="73" y="84" width="16" height="8" rx="1.5" fill="#fff"/>
+<rect x="38" y="95" width="56" height="1.5" fill="#fff"/>
+<circle cx="51" cy="103" r="6" fill="#141414"/><circle cx="51" cy="103" r="2.2" fill="#fff"/>
+<circle cx="82" cy="103" r="6" fill="#141414"/><circle cx="82" cy="103" r="2.2" fill="#fff"/>
+<text x="65" y="139" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="19" textLength="124" lengthAdjust="spacingAndGlyphs" fill="#141414">DUSTY ROADS</text>
+<text x="65" y="151" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="7" textLength="108" lengthAdjust="spacingAndGlyphs" fill="#fff">VAN MEET · SUMMER 2027</text>
+<rect x="3" y="157" width="124" height="1.6" fill="#fff"/>
+<text x="65" y="168" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="5.2" textLength="124" lengthAdjust="spacingAndGlyphs" fill="#141414">THREE DAYS · ONE FIELD · EVERY KIND OF VAN</text></g></svg><div class="pcap"><i style="background:#1E2A4A"></i><span>Ink 1 · Navy<small>Van, lettering</small></span></div></div>
+              <div><svg viewBox="0 0 150 200" role="img" aria-label="Separation plate 2"><rect width="150" height="200" fill="#fff"/><g transform="translate(9,9)" stroke="#141414" stroke-width=".8" fill="none"><circle r="3.2"/><path d="M-5.5,0 H5.5 M0,-5.5 V5.5"/></g><g transform="translate(141,9)" stroke="#141414" stroke-width=".8" fill="none"><circle r="3.2"/><path d="M-5.5,0 H5.5 M0,-5.5 V5.5"/></g><g transform="translate(9,191)" stroke="#141414" stroke-width=".8" fill="none"><circle r="3.2"/><path d="M-5.5,0 H5.5 M0,-5.5 V5.5"/></g><g transform="translate(141,191)" stroke="#141414" stroke-width=".8" fill="none"><circle r="3.2"/><path d="M-5.5,0 H5.5 M0,-5.5 V5.5"/></g><g transform="translate(10,16)"><rect x="40" y="0" width="50" height="15" rx="3" fill="none" stroke="#fff" stroke-width="1.2" stroke-dasharray="3 2"/>
+<text x="65" y="9.8" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="4.6" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#fff">YOUR EVENT LOGO</text>
+<circle cx="65" cy="72" r="42" fill="#fff"/>
+<rect x="20" y="86" width="90" height="3" fill="#fff"/><rect x="20" y="93" width="90" height="3.5" fill="#fff"/><rect x="20" y="101" width="90" height="4" fill="#fff"/><rect x="20" y="109" width="90" height="5.5" fill="#fff"/>
+<polygon points="24,86 46,50 57,66 74,40 106,86" fill="#141414"/>
+<rect x="44" y="75" width="38" height="7" rx="2" fill="#fff"/>
+<rect x="38" y="80" width="56" height="22" rx="5" fill="#fff"/>
+<rect x="43" y="84" width="12" height="8" rx="1.5" fill="#fff"/><rect x="58" y="84" width="12" height="8" rx="1.5" fill="#fff"/><rect x="73" y="84" width="16" height="8" rx="1.5" fill="#fff"/>
+<rect x="38" y="95" width="56" height="1.5" fill="#fff"/>
+<circle cx="51" cy="103" r="6" fill="#fff"/><circle cx="51" cy="103" r="2.2" fill="#fff"/>
+<circle cx="82" cy="103" r="6" fill="#fff"/><circle cx="82" cy="103" r="2.2" fill="#fff"/>
+<text x="65" y="139" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="19" textLength="124" lengthAdjust="spacingAndGlyphs" fill="#fff">DUSTY ROADS</text>
+<text x="65" y="151" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="7" textLength="108" lengthAdjust="spacingAndGlyphs" fill="#141414">VAN MEET · SUMMER 2027</text>
+<rect x="3" y="157" width="124" height="1.6" fill="#141414"/>
+<text x="65" y="168" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="5.2" textLength="124" lengthAdjust="spacingAndGlyphs" fill="#fff">THREE DAYS · ONE FIELD · EVERY KIND OF VAN</text></g></svg><div class="pcap"><i style="background:#C4552D"></i><span>Ink 2 · Rust<small>Hills, rule, date</small></span></div></div>
+              <div><svg viewBox="0 0 150 200" role="img" aria-label="Separation plate 3"><rect width="150" height="200" fill="#fff"/><g transform="translate(9,9)" stroke="#141414" stroke-width=".8" fill="none"><circle r="3.2"/><path d="M-5.5,0 H5.5 M0,-5.5 V5.5"/></g><g transform="translate(141,9)" stroke="#141414" stroke-width=".8" fill="none"><circle r="3.2"/><path d="M-5.5,0 H5.5 M0,-5.5 V5.5"/></g><g transform="translate(9,191)" stroke="#141414" stroke-width=".8" fill="none"><circle r="3.2"/><path d="M-5.5,0 H5.5 M0,-5.5 V5.5"/></g><g transform="translate(141,191)" stroke="#141414" stroke-width=".8" fill="none"><circle r="3.2"/><path d="M-5.5,0 H5.5 M0,-5.5 V5.5"/></g><g transform="translate(10,16)"><rect x="40" y="0" width="50" height="15" rx="3" fill="none" stroke="#fff" stroke-width="1.2" stroke-dasharray="3 2"/>
+<text x="65" y="9.8" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="4.6" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#fff">YOUR EVENT LOGO</text>
+<circle cx="65" cy="72" r="42" fill="#141414"/>
+<rect x="20" y="86" width="90" height="3" fill="#fff"/><rect x="20" y="93" width="90" height="3.5" fill="#fff"/><rect x="20" y="101" width="90" height="4" fill="#fff"/><rect x="20" y="109" width="90" height="5.5" fill="#fff"/>
+<polygon points="24,86 46,50 57,66 74,40 106,86" fill="#fff"/>
+<rect x="44" y="75" width="38" height="7" rx="2" fill="#fff"/>
+<rect x="38" y="80" width="56" height="22" rx="5" fill="#fff"/>
+<rect x="43" y="84" width="12" height="8" rx="1.5" fill="#fff"/><rect x="58" y="84" width="12" height="8" rx="1.5" fill="#fff"/><rect x="73" y="84" width="16" height="8" rx="1.5" fill="#fff"/>
+<rect x="38" y="95" width="56" height="1.5" fill="#fff"/>
+<circle cx="51" cy="103" r="6" fill="#fff"/><circle cx="51" cy="103" r="2.2" fill="#fff"/>
+<circle cx="82" cy="103" r="6" fill="#fff"/><circle cx="82" cy="103" r="2.2" fill="#fff"/>
+<text x="65" y="139" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="19" textLength="124" lengthAdjust="spacingAndGlyphs" fill="#fff">DUSTY ROADS</text>
+<text x="65" y="151" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="7" textLength="108" lengthAdjust="spacingAndGlyphs" fill="#fff">VAN MEET · SUMMER 2027</text>
+<rect x="3" y="157" width="124" height="1.6" fill="#fff"/>
+<text x="65" y="168" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="5.2" textLength="124" lengthAdjust="spacingAndGlyphs" fill="#fff">THREE DAYS · ONE FIELD · EVERY KIND OF VAN</text></g></svg><div class="pcap"><i style="background:#E3A62B"></i><span>Ink 3 · Mustard<small>Sun</small></span></div></div>
+            </div>
+            <p class="fine">Each plate prints solid, with registration marks. Shapes that sit under another ink are knocked out so colours do not stack.</p>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="mockcap">Printer spec sheet · free on the recommended option</div>
+        <div class="board">
+          <div class="bbar"><b>Placement and size spec</b><span>1 page · PDF</span></div>
+          <div class="in">
+            <div class="tw">
+              <table class="sheet">
+                <tr><th>Print</th><th>Size</th><th>Position</th><th>Inks</th></tr>
+                <tr><td>Front, left chest</td><td>9 cm wide</td><td>8 cm below the collar seam, centred on the left chest</td><td>2</td></tr>
+                <tr><td>Back, main</td><td>30 x 39 cm</td><td>8 cm below the collar seam, centred</td><td>3</td></tr>
+                <tr><td>Sleeve, left</td><td>6 cm wide</td><td>3 cm above the hem, centred</td><td>2</td></tr>
+              </table>
+            </div>
+            <div class="chips">
+              <span><i style="background:#1E2A4A"></i>Navy</span><span><i style="background:#C4552D"></i>Rust</span><span><i style="background:#E3A62B"></i>Mustard</span><span><i style="background:#EDE6D6"></i>Bone, on the navy tee</span>
+            </div>
+            <ul class="rules">
+              <li><b>Thinnest printed line:</b> 1 pt. Thinnest knocked-out line: 1.5 pt</li>
+              <li><b>Smallest type:</b> 8 pt, no hairline serifs</li>
+              <li><b>No gradients.</b> Solid spot colours, matched to your printer's ink book</li>
+              <li><b>Navy tee:</b> light inks marked for a white underbase</li>
+              <li><b>Files:</b> AI, PDF and SVG in vector, PNG at 300 dpi for mockups</li>
+            </ul>
+            <p class="fine">Sample values. The final sizes, ink references and limits are set with your printer before I draw the final artwork.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="roi">
+      <div class="rrow h"><div>What changes</div><div>Logo dropped on a tee</div><div>The event tee</div></div>
+      <div class="rrow"><div class="m">Where the logo sits<small>Your existing event logo, unchanged</small></div><div class="rv was">Alone</div><div class="rv now">Built in<span>PART OF A THEMED FRONT, BACK AND SLEEVE</span></div></div>
+      <div class="rrow"><div class="m">Directions you choose from<small>Before final artwork is drawn</small></div><div class="rv was">1</div><div class="rv now">3<span>THEMED CONCEPTS AT MILESTONE 1</span></div></div>
+      <div class="rrow"><div class="m">Colour in the file<small>What the printer has to work with</small></div><div class="rv was">RGB</div><div class="rv now">Spot inks<span>ONE SEPARATION PER INK, NO GRADIENTS</span></div></div>
+      <div class="rrow"><div class="m">Thin lines and small type<small>The details that fill in on fabric</small></div><div class="rv was">Unchecked</div><div class="rv now">Checked<span>MINIMUM WIDTHS ON EVERY INK</span></div></div>
+      <div class="rrow"><div class="m">Print size and position<small>Front, back and sleeve</small></div><div class="rv was">Guessed</div><div class="rv now">Written<span>ONE-PAGE SPEC FOR THE PRINTER</span></div></div>
+      <div class="rrow"><div class="m">Tee colours<small>Each with its own ink set</small></div><div class="rv was">1</div><div class="rv now">2<span>LIGHT AND DARK COLOURWAYS</span></div></div>
+    </div>
+    <div class="roinote">
+      <div class="k">The maths against your own budget</div>
+      <p>You posted <b>US$100 to 250</b>. The recommended option is <b>$180</b>, inside that range, and it covers both deliverables in your post, the print-ready themed artwork and the production file, plus the three concepts, the sleeve print, the second colourway and the printer spec. The artwork is a one-time cost: <b>on a run of 100 shirts it adds $1.80 to each one</b>, and the same files print the next run at no extra design cost.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">You get 01</div><b>A tee with a theme</b><p>Front chest, back and sleeve designed as one set around your logo and concept, in two colourways.</p></div>
+      <div><div class="k">You get 02</div><b>Files the printer can run</b><p>Vector artwork in spot colours with a separation per ink, checked for line width and type size.</p></div>
+      <div><div class="k">You get 03</div><b>A spec sheet for the print shop</b><p>Sizes, positions and ink colours on one page, so the printed shirt matches the mockup you approved.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · How the work runs</span>
+    <h2>Three steps, <span class="serif blue">seven working days</span>.</h2>
+    <p class="lede">This is the recommended option. You see <strong>three concepts on your real logo</strong> before any final artwork is drawn.</p>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Days 1 to 3 · brief and three concepts</h3>
+        <p>You send the logo, the concept and the printer details. I check the logo file, confirm the print method and ink count, and draw three directions.</p>
+        <ul>
+          <li><b>Logo check</b> on day one: vector or not, and what it needs for print</li>
+          <li><b>Three themed concepts</b>, each shown as a back print and a chest print on a tee</li>
+          <li><b>You pick one</b>, or one with parts of another</li>
+          <li><b>First release:</b> $80, after you have seen the three concepts</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Days 4 to 6 · final artwork</h3>
+        <p>The chosen concept is drawn to final as vector artwork, at print size, for all three placements.</p>
+        <ul>
+          <li><b>Front, back and sleeve</b> artwork at final size</li>
+          <li><b>Two colourways</b>, each with its own ink set</li>
+          <li><b>Two rounds of changes</b> on the chosen concept</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>Day 7 · separations, mockups and handover</h3>
+        <p>The approved artwork is prepared for the press and packaged for your printer.</p>
+        <ul>
+          <li><b>Screen-print separations</b> in spot colours, minimum line widths checked</li>
+          <li><b>Tee and model mockups</b> for your event page and socials</li>
+          <li><b>Placement and size spec</b> for the printer, plus the free printer spec sheet</li>
+          <li><b>Second release:</b> $100, on delivery of the final files</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>CONCEPTS · ARTWORK · SEPARATIONS</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Why this is an easy yes</span>
+    <h2>Low risk by <span class="serif blue">design</span>, not by promise.</h2>
+    <div class="yes">
+      <div><div class="k">The value maths</div><b>Inside your budget, and a one-time cost</b><p>$180 sits inside your $100 to 250 range. On a run of 100 shirts that is $1.80 a shirt, and reprints use the same files.</p></div>
+      <div><div class="k">What you keep</div><b>Every source file, in your name</b><p>Layered vector files, separations, mockups and the spec sheet are yours, with full rights to print, reprint and adapt them.</p></div>
+      <div><div class="k">The stop rule</div><b>$80 shows you three directions first</b><p>The first milestone is the three concepts on your real logo. If none of them is right, you stop there, keep the concept sheet, and the second $100 is never released.</p></div>
+      <div><div class="k">Real proof</div><b>Apparel samples you can open now</b><p>No event merchandise client yet, so here is what exists: a <a href="https://www.denvernocode.com/p/fariha-kids-apparel.html" target="_blank" rel="noopener" style="color:var(--blue)">kids apparel character system</a> with tee artwork and print specs, and a <a href="https://www.denvernocode.com/p/the-long-afternoon.html" target="_blank" rel="noopener" style="color:var(--blue)">linen collection sample</a> with flats and a tech pack. More work: behance.net/emeraldjnr.</p></div>
+      <div class="wide"><div class="k">Free on the recommended option</div><b>A printer spec sheet</b><p>Pick the event tee and the handover includes a one-page spec sheet for your print shop: the size of each print, where it sits on the shirt, and the ink colours for each tee colour. Hand it over with the files and the printer has nothing to guess.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Investment</span>
+    <h2>Three ways to do it. <span class="serif coral">Most people pick the middle.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Option 01</div>
+        <h3>Tee artwork</h3>
+        <div class="who">One design from your logo, front and back, ready to print.</div>
+        <div class="amt">$90</div>
+        <div class="cur">USD · fixed</div>
+        <ul>
+          <li>One front and back design from your logo</li>
+          <li>Print-ready artwork</li>
+          <li class="no">Three themed concepts to choose from</li>
+          <li class="no">Sleeve artwork and 2 colourways</li>
+          <li class="no">Screen-print separations</li>
+          <li class="no">Tee and model mockups</li>
+          <li class="no">Placement and size spec, printer spec sheet</li>
+        </ul>
+        <a class="btn" href="#next">Choose Tee artwork</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Option 02 · Recommended</div>
+        <h3>The event tee</h3>
+        <div class="who">The themed tee from your post, with everything the printer needs.</div>
+        <div class="amt">$180</div>
+        <div class="cur">USD · fixed · 2 milestones</div>
+        <ul>
+          <li>3 themed concepts from your logo and concept</li>
+          <li>Final front, back and sleeve artwork</li>
+          <li>2 colourways</li>
+          <li>Screen-print separations: spot colours, minimum line widths</li>
+          <li>Tee and model mockups</li>
+          <li>A placement and size spec for the printer</li>
+          <li>Free printer spec sheet: sizes, placements, ink colours</li>
+        </ul>
+        <a class="btn" href="#next">Choose the event tee</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Option 03</div>
+        <h3>Merch set</h3>
+        <div class="who">The event tee, carried onto the rest of the merchandise table.</div>
+        <div class="amt">$320</div>
+        <div class="cur">USD · fixed</div>
+        <ul>
+          <li>Everything in the event tee</li>
+          <li>Hoodie design</li>
+          <li>Cap design</li>
+          <li>Sticker designs</li>
+        </ul>
+        <a class="btn" href="#next">Choose Merch set</a>
+      </div>
+    </div>
+    <p class="note"><b>The event tee is released in two parts</b>, each one after you have seen the work:</p>
+    <div class="ms two">
+      <div><div class="k">MILESTONE 1 · $80</div><b>Three concepts</b><p>Three themed concepts built from your logo and concept, shown on a tee. You pick the one to take to final.</p></div>
+      <div><div class="k">MILESTONE 2 · $100</div><b>Final artwork and separations</b><p>Front, back and sleeve artwork in 2 colourways, separations, mockups, the placement spec and the printer spec sheet.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Next step</span>
+    <h2>Send the logo and <span class="serif" style="color:var(--yellow)">the concept</span>.</h2>
+    <p>Reply on Behance with the option you want, the event logo, and a few lines on the event and its theme. If you know the printer, the print method and the tee colours, add those too. <b>Three concepts on your real logo</b> come back within three working days.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/578435/Themed-Event-T-Shirt-Design-From-Existing-Logo-and-Concept" target="_blank" rel="noopener">Reply on Behance</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Valid 14 days · All amounts in USD · Updated 3 December 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>

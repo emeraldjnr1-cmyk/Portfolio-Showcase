@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Wesams Company · Marketing assets proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&family=Tajawal:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask>div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .samples .full{grid-column:1 / -1;}
+  .stack{display:flex;flex-direction:column;gap:26px;min-width:0;}
+  .stack>div{min-width:0;}
+  .kit{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .kbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .kbar b{font-size:14px;font-weight:800;}
+  .kbar span{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .kgrid{display:grid;grid-template-columns:1fr 1fr;}
+  .kgrid>div{padding:18px;border-bottom:1px solid #ECEAE5;min-width:0;}
+  .kgrid>div:nth-child(odd){border-right:1px solid #ECEAE5;}
+  .kk{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:10px;display:block;}
+  .krules ul{list-style:none;}
+  .krules li{position:relative;padding-left:16px;font-size:12px;color:var(--ink-soft);line-height:1.4;margin-bottom:6px;}
+  .krules li:before{content:"";position:absolute;left:0;top:7px;width:7px;height:1.5px;background:var(--b-acc);}
+  .krules li b{color:var(--ink);}
+  .cut{margin-top:12px;background:#151312;border-radius:14px;padding:10px 12px 12px;font-family:'JetBrains Mono',monospace;font-size:10px;color:#A39D95;}
+  .cut .row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;}
+  .cut .trk{display:flex;gap:3px;margin-top:8px;height:22px;}
+  .cut .trk i{border-radius:4px;}
+  .cut .trk.t2{height:12px;margin-top:4px;}
+  .spec{display:flex;flex-wrap:wrap;gap:6px;padding:10px 14px;border-top:1px solid #ECEAE5;}
+  .spec span{font-family:'JetBrains Mono',monospace;font-size:9.5px;padding:2px 8px;border-radius:999px;background:#E6E6FF;color:var(--blue);}
+  .spec span.g{background:#E3F2E7;color:#2C7540;}
+  /* END RESULT MOCKUPS · Ramadan stand-in campaign */
+  .R{--g:#12352F;--g2:#0A221E;--gold:#D8B36A;--paper:#F5EEDF;--rose:#C9907C;}
+  .ar{font-family:'Tajawal','Noto Sans Arabic','Geeza Pro',sans-serif;letter-spacing:0;}
+  .kvrow{display:grid;grid-template-columns:1fr .5625fr 1.6fr;gap:14px;align-items:start;margin-top:50px;}
+  .kvrow>div{min-width:0;}
+  .kvcol{display:flex;flex-direction:column;gap:12px;}
+  .kvtag{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:7px;}
+  .kv{container-type:inline-size;min-width:0;}
+  .kv .in{position:relative;overflow:hidden;border-radius:16px;background:radial-gradient(circle at 78% 12%,#1F574C 0,var(--g) 46%,var(--g2) 100%);color:var(--paper);display:flex;}
+  .kv .cres{position:absolute;color:var(--gold);pointer-events:none;}
+  .kv .tx{position:relative;z-index:1;min-width:0;}
+  .kv .tx small{display:block;font-family:'JetBrains Mono',monospace;letter-spacing:.14em;color:var(--gold);opacity:.85;}
+  .kv .ah{font-family:'Tajawal','Noto Sans Arabic','Geeza Pro',sans-serif;font-weight:800;line-height:1.2;color:var(--paper);}
+  .kv .ah.en{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-style:italic;line-height:1.02;}
+  .kv .of{font-family:'Tajawal','Noto Sans Arabic','Geeza Pro',sans-serif;font-weight:500;color:var(--gold);}
+  .kv .of.en{font-family:'Inter',sans-serif;font-weight:600;}
+  .kv .c{display:inline-block;background:var(--gold);color:var(--g2);font-family:'Tajawal','Noto Sans Arabic','Geeza Pro',sans-serif;font-weight:800;border-radius:99px;white-space:nowrap;position:relative;z-index:1;}
+  .kv .c.en{font-family:'Inter',sans-serif;}
+  .kv .bot{display:flex;position:relative;z-index:1;}
+  .pr{display:flex;align-items:flex-end;gap:.55em;}
+  .pr i{display:block;position:relative;flex:none;}
+  .pr .bt{width:1.7em;height:4.6em;border-radius:.28em .28em .2em .2em;background:linear-gradient(90deg,#E4D6BA,#F5EEDF 42%,#D6C6A4);margin-top:.9em;}
+  .pr .bt:before{content:"";position:absolute;left:26%;right:26%;top:-.9em;height:.9em;background:#D8B36A;border-radius:.16em .16em 0 0;}
+  .pr .bt:after{content:"";position:absolute;left:16%;right:16%;top:40%;height:20%;background:#12352F;opacity:.85;border-radius:.08em;}
+  .pr .jar{width:3em;height:2em;border-radius:.3em;background:linear-gradient(90deg,#B97C68,#C9907C 45%,#B27461);margin-top:.6em;}
+  .pr .jar:before{content:"";position:absolute;left:-3%;right:-3%;top:-.6em;height:.7em;background:#D8B36A;border-radius:.2em;}
+  .pr .tube{width:1.25em;height:3.6em;border-radius:.62em .62em .12em .12em;background:linear-gradient(90deg,#C9A45C,#E2C285 45%,#C39C52);}
+  .pr .tube:before{content:"";position:absolute;left:8%;right:8%;bottom:0;height:.7em;background:#F5EEDF;border-radius:.1em;}
+  /* 1:1 */
+  .kv.sq .in{aspect-ratio:1;flex-direction:column;justify-content:space-between;padding:8cqw;}
+  .kv.sq .cres{width:18cqw;height:18cqw;top:8cqw;inset-inline-end:8cqw;}
+  .kv.sq .tx small{font-size:2.6cqw;margin-bottom:3cqw;}
+  .kv.sq .ah{font-size:14cqw;}
+  .kv.sq .of{font-size:5.4cqw;margin-top:1cqw;}
+  .kv.sq .bot{justify-content:space-between;align-items:flex-end;gap:4cqw;}
+  .kv.sq .c{font-size:4.2cqw;padding:2cqw 5cqw;}
+  .kv.sq .pr{font-size:6cqw;}
+  /* 9:16 */
+  .kv.st .in{aspect-ratio:9/16;flex-direction:column;justify-content:space-between;align-items:center;text-align:center;padding:12cqw 8cqw 11cqw;}
+  .kv.st .cres{width:30cqw;height:30cqw;top:21cqw;left:50%;margin-left:-15cqw;}
+  .kv.st .tx small{font-size:4.4cqw;margin-bottom:4cqw;}
+  .kv.st .ah{font-size:17cqw;margin-top:36cqw;}
+  .kv.st .of{font-size:7.6cqw;margin-top:1cqw;}
+  .kv.st .bot{flex-direction:column-reverse;align-items:center;gap:6cqw;}
+  .kv.st .c{font-size:6.6cqw;padding:3cqw 10cqw;}
+  .kv.st .pr{font-size:7.6cqw;}
+  /* web banner 3:1 */
+  .kv.bn .in{aspect-ratio:3/1;flex-direction:row;align-items:center;justify-content:space-between;padding:0 5cqw;gap:3cqw;}
+  .kv.bn .cres{width:26cqw;height:26cqw;top:50%;margin-top:-13cqw;inset-inline-end:3cqw;opacity:.22;}
+  .kv.bn .tx small{font-size:1.5cqw;margin-bottom:1.2cqw;}
+  .kv.bn .ah{font-size:6.6cqw;}
+  .kv.bn .ah.en{font-size:6.2cqw;}
+  .kv.bn .of{font-size:2.6cqw;margin-top:.4cqw;}
+  .kv.bn .of.en{font-size:2.3cqw;margin-top:1cqw;}
+  .kv.bn .bot{align-items:flex-end;gap:4cqw;flex:none;}
+  .kv.bn .c{font-size:2.1cqw;padding:1.1cqw 3cqw;margin-bottom:.6cqw;}
+  .kv.bn .pr{font-size:3.5cqw;}
+  @container (max-width:430px){
+    .kv.bn .tx small{display:none;}
+    .kv.bn .of,.kv.bn .of.en{font-size:3.2cqw;}
+    .kv.bn .c{font-size:2.9cqw;padding:1.3cqw 3.4cqw;}
+    .kv.bn .in{padding:0 4.4cqw;}
+    .kv.bn .ah.en{font-size:5.8cqw;}
+  }
+  /* cards for the store, the box, the matrix and the sheet */
+  .shot{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .shot svg{display:block;width:100%;height:auto;}
+  .mx{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .mxr{display:grid;grid-template-columns:116px 1fr 44px;gap:14px;padding:14px 18px;border-bottom:1px solid #ECEAE5;align-items:start;}
+  .mxr>b{font-size:13.5px;font-weight:800;line-height:1.3;}
+  .mxr>b small{display:block;font-family:'JetBrains Mono',monospace;font-size:9.5px;font-weight:500;color:var(--muted);margin-top:3px;letter-spacing:.06em;}
+  .mxr .chips{display:flex;flex-wrap:wrap;gap:5px;min-width:0;}
+  .mxr .chips span{font-family:'JetBrains Mono',monospace;font-size:9.5px;background:var(--card);border-radius:999px;padding:3px 9px;color:var(--ink-soft);}
+  .mxr .n{font-weight:900;font-size:22px;letter-spacing:-.04em;text-align:right;line-height:1;}
+  .mxr.tot{background:#12352F;color:#F5EEDF;border-bottom:0;align-items:center;}
+  .mxr.tot>b small{color:#D8B36A;}
+  .mxr.tot .chips span{background:rgba(245,238,223,.12);color:#F5EEDF;}
+  .mxr.tot .n{color:#D8B36A;}
+  .tsamp{font-family:'Tajawal','Noto Sans Arabic','Geeza Pro',sans-serif;font-weight:800;font-size:34px;line-height:1.3;color:#12352F;direction:rtl;text-align:right;}
+  .tsamp.en{font-family:'Inter',sans-serif;font-weight:900;letter-spacing:-.04em;direction:ltr;text-align:left;font-size:30px;line-height:1.15;}
+  .tl{font-size:12px;color:var(--ink-soft);margin-top:6px;line-height:1.4;}
+  .tl b{color:var(--ink);font-weight:700;}
+  .nums{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+  .nums div{background:var(--card);border-radius:10px;padding:9px 11px;min-width:0;}
+  .nums b{display:block;font-size:19px;font-weight:800;color:#12352F;line-height:1.2;}
+  .nums small{display:block;font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--muted);margin-top:3px;}
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;line-height:1.15;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide b{color:var(--cream);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .note{margin-top:28px;font-size:15px;color:var(--muted);max-width:820px;}
+  .note b{color:var(--ink);font-weight:600;}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .close .cta{margin-top:40px;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  .close .pill{white-space:normal;text-align:center;max-width:100%;}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .ask{grid-template-columns:1fr 1fr;}
+    .pains,.get,.yes,.tiers,.ms{grid-template-columns:1fr;}
+    .yes .wide{grid-column:auto;}
+    .tier.feat{transform:none;}
+    .tier .who{min-height:0;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+  }
+  @media(max-width:700px){
+    .kvrow{grid-template-columns:1.78fr 1fr;}
+    .kvrow>.kvcol{grid-column:1 / -1;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.ask>div{padding:26px;}
+    .tier{padding:28px 26px;}
+    .roinote{padding:28px;}
+    .topbar .pill.client{white-space:normal;text-align:center;}
+    .hero .cta .pill{white-space:normal;text-align:center;}
+    .ask{grid-template-columns:1fr;}
+    .kgrid{grid-template-columns:1fr;}
+    .kgrid>div:nth-child(odd){border-right:0;}
+    .mxr{grid-template-columns:1fr 40px;gap:8px 12px;padding:13px 14px;}
+    .mxr .chips{grid-column:1 / -1;grid-row:2;}
+    .kvrow{gap:10px;}
+    .f2{display:none;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .tiers{grid-template-columns:repeat(3,1fr)!important;}
+    .pains,.yes{grid-template-columns:repeat(2,1fr)!important;}
+    .ms,.get{grid-template-columns:repeat(3,1fr)!important;}
+    .ask{grid-template-columns:repeat(4,1fr)!important;}
+    .samples{grid-template-columns:1.1fr 1fr!important;}
+    .kvrow{grid-template-columns:1fr .5625fr 1.6fr!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .tier.feat{transform:none;}
+    section{padding:34px 0;break-inside:avoid;}
+    .tier,.find,.roinote,.kit,.shot,.mx,.kv,.get>div,.yes>div,.ask>div,.ms>div{break-inside:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="cres" viewBox="0 0 100 100"><path fill="currentColor" d="M70 10 A45 45 0 1 0 90 70 A36 36 0 1 1 70 10Z"/></symbol></svg>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Available to start next week</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Proposal for Wesams Company · Freelance Designer, Marketing Assets</span>
+    <h1>One key visual.<br>Fifty files.<br>Built from a <span class="serif blue">master layout</span>,<br>that <span class="serif coral">reads right</span> in Arabic.</h1>
+    <p class="subhead">Hi Abdulrahman. Your marketing team needs campaign key visuals <strong>adapted for social media, e-commerce, retailer websites and CRM</strong>, in <strong>English and Arabic</strong>, with in-store POSM and PR boxes, starting next week. My way of doing that: one master layout per campaign, with the Arabic version <strong>set right-to-left and mirrored properly</strong>, not pasted over the English. Every size, every POSM piece and every motion cut is then built from that master, so the whole campaign matches and <strong>changes are made once</strong>.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">See the Ramadan mockups</a>
+      <a class="pill ghost" href="#invest">See the three options</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">25</div><div class="l">sizes from one key visual, across social, e-commerce, retailer sites and CRM</div></div>
+    <div class="stat"><div class="n">2</div><div class="l">languages for every size, English and Arabic, so 50 finished files</div></div>
+    <div class="stat"><div class="n">6</div><div class="l">POSM pieces delivered print-ready, with bleed, crop marks and die lines</div></div>
+    <div class="stat"><div class="n">3</div><div class="l">short motion cuts of the key visual, 6 to 15 seconds each</div></div>
+  </div>
+
+  <div class="ask">
+    <div><div class="k">You asked · Key visual adaptation</div><b>One master, every channel</b><p>Social, e-commerce, retailer websites and CRM sizes, all built from one master layout so nothing drifts.</p></div>
+    <div><div class="k">You asked · English and Arabic</div><b>Arabic set right-to-left</b><p>Mirrored layouts, joined letters, the right numerals, and a typesetting sheet so every future asset matches.</p></div>
+    <div><div class="k">You asked · POSM and PR boxes</div><b>Print-ready, not just pretty</b><p>Showcards, wobblers, shelf strips and banners with bleed, crop marks and die lines. PR box and gift card included.</p></div>
+    <div class="straight"><div class="k">The honest part</div><b>No FMCG retail client yet</b><p>I have not worked for a beauty, retail or FMCG brand before. What I bring is 3D product renders, AI video ads and Arabic layouts done right-to-left properly. Files are handed over in the formats your printers and team ask for: PDF, layered source and SVG.</p></div>
+  </div>
+
+  <div class="divider"><span>SOCIAL · E-COMMERCE · RETAILERS · CRM · POSM · PR BOX</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Your problem</span>
+    <h2>One season, <span class="serif coral">every format</span>, two languages.</h2>
+    <div class="quote">
+      <p>"We're looking for a freelance 2D/3D designer to support our marketing team, starting next week, ahead of our coming season and Ramadan."</p>
+      <span>Your post on Behance</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Pain 01</div>
+        <h3>One key visual has to become dozens of sizes</h3>
+        <p>Your post asks for "adapting campaign key visuals for social media, e-commerce, retailer websites and CRM". Each channel wants its own size and safe area. Resized by hand, one at a time, the logo, the offer and the product slowly stop matching.</p>
+        <div class="cost">Cost today: <b>your marketing team's hours spent on resizing</b>, and a campaign that looks slightly different on every channel.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 02</div>
+        <h3>Arabic is a layout, not a translation</h3>
+        <p>You need someone "working in English and Arabic". Arabic text pasted into an English layout reads the wrong way round: the eye starts on the wrong side, letters can break apart in export, and the numerals change from file to file.</p>
+        <div class="cost">Cost today: <b>an Arabic line that reads wrong in front of every shopper</b>, and a correction round before each launch.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 03</div>
+        <h3>POSM has to be right at the printer</h3>
+        <p>You listed "in-store POSM (showcards, wobblers, shelf strips, banners) with print-ready files". A screen design is not a print file. Without bleed, the right colour mode and a die line, the printer sends it back.</p>
+        <div class="cost">Cost today: <b>days lost between your team and the printer</b>, in the weeks when stores should already be dressed.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 04</div>
+        <h3>The seasons arrive back to back</h3>
+        <p>Your list is "seasonal campaigns: Ramadan, Eid, White Friday", plus "PR boxes, gifting and influencer activation materials", and you start next week. Each campaign needs the same full set again, on a fixed date that does not move.</p>
+        <div class="cost">Cost today: <b>every campaign rebuilt from a blank file</b>, with the launch date getting closer each time.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · The fix</span>
+    <h2>One pain, <span class="serif blue">one answer</span>, no extras.</h2>
+    <div class="fix">
+      <div class="frow h"><div>What hurts</div><div></div><div>What removes it</div></div>
+      <div class="frow"><div class="p">Dozens of sizes from one visual<small>Pain 01</small></div><div class="ar">→</div><div class="s"><b>A master layout and a size matrix.</b> The key visual is rebuilt once as layered parts: background, product, headline, offer, logo. Every size in the matrix is composed from those parts, so a change to the offer is made once and re-exported.</div></div>
+      <div class="frow"><div class="p">Arabic that reads wrong<small>Pain 02</small></div><div class="ar">→</div><div class="s"><b>A mirrored Arabic master.</b> The Arabic version gets its own layout: text on the right, product on the left, letters joined, numerals chosen once. A one-page typesetting sheet records the rules so every later asset follows them.</div></div>
+      <div class="frow"><div class="p">POSM bounced by the printer<small>Pain 03</small></div><div class="ar">→</div><div class="s"><b>Print files built to the printer's spec.</b> Each POSM piece is set up at final size with bleed, crop marks, CMYK colour and a separate die line where it is cut to shape. You send me the printer's spec sheet and the files follow it.</div></div>
+      <div class="frow"><div class="p">Seasons back to back<small>Pain 04</small></div><div class="ar">→</div><div class="s"><b>The same system, reused.</b> The matrix, the Arabic rules and the POSM templates made for Ramadan carry over to Eid and White Friday. Each new campaign swaps the key visual in, it does not start from zero.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>ONE MASTER · EVERY SIZE</span></div>
+
+  <section id="result">
+    <span class="label">04 · The end result</span>
+    <h2>A Ramadan campaign, <span class="serif blue">adapted</span>.</h2>
+    <p class="lede">Everything below is a <strong>stand-in made for this proposal</strong>. The products are generic beauty shapes and the offer is invented, because I have not seen your key visual yet. The point is to show the system: <strong>one master, every size, both languages</strong>, then the same visual in store, in a PR box and in motion.</p>
+
+    <div class="kvrow R">
+      <div>
+        <div class="kv sq"><div class="in" dir="rtl" lang="ar">
+          <svg class="cres" viewBox="0 0 100 100"><use href="#cres"/></svg>
+          <div class="tx"><small>STAND-IN BRAND</small><div class="ah">رمضان كريم</div><div class="of">أطقم الهدايا بخصم ٢٠٪</div></div>
+          <div class="bot"><span class="c">تسوّقي الآن</span><div class="pr"><i class="bt"></i><i class="jar"></i><i class="tube"></i></div></div>
+        </div></div>
+        <div class="kvtag">Social post · 1:1 · Arabic</div>
+      </div>
+      <div>
+        <div class="kv st"><div class="in" dir="rtl" lang="ar">
+          <svg class="cres" viewBox="0 0 100 100"><use href="#cres"/></svg>
+          <div class="tx"><small>STAND-IN BRAND</small><div class="ah">رمضان كريم</div><div class="of">أطقم الهدايا بخصم ٢٠٪</div></div>
+          <div class="bot"><span class="c">تسوّقي الآن</span><div class="pr"><i class="bt"></i><i class="jar"></i><i class="tube"></i></div></div>
+        </div></div>
+        <div class="kvtag">Story · 9:16 · Arabic</div>
+      </div>
+      <div class="kvcol">
+        <div>
+          <div class="kv bn"><div class="in" dir="rtl" lang="ar">
+            <svg class="cres" viewBox="0 0 100 100"><use href="#cres"/></svg>
+            <div class="tx"><small>STAND-IN BRAND</small><div class="ah">رمضان كريم</div><div class="of">أطقم الهدايا بخصم ٢٠٪</div></div>
+            <div class="bot"><span class="c">تسوّقي الآن</span><div class="pr"><i class="bt"></i><i class="jar"></i><i class="tube"></i></div></div>
+          </div></div>
+          <div class="kvtag">Web banner · Arabic · text starts on the right</div>
+        </div>
+        <div>
+          <div class="kv bn"><div class="in" dir="ltr" lang="en">
+            <svg class="cres" viewBox="0 0 100 100"><use href="#cres"/></svg>
+            <div class="tx"><small>STAND-IN BRAND</small><div class="ah en">Ramadan Kareem</div><div class="of en">Gift sets, 20% off</div></div>
+            <div class="bot"><span class="c en">Shop now</span><div class="pr"><i class="bt"></i><i class="jar"></i><i class="tube"></i></div></div>
+          </div></div>
+          <div class="kvtag">Web banner · English · same parts, mirrored</div>
+        </div>
+        <div class="cut" style="margin-top:0">
+          <div class="row"><span>Motion cuts · same key visual · 9:16 and 1:1</span><span>MP4 · EN and AR end frames</span></div>
+          <div class="trk"><i style="flex:6;background:#D8B36A"></i><i style="flex:10;background:#C9907C"></i><i style="flex:15;background:#1F574C"></i></div>
+          <div class="row" style="margin-top:7px"><span>Cut 1 · 6s</span><span>Cut 2 · 10s</span><span>Cut 3 · 15s</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="samples" style="margin-top:34px">
+      <div class="stack">
+        <div>
+          <div class="mockcap">In store · showcard, wobbler and shelf strip · stand-in products</div>
+          <div class="shot">
+            <svg viewBox="0 0 640 380" role="img" aria-label="Shelf mockup with a showcard, a wobbler and a shelf strip in Arabic and English">
+              <rect width="640" height="380" fill="#EDE6D8"/>
+              <rect x="0" y="52" width="640" height="9" fill="#CFC5B2"/>
+              <g fill="#DDD3BF"><rect x="60" y="14" width="26" height="38" rx="4"/><rect x="92" y="14" width="26" height="38" rx="4"/><rect x="124" y="14" width="26" height="38" rx="4"/><rect x="250" y="26" width="44" height="26" rx="4"/><rect x="300" y="26" width="44" height="26" rx="4"/><rect x="470" y="8" width="20" height="44" rx="8"/><rect x="496" y="8" width="20" height="44" rx="8"/><rect x="522" y="8" width="20" height="44" rx="8"/></g>
+              <!-- showcard -->
+              <polygon points="52,250 124,250 112,150 64,150" fill="#C9BEA8"/>
+              <rect x="40" y="112" width="96" height="134" rx="7" fill="#12352F"/>
+              <use href="#cres" x="72" y="122" width="32" height="32" style="color:#D8B36A"/>
+              <text x="88" y="184" text-anchor="middle" direction="rtl" font-family="Tajawal,'Noto Sans Arabic','Geeza Pro',sans-serif" font-weight="800" font-size="18" fill="#F5EEDF">رمضان كريم</text>
+              <text x="88" y="200" text-anchor="middle" font-family="Inter,sans-serif" font-weight="600" font-size="8" fill="#D8B36A">Ramadan Kareem</text>
+              <rect x="56" y="212" width="64" height="20" rx="10" fill="#D8B36A"/>
+              <text x="88" y="226" text-anchor="middle" direction="rtl" font-family="Tajawal,'Noto Sans Arabic','Geeza Pro',sans-serif" font-weight="800" font-size="11" fill="#0A221E">خصم ٢٠٪</text>
+              <!-- products -->
+              <g><rect x="176" y="156" width="18" height="14" rx="2" fill="#D8B36A"/><rect x="168" y="170" width="34" height="80" rx="5" fill="#F5EEDF" stroke="#D6C6A4"/><rect x="174" y="202" width="22" height="16" fill="#12352F"/></g>
+              <g><rect x="218" y="156" width="18" height="14" rx="2" fill="#D8B36A"/><rect x="210" y="170" width="34" height="80" rx="5" fill="#F5EEDF" stroke="#D6C6A4"/><rect x="216" y="202" width="22" height="16" fill="#12352F"/></g>
+              <g><rect x="260" y="156" width="18" height="14" rx="2" fill="#D8B36A"/><rect x="252" y="170" width="34" height="80" rx="5" fill="#F5EEDF" stroke="#D6C6A4"/><rect x="258" y="202" width="22" height="16" fill="#12352F"/></g>
+              <g><rect x="304" y="204" width="56" height="11" rx="3" fill="#D8B36A"/><rect x="306" y="214" width="52" height="36" rx="5" fill="#C9907C"/></g>
+              <g><rect x="368" y="204" width="56" height="11" rx="3" fill="#D8B36A"/><rect x="370" y="214" width="52" height="36" rx="5" fill="#C9907C"/></g>
+              <g><rect x="438" y="178" width="22" height="72" rx="10" fill="#E2C285"/><rect x="440" y="238" width="18" height="12" fill="#F5EEDF"/><rect x="466" y="178" width="22" height="72" rx="10" fill="#E2C285"/><rect x="468" y="238" width="18" height="12" fill="#F5EEDF"/></g>
+              <!-- shelf and strip -->
+              <rect x="0" y="250" width="640" height="12" fill="#B9AD97"/>
+              <rect x="0" y="262" width="640" height="42" fill="#12352F"/>
+              <rect x="0" y="262" width="640" height="2" fill="#D8B36A"/>
+              <g font-family="Tajawal,'Noto Sans Arabic','Geeza Pro',sans-serif" font-weight="800" font-size="15" fill="#D8B36A" text-anchor="middle"><text x="110" y="284" direction="rtl">عروض رمضان</text><text x="320" y="284" direction="rtl">عروض رمضان</text><text x="530" y="284" direction="rtl">عروض رمضان</text></g>
+              <g font-family="Inter,sans-serif" font-weight="600" font-size="8" fill="#F5EEDF" text-anchor="middle"><text x="110" y="297">Ramadan offers</text><text x="320" y="297">Ramadan offers</text><text x="530" y="297">Ramadan offers</text></g>
+              <use href="#cres" x="204" y="272" width="20" height="20" style="color:#D8B36A" opacity=".7"/>
+              <use href="#cres" x="414" y="272" width="20" height="20" style="color:#D8B36A" opacity=".7"/>
+              <rect x="0" y="304" width="640" height="76" fill="#E3DBCB"/>
+              <!-- wobbler -->
+              <path d="M520 262 Q566 236 556 196" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+              <path d="M520 262 Q566 236 556 196" fill="none" stroke="#BFB5A0" stroke-width="1"/>
+              <circle cx="556" cy="150" r="48" fill="#D8B36A"/>
+              <circle cx="556" cy="150" r="42" fill="none" stroke="#0A221E" stroke-width="1" stroke-dasharray="3 3" opacity=".5"/>
+              <text x="556" y="140" text-anchor="middle" direction="rtl" font-family="Tajawal,'Noto Sans Arabic','Geeza Pro',sans-serif" font-weight="800" font-size="14" fill="#0A221E">عرض رمضان</text>
+              <text x="556" y="172" text-anchor="middle" direction="rtl" font-family="Tajawal,'Noto Sans Arabic','Geeza Pro',sans-serif" font-weight="800" font-size="27" fill="#0A221E">٢٠٪</text>
+              <!-- labels -->
+              <g font-family="'JetBrains Mono',monospace" font-size="8.5" fill="#7B7770" letter-spacing="1.2" text-anchor="middle"><text x="88" y="100">SHOWCARD</text><text x="556" y="90">WOBBLER</text><text x="320" y="324">SHELF STRIP</text></g>
+            </svg>
+            <div class="spec"><span>Final size + 3 mm bleed</span><span>CMYK · PDF with crop marks</span><span>Die line on its own layer</span><span class="g">Sizes follow your printer's spec</span></div>
+          </div>
+        </div>
+        <div>
+          <div class="mockcap">Size matrix · example · 25 sizes in English and Arabic</div>
+          <div class="mx">
+            <div class="mxr"><b>Social<small>EN + AR</small></b><div class="chips"><span>1:1 post</span><span>4:5 post</span><span>9:16 story</span><span>Reel cover</span><span>16:9 video cover</span><span>Link ad</span><span>Carousel tile</span><span>Highlight cover</span></div><div class="n">8</div></div>
+            <div class="mxr"><b>E-commerce<small>EN + AR</small></b><div class="chips"><span>Home hero, desktop</span><span>Home hero, mobile</span><span>Category banner</span><span>Product badge</span><span>Cart strip</span><span>App banner</span></div><div class="n">6</div></div>
+            <div class="mxr"><b>Retailer sites<small>EN + AR</small></b><div class="chips"><span>Brand page hero</span><span>Category header</span><span>Leaderboard</span><span>MPU</span><span>Skyscraper</span><span>Sponsored tile</span></div><div class="n">6</div></div>
+            <div class="mxr"><b>CRM<small>EN + AR</small></b><div class="chips"><span>Email header</span><span>Email banner</span><span>Message card</span><span>Push image</span><span>Loyalty tile</span></div><div class="n">5</div></div>
+            <div class="mxr tot"><b>Total<small>25 SIZES X 2</small></b><div class="chips"><span>50 finished files</span><span>Named by channel, size and language</span></div><div class="n">25</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stack">
+        <div>
+          <div class="mockcap">PR box and gift card · crescent motif · stand-in</div>
+          <div class="shot">
+            <svg viewBox="0 0 480 330" role="img" aria-label="PR box flat lay with a lid, a product tray and a gift card">
+              <rect width="480" height="330" fill="#EDE6D8"/>
+              <g font-family="'JetBrains Mono',monospace" font-size="8.5" fill="#7B7770" letter-spacing="1.2" text-anchor="middle"><text x="125" y="26">LID</text><text x="350" y="26">TRAY AND INSERT</text></g>
+              <!-- lid -->
+              <rect x="34" y="42" width="190" height="190" rx="10" fill="#0A221E" opacity=".18"/>
+              <rect x="30" y="36" width="190" height="190" rx="10" fill="#12352F"/>
+              <rect x="42" y="48" width="166" height="166" rx="6" fill="none" stroke="#D8B36A" stroke-width="1"/>
+              <use href="#cres" x="93" y="66" width="64" height="64" style="color:#D8B36A"/>
+              <text x="125" y="168" text-anchor="middle" direction="rtl" font-family="Tajawal,'Noto Sans Arabic','Geeza Pro',sans-serif" font-weight="800" font-size="22" fill="#D8B36A">رمضان كريم</text>
+              <text x="125" y="188" text-anchor="middle" font-family="Inter,sans-serif" font-weight="600" font-size="7.5" letter-spacing="2" fill="#F5EEDF">RAMADAN KAREEM</text>
+              <!-- tray -->
+              <rect x="254" y="42" width="200" height="190" rx="10" fill="#0A221E" opacity=".18"/>
+              <rect x="250" y="36" width="200" height="190" rx="10" fill="#F5EEDF" stroke="#D8CBB0"/>
+              <rect x="262" y="48" width="176" height="166" rx="6" fill="#12352F"/>
+              <rect x="291" y="62" width="20" height="14" rx="2" fill="#D8B36A"/>
+              <rect x="282" y="76" width="38" height="122" rx="8" fill="#F5EEDF"/>
+              <rect x="289" y="122" width="24" height="20" fill="#12352F"/>
+              <circle cx="382" cy="104" r="32" fill="#C9907C"/>
+              <circle cx="382" cy="104" r="23" fill="none" stroke="#D8B36A" stroke-width="1.5"/>
+              <rect x="342" y="158" width="72" height="26" rx="13" fill="#E2C285"/>
+              <rect x="402" y="160" width="14" height="22" rx="2" fill="#F5EEDF"/>
+              <!-- gift card -->
+              <g transform="rotate(-5 240 280)">
+                <rect x="153" y="245" width="176" height="72" rx="6" fill="#0A221E" opacity=".16"/>
+                <rect x="150" y="240" width="176" height="72" rx="6" fill="#FFFFFF" stroke="#D8CBB0"/>
+                <use href="#cres" x="162" y="252" width="24" height="24" style="color:#D8B36A"/>
+                <text x="312" y="272" text-anchor="end" direction="rtl" font-family="Tajawal,'Noto Sans Arabic','Geeza Pro',sans-serif" font-weight="800" font-size="19" fill="#12352F">هدية لكِ</text>
+                <text x="164" y="296" font-family="Inter,sans-serif" font-weight="600" font-size="8.5" fill="#7B7770">A gift for you, this Ramadan</text>
+              </g>
+              <text x="400" y="290" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8.5" fill="#7B7770" letter-spacing="1.2">GIFT CARD</text>
+            </svg>
+            <div class="spec"><span>Lid, tray and insert artwork</span><span>Laid on your supplier's dieline</span><span class="g">Gift card in English and Arabic</span></div>
+          </div>
+        </div>
+        <div>
+          <div class="mockcap">Typesetting sheet · free on the recommended option · example values</div>
+          <div class="kit">
+            <div class="kbar"><b>Arabic and English typesetting sheet</b><span>1 page · PDF · v1</span></div>
+            <div class="kgrid">
+              <div><span class="kk">Arabic headline</span><div class="tsamp" lang="ar">عروض الشهر الكريم</div><div class="tl"><b>Line spacing</b> 130 to 140%, looser than Latin</div><div class="tl"><b>Tracking</b> always 0, so letters stay joined</div></div>
+              <div><span class="kk">English headline</span><div class="tsamp en">Offers for the holy month</div><div class="tl"><b>Line spacing</b> 105 to 115%</div><div class="tl"><b>Size pairing</b> Arabic set a step larger to match</div></div>
+              <div><span class="kk">Numeral style, chosen once</span><div class="nums"><div><b class="ar" lang="ar">٢٠٪</b><small>ARABIC-INDIC</small></div><div><b>20%</b><small>WESTERN</small></div></div><div class="tl">One style per market, used on every price, date and offer.</div></div>
+              <div class="krules" style="--b-acc:#D8B36A"><span class="kk">Right-to-left rules</span><ul><li>Text block on the <b>right</b>, product on the left</li><li>Arrows, progress dots and carousels <b>run right to left</b></li><li>Logo and product shots are <b>never flipped</b></li><li>English brand names stay left-to-right inside Arabic lines</li></ul></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="roi">
+      <div class="rrow h"><div>What changes</div><div>Resized by hand</div><div>Built from one master</div></div>
+      <div class="rrow"><div class="m">A new size request<small>A retailer asks for one more banner</small></div><div class="rv was">New file</div><div class="rv now">New export<span>SAME PARTS, NEW FRAME</span></div></div>
+      <div class="rrow"><div class="m">A change to the offer<small>The percentage or the date moves</small></div><div class="rv was">Every file</div><div class="rv now">Once<span>EDITED IN THE MASTER, RE-EXPORTED</span></div></div>
+      <div class="rrow"><div class="m">The Arabic version<small>Layout, letters and numerals</small></div><div class="rv was">Pasted in</div><div class="rv now">Mirrored<span>ITS OWN RIGHT-TO-LEFT MASTER</span></div></div>
+      <div class="rrow"><div class="m">POSM at the printer<small>Showcards, wobblers, shelf strips, banners</small></div><div class="rv was">Sent back</div><div class="rv now">Print-ready<span>BLEED, CROP MARKS, DIE LINE</span></div></div>
+      <div class="rrow"><div class="m">The next campaign<small>Eid, then White Friday</small></div><div class="rv was">Blank file</div><div class="rv now">Same system<span>SWAP THE KEY VISUAL IN</span></div></div>
+      <div class="rrow"><div class="m">Finding a file later<small>Your team, a retailer or a printer asks</small></div><div class="rv was">Scattered</div><div class="rv now">One folder<span>CHANNEL / SIZE / LANGUAGE</span></div></div>
+    </div>
+    <div class="roinote">
+      <div class="k">The maths against your own budget</div>
+      <p>You posted <b>US$500 to 1,000</b>. The recommended option is <b>$850</b>, inside that range. It covers <b>50 adapted files</b> (25 sizes in English and Arabic), <b>6 print-ready POSM pieces</b>, a <b>PR box and gift card</b> and <b>3 motion cuts</b>. That is 61 finished pieces, so under $14 each, and the whole Ramadan set comes from one designer working from one master, so it matches.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">You get 01</div><b>Every size, both languages</b><p>The key visual adapted across social, e-commerce, retailer sites and CRM, with a proper right-to-left Arabic version of each.</p></div>
+      <div><div class="k">You get 02</div><b>Store and gifting, print-ready</b><p>Six POSM pieces, a PR box and a gift card, set up with bleed, crop marks and die lines to your printer's spec.</p></div>
+      <div><div class="k">You get 03</div><b>Files your team can reuse</b><p>Layered source files and exports in one organised folder, plus the typesetting sheet, so Eid starts from Ramadan, not from zero.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · How the work runs</span>
+    <h2>Three steps, <span class="serif blue">about three weeks</span>.</h2>
+    <p class="lede">Work starts <strong>next week</strong>, as your post asks. Timings below are for the recommended option and assume the key visual, logos, fonts and specs arrive on day one.</p>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Week 1 · master layouts and all 25 sizes</h3>
+        <p>You send the Ramadan key visual, your brand guidelines and the list of channels and retailers. I confirm the size matrix with you before producing anything.</p>
+        <ul>
+          <li><b>Size matrix agreed</b> with your team: channel, size, safe area, file type</li>
+          <li><b>English and Arabic masters</b> built from the key visual, Arabic mirrored</li>
+          <li><b>All 25 sizes in both languages</b>, sent as one review link</li>
+          <li><b>One round of changes</b> applied across every size</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Weeks 2 to 3 · POSM, PR box and motion</h3>
+        <p>With the digital set approved, the same master goes to print and to motion.</p>
+        <ul>
+          <li><b>Six POSM pieces</b>: showcard, wobbler, shelf strip, banner, gondola header, counter card</li>
+          <li><b>PR box and gift card</b> artwork, laid on your supplier's dieline</li>
+          <li><b>Three motion cuts</b> of the key visual, 6 to 15 seconds each</li>
+          <li><b>Print check</b> of every file against the printer's spec before it leaves me</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>End of week 3 · handover</h3>
+        <p>Everything is packed so your team, your retailers and your printers can each find their files without asking.</p>
+        <ul>
+          <li><b>Organised folders</b> by channel, size and language</li>
+          <li><b>Layered source files</b> alongside the exports</li>
+          <li><b>Typesetting sheet</b> for Arabic and English, free on this option</li>
+          <li><b>Short note</b> on how to request the next campaign from the same system</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>MASTER · SIZES · PRINT · MOTION</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Why this is an easy yes</span>
+    <h2>Low risk by <span class="serif blue">design</span>, not by promise.</h2>
+    <div class="yes">
+      <div><div class="k">The value maths</div><b>61 finished pieces, inside your range</b><p>At $850 the Ramadan month covers 50 adapted files, 6 POSM pieces, a PR box, a gift card and 3 motion cuts. Digital, print and motion come from one person and one master, so there is no hand-off between suppliers.</p></div>
+      <div><div class="k">What you keep</div><b>Every source file, in your folders</b><p>Layered masters, print files, motion files and exports are yours from the day each part is delivered. If we stop, your team or another designer can carry on from them.</p></div>
+      <div><div class="k">The order removes the risk</div><b>Arabic and sizes are proven first</b><p>The first milestone is $350 for the full digital set in both languages. You see how I handle your key visual and your Arabic before any POSM, PR box or motion work begins.</p></div>
+      <div><div class="k">The stop rule</div><b>Stop after milestone one if it is not right</b><p>If the first milestone is not the standard you need, you stop there. You keep the 50 files and the masters, and the second milestone is never started.</p></div>
+      <div><div class="k">Real proof, stated plainly</div><b>3D renders, video ads, Arabic done properly</b><p>My Behance portfolio (behance.net/emeraldjnr) shows 3D product renders and AI video ads. Arabic layouts are set right-to-left, as the mockups above show. I have not had an FMCG or beauty retail client before, and I would rather say so now.</p></div>
+      <div><div class="k">Your own wording</div><b>"See how the collaboration goes"</b><p>Your post says you will start, see how it goes and build from there. The Ramadan month is built for that: one campaign, two milestones, and a system that is ready for Eid if you want to continue.</p></div>
+      <div class="wide"><div class="k">Free on the recommended option</div><b>An Arabic and English typesetting sheet</b><p>Pick the Ramadan campaign month and you also get a one-page sheet that records the fonts, sizes, line spacing, numeral style and right-to-left rules used in your campaign. Anyone who makes an asset for you later can follow it, so every future piece stays consistent. Yours to keep.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Investment</span>
+    <h2>Three ways to start. <span class="serif coral">Most people pick the middle.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Option 01</div>
+        <h3>Adaptation pack</h3>
+        <div class="who">One key visual adapted for digital only, in both languages.</div>
+        <div class="amt">$450</div>
+        <div class="cur">USD · one-off · remote</div>
+        <ul>
+          <li>One key visual adapted to 15 sizes</li>
+          <li>Social, e-commerce and CRM</li>
+          <li>English and Arabic, Arabic set right-to-left</li>
+          <li>Organised exports and source files</li>
+          <li class="no">Retailer website sizes</li>
+          <li class="no">POSM pieces, print-ready</li>
+          <li class="no">PR box and gift card</li>
+          <li class="no">Motion cuts</li>
+          <li class="no">Typesetting sheet</li>
+        </ul>
+        <a class="btn" href="#next">Choose Adaptation pack</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Option 02 · Recommended</div>
+        <h3>Ramadan campaign month</h3>
+        <div class="who">The full Ramadan set: digital, in store, gifting and motion.</div>
+        <div class="amt">$850</div>
+        <div class="cur">USD · two milestones · remote</div>
+        <ul>
+          <li>Key visual adapted to 25 sizes</li>
+          <li>Social, e-commerce, retailer sites and CRM</li>
+          <li>English and Arabic for every size</li>
+          <li>6 POSM pieces, print-ready: showcard, wobbler, shelf strip, banner, gondola header, counter card</li>
+          <li>PR box and gift card design</li>
+          <li>3 short motion cuts (6 to 15s) of the key visual</li>
+          <li>Organised files, source and exports</li>
+          <li>Free Arabic and English typesetting sheet</li>
+        </ul>
+        <a class="btn" href="#next">Choose Ramadan campaign month</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Option 03</div>
+        <h3>Season retainer</h3>
+        <div class="who">Ramadan, Eid and White Friday campaigns over the season.</div>
+        <div class="amt">$1,600</div>
+        <div class="cur">USD · three campaigns · remote</div>
+        <ul>
+          <li>The Ramadan campaign month in full</li>
+          <li>Eid campaign, adapted from the same system</li>
+          <li>White Friday campaign, adapted from the same system</li>
+          <li>English and Arabic throughout</li>
+          <li>One typesetting sheet and one folder structure for all three</li>
+          <li>Released campaign by campaign</li>
+        </ul>
+        <a class="btn" href="#next">Choose Season retainer</a>
+      </div>
+    </div>
+    <p class="note">All amounts are fixed, in USD. <b>The recommended option is released in two milestones</b>, each one after you have seen the work:</p>
+    <div class="ms">
+      <div><div class="k">MILESTONE 1 · $350</div><b>All sizes, both languages</b><p>English and Arabic masters and all 25 sizes across social, e-commerce, retailer sites and CRM.</p></div>
+      <div><div class="k">MILESTONE 2 · $500</div><b>POSM, PR box and motion</b><p>Six print-ready POSM pieces, the PR box and gift card, three motion cuts and the organised handover.</p></div>
+      <div><div class="k">INCLUDED · $0</div><b>Typesetting sheet</b><p>The Arabic and English typesetting sheet, delivered with the handover at no extra cost.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Next step</span>
+    <h2>Send the <span class="serif" style="color:var(--yellow)">Ramadan key visual</span> and pick an option.</h2>
+    <p>Reply on Behance with the option you want and the Ramadan key visual, plus your brand guidelines and the list of channels and retailers. <b>The size matrix comes back first for your approval</b>, then the full digital set in English and Arabic within the first week.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/578439/Freelance-Designer-Marketing-Assets" target="_blank" rel="noopener">Reply on Behance</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Valid 14 days · All amounts in USD · Updated 3 December 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>

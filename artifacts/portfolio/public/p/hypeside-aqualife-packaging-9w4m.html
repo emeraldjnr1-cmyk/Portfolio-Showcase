@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>HypeSide · Aqualife Filtration Kit packaging proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask>div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;line-height:1.15;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide b{color:var(--cream);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .note{margin-top:28px;font-size:15px;color:var(--muted);max-width:820px;}
+  .note b{color:var(--ink);font-weight:600;}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .close .cta{margin-top:40px;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  /* PACKAGING MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .samples>div{min-width:0;}
+  .samples .full{grid-column:1 / -1;}
+  .tri{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+  .tri>div{min-width:0;}
+  .pk{background:#C9A77C;border-radius:18px;overflow:hidden;border:1px solid rgba(10,10,10,.14);}
+  .pk.tech{background:#FAF9F6;}
+  .pk svg{display:block;width:100%;height:auto;}
+  .spec{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;}
+  .spec span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 10px;border-radius:999px;background:#fff;border:1px solid rgba(10,10,10,.1);color:var(--ink-soft);}
+  .spec span b{color:var(--ink);font-weight:700;}
+  .spec span.c{background:#FCE3F1;color:#B0005F;border-color:transparent;}
+  .spec span.f{background:#DDF1FB;color:#00679A;border-color:transparent;}
+  .ms.two{grid-template-columns:repeat(2,1fr);max-width:820px;}
+  .close .pill{white-space:normal;text-align:center;max-width:100%;}
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .ask{grid-template-columns:1fr 1fr;}
+    .pains,.get,.yes,.tiers,.ms,.ms.two,.samples,.tri{grid-template-columns:1fr;}
+    .yes .wide{grid-column:auto;}
+    .tier.feat{transform:none;}
+    .tier .who{min-height:0;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.ask>div{padding:26px;}
+    .tier{padding:28px 26px;}
+    .roinote{padding:28px;}
+    .topbar .pill.client{white-space:normal;text-align:center;}
+    .cta .pill{white-space:normal;text-align:center;}
+    .ask{grid-template-columns:1fr;}
+    .f2{display:none;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .tiers{grid-template-columns:repeat(3,1fr)!important;}
+    .pains,.yes,.samples,.ms.two{grid-template-columns:repeat(2,1fr)!important;}
+    .ms,.get,.tri{grid-template-columns:repeat(3,1fr)!important;}
+    .ms.two{grid-template-columns:repeat(2,1fr)!important;}
+    .ask{grid-template-columns:repeat(4,1fr)!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .tier.feat{transform:none;}
+    section{padding:34px 0;break-inside:avoid;}
+    .tier,.find,.roinote,.pk,.phone,.board,.get>div,.yes>div,.ask>div,.ms>div{break-inside:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-filter" viewBox="0 0 200 140">
+      <g fill="none" stroke="#161412" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="28" y="18" width="130" height="10" rx="5"/>
+        <path d="M140 28V50M152 28V50"/>
+        <path d="M44 33v9M62 33v9M80 33v9M98 33v9M116 33v9" stroke-dasharray="3 3"/>
+        <rect x="36" y="50" width="128" height="10" rx="5"/>
+        <rect x="42" y="60" width="116" height="66" rx="7"/>
+        <path d="M42 82H158M42 104H158"/>
+        <path d="M54 71h8M72 71h8M90 71h8M108 71h8M126 71h8M144 71h6"/>
+        <path d="M50 95l8-5 8 5 8-5 8 5 8-5 8 5 8-5 8 5 8-5 8 5 8-5 8 5"/>
+        <circle cx="58" cy="115" r="3"/><circle cx="76" cy="115" r="3"/><circle cx="94" cy="115" r="3"/><circle cx="112" cy="115" r="3"/><circle cx="130" cy="115" r="3"/><circle cx="146" cy="115" r="3"/>
+        <path d="M56 126v10h14v-10"/>
+      </g>
+    </symbol>
+    <symbol id="i-basket" viewBox="0 0 120 120">
+      <g fill="none" stroke="#161412" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M60 58V24"/>
+        <path d="M60 40Q42 38 38 20Q56 22 60 40Z"/>
+        <path d="M60 32Q78 28 84 10Q64 12 60 32Z"/>
+        <path d="M18 52Q60 40 102 52Q60 68 18 52Z"/>
+        <path d="M18 52L27 98Q60 114 93 98L102 52"/>
+        <path d="M38 67V98M49 70V102M60 71V104M71 70V102M82 67V98"/>
+      </g>
+    </symbol>
+    <symbol id="i-collector" viewBox="0 0 120 120">
+      <g fill="none" stroke="#161412" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M16 48L68 36L106 50L54 64Z"/>
+        <path d="M29 48.500L68 40.500L93 50L54 59Z"/>
+        <path d="M16 48V76L54 96V64M54 96L106 80V50"/>
+        <path d="M26 62v12M36 66v13M46 70v14"/>
+      </g>
+    </symbol>
+    <symbol id="i-media" viewBox="0 0 120 120">
+      <g fill="none" stroke="#161412" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="24" y="26" width="72" height="20" rx="5"/>
+        <rect x="24" y="50" width="72" height="20" rx="5"/>
+        <rect x="24" y="74" width="72" height="20" rx="5"/>
+        <path d="M34 36h6M48 36h6M62 36h6M76 36h6"/>
+        <circle cx="38" cy="60" r="2.500"/><circle cx="52" cy="60" r="2.500"/><circle cx="66" cy="60" r="2.500"/><circle cx="80" cy="60" r="2.500"/>
+        <path d="M32 86l6-4 6 4 6-4 6 4 6-4 6 4 6-4 6 4 6-4"/>
+      </g>
+    </symbol>
+    <symbol id="i-brush" viewBox="0 0 120 40">
+      <g fill="none" stroke="#161412" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="9" cy="20" r="5"/>
+        <path d="M14 20H112"/>
+        <path d="M76 12v16M81 10v20M86 9v22M91 9v22M96 9v22M101 10v20M106 12v16"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Available to start this week</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Proposal for Ahmad Dari, HypeSide · Aqualife Filtration Kit packaging</span>
+    <h1>One carton.<br>Five labels.<br>Drawn as a <span class="serif blue">matched range</span>,<br>that <span class="serif coral">prints at 100%</span>.</h1>
+    <p class="subhead">Hi Ahmad. Your post already says exactly what the Premium Aqualife Filtration Kit packaging needs: <strong>black ink on natural kraft</strong>, the same line weights and spacing as the Turtle Tank Kit carton, seven product drawings from your photos, and files your supplier can print without questions. I work through that spec <strong>line by line on your supplier's dieline</strong>, with the illustrations approved by you <strong>before</strong> they go on a single panel.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">See the carton mockups</a>
+      <a class="pill ghost" href="#invest">See the three options</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">7</div><div class="l">original vector illustrations, drawn from your product photos only</div></div>
+    <div class="stat"><div class="n">1 + 5</div><div class="l">one outer retail carton and five inner box labels, on your supplier's dielines</div></div>
+    <div class="stat"><div class="n">52.5 × 29.7</div><div class="l">mm clear area for the ASIN barcode sticker, with "Made in China" beneath it</div></div>
+    <div class="stat"><div class="n">100%</div><div class="l">scale print PDF with outlined fonts, plus the editable AI file with live text</div></div>
+  </div>
+
+  <div class="ask">
+    <div><div class="k">You asked · Quote</div><b>$95 for the full scope</b><p>Everything in your deliverables list, inside your budget. Two smaller and larger options are in section 07.</p></div>
+    <div><div class="k">You asked · Turnaround</div><b>7 working days</b><p>Illustrations for your approval by day 3. Carton, labels and files by day 7, counted from the day your files arrive.</p></div>
+    <div><div class="k">You asked · Revisions</div><b>2 rounds per milestone</b><p>Two rounds on the illustrations, two on the carton and labels. Any miss against your written spec is fixed without using a round.</p></div>
+    <div class="straight"><div class="k">The honest part</div><b>No printed carton in my portfolio yet</b><p>You asked for flat artwork next to a finished printed carton. I do not have one. My proof is 3D product renders and vector work on behance.net/emeraldjnr, and a first milestone you can judge before the carton starts.</p></div>
+  </div>
+
+  <div class="divider"><span>KRAFT · BLACK INK · LINE WEIGHT · DIELINE · 100%</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Your problem</span>
+    <h2>A second kit that must look like <span class="serif coral">the first</span>.</h2>
+    <div class="quote">
+      <p>"Both products should look like part of the same range."</p>
+      <span>Your post on Behance</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Pain 01</div>
+        <h3>A new carton that drifts from the Turtle Tank Kit</h3>
+        <p>You want a match on "the shape of the black area around the lid logo, the illustration line weights, and the spacing between headings, drawings, and labels". Matched by eye, each of those ends up a little off.</p>
+        <div class="cost">Cost today: <b>two HypeSide boxes that look like two brands</b> when they sit side by side.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 02</div>
+        <h3>Drawings that do not look like the real parts</h3>
+        <p>You ask to "capture the curved front of the plant basket" and "show the waste collector from a three-quarter angle so its depth is visible". A generic filter drawing fails both.</p>
+        <div class="cost">Cost today: <b>a buyer who opens the box and cannot match a part to its picture</b>, and redraw rounds for you.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 03</div>
+        <h3>Artwork that does not sit on the supplier's dieline</h3>
+        <p>You have "the supplier's actual-size dielines" and need "a print-ready PDF at 100% scale". Artwork built off the dieline, or scaled, puts text across folds and the barcode sticker over a drawing.</p>
+        <div class="cost">Cost today: <b>a file the supplier sends back</b>, and days lost before the print run.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 04</div>
+        <h3>A file you cannot change yourself later</h3>
+        <p>You ask for "an editable Adobe Illustrator file with live text and a separate technical layer for cut and fold lines". Flattened artwork means every copy change goes back to a designer.</p>
+        <div class="cost">Cost today: <b>a new job for every small text edit</b>, and no base for the next kit in the range.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · The fix</span>
+    <h2>One pain, <span class="serif blue">one answer</span>, no extras.</h2>
+    <div class="fix">
+      <div class="frow h"><div>What hurts</div><div></div><div>What removes it</div></div>
+      <div class="frow"><div class="p">The range drifts<small>Pain 01</small></div><div class="ar">→</div><div class="s"><b>Measure the original first.</b> Before drawing, I open your Turtle Tank Kit PDF and read off the stroke weights, heading sizes, gaps and the logo shape. Those numbers go on a one-page sheet, and the new carton is built to them. The lid title is set in Arista Pro Bold, as on the original.</div></div>
+      <div class="frow"><div class="p">Drawings that miss the product<small>Pain 02</small></div><div class="ar">→</div><div class="s"><b>Seven drawings, approved before layout.</b> Filter with spray pipe, plant basket, waste collector, spare media and three brushes, drawn as vector paths from your photos only, at the angles you named. You approve them as milestone one.</div></div>
+      <div class="frow"><div class="p">Artwork off the dieline<small>Pain 03</small></div><div class="ar">→</div><div class="s"><b>Built on the supplier's file at 100%.</b> Every panel is placed on your dieline at actual size. The 52.5 × 29.7 mm barcode area is drawn to the millimetre and kept clear, with "Made in China" beneath it.</div></div>
+      <div class="frow"><div class="p">A file you cannot edit<small>Pain 04</small></div><div class="ar">→</div><div class="s"><b>Named layers, live text.</b> The AI file keeps text live, illustrations as editable paths, and cut and fold lines on their own technical layer. The print PDF is a separate file with fonts outlined.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>LID · FLAP · INCLUDED · SETUP · LABELS</span></div>
+
+  <section id="result">
+    <span class="label">04 · The end result</span>
+    <h2>What lands in your folder, <span class="serif blue">panel by panel</span>.</h2>
+    <p class="lede">These are <strong>layout mockups drawn for this proposal</strong>. The product drawings are quick stand-ins, not your products, and the title font is a stand-in for Arista Pro Bold. The real drawings come from <strong>your photos only</strong>, and the real spacing from your Turtle Tank Kit PDF.</p>
+
+    <div class="samples">
+      <div class="full">
+        <div class="mockcap">Outer carton · lid and front flap · technical layer on</div>
+        <div class="pk tech">
+          <svg viewBox="-20 -20 1040 625" role="img" aria-label="Kraft carton lid mockup with the filter in the centre, waste collector and spare media on the left and plant basket on the right">
+            <g id="lidart" font-family="Inter, Arial, sans-serif">
+              <rect x="0" y="0" width="1000" height="500" fill="#C9A77C"/>
+              <path d="M370 0H630V66Q630 96 600 96H400Q370 96 370 66Z" fill="#161412"/>
+              <text x="500" y="62" text-anchor="middle" font-size="34" font-weight="900" letter-spacing="5" fill="#C9A77C">HYPESIDE</text>
+              <text x="500" y="152" text-anchor="middle" font-size="40" font-weight="900" fill="#161412">Premium Aqualife Filtration Kit</text>
+              <use href="#i-collector" x="70" y="185" width="170" height="170" stroke-width="2.100"/>
+              <use href="#i-media" x="212" y="300" width="150" height="150" stroke-width="2.400"/>
+              <use href="#i-filter" x="345" y="182" width="330" height="231" stroke-width="1.850"/>
+              <use href="#i-basket" x="700" y="195" width="230" height="230" stroke-width="1.600"/>
+              <path d="M60 452H940" stroke="#161412" stroke-width="2"/>
+              <text x="500" y="480" text-anchor="middle" font-size="14" font-weight="700" letter-spacing="2" fill="#161412">3 LAYER FILTER · SPRAY PIPE · WASTE COLLECTOR · FILTER MEDIA · PLANT BASKET</text>
+            </g>
+            <rect x="0" y="500" width="1000" height="70" fill="#C2A075"/>
+            <text x="500" y="544" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="900" fill="#161412">Premium Aqualife Filtration Kit</text>
+            <path d="M0 500H1000" stroke="#00A0E0" stroke-width="2.500" stroke-dasharray="14 8" fill="none"/>
+            <rect x="0" y="0" width="1000" height="570" fill="none" stroke="#E6007E" stroke-width="2.500"/>
+            <text x="0" y="596" font-family="JetBrains Mono, monospace" font-size="14" fill="#00679A">FOLD · DASHED</text>
+            <text x="1000" y="596" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="14" fill="#B0005F">CUT · SOLID</text>
+          </svg>
+        </div>
+        <div class="spec"><span><b>Centre:</b> filter with spray pipe</span><span><b>Left:</b> waste collector, spare media</span><span><b>Right:</b> plant basket</span><span><b>Title:</b> Arista Pro Bold, live text</span><span class="c">Technical layer: cut</span><span class="f">Technical layer: fold</span></div>
+      </div>
+
+      <div>
+        <div class="mockcap">"What's Included" · illustrated grid · no logo</div>
+        <div class="pk">
+          <svg viewBox="0 0 600 440" role="img" aria-label="What's Included panel mockup with seven line illustrations in a grid" font-family="Inter, Arial, sans-serif">
+            <text x="300" y="54" text-anchor="middle" font-size="30" font-weight="900" fill="#161412">What's Included</text>
+            <g fill="none" stroke="#161412" stroke-width="2">
+              <rect x="25" y="80" width="130" height="140" rx="6"/><rect x="165" y="80" width="130" height="140" rx="6"/><rect x="305" y="80" width="130" height="140" rx="6"/><rect x="445" y="80" width="130" height="140" rx="6"/>
+              <rect x="95" y="255" width="130" height="140" rx="6"/><rect x="235" y="255" width="130" height="140" rx="6"/><rect x="375" y="255" width="130" height="140" rx="6"/>
+            </g>
+            <use href="#i-filter" x="30" y="108" width="120" height="84" stroke-width="3.600"/>
+            <use href="#i-basket" x="175" y="95" width="110" height="110" stroke-width="2.400"/>
+            <use href="#i-collector" x="315" y="92" width="110" height="110" stroke-width="2.400"/>
+            <use href="#i-media" x="455" y="95" width="110" height="110" stroke-width="2.400"/>
+            <use href="#i-brush" x="100" y="305" width="120" height="40" stroke-width="2.200"/>
+            <use href="#i-brush" x="252" y="309" width="96" height="32" stroke-width="2.750"/>
+            <use href="#i-brush" x="404" y="313" width="72" height="24" stroke-width="3.650"/>
+            <g font-size="11" font-weight="800" fill="#161412" text-anchor="middle" letter-spacing=".5">
+              <text x="90" y="238">3 LAYER FILTER</text><text x="230" y="238">PLANT BASKET</text><text x="370" y="238">WASTE COLLECTOR</text><text x="510" y="238">FILTER MEDIA</text>
+              <text x="160" y="413">BRUSH · LARGE</text><text x="300" y="413">BRUSH · MEDIUM</text><text x="440" y="413">BRUSH · SMALL</text>
+            </g>
+          </svg>
+        </div>
+        <div class="spec"><span><b>Grid:</b> follows the original carton</span><span><b>Logo:</b> omitted, as you asked</span><span><b>Labels:</b> your packaging copy</span></div>
+      </div>
+
+      <div>
+        <div class="mockcap">Four illustrated setup instructions</div>
+        <div class="pk">
+          <svg viewBox="0 0 600 440" role="img" aria-label="Four numbered setup step panels with line illustrations" font-family="Inter, Arial, sans-serif">
+            <text x="300" y="54" text-anchor="middle" font-size="30" font-weight="900" fill="#161412">Setup in 4 steps</text>
+            <g fill="none" stroke="#161412" stroke-width="2">
+              <rect x="25" y="80" width="265" height="160" rx="6"/><rect x="310" y="80" width="265" height="160" rx="6"/>
+              <rect x="25" y="255" width="265" height="160" rx="6"/><rect x="310" y="255" width="265" height="160" rx="6"/>
+            </g>
+            <g fill="#161412"><circle cx="51" cy="106" r="15"/><circle cx="336" cy="106" r="15"/><circle cx="51" cy="281" r="15"/><circle cx="336" cy="281" r="15"/></g>
+            <g font-size="16" font-weight="900" fill="#C9A77C" text-anchor="middle"><text x="51" y="112">1</text><text x="336" y="112">2</text><text x="51" y="287">3</text><text x="336" y="287">4</text></g>
+            <use href="#i-filter" x="80" y="92" width="165" height="115" stroke-width="2.650"/>
+            <use href="#i-filter" x="365" y="92" width="165" height="115" stroke-width="2.650"/>
+            <path d="M340 212q12-7 24 0t24 0 24 0 24 0 24 0 24 0 24 0 24 0 24 0" fill="none" stroke="#161412" stroke-width="2" stroke-linecap="round"/>
+            <g transform="translate(157 325) rotate(-90)"><use href="#i-filter" x="-60" y="-42" width="120" height="84" stroke-width="3.650"/></g>
+            <use href="#i-basket" x="355" y="275" width="100" height="100" stroke-width="2.650"/>
+            <use href="#i-collector" x="450" y="282" width="100" height="100" stroke-width="2.650"/>
+            <g font-size="11" font-weight="800" fill="#161412" text-anchor="middle" letter-spacing=".5">
+              <text x="157" y="228">FILTER + SPRAY PIPE</text><text x="442" y="230">HORIZONTAL SETUP</text>
+              <text x="157" y="403">VERTICAL SETUP</text><text x="442" y="403">BASKET + COLLECTOR</text>
+            </g>
+          </svg>
+        </div>
+        <div class="spec"><span><b>Steps and wording:</b> from your manual, not mine</span><span><b>Setups:</b> horizontal and vertical, per your photos</span></div>
+      </div>
+
+      <div class="full">
+        <div class="tri">
+          <div>
+            <div class="mockcap">Five inner box labels · top face only</div>
+            <div class="pk">
+              <svg viewBox="0 0 600 380" role="img" aria-label="Five inner box top faces with centred label text" font-family="Inter, Arial, sans-serif">
+                <g fill="#D3B38B" stroke="#161412" stroke-width="2">
+                  <rect x="25" y="45" width="170" height="125" rx="3"/><rect x="215" y="45" width="170" height="125" rx="3"/><rect x="405" y="45" width="170" height="125" rx="3"/>
+                  <rect x="120" y="210" width="170" height="125" rx="3"/><rect x="310" y="210" width="170" height="125" rx="3"/>
+                </g>
+                <g font-size="16" font-weight="900" fill="#161412" text-anchor="middle">
+                  <text x="110" y="113">3 Layer Filter</text>
+                  <text x="300" y="103">Spray Pipe -</text><text x="300" y="124">Straw Brushes</text>
+                  <text x="490" y="113">Waste Collector</text>
+                  <text x="205" y="278">Filter Media</text>
+                  <text x="395" y="278">Plant Basket</text>
+                </g>
+              </svg>
+            </div>
+            <div class="spec"><span><b>Text:</b> centred, top face only</span><span><b>Count:</b> 5 labels</span></div>
+          </div>
+          <div>
+            <div class="mockcap">Barcode area · drawn to proportion</div>
+            <div class="pk">
+              <svg viewBox="0 0 600 380" role="img" aria-label="Clear barcode sticker area of 52.5 by 29.7 millimetres with Made in China beneath" font-family="Inter, Arial, sans-serif">
+                <rect x="125" y="78" width="350" height="198" fill="#E3CDAE" stroke="#161412" stroke-width="2" stroke-dasharray="8 6"/>
+                <text x="300" y="172" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="15" font-weight="700" fill="#161412">ASIN BARCODE STICKER</text>
+                <text x="300" y="196" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#5A4630">applied by the supplier · kept clear</text>
+                <g stroke="#161412" stroke-width="1.500" fill="none"><path d="M125 52H475M125 44V60M475 44V60"/><path d="M96 78V276M88 78H104M88 276H104"/></g>
+                <text x="300" y="40" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="14" font-weight="700" fill="#161412">52.5 mm</text>
+                <text transform="translate(80 177) rotate(-90)" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="14" font-weight="700" fill="#161412">29.7 mm</text>
+                <text x="300" y="318" text-anchor="middle" font-size="20" font-weight="700" fill="#161412">Made in China</text>
+              </svg>
+            </div>
+            <div class="spec"><span><b>Ratio:</b> 52.5 to 29.7, exact</span><span><b>Inside:</b> no ink, no artwork</span></div>
+          </div>
+          <div>
+            <div class="mockcap">Folded-carton preview</div>
+            <div class="pk tech">
+              <svg viewBox="0 0 600 380" role="img" aria-label="Folded carton preview showing the lid and front panel assembled" font-family="Inter, Arial, sans-serif">
+                <ellipse cx="310" cy="318" rx="250" ry="22" fill="#0A0A0A" opacity=".1"/>
+                <path d="M60 170L250 230V300L60 240Z" fill="#A98459" stroke="#161412" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M250 230L550 160V230L250 300Z" fill="#B8946A" stroke="#161412" stroke-width="2" stroke-linejoin="round"/>
+                <g transform="matrix(.3 -.07 0 .308 250 230)"><text x="500" y="132" text-anchor="middle" font-size="46" font-weight="900" fill="#161412">Premium Aqualife Filtration Kit</text></g>
+                <use href="#lidart" transform="matrix(.3 -.07 .38 .12 60 170)"/>
+                <path d="M60 170L360 100L550 160L250 230Z" fill="none" stroke="#161412" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="spec"><span><b>Shows:</b> how the panels read assembled</span><span><b>Built from:</b> the final flat artwork</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="overflow-x:auto">
+    <div class="roi">
+      <div class="rrow h"><div>What changes</div><div>Matched by eye</div><div>Built to your spec</div></div>
+      <div class="rrow"><div class="m">Line weights and spacing<small>Against the Turtle Tank Kit carton</small></div><div class="rv was">Close enough</div><div class="rv now">Measured<span>READ FROM YOUR ORIGINAL PDF</span></div></div>
+      <div class="rrow"><div class="m">Product drawings<small>Filter, basket, collector, media, brushes</small></div><div class="rv was">Generic</div><div class="rv now">Your photos<span>APPROVED BEFORE LAYOUT STARTS</span></div></div>
+      <div class="rrow"><div class="m">Barcode area<small>Supplier-applied ASIN sticker</small></div><div class="rv was">A rough box</div><div class="rv now">52.5 × 29.7<span>MM, CLEAR, "MADE IN CHINA" BELOW</span></div></div>
+      <div class="rrow"><div class="m">Print file<small>What the supplier receives</small></div><div class="rv was">Scaled</div><div class="rv now">100%<span>PDF ON THE DIELINE, FONTS OUTLINED</span></div></div>
+      <div class="rrow"><div class="m">Later text changes<small>Copy edits, the next kit</small></div><div class="rv was">New job</div><div class="rv now">Live text<span>EDITABLE AI FILE, NAMED LAYERS</span></div></div>
+    </div>
+    </div>
+    <div class="roinote">
+      <div class="k">The maths against your own budget</div>
+      <p>You posted <b>under US$100</b>. The recommended option is <b>$95</b>, inside it. It covers the whole deliverables list in your post: <b>the outer carton panels, seven vector illustrations, four setup steps, five inner labels, the barcode area, the AI file with its technical layer, the print PDF and the folded preview</b>. The first $45 is released only once you have approved the illustrations.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">You get 01</div><b>A carton that matches the range</b><p>Black ink on kraft, with the logo shape, line weights and spacing taken from your Turtle Tank Kit artwork.</p></div>
+      <div><div class="k">You get 02</div><b>Seven drawings you own</b><p>Vector illustrations of your real parts, ready to reuse in the manual, on listings and on the next kit.</p></div>
+      <div><div class="k">You get 03</div><b>Files for you and the supplier</b><p>An editable AI file for you, a 100% print PDF for the supplier, and a folded preview to check before print.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · How the work runs</span>
+    <h2>Seven working days, <span class="serif blue">three steps</span>.</h2>
+    <p class="lede">The clock starts when your files arrive: the Turtle Tank Kit PDF, the dieline, concept images, product photos, logo, manual and packaging copy.</p>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Day 1 · read the original carton</h3>
+        <p>I start where your post says to start: with the original Turtle Tank Kit artwork.</p>
+        <ul>
+          <li><b>Line-weight and spacing sheet</b>: stroke weights, heading sizes, gaps and the logo shape, measured from the PDF</li>
+          <li><b>Font check</b>: Arista Pro Bold for the lid title, and a sample for your approval for any font I cannot identify</li>
+          <li><b>Photo check</b>: a short list of any angle your photos do not cover, before I draw</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Days 2 to 3 · the seven illustrations</h3>
+        <p>All seven drawings on one sheet, at the line weights from step one. You approve them, or mark changes, before any layout.</p>
+        <ul>
+          <li><b>Filter with spray pipe</b>, in the horizontal and vertical setups from your manual</li>
+          <li><b>Plant basket</b> with its curved front, and the <b>waste collector</b> at a three-quarter angle</li>
+          <li><b>Spare filter media</b> and the <b>three cleaning brushes</b> at their different sizes</li>
+          <li>Two revision rounds, then <b>milestone one is released</b></li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>Days 4 to 7 · carton, labels and files</h3>
+        <p>The approved drawings go onto the supplier's dieline at 100%, following your concept images for composition.</p>
+        <ul>
+          <li><b>Outer carton</b>: lid, front flap, "What's Included", "Choose the Ultimate Filtration Kit" and the four setup instructions</li>
+          <li><b>Five inner box labels</b>, centred text on the top face of each</li>
+          <li><b>Barcode area</b> at 52.5 × 29.7 mm with "Made in China" beneath it</li>
+          <li><b>Handover</b>: AI file with live text and technical layer, print PDF with outlined fonts, folded-carton preview. Two revision rounds.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>MEASURE · DRAW · APPROVE · PRINT</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Why this is an easy yes</span>
+    <h2>Low risk by <span class="serif blue">design</span>, not by promise.</h2>
+    <div class="yes">
+      <div><div class="k">The value maths</div><b>The full scope, inside your budget</b><p>$95 covers every item in your deliverables list. One file set serves the supplier, your own edits and the next kit in the range.</p></div>
+      <div><div class="k">What you keep</div><b>Every file, with editable paths</b><p>The AI file, the seven illustrations, the print PDF and the preview are yours. The drawings can be reused in the manual and on your listings.</p></div>
+      <div><div class="k">The order removes the risk</div><b>You judge the drawing first</b><p>The illustrations are the hard part, so they come first. You see all seven against your photos before the carton layout starts, and before the second milestone exists.</p></div>
+      <div><div class="k">The stop rule</div><b>Stop after milestone one</b><p>If the illustrations are not what you want after two rounds, you stop there. Only the $45 milestone is released, and the seven vector files you approved or received stay with you.</p></div>
+      <div><div class="k">Real proof, stated plainly</div><b>Vector work and 3D product renders</b><p>I have no printed packaging client yet, and I will not pretend otherwise. What you can check: 47 projects on behance.net/emeraldjnr, including 3D product renders and vector brand work. Your spec is precise, which is what makes it achievable.</p></div>
+      <div><div class="k">Your spec is the checklist</div><b>Checked line by line at handover</b><p>Before I send the final files, each line of your post is ticked against the artwork: panels, label names, barcode size, fonts, layers, PDF scale.</p></div>
+      <div class="wide"><div class="k">Free with the recommended option</div><b>A line-weight and spacing sheet for the range</b><p>The one-page sheet from day one is yours to keep: the stroke weights, heading sizes, gaps and logo shape measured from the Turtle Tank Kit carton. Hand it to anyone who designs the next HypeSide box and the whole range stays matched.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Investment</span>
+    <h2>Three ways to do it. <span class="serif coral">Most people pick the middle.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Option 01</div>
+        <h3>Illustrations</h3>
+        <div class="who">The seven product line illustrations only. Your team places them on the carton.</div>
+        <div class="amt">$50</div>
+        <div class="cur">USD · fixed · 3 working days</div>
+        <ul>
+          <li>Filter with spray pipe</li>
+          <li>Aquaponic plant basket</li>
+          <li>Waste collector, three-quarter angle</li>
+          <li>Spare filter media</li>
+          <li>Three cleaning brushes, three sizes</li>
+          <li>Drawn from your photos only, as editable vectors</li>
+          <li>Two revision rounds</li>
+          <li class="no">Outer carton panels and setup steps</li>
+          <li class="no">Five inner box labels and barcode area</li>
+          <li class="no">Print PDF and folded preview</li>
+          <li class="no">Line-weight and spacing sheet</li>
+        </ul>
+        <a class="btn" href="#next">Choose Illustrations</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Option 02 · Recommended</div>
+        <h3>The full carton</h3>
+        <div class="who">Everything in your deliverables list, plus the spacing sheet for the range.</div>
+        <div class="amt">$95</div>
+        <div class="cur">USD · fixed · 7 working days</div>
+        <ul>
+          <li>Seven vector illustrations from your photos</li>
+          <li>Outer carton: lid, front flap, "What's Included", "Choose the Ultimate Filtration Kit"</li>
+          <li>Four illustrated setup instructions</li>
+          <li>Five inner box labels</li>
+          <li>52.5 × 29.7 mm barcode area with "Made in China"</li>
+          <li>Editable AI file, live text, technical cut and fold layer</li>
+          <li>Print-ready PDF at 100%, fonts outlined</li>
+          <li>Folded-carton preview</li>
+          <li>Two revision rounds per milestone</li>
+          <li>Line-weight and spacing sheet for the range (free)</li>
+        </ul>
+        <a class="btn" href="#next">Choose the full carton</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Option 03</div>
+        <h3>Carton + listing</h3>
+        <div class="who">The full carton, plus Amazon listing images made from the same illustrations.</div>
+        <div class="amt">$190</div>
+        <div class="cur">USD · fixed · 10 working days</div>
+        <ul>
+          <li>Everything in the full carton</li>
+          <li>6 Amazon listing images using the illustrations</li>
+          <li>Same line style on the box and the listing</li>
+          <li>Layered source files for each image</li>
+        </ul>
+        <a class="btn" href="#next">Choose Carton + listing</a>
+      </div>
+    </div>
+    <p class="note">All three are fixed prices. <b>The recommended option is released in two milestones</b>, each one after you have seen the work:</p>
+    <div class="ms two">
+      <div><div class="k">MILESTONE 1 · $45</div><b>Illustrations approved</b><p>The seven vector illustrations, checked against your photos and approved by you. Day 3.</p></div>
+      <div><div class="k">MILESTONE 2 · $50</div><b>Carton, labels and files</b><p>Outer carton, five inner labels, barcode area, AI file, print PDF and folded preview. Day 7.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Next step</span>
+    <h2>Send the files, see the <span class="serif" style="color:var(--yellow)">drawings first</span>.</h2>
+    <p>Reply on Behance with the option you want. Send the Turtle Tank Kit PDF, the dieline, your product photos and the packaging copy, and <b>the seven illustrations come back for your approval by day 3</b>, with the line-weight and spacing sheet.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/578379/Packaging-Illustration-for-HypeSide-Premium-Aqualife-Filtration-Kit" target="_blank" rel="noopener">Reply on Behance</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Valid 14 days · All amounts in USD · Updated 3 December 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>
