@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ivans Christian · Faith-based T-shirt collection proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask>div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+  /* END RESULT MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .tees{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tee{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;min-width:0;}
+  .tee .art{aspect-ratio:300/330;background:#EDEAE3;padding:16px;overflow:hidden;}
+  .tee .art svg{width:100%;height:100%;display:block;}
+  .tee .cap{padding:16px 18px 6px;border-top:1px solid #ECEAE5;}
+  .tee .cap b{display:block;font-size:15.5px;font-weight:800;letter-spacing:-.01em;line-height:1.25;}
+  .tee .cap p{font-size:13.5px;color:var(--ink-soft);margin-top:6px;line-height:1.45;}
+  .spec{display:flex;flex-wrap:wrap;gap:6px;padding:10px 18px 16px;}
+  .spec span{font-family:'JetBrains Mono',monospace;font-size:9.5px;padding:2px 8px;border-radius:999px;background:#E6E6FF;color:var(--blue);}
+  .spec span.g{background:#E3F2E7;color:#2C7540;}
+  .duo2{display:grid;grid-template-columns:1.15fr 1fr;gap:22px;margin-top:26px;align-items:start;}
+  .duo2>div{min-width:0;}
+  .board{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .bbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .bbar b{font-size:14px;font-weight:800;}
+  .bbar span{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .cw{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;padding:18px;}
+  .cw>div{min-width:0;}
+  .cw .sw{aspect-ratio:1;border-radius:12px;border:1px solid rgba(10,10,10,.12);display:flex;align-items:flex-end;justify-content:center;gap:4px;padding-bottom:8px;}
+  .cw .sw i{width:10px;height:10px;border-radius:50%;display:block;border:1px solid rgba(128,128,128,.35);}
+  .cw b{display:block;font-size:11.5px;font-weight:700;margin-top:7px;line-height:1.2;}
+  .cw small{display:block;font-family:'JetBrains Mono',monospace;font-size:8.5px;color:var(--muted);margin-top:2px;overflow-wrap:anywhere;}
+  .bnote{padding:0 18px 18px;font-size:13px;color:var(--ink-soft);line-height:1.45;}
+  .bnote b{color:var(--ink);}
+  .ps{padding:6px 18px 4px;}
+  .ps .r{display:grid;grid-template-columns:104px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid #ECEAE5;font-size:13px;line-height:1.4;}
+  .ps .r:last-child{border-bottom:0;}
+  .ps .r span{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding-top:2px;}
+  .ps .r b{font-weight:700;color:var(--ink);}
+  .ps .r div{color:var(--ink-soft);min-width:0;}
+  .seps{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:8px 18px 18px;}
+  .seps div{min-width:0;border-radius:10px;border:1px solid #ECEAE5;padding:8px;background:#FAF9F6;}
+  .seps i{display:block;height:26px;border-radius:6px;border:1px solid rgba(10,10,10,.1);}
+  .seps small{display:block;font-family:'JetBrains Mono',monospace;font-size:8.5px;color:var(--muted);margin-top:6px;line-height:1.3;overflow-wrap:anywhere;}
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;line-height:1.15;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide b{color:var(--cream);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .note{margin-top:28px;font-size:15px;color:var(--muted);max-width:820px;}
+  .note b{color:var(--ink);font-weight:600;}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .close .cta{margin-top:40px;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  .ms.two{grid-template-columns:repeat(2,1fr);max-width:820px;}
+  .close .pill{white-space:normal;text-align:center;}
+  .tablewrap{overflow-x:auto;}
+  @media(max-width:980px){
+    .duo2{grid-template-columns:1fr;}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .ask{grid-template-columns:1fr 1fr;}
+    .pains,.get,.yes,.tiers,.ms,.ms.two,.tees{grid-template-columns:1fr;}
+    .tees{max-width:460px;}
+    .yes .wide{grid-column:auto;}
+    .tier.feat{transform:none;}
+    .tier .who{min-height:0;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.ask>div{padding:26px;}
+    .tier{padding:28px 26px;}
+    .roinote{padding:28px;}
+    .topbar .pill.client{white-space:normal;text-align:center;}
+    .ask{grid-template-columns:1fr;}
+    .cw{grid-template-columns:repeat(3,1fr);}
+    .seps{grid-template-columns:repeat(2,1fr);}
+    .ps .r{grid-template-columns:1fr;gap:2px;}
+    .cta .pill{white-space:normal;text-align:center;}
+    .f2{display:none;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .tiers,.tees{grid-template-columns:repeat(3,1fr)!important;}
+    .tees{max-width:none!important;}
+    .pains,.yes{grid-template-columns:repeat(2,1fr)!important;}
+    .ms,.get{grid-template-columns:repeat(3,1fr)!important;}
+    .ms.two{grid-template-columns:repeat(2,1fr)!important;}
+    .ask{grid-template-columns:repeat(4,1fr)!important;}
+    .duo2{grid-template-columns:1.15fr 1fr!important;}
+    .cw{grid-template-columns:repeat(6,1fr)!important;}
+    .seps{grid-template-columns:repeat(4,1fr)!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .tier.feat{transform:none;}
+    section{padding:34px 0;break-inside:avoid;}
+    .tier,.find,.roinote,.tee,.board,.get>div,.yes>div,.ask>div,.ms>div{break-inside:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Available to start this week</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Proposal for Ivans Christian · Christian Faith-Based T-Shirt Designs</span>
+    <h1>A cross and a verse<br>is not a design.<br>Give your tees a <span class="serif blue">collection</span>,<br>that <span class="serif coral">starts conversations</span>.</h1>
+    <p class="subhead">Hi Ivans. You asked for Christian T-shirt artwork that is <strong>suitable for apparel printing</strong> and <strong>communicates Christian themes clearly</strong>. My answer is one cohesive collection: verse pieces led by typography, symbol pieces, and front and back options, all drawn as vector and <strong>set up for the printer before you see them</strong>. Scripture is quoted word for word, and <strong>you choose the translation</strong> (KJV, NIV, ESV or another).</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">See the shirt mockups</a>
+      <a class="pill ghost" href="#invest">See the three options</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">8</div><div class="l">original designs in the recommended collection, built to sit side by side as one range</div></div>
+    <div class="stat"><div class="n">4</div><div class="l">spot colours at most per design, separated for screen print so set-up stays simple</div></div>
+    <div class="stat"><div class="n">300 dpi</div><div class="l">transparent PNG of every design at full print size, ready for DTG</div></div>
+    <div class="stat"><div class="n">2</div><div class="l">milestones, and the first one puts four finished designs in your hands</div></div>
+  </div>
+
+  <div class="ask">
+    <div><div class="k">You asked · Faith-based artwork</div><b>Original designs, not templates</b><p>Each piece starts from a theme and a verse you approve, then gets its own lettering or symbol.</p></div>
+    <div><div class="k">You asked · Clear Christian themes</div><b>Readable from across a room</b><p>Big, legible type and simple symbols, so the message lands before anyone is close enough to read small print.</p></div>
+    <div><div class="k">You asked · Print-ready files</div><b>Vector, separations and PNG</b><p>Files for screen print and for DTG, so the same design works with whichever printer you use.</p></div>
+    <div class="straight"><div class="k">The honest part</div><b>Design and files, not printing</b><p>I design the artwork and prepare the files. I do not run a print shop. My apparel proof is two published sample collections with flats, linked below. I set every file to your printer's spec sheet.</p></div>
+  </div>
+
+  <div class="divider"><span>VERSE · SYMBOL · FRONT · BACK · VECTOR · SEPARATED</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Your problem</span>
+    <h2>Clear message, <span class="serif coral">printable</span> artwork.</h2>
+    <div class="quote">
+      <p>"I need Christian faith-based designs for T-shirts. The artwork should be suitable for apparel printing and communicate Christian themes clearly."</p>
+      <span>Your job post on Behance</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Pain 01</div>
+        <h3>Many faith shirts look the same</h3>
+        <p>You want designs that "communicate Christian themes clearly". A lot of faith tees stop at a cross and a verse in a stock font. The message is there, but nothing about the shirt makes a person stop, read it or ask about it.</p>
+        <div class="cost">Cost today: <b>shirts that get scrolled past</b>, and a message that never becomes a conversation.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 02</div>
+        <h3>Artwork that is not set up for print</h3>
+        <p>You asked for "print-ready design files suitable for T-shirt production". Art at the wrong resolution, with too many colours or no separations, gets sent back by the printer or needs extra screens and artwork fixes.</p>
+        <div class="cost">Cost today: <b>extra set-up charges and lost days</b> each time a file has to be rebuilt.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 03</div>
+        <h3>Designs that do not look like one range</h3>
+        <p>You asked for designs, plural. When each one is made on its own, with different fonts, colours and drawing styles, the shirts read as unrelated products and not as one brand.</p>
+        <div class="cost">Cost today: <b>a weaker brand</b>, and customers with less reason to buy a second shirt.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 04</div>
+        <h3>Scripture handled carelessly</h3>
+        <p>A verse on a shirt is worn in public. A misquoted line, a wrong reference or two translations mixed together is noticed by exactly the people the shirt is made for.</p>
+        <div class="cost">Cost today: <b>trust lost with your core audience</b>, and stock you cannot correct once it is printed.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · The fix</span>
+    <h2>One pain, <span class="serif blue">one answer</span>, no extras.</h2>
+    <div class="fix">
+      <div class="frow h"><div>What hurts</div><div></div><div>What removes it</div></div>
+      <div class="frow"><div class="p">Generic faith shirts<small>Pain 01</small></div><div class="ar">→</div><div class="s"><b>Theme first, artwork second.</b> I send theme directions before any final art. Each design then gets custom lettering or its own symbol, sized to be read from a distance. No stock fonts set on a stock cross.</div></div>
+      <div class="frow"><div class="p">Not set up for print<small>Pain 02</small></div><div class="ar">→</div><div class="s"><b>Built for the press from the first sketch.</b> Vector artwork, four spot colours at most, separated per colour for screen print, plus a 300 dpi transparent PNG at full print size for DTG. Fonts outlined, ink colours named.</div></div>
+      <div class="frow"><div class="p">Not one range<small>Pain 03</small></div><div class="ar">→</div><div class="s"><b>One collection system.</b> A shared type pairing, a shared ink palette and a colourway guide for light and dark shirts, so eight designs look like one range on a rail or a store page.</div></div>
+      <div class="frow"><div class="p">Scripture handled carelessly<small>Pain 04</small></div><div class="ar">→</div><div class="s"><b>You choose the translation, I check every word.</b> Each verse is copied from the translation you pick and checked against it word for word, with the reference. You approve the wording before it goes into artwork.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>ONE COLLECTION · EVERY SHIRT</span></div>
+
+  <section id="result">
+    <span class="label">04 · The end result</span>
+    <h2>What the collection looks like, <span class="serif blue">on a shirt</span>.</h2>
+    <p class="lede">The three shirts below are <strong>concept directions made for this proposal</strong>, to show the range and the level of finish. Your real themes, verses and translation are your call, and they come first in milestone one. Verses here are quoted from the <strong>King James Version</strong>.</p>
+
+    <div class="tees">
+      <div class="tee">
+        <div class="art">
+          <svg viewBox="0 0 300 330" role="img" aria-label="Natural T-shirt, front view, with a verse typography print from Isaiah 53:5">
+            <path d="M100 30 Q150 64 200 30 L262 54 L292 120 L246 140 L236 114 L236 306 L64 306 L64 114 L54 140 L8 120 L38 54 Z" fill="#F3EEE2" stroke="#0A0A0A" stroke-opacity=".35" stroke-width="1.5" stroke-linejoin="round"/>
+            <path d="M100 30 Q150 64 200 30" fill="none" stroke="#0A0A0A" stroke-opacity=".35" stroke-width="1.5"/>
+            <path d="M92 33 Q150 78 208 33" fill="none" stroke="#0A0A0A" stroke-opacity=".2" stroke-width="1.2"/>
+            <g text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="900" fill="#141414">
+              <text x="150" y="124" font-size="19" textLength="112" lengthAdjust="spacingAndGlyphs">WITH HIS</text>
+              <text x="150" y="156" font-size="33" textLength="124" lengthAdjust="spacingAndGlyphs" fill="#B5352A">STRIPES</text>
+              <rect x="88" y="164" width="124" height="3" fill="#B5352A"/>
+              <rect x="88" y="170" width="124" height="3" fill="#B5352A"/>
+              <rect x="88" y="176" width="124" height="3" fill="#B5352A"/>
+              <text x="150" y="200" font-size="19" textLength="92" lengthAdjust="spacingAndGlyphs">WE ARE</text>
+              <text x="150" y="236" font-family="'Instrument Serif',Georgia,serif" font-style="italic" font-weight="400" font-size="40">healed.</text>
+              <text x="150" y="256" font-family="'JetBrains Mono',monospace" font-weight="500" font-size="7.5" letter-spacing="1.5">ISAIAH 53:5 · KJV</text>
+            </g>
+          </svg>
+        </div>
+        <div class="cap"><b>Design 01 · Verse typography, front</b><p>The verse is the artwork. Custom lettering, two ink colours, readable from a distance.</p></div>
+        <div class="spec"><span>2 spot colours</span><span>Front 11 x 12 in</span><span class="g">Light shirts</span></div>
+      </div>
+
+      <div class="tee">
+        <div class="art">
+          <svg viewBox="0 0 300 330" role="img" aria-label="Black T-shirt, front view, with a sunrise and three crosses symbol and the words He is risen">
+            <path d="M100 30 Q150 64 200 30 L262 54 L292 120 L246 140 L236 114 L236 306 L64 306 L64 114 L54 140 L8 120 L38 54 Z" fill="#17161A" stroke="#0A0A0A" stroke-width="1.5" stroke-linejoin="round"/>
+            <path d="M92 33 Q150 78 208 33" fill="none" stroke="#FFFFFF" stroke-opacity=".18" stroke-width="1.2"/>
+            <g fill="none" stroke="#E0B354" stroke-width="2" stroke-linecap="round">
+              <circle cx="150" cy="150" r="48"/>
+              <path d="M124 166 A26 26 0 0 1 176 166" fill="#E0B354" stroke="none"/>
+              <path d="M150 112 L150 126 M118 126 L128 136 M182 126 L172 136 M106 152 L119 154 M194 152 L181 154"/>
+            </g>
+            <path d="M104 166 Q150 150 196 166 Q186 186 150 198 Q114 186 104 166 Z" fill="#EFE7D3"/>
+            <g stroke="#17161A" stroke-width="2.4" stroke-linecap="round">
+              <path d="M150 158 L150 184 M142 166 L158 166"/>
+              <path d="M128 168 L128 186 M123 174 L133 174"/>
+              <path d="M172 168 L172 186 M167 174 L177 174"/>
+            </g>
+            <g text-anchor="middle" fill="#EFE7D3">
+              <text x="150" y="226" font-family="Inter,Arial,sans-serif" font-weight="900" font-size="17" textLength="104" lengthAdjust="spacingAndGlyphs">HE IS RISEN</text>
+              <text x="150" y="242" font-family="'JetBrains Mono',monospace" font-weight="500" font-size="7.5" letter-spacing="1.5" fill="#E0B354">MATTHEW 28:6 · KJV</text>
+            </g>
+          </svg>
+        </div>
+        <div class="cap"><b>Design 02 · Symbol piece, front</b><p>A sunrise over three crosses, drawn as one emblem. The symbol carries the theme, the words confirm it.</p></div>
+        <div class="spec"><span>2 spot colours</span><span>Front 9 x 11 in</span><span class="g">Dark shirts</span></div>
+      </div>
+
+      <div class="tee">
+        <div class="art">
+          <svg viewBox="0 0 300 330" role="img" aria-label="Forest green T-shirt, back view, with a large back print from Psalm 46:10">
+            <path d="M100 30 Q150 44 200 30 L262 54 L292 120 L246 140 L236 114 L236 306 L64 306 L64 114 L54 140 L8 120 L38 54 Z" fill="#2F4636" stroke="#0A0A0A" stroke-opacity=".6" stroke-width="1.5" stroke-linejoin="round"/>
+            <path d="M100 30 Q150 52 200 30" fill="none" stroke="#FFFFFF" stroke-opacity=".2" stroke-width="1.2"/>
+            <g text-anchor="middle" fill="#EFE7D3">
+              <text x="150" y="112" font-family="Inter,Arial,sans-serif" font-weight="900" font-size="30" textLength="132" lengthAdjust="spacingAndGlyphs">BE STILL,</text>
+              <text x="150" y="150" font-family="'Instrument Serif',Georgia,serif" font-style="italic" font-size="38" fill="#E9C46A">and know</text>
+              <text x="150" y="182" font-family="Inter,Arial,sans-serif" font-weight="900" font-size="22" textLength="132" lengthAdjust="spacingAndGlyphs">THAT I AM</text>
+              <text x="150" y="232" font-family="Inter,Arial,sans-serif" font-weight="900" font-size="54" textLength="132" lengthAdjust="spacingAndGlyphs">GOD</text>
+              <rect x="84" y="244" width="132" height="2" fill="#E9C46A"/>
+              <text x="150" y="262" font-family="'JetBrains Mono',monospace" font-weight="500" font-size="7.5" letter-spacing="1.5">PSALM 46:10 · KJV</text>
+            </g>
+          </svg>
+        </div>
+        <div class="cap"><b>Design 03 · Back print</b><p>A large back statement, paired with a small left-chest mark on the front of the same shirt.</p></div>
+        <div class="spec"><span>2 spot colours</span><span>Back 12 x 14 in</span><span class="g">Back + left chest</span></div>
+      </div>
+    </div>
+
+    <div class="duo2">
+      <div>
+        <div class="mockcap">Colourway guide · which inks on which shirt</div>
+        <div class="board">
+          <div class="bbar"><b>Collection colourways</b><span>Light and dark shirts · concept</span></div>
+          <div class="cw">
+            <div><div class="sw" style="background:#F3EEE2"><i style="background:#141414"></i><i style="background:#B5352A"></i></div><b>Natural</b><small>Ink + Crimson</small></div>
+            <div><div class="sw" style="background:#FFFFFF"><i style="background:#141414"></i><i style="background:#B5352A"></i></div><b>White</b><small>Ink + Crimson</small></div>
+            <div><div class="sw" style="background:#D8C9AE"><i style="background:#141414"></i><i style="background:#2F4636"></i></div><b>Sand</b><small>Ink + Forest</small></div>
+            <div><div class="sw" style="background:#17161A"><i style="background:#EFE7D3"></i><i style="background:#E0B354"></i></div><b>Black</b><small>Bone + Gold</small></div>
+            <div><div class="sw" style="background:#2F4636"><i style="background:#EFE7D3"></i><i style="background:#E9C46A"></i></div><b>Forest</b><small>Bone + Gold</small></div>
+            <div><div class="sw" style="background:#1E2A44"><i style="background:#EFE7D3"></i><i style="background:#E0B354"></i></div><b>Navy</b><small>Bone + Gold</small></div>
+          </div>
+          <p class="bnote"><b>One ink palette for the whole collection.</b> Every design is checked on a light and a dark shirt, so you know which shirt colours each one works on before you order blanks.</p>
+        </div>
+      </div>
+      <div>
+        <div class="mockcap">Print spec card · one per design</div>
+        <div class="board">
+          <div class="bbar"><b>Design 01 · print spec</b><span>For your printer</span></div>
+          <div class="ps">
+            <div class="r"><span>Print size</span><div><b>11 x 12 in</b> front, centred, 3 in below the collar</div></div>
+            <div class="r"><span>Colours</span><div><b>2 spot colours</b> (limit of 4), each named with a Pantone reference</div></div>
+            <div class="r"><span>Screen print</span><div><b>AI, EPS and PDF</b> vector, one separation per colour, fonts outlined</div></div>
+            <div class="r"><span>DTG</span><div><b>PNG, 300 dpi</b>, transparent background, at full print size</div></div>
+            <div class="r"><span>Verse check</span><div><b>Isaiah 53:5, KJV</b>, checked word for word against the translation</div></div>
+          </div>
+          <div class="seps">
+            <div><i style="background:#141414"></i><small>Plate 1 · Ink</small></div>
+            <div><i style="background:#B5352A"></i><small>Plate 2 · Crimson</small></div>
+            <div><i style="background:repeating-linear-gradient(45deg,#fff,#fff 4px,#ECEAE5 4px,#ECEAE5 8px)"></i><small>Plate 3 · not used</small></div>
+            <div><i style="background:repeating-linear-gradient(45deg,#fff,#fff 4px,#ECEAE5 4px,#ECEAE5 8px)"></i><small>Plate 4 · not used</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tablewrap">
+    <div class="roi">
+      <div class="rrow h"><div>What changes</div><div>A typical faith tee</div><div>Your collection</div></div>
+      <div class="rrow"><div class="m">The artwork<small>What makes a person stop and read</small></div><div class="rv was">Stock font</div><div class="rv now">Custom<span>LETTERING OR SYMBOL PER DESIGN</span></div></div>
+      <div class="rrow"><div class="m">The range<small>How the designs sit together</small></div><div class="rv was">Unrelated</div><div class="rv now">One collection<span>SHARED TYPE AND INK PALETTE</span></div></div>
+      <div class="rrow"><div class="m">Screen print files<small>What the printer receives</small></div><div class="rv was">A flat image</div><div class="rv now">Separated<span>VECTOR, 4 SPOT COLOURS AT MOST</span></div></div>
+      <div class="rrow"><div class="m">DTG files<small>For print on demand</small></div><div class="rv was">Low resolution</div><div class="rv now">300 dpi<span>TRANSPARENT PNG AT FULL PRINT SIZE</span></div></div>
+      <div class="rrow"><div class="m">Shirt colours<small>Light and dark blanks</small></div><div class="rv was">Guesswork</div><div class="rv now">Guide<span>COLOURWAY PER DESIGN</span></div></div>
+      <div class="rrow"><div class="m">Scripture<small>Wording and reference</small></div><div class="rv was">Unchecked</div><div class="rv now">Word for word<span>FROM THE TRANSLATION YOU CHOOSE</span></div></div>
+    </div>
+    </div>
+    <div class="roinote">
+      <div class="k">The maths against your own budget</div>
+      <p>You posted <b>US$500 to 1,000</b>. The recommended option is <b>$850</b>, inside that range, for <b>8 original designs</b>. That is about <b>$106 a design</b>, and each one arrives with its screen print separations, its DTG file and its colourway guide. The store mockups for every design are included at no extra cost. Capping each design at four spot colours also keeps your printer's screen count, and so your set-up cost, low on every run.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">You get 01</div><b>Eight designs, one collection</b><p>Verse pieces, symbol pieces and front and back options that share one type pairing and one ink palette.</p></div>
+      <div><div class="k">You get 02</div><b>Files for both print methods</b><p>Separated vector for screen print and 300 dpi transparent PNG for DTG, with a spec card for each design.</p></div>
+      <div><div class="k">You get 03</div><b>Store-ready images</b><p>A flat-lay and an on-body mockup image of each design, ready to use on your store and social pages.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · How the work runs</span>
+    <h2>Three steps, about <span class="serif blue">two weeks</span>.</h2>
+    <p class="lede">Timings are for the recommended option and assume feedback within two days at each step. <strong>You approve the themes and the verse wording before any final artwork is drawn.</strong></p>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Days 1 to 3 · theme directions</h3>
+        <p>You send the audience, the themes and verses you care about, your translation and your printer's spec sheet if you have one.</p>
+        <ul>
+          <li><b>Three theme directions</b> with type pairing, ink palette and rough sketches</li>
+          <li><b>Verse list</b> with exact wording and references for you to approve</li>
+          <li><b>You pick one direction</b>, or combine two, and the collection is set</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Days 4 to 8 · the first four designs</h3>
+        <p>The first half of the collection, finished, so you can judge the quality on real artwork.</p>
+        <ul>
+          <li><b>Four finished designs</b> shown on light and dark shirts</li>
+          <li><b>Revision round one</b> on anything you want changed</li>
+          <li><b>Milestone one closes here</b>, and these four designs are yours</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>Days 9 to 14 · the remaining four and all print files</h3>
+        <p>The rest of the collection, then every file your printer and your store need.</p>
+        <ul>
+          <li><b>Four more designs</b>, with front and back options, and revision round two</li>
+          <li><b>Print files for all eight</b>: separated vector, 300 dpi PNG, spec cards</li>
+          <li><b>Colourway guide</b> for light and dark shirts</li>
+          <li><b>Flat-lay and on-body mockup images</b> of each design</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>THEMES · DESIGNS · PRINT FILES</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Why this is an easy yes</span>
+    <h2>Low risk by <span class="serif blue">design</span>, not by promise.</h2>
+    <div class="yes">
+      <div><div class="k">The value maths</div><b>Eight designs, inside your range</b><p>$850 sits inside the US$500 to 1,000 you posted. It covers eight designs at about $106 each, with files for both print methods, so you are not held to one printer.</p></div>
+      <div><div class="k">What you keep</div><b>Every file, with full ownership</b><p>The vector source, separations, PNGs, colourway guide and mockups are yours once each milestone is released, to print and sell as you choose.</p></div>
+      <div><div class="k">The stop rule</div><b>Milestone one is the proof</b><p>The first milestone delivers the theme directions and four finished designs. If the direction is not right for you, stop there. You keep those four designs and their files, and the second milestone is never released.</p></div>
+      <div><div class="k">Real proof</div><b>Two published apparel samples</b><p>See how I present a range: a linen collection with flats and a tech pack at denvernocode.com/p/the-long-afternoon.html, and a kids apparel character system at denvernocode.com/p/fariha-kids-apparel.html. Both are sample projects. Brand work is among the 47 projects on behance.net/emeraldjnr.</p></div>
+      <div class="wide"><div class="k">Included free on the recommended option</div><b>Store mockups for every design</b><p>Pick the Faith Collection and each of the eight designs comes with a flat-lay image and an on-body mockup image, sized for your store listings. You can open pre-orders or test which designs people want before you print a single shirt.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Investment</span>
+    <h2>Three ways to start. <span class="serif coral">Most people pick the middle.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Option 01</div>
+        <h3>Starter Drop</h3>
+        <div class="who">Four designs to test the idea, front print only.</div>
+        <div class="amt">$430</div>
+        <div class="cur">USD · fixed price</div>
+        <ul>
+          <li>4 original designs</li>
+          <li>Print-ready vector and 300 dpi PNG</li>
+          <li>Front placement</li>
+          <li>1 revision round</li>
+          <li class="no">Back print options</li>
+          <li class="no">Screen print separations</li>
+          <li class="no">Colourway guide for light and dark shirts</li>
+          <li class="no">Store mockup images</li>
+        </ul>
+        <a class="btn" href="#next">Choose Starter Drop</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Option 02 · Recommended</div>
+        <h3>Faith Collection</h3>
+        <div class="who">Eight designs built as one collection, ready for either print method.</div>
+        <div class="amt">$850</div>
+        <div class="cur">USD · fixed price · two milestones</div>
+        <ul>
+          <li>8 original designs as one cohesive collection</li>
+          <li>Typography-led verse pieces and symbol or illustration pieces</li>
+          <li>Front and back options</li>
+          <li>Screen print files: up to 4 spot colours, separated</li>
+          <li>DTG files: 300 dpi transparent PNG</li>
+          <li>Colourway guide for light and dark shirts</li>
+          <li>2 revision rounds</li>
+          <li>Free: flat-lay and on-body mockup images of each design for your store</li>
+        </ul>
+        <a class="btn" href="#next">Choose Faith Collection</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Option 03</div>
+        <h3>Collection + Launch</h3>
+        <div class="who">A full sixteen-design range, named, labelled and ready to launch.</div>
+        <div class="amt">$1,600</div>
+        <div class="cur">USD · fixed price</div>
+        <ul>
+          <li>16 original designs</li>
+          <li>Collection name</li>
+          <li>Hang-tag and neck label design</li>
+          <li>Store listing images</li>
+          <li>6 social launch posts</li>
+          <li>3 revision rounds</li>
+        </ul>
+        <a class="btn" href="#next">Choose Collection + Launch</a>
+      </div>
+    </div>
+    <p class="note">All three are fixed prices. <b>The Faith Collection is released in two equal milestones</b>, and the second is only released after you have seen the first four designs:</p>
+    <div class="ms two">
+      <div><div class="k">MILESTONE 1 · $425 · AT START</div><b>Theme directions and the first 4 designs</b><p>Three theme directions, the approved verse list, then four finished designs with revision round one.</p></div>
+      <div><div class="k">MILESTONE 2 · $425</div><b>The remaining 4 and all print files</b><p>Four more designs, separated vector and 300 dpi PNG for all eight, the colourway guide and the store mockups.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Next step</span>
+    <h2>Tell me the verses <span class="serif" style="color:var(--yellow)">you want worn</span>.</h2>
+    <p>Reply on Behance with the option you want, the themes or verses closest to your heart, and the translation you use. <b>Three theme directions and the verse list</b> come back within three days of starting, before any final artwork is drawn.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/578927/Christian-Faith-Based-T-Shirt-Designs" target="_blank" rel="noopener">Reply on Behance</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Valid 14 days · All amounts in USD · Updated 4 December 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>

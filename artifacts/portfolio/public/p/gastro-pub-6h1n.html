@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Your gastro pub · Brand kit proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask>div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+
+  /* END RESULT MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .samples .full{grid-column:1 / -1;}
+  .stack{display:flex;flex-direction:column;gap:26px;min-width:0;}
+  .stack>div{min-width:0;}
+  /* concept brand tokens: one markup, two kits */
+  .bA{--b-bg:#2B1B14;--b-paper:#F4EBDD;--b-acc:#E2672B;--b-soft:#7A5A44;--b-line:#E3D6C3;--b-font:'Inter',sans-serif;--b-w:900;--b-ls:-.045em;}
+  .bB{--b-bg:#23392F;--b-paper:#E7EBE2;--b-acc:#E9B9A5;--b-soft:#6F8A7B;--b-line:#CFD8CC;--b-font:'Instrument Serif',Georgia,serif;--b-w:400;--b-ls:-.01em;}
+  .bh{font-family:var(--b-font);font-weight:var(--b-w);letter-spacing:var(--b-ls);line-height:.98;}
+  .lg{font-family:var(--b-font);font-weight:var(--b-w);letter-spacing:var(--b-ls);display:inline-flex;align-items:baseline;gap:.08em;}
+  .lg i{display:inline-block;width:.32em;height:.32em;border-radius:50%;background:var(--b-acc);}
+  /* brand kit board */
+  .kit{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .kbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .kbar b{font-size:14px;font-weight:800;}
+  .kbar span{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .kgrid{display:grid;grid-template-columns:1fr 1fr;}
+  .kgrid>div{padding:18px;border-bottom:1px solid #ECEAE5;min-width:0;}
+  .kgrid>div:nth-child(odd){border-right:1px solid #ECEAE5;}
+  .kk{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:10px;display:block;}
+  .klogo .lockups{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+  .klogo .lockups div{border-radius:12px;height:74px;display:flex;align-items:center;justify-content:center;font-size:24px;}
+  .klogo .lockups .d{background:var(--b-bg);color:var(--b-paper);}
+  .klogo .lockups .l{background:var(--b-paper);color:var(--b-bg);}
+  .klogo small{display:block;font-size:11.5px;color:var(--muted);margin-top:8px;line-height:1.4;}
+  .ktype .aa{font-size:54px;color:var(--b-bg);}
+  .ktype .tl{font-size:12px;color:var(--ink-soft);margin-top:6px;line-height:1.35;}
+  .ktype .tl b{color:var(--ink);font-weight:700;}
+  .scale{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px;}
+  .scale span{font-family:'JetBrains Mono',monospace;font-size:9.5px;background:var(--card);border-radius:999px;padding:2px 8px;color:var(--ink-soft);}
+  .sws{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;}
+  .sws div{min-width:0;}
+  .sws i{display:block;height:44px;border-radius:9px;border:1px solid rgba(10,10,10,.08);}
+  .sws b{display:block;font-size:10.5px;font-weight:700;margin-top:5px;line-height:1.2;}
+  .sws small{display:block;font-family:'JetBrains Mono',monospace;font-size:8.5px;color:var(--muted);overflow-wrap:anywhere;}
+  .krules ul{list-style:none;}
+  .krules li{position:relative;padding-left:16px;font-size:12px;color:var(--ink-soft);line-height:1.4;margin-bottom:6px;}
+  .krules li:before{content:"";position:absolute;left:0;top:7px;width:7px;height:1.5px;background:var(--b-acc);}
+  .krules li b{color:var(--ink);}
+  /* email */
+  .mail{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .mhead{display:grid;grid-template-columns:30px 1fr auto;gap:10px;align-items:center;padding:11px 14px;border-bottom:1px solid #ECEAE5;}
+  .mhead .av{width:30px;height:30px;border-radius:50%;background:var(--b-bg);color:var(--b-paper);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:13px;}
+  .mhead b{display:block;font-size:13px;font-weight:800;line-height:1.2;}
+  .mhead small{display:block;font-size:11.5px;color:var(--muted);line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .mhead div{min-width:0;}
+  .mhead em{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted);}
+  .em{container-type:inline-size;}
+  .em .in{aspect-ratio:600/260;background:var(--b-paper);display:grid;grid-template-columns:1.35fr 1fr;align-items:center;padding:0 6cqw;gap:3cqw;position:relative;overflow:hidden;}
+  .em small{font-family:'JetBrains Mono',monospace;font-size:2cqw;letter-spacing:.12em;color:var(--b-soft);display:block;margin-bottom:2cqw;}
+  .em .bh{font-size:6.6cqw;color:var(--b-bg);}
+  .em .c{display:inline-block;margin-top:3.2cqw;background:var(--b-acc);color:var(--b-bg);font-weight:800;font-size:2.3cqw;border-radius:99px;padding:1.4cqw 3.4cqw;}
+  .em .vis{position:relative;height:100%;display:flex;align-items:center;justify-content:center;}
+  .em .vis .disc{position:absolute;width:34cqw;height:34cqw;border-radius:50%;background:var(--b-acc);opacity:.9;right:-9cqw;top:50%;transform:translateY(-50%);}
+  .bag{position:relative;width:15cqw;height:21cqw;background:var(--b-bg);border-radius:1.6cqw 1.6cqw 2.2cqw 2.2cqw;display:flex;align-items:center;justify-content:center;box-shadow:0 2cqw 4cqw rgba(0,0,0,.18);}
+  .bag:before{content:"";position:absolute;top:2cqw;left:2cqw;right:2cqw;height:1px;background:rgba(255,255,255,.25);}
+  .bag span{background:var(--b-paper);color:var(--b-bg);font-family:'JetBrains Mono',monospace;font-size:1.6cqw;font-weight:700;letter-spacing:.1em;padding:.8cqw 1.4cqw;border-radius:.6cqw;}
+  /* square post + story */
+  .duo{display:grid;grid-template-columns:1.78fr 1fr;gap:12px;align-items:start;}
+  .post{container-type:inline-size;min-width:0;}
+  .post .in{aspect-ratio:1;background:var(--b-acc);color:var(--b-bg);border-radius:16px;padding:8cqw;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative;}
+  .post small{font-family:'JetBrains Mono',monospace;font-size:4cqw;letter-spacing:.1em;}
+  .post .bh{font-size:12.5cqw;position:relative;z-index:1;}
+  .post .ft{display:flex;justify-content:space-between;align-items:center;}
+  .post .ft .lg{font-size:7cqw;}
+  .post .ft .lg i{background:var(--b-paper);}
+  .post .dots{display:flex;gap:1.6cqw;}
+  .post .dots i{width:2.4cqw;height:2.4cqw;border-radius:50%;background:var(--b-bg);opacity:.3;}
+  .post .dots i.on{opacity:1;}
+  .post .ring{position:absolute;width:62cqw;height:62cqw;border-radius:50%;border:5cqw solid var(--b-paper);opacity:.35;right:-24cqw;top:-22cqw;}
+  .story{container-type:inline-size;min-width:0;}
+  .story .in{aspect-ratio:9/16;background:var(--b-bg);color:var(--b-paper);border-radius:16px;padding:7cqw;display:flex;flex-direction:column;overflow:hidden;position:relative;}
+  .story .pr{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;}
+  .story .pr i{height:1.4cqw;border-radius:9px;background:rgba(255,255,255,.3);}
+  .story .pr i.on{background:var(--b-paper);}
+  .story .who{display:flex;align-items:center;gap:3cqw;margin-top:5cqw;font-size:7.5cqw;}
+  .story .who small{font-family:'Inter',sans-serif;font-weight:400;font-size:5.4cqw;opacity:.65;letter-spacing:0;}
+  .story .cup{margin:auto auto 0;width:44cqw;height:36cqw;background:var(--b-paper);border-radius:0 0 18cqw 18cqw;position:relative;}
+  .story .cup:after{content:"";position:absolute;right:-12cqw;top:6cqw;width:12cqw;height:16cqw;border:3.4cqw solid var(--b-paper);border-left:0;border-radius:0 9cqw 9cqw 0;}
+  .story .cup:before{content:"";position:absolute;left:8cqw;right:8cqw;top:-10cqw;height:6cqw;border-radius:99px;background:var(--b-acc);opacity:.55;}
+  .story .cap{margin-top:9cqw;font-size:11cqw;text-align:center;}
+  .story .cap mark{-webkit-box-decoration-break:clone;box-decoration-break:clone;background:var(--b-acc);color:var(--b-bg);padding:0 1.6cqw;border-radius:2cqw;}
+  .story .sc{margin:6cqw auto 2cqw;background:var(--b-paper);color:var(--b-bg);font-weight:800;font-size:5.6cqw;border-radius:99px;padding:2.6cqw 7cqw;white-space:nowrap;}
+  .cut{margin-top:12px;background:#151312;border-radius:14px;padding:10px 12px 12px;font-family:'JetBrains Mono',monospace;font-size:10px;color:#A39D95;}
+  .cut .row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;}
+  .cut .trk{display:flex;gap:3px;margin-top:8px;height:22px;}
+  .cut .trk i{border-radius:4px;}
+  .cut .trk.t2{height:12px;margin-top:4px;}
+  /* website section */
+  .web{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .wbar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;}
+  .wbar i{width:9px;height:9px;border-radius:50%;background:#DAD7D0;flex:none;}
+  .wbar span{margin-left:10px;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);background:#fff;border:1px solid #ECEAE5;border-radius:99px;padding:2px 12px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-width:0;}
+  .wpage{container-type:inline-size;background:var(--b-paper);}
+  .wp{padding:0 5cqw 5cqw;}
+  .wnav{display:flex;align-items:center;justify-content:space-between;padding:3.6cqw 0;gap:3cqw;}
+  .wnav .lg{font-size:4cqw;color:var(--b-bg);}
+  .wnav .lk{display:flex;gap:3.4cqw;font-size:1.9cqw;color:var(--b-bg);font-weight:600;}
+  .wnav .ob{background:var(--b-bg);color:var(--b-paper);font-size:1.9cqw;font-weight:700;border-radius:99px;padding:1.2cqw 3cqw;}
+  .whero{display:grid;grid-template-columns:1.2fr 1fr;gap:4cqw;align-items:center;padding:3cqw 0 4cqw;}
+  .whero small{font-family:'JetBrains Mono',monospace;font-size:1.7cqw;letter-spacing:.14em;color:var(--b-soft);}
+  .whero .bh{font-size:6.8cqw;color:var(--b-bg);margin-top:1.6cqw;}
+  .whero p{font-size:2.1cqw;color:var(--b-soft);margin-top:2.2cqw;line-height:1.5;max-width:40ch;}
+  .whero .bt{display:flex;gap:1.6cqw;margin-top:3cqw;flex-wrap:wrap;}
+  .whero .bt span{font-size:1.9cqw;font-weight:700;border-radius:99px;padding:1.3cqw 3cqw;border:1.5px solid var(--b-bg);color:var(--b-bg);white-space:nowrap;}
+  .whero .bt span.p{background:var(--b-acc);border-color:var(--b-acc);}
+  .whero .vis{position:relative;height:34cqw;border-radius:2.4cqw;background:var(--b-bg);overflow:hidden;display:flex;align-items:center;justify-content:center;}
+  .whero .vis .disc{position:absolute;width:30cqw;height:30cqw;border-radius:50%;background:var(--b-acc);left:50%;top:50%;transform:translate(-50%,-50%);opacity:.95;}
+  .whero .vis .bag{z-index:1;width:14cqw;height:20cqw;background:var(--b-paper);}
+  .whero .vis .bag span{background:var(--b-bg);color:var(--b-paper);}
+  .wfeat{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;}
+  .wfeat div{background:#fff;border:1px solid var(--b-line);border-radius:1.8cqw;padding:2.2cqw 2.4cqw;}
+  .wfeat b{display:block;font-size:2.1cqw;font-weight:800;color:var(--b-bg);}
+  .wfeat span{display:block;font-size:1.7cqw;color:var(--b-soft);margin-top:.6cqw;line-height:1.35;}
+  .spec{display:flex;flex-wrap:wrap;gap:6px;padding:10px 14px;border-top:1px solid #ECEAE5;}
+  .spec span{font-family:'JetBrains Mono',monospace;font-size:9.5px;padding:2px 8px;border-radius:999px;background:#E6E6FF;color:var(--blue);}
+  .spec span.g{background:#E3F2E7;color:#2C7540;}
+  @container (max-width:520px){
+    .whero{grid-template-columns:1fr;}
+    .whero .bh{font-size:10cqw;}
+    .whero small{font-size:2.8cqw;}
+    .whero p{font-size:3.6cqw;}
+    .whero .bt span,.wnav .ob{font-size:3.2cqw;padding:2cqw 4.4cqw;}
+    .whero .vis{height:46cqw;}
+    .wnav .lk{display:none;}
+    .wnav .lg{font-size:6.4cqw;}
+    .wfeat{grid-template-columns:1fr;}
+    .wfeat b{font-size:3.6cqw;}
+    .wfeat span{font-size:3cqw;}
+    .wfeat div{padding:3cqw 3.6cqw;border-radius:2.6cqw;}
+  }
+  /* second brand row */
+  .trio{display:grid;grid-template-columns:2.31fr 1fr .5625fr;gap:14px;align-items:start;}
+  .trio>div{min-width:0;}
+  .trio .em .in{border-radius:16px;}
+  .kitnote{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;}
+  .kitnote span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 10px;border-radius:999px;background:#fff;border:1px solid rgba(10,10,10,.1);color:var(--ink-soft);}
+  .kitnote span b{color:var(--ink);font-weight:700;}
+  /* ClickUp board */
+  .cu{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .cubar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .cubar b{font-size:14px;font-weight:800;}
+  .cubar .vw{display:flex;gap:6px;}
+  .cubar .vw span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 9px;border-radius:7px;color:var(--muted);border:1px solid #ECEAE5;}
+  .cubar .vw span.on{background:#7B68EE;color:#fff;border-color:#7B68EE;}
+  .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:14px;background:#F6F5F2;}
+  .col{min-width:0;}
+  .col .ch{display:flex;align-items:center;gap:7px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:9px;}
+  .col .ch i{width:9px;height:9px;border-radius:3px;flex:none;}
+  .col .ch em{font-style:normal;margin-left:auto;color:var(--muted);}
+  .tk{background:#fff;border:1px solid #E6E3DC;border-radius:10px;padding:10px 11px;margin-bottom:8px;}
+  .tk .bt{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:700;letter-spacing:.05em;padding:1px 7px;border-radius:999px;}
+  .bt.a{background:#FBE3D6;color:#9A3F10;}
+  .bt.b{background:#DDE6DA;color:#23392F;}
+  .bt.c{background:#E6E6FF;color:var(--blue);}
+  .tk b{display:block;font-size:12.5px;font-weight:700;line-height:1.3;margin-top:6px;}
+  .tk .mt{display:flex;justify-content:space-between;align-items:center;gap:6px;margin-top:8px;font-family:'JetBrains Mono',monospace;font-size:9.5px;color:var(--muted);}
+  .tk .mt .u{width:18px;height:18px;border-radius:50%;background:var(--ink);color:var(--cream);font-family:'Inter',sans-serif;font-weight:900;font-size:9px;display:flex;align-items:center;justify-content:center;flex:none;}
+  .tk .mt .u span{color:var(--yellow);}
+  .tk .cm{margin-top:7px;font-size:11px;color:var(--ink-soft);background:#FAF9F6;border-radius:6px;padding:5px 7px;line-height:1.35;}
+
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;line-height:1.15;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide b{color:var(--cream);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .note{margin-top:28px;font-size:15px;color:var(--muted);max-width:820px;}
+  .note b{color:var(--ink);font-weight:600;}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .close .cta{margin-top:40px;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .ask{grid-template-columns:1fr 1fr;}
+    .pains,.get,.yes,.tiers,.ms{grid-template-columns:1fr;}
+    .yes .wide{grid-column:auto;}
+    .tier.feat{transform:none;}
+    .tier .who{min-height:0;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+    .cols{grid-template-columns:1fr 1fr;}
+  }
+  @media(max-width:700px){
+    .trio{grid-template-columns:1.78fr 1fr;}
+    .trio>div:first-child{grid-column:1 / -1;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.ask>div{padding:26px;}
+    .tier{padding:28px 26px;}
+    .roinote{padding:28px;}
+    .topbar .pill.client{white-space:normal;text-align:center;}
+    .ask{grid-template-columns:1fr;}
+    .kgrid{grid-template-columns:1fr;}
+    .kgrid>div:nth-child(odd){border-right:0;}
+    .cols{gap:8px;padding:10px;}
+    .tk{padding:9px;}
+    .duo{gap:10px;}
+    .f2{display:none;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .tiers{grid-template-columns:repeat(3,1fr)!important;}
+    .pains,.yes{grid-template-columns:repeat(2,1fr)!important;}
+    .ms,.get{grid-template-columns:repeat(3,1fr)!important;}
+    .ask,.cols{grid-template-columns:repeat(4,1fr)!important;}
+    .samples{grid-template-columns:1.1fr 1fr!important;}
+    .trio{grid-template-columns:2.31fr 1fr .5625fr!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .tier.feat{transform:none;}
+    section{padding:34px 0;break-inside:avoid;}
+    .tier,.find,.roinote,.kit,.mail,.web,.cu,.get>div,.yes>div,.ask>div,.ms>div{break-inside:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+  /* GASTRO PUB MOCKUPS */
+  .gp{--g-green:#1F3A2E;--g-paper:#F3EAD7;--g-brass:#C9973F;--g-brick:#A8452E;--g-ink:#1C1B19;--g-chalk:#F2EFE6;--g-soft:#6B6455;}
+  .gcard{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .menu{container-type:inline-size;}
+  .menu .in{aspect-ratio:210/297;background:var(--g-paper);color:var(--g-ink);padding:7cqw 7cqw 5cqw;display:flex;flex-direction:column;overflow:hidden;}
+  .menu .mh{text-align:center;border-bottom:.3cqw solid var(--g-green);padding-bottom:3.5cqw;}
+  .menu .mh small{display:block;font-family:'JetBrains Mono',monospace;font-size:2cqw;letter-spacing:.2em;color:var(--g-brick);}
+  .menu .mh .nm{font-family:'Instrument Serif',Georgia,serif;font-size:9cqw;line-height:1;color:var(--g-green);margin-top:1.5cqw;}
+  .menu .mh em{display:block;font-style:normal;font-family:'JetBrains Mono',monospace;font-size:2cqw;letter-spacing:.12em;color:var(--g-soft);margin-top:1.5cqw;}
+  .menu .cols2{display:grid;grid-template-columns:1fr 1fr;gap:6cqw;margin-top:4.5cqw;flex:1;min-height:0;}
+  .menu .cols2>div{min-width:0;}
+  .menu h4{font-family:'JetBrains Mono',monospace;font-weight:700;font-size:2.3cqw;letter-spacing:.18em;text-transform:uppercase;color:var(--g-brick);border-bottom:.2cqw solid rgba(31,58,46,.3);padding-bottom:1cqw;margin-bottom:2cqw;}
+  .menu .sec + .sec{margin-top:4.5cqw;}
+  .menu .it{margin-bottom:2.2cqw;}
+  .menu .it .r{display:flex;align-items:baseline;gap:1cqw;font-weight:700;font-size:2.7cqw;line-height:1.2;}
+  .menu .it .r i{flex:1;border-bottom:.25cqw dotted rgba(28,27,25,.4);min-width:2cqw;}
+  .menu .it .r span{font-family:'JetBrains Mono',monospace;font-weight:500;font-size:2.4cqw;}
+  .menu .it p{font-size:2.1cqw;line-height:1.35;color:var(--g-soft);margin-top:.5cqw;}
+  .menu .mf{display:flex;justify-content:space-between;align-items:center;gap:2cqw;border-top:.3cqw solid var(--g-green);padding-top:2.5cqw;font-family:'JetBrains Mono',monospace;font-size:1.9cqw;color:var(--g-soft);}
+  .gmark{background:var(--g-paper);border-radius:12px;height:150px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:10px;}
+  .gmark .nm{font-family:'Instrument Serif',Georgia,serif;font-size:30px;line-height:1;color:var(--g-green);}
+  .gmark small{display:block;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.2em;color:var(--g-brick);margin-top:8px;}
+  .gbadge{background:var(--g-green);border-radius:12px;height:150px;display:flex;align-items:center;justify-content:center;}
+  .gbadge svg{width:128px;height:128px;display:block;}
+  .gnote{display:block;font-size:11.5px;color:var(--muted);margin-top:8px;line-height:1.4;}
+  .gtype .aa{font-family:'Instrument Serif',Georgia,serif;font-size:54px;line-height:1;color:var(--g-green);}
+  .gduo{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start;}
+  .gduo>div{min-width:0;}
+  .abd,.tt{container-type:inline-size;min-width:0;}
+  .abd .in{aspect-ratio:3/4.6;background:#1E211F;border:4cqw solid #7A4E26;border-radius:3cqw;color:var(--g-chalk);padding:7cqw 6cqw;display:flex;flex-direction:column;align-items:center;text-align:center;overflow:hidden;}
+  .abd small{font-family:'JetBrains Mono',monospace;font-size:4.2cqw;letter-spacing:.16em;color:var(--g-brass);}
+  .abd .big{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:17cqw;line-height:.95;margin-top:5cqw;}
+  .abd .ln{width:30cqw;height:.6cqw;background:var(--g-chalk);opacity:.5;margin:5cqw 0;border-radius:9px;}
+  .abd p{font-size:5.4cqw;line-height:1.35;}
+  .abd .pr{margin-top:auto;font-weight:900;font-size:13cqw;letter-spacing:-.03em;line-height:1;color:var(--g-brass);}
+  .abd .ft{font-family:'JetBrains Mono',monospace;font-size:3.6cqw;opacity:.7;margin-top:3cqw;}
+  .tt .in{aspect-ratio:3/4.6;background:var(--g-green);color:var(--g-paper);border-radius:3cqw;padding:8cqw 7cqw;display:flex;flex-direction:column;align-items:center;text-align:center;overflow:hidden;}
+  .tt small{font-family:'JetBrains Mono',monospace;font-size:4.2cqw;letter-spacing:.16em;color:var(--g-brass);}
+  .tt .big{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:13cqw;line-height:1;margin-top:4cqw;}
+  .tt .qr{width:46cqw;background:var(--g-paper);padding:4cqw;border-radius:3cqw;margin:6cqw 0 5cqw;}
+  .tt .qr svg{width:100%;height:auto;display:block;}
+  .tt p{font-size:4.6cqw;line-height:1.35;opacity:.85;}
+  .tt .nm{margin-top:auto;font-family:'Instrument Serif',Georgia,serif;font-size:7cqw;line-height:1;}
+  .gposts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+  .gpost{container-type:inline-size;min-width:0;}
+  .gpost .in{aspect-ratio:1;border-radius:16px;padding:8cqw;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;}
+  .gpost small{font-family:'JetBrains Mono',monospace;font-size:4cqw;letter-spacing:.12em;}
+  .gpost .big{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:17cqw;line-height:.95;}
+  .gpost .ft{display:flex;justify-content:space-between;align-items:center;gap:3cqw;font-size:4.2cqw;font-weight:700;}
+  .gpost .ft em{font-style:normal;font-family:'JetBrains Mono',monospace;font-weight:500;font-size:3.6cqw;opacity:.75;}
+  .gpost.p1 .in{background:var(--g-green);color:var(--g-paper);}
+  .gpost.p1 small{color:var(--g-brass);}
+  .gpost.p2 .in{background:var(--g-brass);color:var(--g-ink);}
+  .gpost.p3 .in{background:var(--g-ink);color:var(--g-chalk);}
+  .gpost.p3 small{color:var(--g-brass);}
+  .close .pill.wrapok{white-space:normal;text-align:center;}
+  @media(max-width:600px){
+    .gposts{gap:8px;}
+    .gpost .in{border-radius:10px;}
+    .gduo{gap:10px;}
+    .close .pill{white-space:normal;text-align:center;}
+  }
+  @media print{
+    .gcard,.gposts,.gduo{break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Available to start this week</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Proposal for your new gastro pub · Graphic Design for a New Gastro Pub</span>
+    <h1>New pub.<br>No look yet.<br>Give it a <span class="serif blue">brand kit</span>,<br>that people <span class="serif coral">recognise</span>.</h1>
+    <p class="subhead">You are opening a gastro pub and want <strong>professional, hospitality-focused graphics</strong> that give the venue an appealing presence. My way of doing that: decide the look once, as <strong>one small brand kit</strong> (mark, badge, colours, type), then build the menus, the A-board and the social posts from it. Everything a guest sees looks like the same place, and the <strong>templates are yours to edit</strong>, so a new special does not need a designer.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">See the pub mockups</a>
+      <a class="pill ghost" href="#invest">See the three options</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">1</div><div class="l">brand kit for the whole venue: mark, badge, colours and type, decided before anything is printed</div></div>
+    <div class="stat"><div class="n">2</div><div class="l">menus, food and drinks, each as a print-ready PDF and a QR web version</div></div>
+    <div class="stat"><div class="n">6</div><div class="l">editable social templates for specials, events and opening, on the recommended option</div></div>
+    <div class="stat"><div class="n">100%</div><div class="l">of logo files, menus and templates handed to you, in your name</div></div>
+  </div>
+
+  <div class="divider"><span>MARK · BADGE · MENUS · A-BOARD · SOCIALS · QR</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Your problem</span>
+    <h2>A new venue, and <span class="serif coral">no look</span> to carry it.</h2>
+    <div class="quote">
+      <p>"I’m looking for a graphic designer to support the visual design needs of my new gastro pub. The project will focus on creating professional, hospitality-focused graphics that establish an appealing presence for the venue."</p>
+      <span>Your post, Behance, Graphic Design for a New Gastro Pub</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Pain 01</div>
+        <h3>A new pub has no recognisable look yet</h3>
+        <p>You want graphics that "establish an appealing presence for the venue". Until the look is decided, the sign, the menu and the Instagram page give people nothing to remember, on the street or online.</p>
+        <div class="cost">Cost today: <b>the pub blends in</b> with every other door on the street and every other page in the feed.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 02</div>
+        <h3>Menus, signage and socials made one at a time</h3>
+        <p>Your deliverables are "visual design assets" and "foundational branded graphics". When those are made ad hoc, each with its own fonts and colours, the menu, the board outside and the posts look like three different places.</p>
+        <div class="cost">Cost today: <b>reprints and redesigns later</b>, once the mismatch is on the tables and on the wall.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 03</div>
+        <h3>Opening weeks need graphics every few days</h3>
+        <p>You need graphics "suitable for hospitality marketing". In a pub that means specials, events and announcements, week after week. Briefing a designer for each one is slow when you are also running a new kitchen and bar.</p>
+        <div class="cost">Cost today: <b>a new design job for every special</b>, or posts that go out off brand because there was no time.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · The fix</span>
+    <h2>One pain, <span class="serif blue">one answer</span>, no extras.</h2>
+    <div class="fix">
+      <div class="frow h"><div>What hurts</div><div></div><div>What removes it</div></div>
+      <div class="frow"><div class="p">No recognisable look<small>Pain 01</small></div><div class="ar">→</div><div class="s"><b>A primary mark and a secondary badge.</b> A refresh of your current logo or a new one, plus a round badge for coasters, stamps and profile pictures, with a colour and type system chosen for a pub: readable on a sign, on a menu and on a phone.</div></div>
+      <div class="frow"><div class="p">Three different places<small>Pain 02</small></div><div class="ar">→</div><div class="s"><b>Everything built from the same kit.</b> The food menu, the drinks menu, the chalkboard poster and the social templates all use the same mark, colours and type. A mini brand sheet records the rules, so a printer or sign maker follows them too.</div></div>
+      <div class="frow"><div class="p">A design job for every special<small>Pain 03</small></div><div class="ar">→</div><div class="s"><b>Editable templates, not finished one-offs.</b> Six social templates for specials, events and opening, and an A-board poster template. You or your team change the text and post. The opening announcement graphic is ready on day one.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>ONE KIT · EVERY SURFACE</span></div>
+
+  <section id="result">
+    <span class="label">04 · The end result</span>
+    <h2>What your guests see, <span class="serif blue">from one kit</span>.</h2>
+    <p class="lede">Everything below is a <strong>concept made for this proposal</strong>. The name, dishes, prices and colours are placeholders: yours replace them in the first milestone. The point is to show the system: <strong>one mark, one palette, one type pairing</strong>, used on the menu, the board outside, the table and the feed.</p>
+
+    <div class="samples gp">
+      <div class="stack">
+        <div>
+          <div class="mockcap">Food menu · A4 · print-ready and QR web version</div>
+          <div class="gcard">
+            <div class="menu"><div class="in">
+              <div class="mh"><small>KITCHEN &amp; BAR</small><div class="nm">Your Pub Name</div><em>FOOD MENU</em></div>
+              <div class="cols2">
+                <div>
+                  <div class="sec"><h4>Starters</h4>
+                    <div class="it"><div class="r">Soup of the day<i></i><span>00</span></div><p>Warm bread, salted butter</p></div>
+                    <div class="it"><div class="r">Scotch egg<i></i><span>00</span></div><p>Mustard mayonnaise</p></div>
+                    <div class="it"><div class="r">Crispy squid<i></i><span>00</span></div><p>Lemon, garlic dip</p></div>
+                    <div class="it"><div class="r">Baked cheese<i></i><span>00</span></div><p>Chutney, toast</p></div>
+                  </div>
+                  <div class="sec"><h4>Sides</h4>
+                    <div class="it"><div class="r">Chips<i></i><span>00</span></div><p>Skin on, sea salt</p></div>
+                    <div class="it"><div class="r">Seasonal greens<i></i><span>00</span></div><p>Butter, black pepper</p></div>
+                    <div class="it"><div class="r">House salad<i></i><span>00</span></div><p>Mustard dressing</p></div>
+                  </div>
+                </div>
+                <div>
+                  <div class="sec"><h4>Mains</h4>
+                    <div class="it"><div class="r">Fish and chips<i></i><span>00</span></div><p>Mushy peas, tartare sauce</p></div>
+                    <div class="it"><div class="r">Pie of the day<i></i><span>00</span></div><p>Mash, greens, gravy</p></div>
+                    <div class="it"><div class="r">House burger<i></i><span>00</span></div><p>Cheese, pickles, chips</p></div>
+                    <div class="it"><div class="r">Roast vegetables<i></i><span>00</span></div><p>Grains, herb dressing</p></div>
+                  </div>
+                  <div class="sec"><h4>Desserts</h4>
+                    <div class="it"><div class="r">Sticky toffee<i></i><span>00</span></div><p>Vanilla ice cream</p></div>
+                    <div class="it"><div class="r">Cheese board<i></i><span>00</span></div><p>Crackers, chutney</p></div>
+                    <div class="it"><div class="r">Ice cream<i></i><span>00</span></div><p>Three scoops</p></div>
+                  </div>
+                </div>
+              </div>
+              <div class="mf"><span>Ask us about allergens</span><span>Scan the table card for drinks</span></div>
+            </div></div>
+            <div class="spec"><span>A4 · 3mm bleed · CMYK PDF</span><span>Editable source file</span><span class="g">Same layout as the QR web version</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stack">
+        <div>
+          <div class="mockcap">Mini brand sheet · mark, badge, colour, type</div>
+          <div class="kit">
+            <div class="kbar"><b>Your Pub Name · brand sheet</b><span>v1 · concept</span></div>
+            <div class="kgrid">
+              <div><span class="kk">Primary mark</span><div class="gmark"><div class="nm">Your Pub Name</div><small>KITCHEN &amp; BAR</small></div><span class="gnote">For the sign, the menu header and the website.</span></div>
+              <div><span class="kk">Secondary badge</span><div class="gbadge">
+                <svg viewBox="0 0 200 200" role="img" aria-label="Round badge concept">
+                  <defs><path id="gring" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs>
+                  <circle cx="100" cy="100" r="94" fill="none" stroke="#C9973F" stroke-width="3"/>
+                  <circle cx="100" cy="100" r="56" fill="none" stroke="#C9973F" stroke-width="1.5"/>
+                  <text font-family="Inter,sans-serif" font-weight="700" font-size="14" fill="#F3EAD7" letter-spacing="2"><textPath href="#gring" textLength="452" lengthAdjust="spacing">YOUR PUB NAME · KITCHEN &amp; BAR · FOOD AND DRINK ·</textPath></text>
+                  <text x="100" y="120" text-anchor="middle" font-family="'Instrument Serif',Georgia,serif" font-style="italic" font-size="62" fill="#F3EAD7">YP</text>
+                </svg>
+              </div><span class="gnote">For coasters, stamps, aprons and profile pictures.</span></div>
+              <div class="kcol"><span class="kk">Colour</span><div class="sws"><div><i style="background:#1F3A2E"></i><b>Bottle</b><small>#1F3A2E</small></div><div><i style="background:#F3EAD7"></i><b>Paper</b><small>#F3EAD7</small></div><div><i style="background:#C9973F"></i><b>Brass</b><small>#C9973F</small></div><div><i style="background:#A8452E"></i><b>Brick</b><small>#A8452E</small></div><div><i style="background:#1C1B19"></i><b>Slate</b><small>#1C1B19</small></div></div></div>
+              <div class="ktype gtype"><span class="kk">Type</span><div class="aa">Aa</div><div class="tl"><b>Headline</b> a warm serif for names and specials</div><div class="tl"><b>Body</b> a clean sans for dishes and prices</div><div class="scale"><span>Sign</span><span>Menu</span><span>Board</span><span>Social</span></div></div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="mockcap">A-board special and QR table talker · same kit</div>
+          <div class="gduo">
+            <div class="abd"><div class="in"><small>TODAY'S SPECIAL</small><div class="big">Pie of the day</div><span class="ln"></span><p>Mash, greens and gravy, with a pint of the house ale</p><div class="pr">00</div><div class="ft">YOUR PUB NAME</div></div></div>
+            <div class="tt"><div class="in"><small>NO APP NEEDED</small><div class="big">Scan for the menu</div><div class="qr"><svg viewBox="0 0 21 21" role="img" aria-label="QR code placeholder" fill="#1F3A2E" shape-rendering="crispEdges"><rect x="0" y="0" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="3" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="6" y="0" width="1" height="1"/><rect x="8" y="0" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="10" y="0" width="1" height="1"/><rect x="11" y="0" width="1" height="1"/><rect x="12" y="0" width="1" height="1"/><rect x="14" y="0" width="1" height="1"/><rect x="15" y="0" width="1" height="1"/><rect x="16" y="0" width="1" height="1"/><rect x="17" y="0" width="1" height="1"/><rect x="18" y="0" width="1" height="1"/><rect x="19" y="0" width="1" height="1"/><rect x="20" y="0" width="1" height="1"/><rect x="0" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="12" y="1" width="1" height="1"/><rect x="14" y="1" width="1" height="1"/><rect x="20" y="1" width="1" height="1"/><rect x="0" y="2" width="1" height="1"/><rect x="2" y="2" width="1" height="1"/><rect x="3" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="6" y="2" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="12" y="2" width="1" height="1"/><rect x="14" y="2" width="1" height="1"/><rect x="16" y="2" width="1" height="1"/><rect x="17" y="2" width="1" height="1"/><rect x="18" y="2" width="1" height="1"/><rect x="20" y="2" width="1" height="1"/><rect x="0" y="3" width="1" height="1"/><rect x="2" y="3" width="1" height="1"/><rect x="3" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="12" y="3" width="1" height="1"/><rect x="14" y="3" width="1" height="1"/><rect x="16" y="3" width="1" height="1"/><rect x="17" y="3" width="1" height="1"/><rect x="18" y="3" width="1" height="1"/><rect x="20" y="3" width="1" height="1"/><rect x="0" y="4" width="1" height="1"/><rect x="2" y="4" width="1" height="1"/><rect x="3" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="6" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/><rect x="11" y="4" width="1" height="1"/><rect x="12" y="4" width="1" height="1"/><rect x="14" y="4" width="1" height="1"/><rect x="16" y="4" width="1" height="1"/><rect x="17" y="4" width="1" height="1"/><rect x="18" y="4" width="1" height="1"/><rect x="20" y="4" width="1" height="1"/><rect x="0" y="5" width="1" height="1"/><rect x="6" y="5" width="1" height="1"/><rect x="10" y="5" width="1" height="1"/><rect x="14" y="5" width="1" height="1"/><rect x="20" y="5" width="1" height="1"/><rect x="0" y="6" width="1" height="1"/><rect x="1" y="6" width="1" height="1"/><rect x="2" y="6" width="1" height="1"/><rect x="3" y="6" width="1" height="1"/><rect x="4" y="6" width="1" height="1"/><rect x="5" y="6" width="1" height="1"/><rect x="6" y="6" width="1" height="1"/><rect x="8" y="6" width="1" height="1"/><rect x="11" y="6" width="1" height="1"/><rect x="12" y="6" width="1" height="1"/><rect x="14" y="6" width="1" height="1"/><rect x="15" y="6" width="1" height="1"/><rect x="16" y="6" width="1" height="1"/><rect x="17" y="6" width="1" height="1"/><rect x="18" y="6" width="1" height="1"/><rect x="19" y="6" width="1" height="1"/><rect x="20" y="6" width="1" height="1"/><rect x="8" y="7" width="1" height="1"/><rect x="10" y="7" width="1" height="1"/><rect x="0" y="8" width="1" height="1"/><rect x="1" y="8" width="1" height="1"/><rect x="8" y="8" width="1" height="1"/><rect x="10" y="8" width="1" height="1"/><rect x="11" y="8" width="1" height="1"/><rect x="12" y="8" width="1" height="1"/><rect x="13" y="8" width="1" height="1"/><rect x="14" y="8" width="1" height="1"/><rect x="17" y="8" width="1" height="1"/><rect x="0" y="9" width="1" height="1"/><rect x="1" y="9" width="1" height="1"/><rect x="2" y="9" width="1" height="1"/><rect x="3" y="9" width="1" height="1"/><rect x="4" y="9" width="1" height="1"/><rect x="8" y="9" width="1" height="1"/><rect x="11" y="9" width="1" height="1"/><rect x="16" y="9" width="1" height="1"/><rect x="17" y="9" width="1" height="1"/><rect x="19" y="9" width="1" height="1"/><rect x="1" y="10" width="1" height="1"/><rect x="2" y="10" width="1" height="1"/><rect x="5" y="10" width="1" height="1"/><rect x="6" y="10" width="1" height="1"/><rect x="7" y="10" width="1" height="1"/><rect x="10" y="10" width="1" height="1"/><rect x="14" y="10" width="1" height="1"/><rect x="16" y="10" width="1" height="1"/><rect x="17" y="10" width="1" height="1"/><rect x="1" y="11" width="1" height="1"/><rect x="4" y="11" width="1" height="1"/><rect x="5" y="11" width="1" height="1"/><rect x="6" y="11" width="1" height="1"/><rect x="7" y="11" width="1" height="1"/><rect x="9" y="11" width="1" height="1"/><rect x="10" y="11" width="1" height="1"/><rect x="11" y="11" width="1" height="1"/><rect x="13" y="11" width="1" height="1"/><rect x="14" y="11" width="1" height="1"/><rect x="17" y="11" width="1" height="1"/><rect x="1" y="12" width="1" height="1"/><rect x="2" y="12" width="1" height="1"/><rect x="3" y="12" width="1" height="1"/><rect x="4" y="12" width="1" height="1"/><rect x="6" y="12" width="1" height="1"/><rect x="7" y="12" width="1" height="1"/><rect x="10" y="12" width="1" height="1"/><rect x="14" y="12" width="1" height="1"/><rect x="16" y="12" width="1" height="1"/><rect x="17" y="12" width="1" height="1"/><rect x="9" y="13" width="1" height="1"/><rect x="14" y="13" width="1" height="1"/><rect x="18" y="13" width="1" height="1"/><rect x="19" y="13" width="1" height="1"/><rect x="20" y="13" width="1" height="1"/><rect x="0" y="14" width="1" height="1"/><rect x="1" y="14" width="1" height="1"/><rect x="2" y="14" width="1" height="1"/><rect x="3" y="14" width="1" height="1"/><rect x="4" y="14" width="1" height="1"/><rect x="5" y="14" width="1" height="1"/><rect x="6" y="14" width="1" height="1"/><rect x="9" y="14" width="1" height="1"/><rect x="12" y="14" width="1" height="1"/><rect x="14" y="14" width="1" height="1"/><rect x="18" y="14" width="1" height="1"/><rect x="19" y="14" width="1" height="1"/><rect x="0" y="15" width="1" height="1"/><rect x="6" y="15" width="1" height="1"/><rect x="8" y="15" width="1" height="1"/><rect x="11" y="15" width="1" height="1"/><rect x="15" y="15" width="1" height="1"/><rect x="16" y="15" width="1" height="1"/><rect x="17" y="15" width="1" height="1"/><rect x="19" y="15" width="1" height="1"/><rect x="20" y="15" width="1" height="1"/><rect x="0" y="16" width="1" height="1"/><rect x="2" y="16" width="1" height="1"/><rect x="3" y="16" width="1" height="1"/><rect x="4" y="16" width="1" height="1"/><rect x="6" y="16" width="1" height="1"/><rect x="8" y="16" width="1" height="1"/><rect x="9" y="16" width="1" height="1"/><rect x="11" y="16" width="1" height="1"/><rect x="12" y="16" width="1" height="1"/><rect x="16" y="16" width="1" height="1"/><rect x="18" y="16" width="1" height="1"/><rect x="20" y="16" width="1" height="1"/><rect x="0" y="17" width="1" height="1"/><rect x="2" y="17" width="1" height="1"/><rect x="3" y="17" width="1" height="1"/><rect x="4" y="17" width="1" height="1"/><rect x="6" y="17" width="1" height="1"/><rect x="8" y="17" width="1" height="1"/><rect x="9" y="17" width="1" height="1"/><rect x="10" y="17" width="1" height="1"/><rect x="11" y="17" width="1" height="1"/><rect x="12" y="17" width="1" height="1"/><rect x="14" y="17" width="1" height="1"/><rect x="16" y="17" width="1" height="1"/><rect x="17" y="17" width="1" height="1"/><rect x="18" y="17" width="1" height="1"/><rect x="19" y="17" width="1" height="1"/><rect x="20" y="17" width="1" height="1"/><rect x="0" y="18" width="1" height="1"/><rect x="2" y="18" width="1" height="1"/><rect x="3" y="18" width="1" height="1"/><rect x="4" y="18" width="1" height="1"/><rect x="6" y="18" width="1" height="1"/><rect x="10" y="18" width="1" height="1"/><rect x="14" y="18" width="1" height="1"/><rect x="18" y="18" width="1" height="1"/><rect x="19" y="18" width="1" height="1"/><rect x="20" y="18" width="1" height="1"/><rect x="0" y="19" width="1" height="1"/><rect x="6" y="19" width="1" height="1"/><rect x="9" y="19" width="1" height="1"/><rect x="10" y="19" width="1" height="1"/><rect x="11" y="19" width="1" height="1"/><rect x="12" y="19" width="1" height="1"/><rect x="13" y="19" width="1" height="1"/><rect x="14" y="19" width="1" height="1"/><rect x="15" y="19" width="1" height="1"/><rect x="19" y="19" width="1" height="1"/><rect x="0" y="20" width="1" height="1"/><rect x="1" y="20" width="1" height="1"/><rect x="2" y="20" width="1" height="1"/><rect x="3" y="20" width="1" height="1"/><rect x="4" y="20" width="1" height="1"/><rect x="5" y="20" width="1" height="1"/><rect x="6" y="20" width="1" height="1"/><rect x="8" y="20" width="1" height="1"/><rect x="9" y="20" width="1" height="1"/><rect x="10" y="20" width="1" height="1"/><rect x="11" y="20" width="1" height="1"/><rect x="12" y="20" width="1" height="1"/><rect x="13" y="20" width="1" height="1"/><rect x="14" y="20" width="1" height="1"/><rect x="15" y="20" width="1" height="1"/></svg></div><p>Food · Drinks · Specials</p><div class="nm">Your Pub Name</div></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="full">
+        <div class="mockcap">Instagram grid · 3 of the editable templates · opening, special, event</div>
+        <div class="gposts">
+          <div class="gpost p1"><div class="in"><small>OPENING</small><div class="big">Doors open soon.</div><div class="ft"><span>Your Pub Name</span><em>DATE HERE</em></div></div></div>
+          <div class="gpost p2"><div class="in"><small>THIS WEEK'S SPECIAL</small><div class="big">Sunday roast, all day.</div><div class="ft"><span>Your Pub Name</span><em>BOOK A TABLE</em></div></div></div>
+          <div class="gpost p3"><div class="in"><small>EVENT</small><div class="big">Quiz night is on.</div><div class="ft"><span>Your Pub Name</span><em>DAY · TIME</em></div></div></div>
+        </div>
+        <div class="kitnote"><span><b>Same kit:</b> mark, palette and type from the brand sheet</span><span><b>Editable:</b> change the text and the date, keep the layout</span><span><b>Placeholder copy:</b> your real specials and events go in</span></div>
+      </div>
+    </div>
+
+    <div style="overflow-x:auto">
+    <div class="roi">
+      <div class="rrow h"><div>What changes</div><div>Made one at a time</div><div>Built from one kit</div></div>
+      <div class="rrow"><div class="m">The first impression<small>On the street and on Instagram</small></div><div class="rv was">Blends in</div><div class="rv now">One look<span>MARK, BADGE, COLOUR AND TYPE</span></div></div>
+      <div class="rrow"><div class="m">Menu, board and socials<small>Side by side</small></div><div class="rv was">Three styles</div><div class="rv now">One place<span>ALL BUILT FROM THE SAME KIT</span></div></div>
+      <div class="rrow"><div class="m">A new special or event<small>What it takes to post it</small></div><div class="rv was">New design job</div><div class="rv now">Edit a template<span>CHANGE THE TEXT, POST IT</span></div></div>
+      <div class="rrow"><div class="m">Reading the menu<small>At the table</small></div><div class="rv was">Print only</div><div class="rv now">Print + QR<span>SAME DESIGN ON PAPER AND PHONE</span></div></div>
+      <div class="rrow"><div class="m">Working with a printer or sign maker<small>What you hand them</small></div><div class="rv was">A logo file</div><div class="rv now">A brand sheet<span>RULES, COLOURS AND FILES IN ONE PLACE</span></div></div>
+    </div>
+    </div>
+    <div class="roinote">
+      <div class="k">The maths against your own budget</div>
+      <p>You posted <b>US$500 to 1,000</b>. The recommended Pub Brand Kit is <b>$900</b>, inside that range. For that you get the mark and badge, the colour and type system, <b>two menus in two formats each</b>, an A-board poster template, <b>six editable social templates</b>, the opening announcement graphic and a mini brand sheet. Because the templates are editable, the specials and events you post after opening do not each need a new design fee.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">You get 01</div><b>A look people recognise</b><p>A primary mark, a secondary badge, and a colour and type system, so the sign, the menu and the feed read as one venue.</p></div>
+      <div><div class="k">You get 02</div><b>Menus ready for opening</b><p>Food and drinks menus as print-ready PDFs and as a QR web version, in the same design.</p></div>
+      <div><div class="k">You get 03</div><b>Templates you can run yourself</b><p>Six social templates and an A-board poster template. Change the text and the date, and it is ready to post or print.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · How the work runs</span>
+    <h2>Three steps, about <span class="serif blue">three weeks</span>.</h2>
+    <p class="lede">Shown for the recommended option. You approve each step before the next one starts, so <strong>nothing is built on a look you have not signed off</strong>.</p>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Days 1 to 5 · the look</h3>
+        <p>You send the pub name, your current logo if you have one, the address, and two or three venues whose look you like. I come back with the direction.</p>
+        <ul>
+          <li><b>Primary mark</b>: a refresh of your logo or a new one</li>
+          <li><b>Secondary badge</b> for small and round uses</li>
+          <li><b>Colour and type system</b>, tested on a sign, a menu and a phone screen</li>
+          <li><b>You approve the look</b> before any menu is laid out</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Days 6 to 12 · menus and the board</h3>
+        <p>You send the dishes, drinks and prices. I lay them out in the approved look.</p>
+        <ul>
+          <li><b>Food menu and drinks menu</b>, print-ready PDFs with bleed</li>
+          <li><b>QR web version</b> of both menus, in the same design</li>
+          <li><b>Chalkboard and A-board poster template</b></li>
+          <li><b>QR table-talker card</b> linking to the menu (free on this option)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>Days 13 to 16 · socials and handover</h3>
+        <p>The templates you will use every week, and every file in one folder.</p>
+        <ul>
+          <li><b>Six editable social templates</b>: specials, events, opening</li>
+          <li><b>Opening announcement graphic</b>, ready to post</li>
+          <li><b>Mini brand sheet</b> with the rules, colours and type</li>
+          <li><b>Final files</b>: logo in every format, menus, templates, sources</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>LOOK · MENUS · TEMPLATES · HANDOVER</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Why this is an easy yes</span>
+    <h2>Low risk by <span class="serif blue">design</span>, not by promise.</h2>
+    <div class="yes">
+      <div><div class="k">The value maths</div><b>The whole kit, inside your range</b><p>At $900 you get the look, both menus in print and QR form, the A-board template and six social templates. After opening, each new special is a text edit in a template you already own, not a new design job.</p></div>
+      <div><div class="k">What you keep</div><b>Every file, in your name</b><p>Logo files, menu sources, templates and the brand sheet are handed to you. You can take them to any printer, sign maker or designer afterwards.</p></div>
+      <div><div class="k">The milestone order</div><b>The look is approved first</b><p>The first $450 covers only the look: mark, badge, colours and type. Menus and templates start after you have approved it, so nothing is laid out in a style you do not want.</p></div>
+      <div><div class="k">The stop rule</div><b>You can stop after milestone one</b><p>If the direction is not right for the pub, you stop there. You keep the mark, the badge, the colours and the type, and the second $450 is never released.</p></div>
+      <div><div class="k">Straight about my experience</div><b>My first pub, not my first brand system</b><p>I have not branded a pub or restaurant before, and I would rather say so. What I bring is brand and interface work: 47 projects on behance.net/emeraldjnr, including brand work and booking apps, the Center for Vocal Health clinic website, and denvernocode.com. This page is built from my own brand kit.</p></div>
+      <div><div class="k">One designer, one kit</div><b>Menus and socials by the same hand</b><p>The person who draws the mark also lays out the menus and builds the templates, so the rules do not get lost between suppliers.</p></div>
+      <div class="wide"><div class="k">Free on the recommended option</div><b>A QR table-talker card linking to the menu</b><p>Choose the Pub Brand Kit and I add a table-talker card in the approved look, print-ready, with the QR code that opens your menu. Guests can read the menu on their phone at the table.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Investment</span>
+    <h2>Three ways to open. <span class="serif coral">Most people pick the middle.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Option 01</div>
+        <h3>Menu + Launch Posts</h3>
+        <div class="who">You already have a logo and need the menu and a few posts for opening.</div>
+        <div class="amt">$450</div>
+        <div class="cur">USD · fixed · one milestone</div>
+        <ul>
+          <li>Food and drinks menu design, using your existing logo</li>
+          <li>3 opening social posts</li>
+          <li>Print-ready PDF</li>
+          <li class="no">Logo refresh or new mark, and secondary badge</li>
+          <li class="no">Colour and type system</li>
+          <li class="no">QR web version of the menus</li>
+          <li class="no">A-board poster and editable social templates</li>
+          <li class="no">Mini brand sheet</li>
+        </ul>
+        <a class="btn" href="#next">Choose Menu + Launch Posts</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Option 02 · Recommended</div>
+        <h3>Pub Brand Kit</h3>
+        <div class="who">The look, the menus and the templates for opening, plus the free table talker.</div>
+        <div class="amt">$900</div>
+        <div class="cur">USD · fixed · two milestones</div>
+        <ul>
+          <li>Logo refresh or new primary mark, plus secondary badge</li>
+          <li>Colour and type system</li>
+          <li>Food menu and drinks menu, print-ready and QR web version</li>
+          <li>Chalkboard and A-board poster template</li>
+          <li>6 editable social templates: specials, events, opening</li>
+          <li>Opening announcement graphic</li>
+          <li>Mini brand sheet</li>
+          <li>Free: QR table-talker card linking to the menu</li>
+        </ul>
+        <a class="btn" href="#next">Choose Pub Brand Kit</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Option 03</div>
+        <h3>Opening Campaign</h3>
+        <div class="who">The Pub Brand Kit, plus the building, the team and the opening week.</div>
+        <div class="amt">$1,700</div>
+        <div class="cur">USD · fixed · milestones</div>
+        <ul>
+          <li>Everything in Pub Brand Kit</li>
+          <li>Exterior signage and window graphics artwork</li>
+          <li>Staff uniform and apron artwork</li>
+          <li>12 social templates</li>
+          <li>Opening-week campaign pack: posters, stories, event flyers</li>
+          <li>Coasters and loyalty card</li>
+        </ul>
+        <a class="btn" href="#next">Choose Opening Campaign</a>
+      </div>
+    </div>
+    <p class="note">Artwork is supplied as print-ready files; printing and sign making stay with your own suppliers. <b>The Pub Brand Kit is released in two equal milestones</b>, the second only after you have approved the look:</p>
+    <div class="ms">
+      <div><div class="k">MILESTONE 1 · $450 · AT START</div><b>The look</b><p>Primary mark, secondary badge, colours and type. You approve it before anything else is made.</p></div>
+      <div><div class="k">MILESTONE 2 · $450</div><b>Menus, templates, final files</b><p>Food and drinks menus in print and QR form, A-board template, six social templates, opening graphic, brand sheet.</p></div>
+      <div><div class="k">INCLUDED · FREE</div><b>QR table-talker card</b><p>Print-ready, in the approved look, with the QR code that opens your menu.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Next step</span>
+    <h2>Send the pub name and your <span class="serif" style="color:var(--yellow)">opening date</span>.</h2>
+    <p>Reply on Behance with the option you want, the name of the pub, your current logo if you have one, and the opening date. <b>The first look, with the mark, badge, colours and type,</b> comes back within five days for you to approve.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/579549/Graphic-Design-for-a-New-Gastro-Pub" target="_blank" rel="noopener">Reply on Behance</a>
+      <a class="pill ghost wrapok" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Valid 14 days · All amounts in USD · Updated 4 December 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>
