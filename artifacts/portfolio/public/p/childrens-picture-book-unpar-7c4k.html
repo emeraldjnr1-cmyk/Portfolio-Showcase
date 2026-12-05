@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Lisandra Windyta · Children's picture book illustration proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask>div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+
+  /* END RESULT MOCKUPS · picture book */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1fr 2fr;gap:28px;margin-top:50px;align-items:start;}
+  .samples>div{min-width:0;}
+  .samples .full{grid-column:1 / -1;}
+  .book{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .bbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .bbar b{font-size:14px;font-weight:800;}
+  .bbar span{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .stage{background:#DDD9D0;padding:22px;display:flex;justify-content:center;}
+  .stage svg{display:block;width:100%;height:auto;box-shadow:0 14px 30px rgba(10,10,10,.18);border-radius:3px;}
+  .cover .stage svg{max-width:340px;aspect-ratio:154/216;}
+  .spread .stage svg{aspect-ratio:302/216;}
+  .spec{display:flex;flex-wrap:wrap;gap:6px;padding:10px 14px;border-top:1px solid #ECEAE5;}
+  .spec span{font-family:'JetBrains Mono',monospace;font-size:9.5px;padding:2px 8px;border-radius:999px;background:#E6E6FF;color:var(--blue);}
+  .spec span.g{background:#E3F2E7;color:#2C7540;}
+  .sheet{display:grid;grid-template-columns:1.25fr 1fr;}
+  .sheet>div{padding:18px;min-width:0;border-bottom:1px solid #ECEAE5;}
+  .sheet>div:nth-child(odd){border-right:1px solid #ECEAE5;}
+  .kk{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:10px;display:block;}
+  .sheet svg{display:block;width:100%;height:auto;}
+  .turn svg{aspect-ratio:330/150;}
+  .faces svg{aspect-ratio:220/110;}
+  .sws{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;}
+  .sws div{min-width:0;}
+  .sws i{display:block;height:44px;border-radius:9px;border:1px solid rgba(10,10,10,.08);}
+  .sws b{display:block;font-size:10.5px;font-weight:700;margin-top:5px;line-height:1.2;}
+  .sws small{display:block;font-family:'JetBrains Mono',monospace;font-size:8.5px;color:var(--muted);overflow-wrap:anywhere;}
+  .krules ul{list-style:none;}
+  .krules li{position:relative;padding-left:16px;font-size:12.5px;color:var(--ink-soft);line-height:1.4;margin-bottom:6px;}
+  .krules li:before{content:"";position:absolute;left:0;top:8px;width:7px;height:1.5px;background:var(--coral);}
+  .krules li b{color:var(--ink);}
+  .flow{padding:18px;background:#F6F5F2;}
+  .flowk{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);margin:0 0 10px;}
+  .covers{display:grid;grid-template-columns:repeat(8,1fr);gap:10px;margin-bottom:18px;}
+  .grid12{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;}
+  .pg{aspect-ratio:148/210;border-radius:5px;background:#fff;border:1px solid #DAD7D0;position:relative;overflow:hidden;min-width:0;}
+  .pg.cv{background:var(--ink);border-color:var(--ink);}
+  .pg.cv.in{background:#3A3633;border-color:#3A3633;}
+  .pg em{position:absolute;left:0;right:0;bottom:6%;text-align:center;font-style:normal;font-family:'JetBrains Mono',monospace;font-size:8.5px;color:var(--muted);line-height:1.2;}
+  .pg.cv em{color:rgba(232,229,222,.8);}
+  .sp{aspect-ratio:296/210;border-radius:5px;background:#fff;border:1px solid #DAD7D0;position:relative;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;min-width:0;}
+  .sp:before{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:#DAD7D0;z-index:2;}
+  .sp i{display:block;margin:12% 14% 0;height:46%;border-radius:3px;background:#ECEAE5;}
+  .sp u{position:absolute;left:8%;right:8%;bottom:20%;height:9%;border-radius:2px;border:1px dashed #B9B5AC;}
+  .sp em{position:absolute;left:0;right:0;bottom:3%;text-align:center;font-style:normal;font-family:'JetBrains Mono',monospace;font-size:8.5px;color:var(--muted);z-index:3;line-height:1.2;}
+  .sp.on{border-color:var(--blue);box-shadow:0 0 0 1.5px var(--blue);}
+  .sp.on i{background:#F5C842;}
+  .sp.on i + i{background:#9AD0E8;}
+  .sp.on u{border-color:var(--blue);background:rgba(27,27,255,.06);}
+  .sp.on em{color:var(--blue);font-weight:700;}
+  .kitnote{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;}
+  .kitnote span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 10px;border-radius:999px;background:#fff;border:1px solid rgba(10,10,10,.1);color:var(--ink-soft);display:inline-flex;align-items:center;gap:6px;}
+  .kitnote span b{color:var(--ink);font-weight:700;}
+  .kitnote span i{width:9px;height:9px;border-radius:3px;display:inline-block;flex:none;}
+  .ask a,.yes a,.lede a{color:inherit;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;}
+  .close .pill{white-space:normal;text-align:center;}
+
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;line-height:1.15;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide b{color:var(--cream);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .note{margin-top:28px;font-size:15px;color:var(--muted);max-width:820px;}
+  .note b{color:var(--ink);font-weight:600;}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .close .cta{margin-top:40px;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .ask{grid-template-columns:1fr 1fr;}
+    .pains,.get,.yes,.tiers,.ms{grid-template-columns:1fr;}
+    .yes .wide{grid-column:auto;}
+    .tier.feat{transform:none;}
+    .tier .who{min-height:0;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+    .grid12{grid-template-columns:repeat(4,1fr);}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.ask>div{padding:26px;}
+    .tier{padding:28px 26px;}
+    .roinote{padding:28px;}
+    .topbar .pill.client{white-space:normal;text-align:center;}
+    .ask{grid-template-columns:1fr;}
+    .sheet{grid-template-columns:1fr;}
+    .sheet>div:nth-child(odd){border-right:0;}
+    .stage{padding:12px;}
+    .flow{padding:12px;}
+    .covers{grid-template-columns:repeat(4,1fr);gap:8px;}
+    .grid12{grid-template-columns:repeat(3,1fr);gap:8px;}
+    .sws{grid-template-columns:repeat(3,1fr);}
+    .f2{display:none;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .tiers{grid-template-columns:repeat(3,1fr)!important;}
+    .pains,.yes{grid-template-columns:repeat(2,1fr)!important;}
+    .ms,.get{grid-template-columns:repeat(3,1fr)!important;}
+    .ask{grid-template-columns:repeat(4,1fr)!important;}
+    .samples{grid-template-columns:1fr 2fr!important;}
+    .sheet{grid-template-columns:1.25fr 1fr!important;}
+    .grid12{grid-template-columns:repeat(6,1fr)!important;}
+    .covers{grid-template-columns:repeat(8,1fr)!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .tier.feat{transform:none;}
+    section{padding:34px 0;break-inside:avoid;}
+    .tier,.find,.roinote,.book,.get>div,.yes>div,.ask>div,.ms>div{break-inside:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="kh" viewBox="0 0 64 64">
+      <circle cx="32" cy="30" r="27" fill="#2B1B14"/>
+      <circle cx="32" cy="34" r="22" fill="#F4B78C"/>
+      <path d="M11 30 Q32 4 53 30 Q32 18 11 30Z" fill="#2B1B14"/>
+      <circle cx="50" cy="10" r="6" fill="#E85445"/>
+      <circle cx="24" cy="36" r="2.6" fill="#2B1B14"/><circle cx="40" cy="36" r="2.6" fill="#2B1B14"/>
+      <circle cx="18" cy="43" r="4" fill="#F08A7B" opacity=".55"/><circle cx="46" cy="43" r="4" fill="#F08A7B" opacity=".55"/>
+    </symbol>
+    <symbol id="kiki" viewBox="0 0 64 120">
+      <path d="M26 96V112M38 96V112" stroke="#F4B78C" stroke-width="6" stroke-linecap="round"/>
+      <ellipse cx="25" cy="114" rx="6" ry="3.5" fill="#E85445"/><ellipse cx="39" cy="114" rx="6" ry="3.5" fill="#E85445"/>
+      <path d="M20 66L10 84M44 66L54 84" stroke="#F4B78C" stroke-width="6" stroke-linecap="round"/>
+      <path d="M20 60Q32 54 44 60L52 98H12Z" fill="#F5C842"/>
+      <circle cx="24" cy="80" r="2" fill="#fff"/><circle cx="36" cy="88" r="2" fill="#fff"/><circle cx="40" cy="74" r="2" fill="#fff"/>
+      <use href="#kh" x="0" y="0" width="64" height="64"/>
+      <path d="M26 46Q32 51 38 46" stroke="#2B1B14" stroke-width="2" fill="none" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="momo" viewBox="0 0 60 60">
+      <path d="M46 46Q60 40 54 26" stroke="#F08A3C" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <ellipse cx="30" cy="44" rx="17" ry="14" fill="#F08A3C"/>
+      <ellipse cx="30" cy="47" rx="9" ry="8" fill="#FBE3C8"/>
+      <polygon points="18,14 19,1 28,9" fill="#F08A3C"/><polygon points="42,14 41,1 32,9" fill="#F08A3C"/>
+      <circle cx="30" cy="22" r="14" fill="#F08A3C"/>
+      <circle cx="25" cy="21" r="2" fill="#2B1B14"/><circle cx="35" cy="21" r="2" fill="#2B1B14"/>
+      <polygon points="28.5,25 31.5,25 30,27" fill="#E85445"/>
+      <path d="M22 26H14M22 28L15 30M38 26H46M38 28L45 30" stroke="#2B1B14" stroke-width=".7" stroke-linecap="round"/>
+    </symbol>
+  </defs>
+</svg>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Available to start this week</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Proposal for Lisandra Windyta · Illustration for children's book</span>
+    <h1>24 pages.<br>One cast.<br>Start with a <span class="serif blue">character sheet</span>,<br>so every page <span class="serif coral">matches</span>.</h1>
+    <p class="subhead">Halo Lisandra. Your picture book for UNPAR needs illustrations that stay <strong>consistent throughout the book</strong>, in A5 portrait, with Bahasa Indonesia text on the pages. My way of doing that: the main characters are <strong>fixed on a character sheet first</strong>, every page is built from that sheet, and each page leaves <strong>a planned space for your text</strong>. Files arrive print-ready in A5 with bleed. One thing to know up front: my process is <strong>AI-assisted</strong>, refined and checked by me, not hand-drawn.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">See the book mockups</a>
+      <a class="pill ghost" href="#invest">See the three options</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">28</div><div class="l">pages in your brief: 24 interior pages and 4 cover pages</div></div>
+    <div class="stat"><div class="n">2</div><div class="l">character sheets approved by you before any page is illustrated</div></div>
+    <div class="stat"><div class="n">A5</div><div class="l">portrait, 148 x 210 mm, with 3 mm bleed on every file</div></div>
+    <div class="stat"><div class="n">$95</div><div class="l">for the recommended option, inside your under US$100 budget</div></div>
+  </div>
+
+  <div class="ask">
+    <div><div class="k">You asked · Consistent throughout</div><b>Characters fixed on a sheet</b><p>Proportions, colours and expressions are set once per character, then checked against every page.</p></div>
+    <div><div class="k">You asked · A5 portrait</div><b>Print-ready A5 files</b><p>148 x 210 mm with 3 mm bleed, 300 dpi, as PDF and PNG, ready for your printer.</p></div>
+    <div><div class="k">You asked · Bahasa Indonesia</div><b>Space kept for your text</b><p>Each page has a calm area sized for your sentences, so the text never sits on a busy part of the picture.</p></div>
+    <div class="straight"><div class="k">The honest part</div><b>AI-assisted, not hand-drawn</b><p>I create the art with AI tools, then refine it and check it for consistency myself. I have not published a children's book. Closest sample: a <a href="https://www.denvernocode.com/p/fariha-kids-apparel.html" target="_blank" rel="noopener">kids apparel character system</a>. If your programme requires hand-drawn work, tell me before we start.</p></div>
+  </div>
+
+  <div class="divider"><span>CHARACTERS · COVER · SPREADS · A5 · PRINT</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Your problem</span>
+    <h2>One story, <span class="serif coral">28 pages</span>, one look.</h2>
+    <div class="quote">
+      <p>"Illustration Style: Colorful, engaging, child-friendly, and consistent throughout the book."</p>
+      <span>Your post, Behance · Children's Picture Book, BCB, UNPAR</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Pain 01</div>
+        <h3>The same characters have to appear on every page</h3>
+        <p>Your brief is "24 interior pages + 4 cover pages", for children aged 4 to 7. Readers that young follow the story through the characters. If a face, an outfit or a colour changes between pages, the story stops reading as one book.</p>
+        <div class="cost">Cost today: <b>pages that look like different books</b>, and corrections found late, when the pages are side by side.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 02</div>
+        <h3>A5 pages need room for the Bahasa Indonesia text</h3>
+        <p>You set "Book Size: A5 Portrait" and "Language: Bahasa Indonesia". A5 is a small page. If the picture fills it edge to edge, the text ends up on top of a face or a busy background and gets hard to read.</p>
+        <div class="cost">Cost today: <b>text squeezed in after the art is done</b>, or art cropped to make it fit.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 03</div>
+        <h3>An academic deadline leaves no room for redraws</h3>
+        <p>This is "an academic children's picture book project" for Universitas Katolik Parahyangan. A submission date does not move. A character change after ten pages are finished means ten pages to redo.</p>
+        <div class="cost">Cost today: <b>days lost to rework</b> in the last week before submission.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 04</div>
+        <h3>Files that are not ready for the printer</h3>
+        <p>A picture that looks right on screen can print with white edges or a cut-off title if it has no bleed and no safe margin. With 28 pages, that is 28 files to correct.</p>
+        <div class="cost">Cost today: <b>a reprint, or a rushed fix</b> at the print shop.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · The fix</span>
+    <h2>One pain, <span class="serif blue">one answer</span>, no extras.</h2>
+    <div class="fix">
+      <div class="frow h"><div>What hurts</div><div></div><div>What removes it</div></div>
+      <div class="frow"><div class="p">Characters change between pages<small>Pain 01</small></div><div class="ar">→</div><div class="s"><b>A character sheet for each main character.</b> Front and back view, expressions, height next to the other character, and a fixed colour palette. Every page is checked against the sheet before you see it.</div></div>
+      <div class="frow"><div class="p">No room for the text on A5<small>Pain 02</small></div><div class="ar">→</div><div class="s"><b>A text space on every page.</b> You send the story text per page. Each illustration is composed around a calm area sized for that text, inside the safe margin.</div></div>
+      <div class="frow"><div class="p">No time for redraws<small>Pain 03</small></div><div class="ar">→</div><div class="s"><b>Characters and cover approved first.</b> You sign off the characters before any interior page is made, so changes happen on one sheet, not on finished pages.</div></div>
+      <div class="frow"><div class="p">Files not ready to print<small>Pain 04</small></div><div class="ar">→</div><div class="s"><b>Print-ready A5 files.</b> 148 x 210 mm, 3 mm bleed, 300 dpi, PDF and PNG, named in page order. Option 02 adds a free page layout template for placing the text.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>ONE SHEET · EVERY PAGE</span></div>
+
+  <section id="result">
+    <span class="label">04 · The end result</span>
+    <h2>What the book files look like, <span class="serif blue">page by page</span>.</h2>
+    <p class="lede">Everything below is a <strong>concept made for this proposal</strong>. Kiki and Momo are placeholder characters and the sentences are sample text. Your characters, story and title replace them. The point is the system: <strong>one sheet, the same characters on every page, and space for your text</strong>.</p>
+
+    <div class="samples">
+      <div>
+        <div class="mockcap">Front cover · A5 portrait · concept</div>
+        <div class="book cover">
+          <div class="bbar"><b>Front cover</b><span>148 x 210 mm</span></div>
+          <div class="stage">
+            <svg viewBox="0 0 154 216" role="img" aria-label="Concept front cover with two characters and a title">
+              <rect width="154" height="216" fill="#9AD0E8"/>
+              <ellipse cx="34" cy="96" rx="16" ry="6" fill="#fff" opacity=".9"/><ellipse cx="46" cy="92" rx="12" ry="6" fill="#fff" opacity=".9"/>
+              <circle cx="124" cy="104" r="14" fill="#F5C842"/>
+              <path d="M0 150Q40 122 80 146T154 136V216H0Z" fill="#7FBF6A"/>
+              <path d="M0 176Q50 158 100 174T154 170V216H0Z" fill="#5FA653"/>
+              <text x="77" y="46" text-anchor="middle" font-family="Inter,sans-serif" font-weight="900" font-size="22" letter-spacing="-1" fill="#2B1B14">Kiki dan</text>
+              <text x="77" y="72" text-anchor="middle" font-family="Inter,sans-serif" font-weight="900" font-size="28" letter-spacing="-1.2" fill="#E85445">Momo</text>
+              <use href="#kiki" x="42" y="104" width="46" height="86.25"/>
+              <use href="#momo" x="92" y="152" width="36" height="36"/>
+              <circle cx="20" cy="190" r="3" fill="#fff"/><circle cx="30" cy="198" r="3" fill="#F5C842"/><circle cx="136" cy="196" r="3" fill="#fff"/>
+              <text x="77" y="206" text-anchor="middle" font-family="Inter,sans-serif" font-weight="600" font-size="5" fill="#fff">Ditulis oleh: nama penulis</text>
+              <rect x="3" y="3" width="148" height="210" fill="none" stroke="#fff" stroke-width=".6" stroke-dasharray="2 2"/>
+            </svg>
+          </div>
+          <div class="spec"><span>Trim 148 x 210</span><span>Bleed 3 mm</span><span class="g">Title in safe area</span></div>
+        </div>
+      </div>
+
+      <div>
+        <div class="mockcap">Interior spread · two A5 pages · text space planned</div>
+        <div class="book spread">
+          <div class="bbar"><b>Pages 4 and 5</b><span>296 x 210 mm open</span></div>
+          <div class="stage">
+            <svg viewBox="0 0 302 216" role="img" aria-label="Concept interior spread with a marked space for Indonesian text">
+              <rect width="302" height="216" fill="#9AD0E8"/>
+              <circle cx="40" cy="36" r="15" fill="#F5C842"/>
+              <ellipse cx="96" cy="44" rx="18" ry="6" fill="#fff" opacity=".9"/><ellipse cx="110" cy="40" rx="12" ry="6" fill="#fff" opacity=".9"/>
+              <path d="M0 160Q75 138 151 156T302 150V216H0Z" fill="#7FBF6A"/>
+              <path d="M0 190Q80 172 160 188T302 184V216H0Z" fill="#5FA653"/>
+              <rect x="236" y="138" width="10" height="42" rx="2" fill="#8A5A3C"/>
+              <circle cx="241" cy="124" r="26" fill="#3F8F4A"/><circle cx="222" cy="134" r="14" fill="#3F8F4A"/><circle cx="260" cy="134" r="14" fill="#3F8F4A"/>
+              <circle cx="232" cy="118" r="3" fill="#E85445"/><circle cx="250" cy="128" r="3" fill="#E85445"/><circle cx="244" cy="108" r="3" fill="#E85445"/>
+              <use href="#kiki" x="40" y="90" width="48" height="90"/>
+              <use href="#momo" x="96" y="142" width="38" height="38"/>
+              <circle cx="180" cy="180" r="3" fill="#fff"/><circle cx="198" cy="190" r="3" fill="#F5C842"/><circle cx="276" cy="184" r="3" fill="#fff"/><circle cx="22" cy="186" r="3" fill="#F5C842"/>
+              <text x="168" y="19" font-family="JetBrains Mono,monospace" font-weight="700" font-size="4.4" letter-spacing=".4" fill="#1B1BFF">TEXT SPACE · BAHASA INDONESIA</text>
+              <rect x="166" y="23" width="120" height="60" rx="4" fill="#fff" opacity=".9"/>
+              <rect x="166" y="23" width="120" height="60" rx="4" fill="none" stroke="#1B1BFF" stroke-width=".8" stroke-dasharray="3 2"/>
+              <text font-family="Inter,sans-serif" font-weight="600" font-size="8.6" fill="#2B1B14"><tspan x="175" y="41">Pagi itu, Kiki dan Momo</tspan><tspan x="175" y="53">pergi ke kebun.</tspan><tspan x="175" y="65">Bunga-bunga sudah</tspan><tspan x="175" y="77">mekar.</tspan></text>
+              <line x1="151" y1="0" x2="151" y2="216" stroke="#2B1B14" stroke-width=".5" stroke-dasharray="2 2" opacity=".4"/>
+              <rect x="3" y="3" width="296" height="210" fill="none" stroke="#fff" stroke-width=".6" stroke-dasharray="2 2"/>
+              <text x="10" y="208" font-family="Inter,sans-serif" font-weight="700" font-size="5" fill="#fff">4</text>
+              <text x="289" y="208" font-family="Inter,sans-serif" font-weight="700" font-size="5" fill="#fff">5</text>
+            </svg>
+          </div>
+          <div class="spec"><span>Text space inside safe margin</span><span>Gutter kept clear of faces</span><span>Bleed 3 mm</span><span class="g">Same Kiki, same Momo as the cover</span></div>
+        </div>
+      </div>
+
+      <div class="full">
+        <div class="mockcap">Character sheet · approved before any page is made</div>
+        <div class="book">
+          <div class="bbar"><b>Kiki and Momo · character sheet</b><span>v1 · concept</span></div>
+          <div class="sheet">
+            <div class="turn"><span class="kk">Views and height</span>
+              <svg viewBox="0 0 330 150" role="img" aria-label="Character front and back views with height guides">
+                <path d="M10 16H320M10 134H320" stroke="#DAD7D0" stroke-width=".8" stroke-dasharray="3 3"/>
+                <path d="M10 83H320" stroke="#E85445" stroke-width=".6" stroke-dasharray="2 3" opacity=".6"/>
+                <use href="#kiki" x="30" y="16" width="64" height="120"/>
+                <use href="#momo" x="130" y="80" width="56" height="56"/>
+                <g transform="translate(226,16)">
+                  <path d="M26 96V112M38 96V112" stroke="#F4B78C" stroke-width="6" stroke-linecap="round"/>
+                  <ellipse cx="25" cy="114" rx="6" ry="3.5" fill="#E85445"/><ellipse cx="39" cy="114" rx="6" ry="3.5" fill="#E85445"/>
+                  <path d="M20 66L10 84M44 66L54 84" stroke="#F4B78C" stroke-width="6" stroke-linecap="round"/>
+                  <path d="M20 60Q32 54 44 60L52 98H12Z" fill="#F5C842"/>
+                  <circle cx="32" cy="30" r="27" fill="#2B1B14"/><circle cx="14" cy="10" r="6" fill="#E85445"/>
+                </g>
+                <text font-family="JetBrains Mono,monospace" font-size="7" fill="#7B7770" text-anchor="middle"><tspan x="62" y="147">KIKI · FRONT</tspan><tspan x="158" y="147">MOMO</tspan><tspan x="258" y="147">KIKI · BACK</tspan></text>
+              </svg>
+            </div>
+            <div class="faces"><span class="kk">Expressions</span>
+              <svg viewBox="0 0 220 110" role="img" aria-label="Three expressions for the main character">
+                <use href="#kh" x="8" y="14" width="60" height="60"/>
+                <path d="M32 57Q38 63 44 57" stroke="#2B1B14" stroke-width="2" fill="none" stroke-linecap="round"/>
+                <use href="#kh" x="80" y="14" width="60" height="60"/>
+                <circle cx="110" cy="59" r="3.2" fill="#2B1B14"/>
+                <use href="#kh" x="152" y="14" width="60" height="60"/>
+                <path d="M176 61Q182 55 188 61" stroke="#2B1B14" stroke-width="2" fill="none" stroke-linecap="round"/>
+                <text font-family="JetBrains Mono,monospace" font-size="7" fill="#7B7770" text-anchor="middle"><tspan x="38" y="92">HAPPY</tspan><tspan x="110" y="92">SURPRISED</tspan><tspan x="182" y="92">SAD</tspan></text>
+              </svg>
+            </div>
+            <div><span class="kk">Colour palette, fixed</span>
+              <div class="sws"><div><i style="background:#2B1B14"></i><b>Hair</b><small>#2B1B14</small></div><div><i style="background:#F4B78C"></i><b>Skin</b><small>#F4B78C</small></div><div><i style="background:#F5C842"></i><b>Dress</b><small>#F5C842</small></div><div><i style="background:#E85445"></i><b>Ribbon</b><small>#E85445</small></div><div><i style="background:#F08A3C"></i><b>Momo</b><small>#F08A3C</small></div><div><i style="background:#9AD0E8"></i><b>Sky</b><small>#9AD0E8</small></div></div>
+            </div>
+            <div class="krules"><span class="kk">Rules checked on every page</span>
+              <ul><li>Kiki is <b>two heads tall</b></li><li>Momo reaches <b>Kiki's waist</b> (red line)</li><li>Ribbon stays on the <b>same side</b></li><li>Three white dots on the dress</li><li><b>Six colours</b>, no new shades</li></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="full">
+        <div class="mockcap">Page flow · all 28 pages on one board</div>
+        <div class="book">
+          <div class="bbar"><b>Book map · 4 cover pages + 24 interior pages</b><span>12 spreads</span></div>
+          <div class="flow">
+            <p class="flowk">Cover pages</p>
+            <div class="covers">
+              <div class="pg cv"><em>Front</em></div>
+              <div class="pg cv in"><em>Inside front</em></div>
+              <div class="pg cv in"><em>Inside back</em></div>
+              <div class="pg cv"><em>Back</em></div>
+            </div>
+            <p class="flowk">Interior pages, shown as spreads</p>
+            <div class="grid12">
+              <div class="sp on"><i></i><i></i><u></u><em>1 · 2</em></div>
+              <div class="sp on"><i></i><i></i><u></u><em>3 · 4</em></div>
+              <div class="sp on"><i></i><i></i><u></u><em>5 · 6</em></div>
+              <div class="sp on"><i></i><i></i><u></u><em>7 · 8</em></div>
+              <div class="sp on"><i></i><i></i><u></u><em>9 · 10</em></div>
+              <div class="sp on"><i></i><i></i><u></u><em>11 · 12</em></div>
+              <div class="sp"><i></i><i></i><u></u><em>13 · 14</em></div>
+              <div class="sp"><i></i><i></i><u></u><em>15 · 16</em></div>
+              <div class="sp"><i></i><i></i><u></u><em>17 · 18</em></div>
+              <div class="sp"><i></i><i></i><u></u><em>19 · 20</em></div>
+              <div class="sp"><i></i><i></i><u></u><em>21 · 22</em></div>
+              <div class="sp"><i></i><i></i><u></u><em>23 · 24</em></div>
+            </div>
+            <div class="kitnote"><span><i style="background:#0A0A0A"></i><b>Option 02:</b> front and back cover</span><span><i style="background:#1B1BFF"></i><b>Option 02:</b> any 6 spreads you choose</span><span><i style="background:#DAD7D0"></i><b>Option 03:</b> all 24 pages and all 4 cover pages</span><span><b>Dashed bar:</b> text space</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="roi">
+      <div class="rrow h"><div>What changes</div><div>Without a sheet</div><div>With a character sheet</div></div>
+      <div class="rrow"><div class="m">Characters across the book<small>Face, outfit, size and colour</small></div><div class="rv was">Drift</div><div class="rv now">Fixed<span>ONE SHEET, CHECKED PAGE BY PAGE</span></div></div>
+      <div class="rrow"><div class="m">Space for the Bahasa text<small>On a small A5 page</small></div><div class="rv was">Squeezed in</div><div class="rv now">Planned<span>A TEXT SPACE ON EVERY PAGE</span></div></div>
+      <div class="rrow"><div class="m">Changes to a character<small>When they happen</small></div><div class="rv was">After pages</div><div class="rv now">Before pages<span>SHEET APPROVED FIRST</span></div></div>
+      <div class="rrow"><div class="m">Files for the printer<small>Size, bleed and resolution</small></div><div class="rv was">Screen size</div><div class="rv now">A5 + bleed<span>148 X 210 MM · 3 MM · 300 DPI</span></div></div>
+      <div class="rrow"><div class="m">Placing the text<small>Your team's layout work</small></div><div class="rv was">From zero</div><div class="rv now">Template<span>FREE A5 LAYOUT FILE ON OPTION 02</span></div></div>
+    </div>
+    <div class="roinote">
+      <div class="k">The maths against your own budget</div>
+      <p>You posted <b>under US$100</b>. The full book is 28 pages, and I will not pretend that 28 finished pages fit inside that figure. So the recommended option is <b>$95</b> and covers the parts that decide how the whole book looks: <b>both character sheets, the front and back cover, and 6 interior spreads (12 of your 24 pages)</b>, print-ready. The complete book, all 24 interior pages and 4 cover pages, is <b>$180</b>, which works out to about $6.40 a page.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">You get 01</div><b>Characters that stay the same</b><p>A sheet per main character with views, expressions and a fixed palette. It is yours to keep and reuse for the rest of the book.</p></div>
+      <div><div class="k">You get 02</div><b>Pages with room to read</b><p>Colourful, child-friendly illustrations composed around a clear space for your Bahasa Indonesia text.</p></div>
+      <div><div class="k">You get 03</div><b>Files ready for print</b><p>A5 portrait PDF and PNG with 3 mm bleed at 300 dpi, named in page order, plus the layout template on Option 02.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · How the work runs</span>
+    <h2>Three steps, about <span class="serif blue">nine days</span>.</h2>
+    <p class="lede">Timing is for the recommended option and starts when I have <strong>your story text per page</strong> and a short description of each main character. You get one round of changes at each step.</p>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Days 1 to 2 · character sheets</h3>
+        <p>I read the story and build a sheet for each of the two main characters.</p>
+        <ul>
+          <li><b>Two character sheets</b>: front and back view, expressions, colour palette</li>
+          <li><b>Style check</b>: you confirm the look suits readers aged 4 to 7</li>
+          <li><b>Your sign-off</b> before anything else is made</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Days 3 to 4 · front and back cover</h3>
+        <p>The cover sets the title style and the colour mood for the inside pages.</p>
+        <ul>
+          <li><b>Front cover</b> with space for your title and author line</li>
+          <li><b>Back cover</b> with space for a short summary and logos</li>
+          <li><b>First release ($45)</b> after you approve the characters and the cover</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>Days 5 to 9 · six spreads and print files</h3>
+        <p>You choose which six spreads matter most. Each one is built from the approved sheets.</p>
+        <ul>
+          <li><b>6 interior spreads</b> (12 pages), each with a planned text space</li>
+          <li><b>Consistency check</b> of every page against the character sheets</li>
+          <li><b>Print-ready A5 files</b> with bleed, plus the free layout template</li>
+          <li><b>Second release ($50)</b> after you approve the spreads</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>SHEETS · COVER · SPREADS · PRINT</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Why this is an easy yes</span>
+    <h2>Low risk by <span class="serif blue">design</span>, not by promise.</h2>
+    <div class="yes">
+      <div><div class="k">The value maths</div><b>The look of the whole book, for $95</b><p>Characters, both covers and half of the interior pages, inside your budget. The remaining pages follow the same approved sheets, so nothing about the style has to be decided twice.</p></div>
+      <div><div class="k">What you keep</div><b>Every sheet and file is yours</b><p>Character sheets, covers, spreads and print files are handed over in full, for the project and for your academic submission.</p></div>
+      <div><div class="k">The stop rule</div><b>Stop after the characters and cover</b><p>The first release is $45 and comes only after you approve the character sheets and the cover. If the style is not right for your book, you stop there and keep what was delivered.</p></div>
+      <div><div class="k">Honest proof</div><b>A character system you can open now</b><p>I have not illustrated a published children's book. What I can show is a kids apparel character system built the same way, one character kept consistent across many pieces: <a href="https://www.denvernocode.com/p/fariha-kids-apparel.html" target="_blank" rel="noopener">denvernocode.com/p/fariha-kids-apparel.html</a>. More work: behance.net/emeraldjnr.</p></div>
+      <div class="wide"><div class="k">Free on the recommended option</div><b>An A5 page layout template for your team</b><p>Pick Option 02 and you also get a page layout template: A5 portrait, 3 mm bleed, safe margins and text boxes already in place. Your team drops the Bahasa Indonesia text into the boxes and every page lines up the same way.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Investment</span>
+    <h2>Three ways to start. <span class="serif coral">Most people pick the middle.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Option 01</div>
+        <h3>Characters + cover</h3>
+        <div class="who">The two main characters fixed on sheets, and the front cover.</div>
+        <div class="amt">$50</div>
+        <div class="cur">USD · fixed</div>
+        <ul>
+          <li>Character sheet for 2 main characters</li>
+          <li>Front cover, A5 portrait</li>
+          <li class="no">Back cover</li>
+          <li class="no">Interior spreads with text space</li>
+          <li class="no">Print-ready A5 files with bleed</li>
+          <li class="no">Free page layout template</li>
+        </ul>
+        <a class="btn" href="#next">Choose Characters + cover</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Option 02 · Recommended</div>
+        <h3>The book starter</h3>
+        <div class="who">Characters, both covers and six spreads, print-ready, inside your budget.</div>
+        <div class="amt">$95</div>
+        <div class="cur">USD · fixed · two releases</div>
+        <ul>
+          <li>Character sheets for the 2 main characters</li>
+          <li>Front and back cover</li>
+          <li>6 illustrated interior spreads with text space</li>
+          <li>Print-ready A5 files with bleed</li>
+          <li>Free page layout template (A5, text boxes, bleed) for your team to place the Bahasa text</li>
+        </ul>
+        <a class="btn" href="#next">Choose the book starter</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Option 03</div>
+        <h3>The full book</h3>
+        <div class="who">Every page in your brief, illustrated and print-ready.</div>
+        <div class="amt">$180</div>
+        <div class="cur">USD · fixed</div>
+        <ul>
+          <li>Everything in the book starter</li>
+          <li>All 24 interior pages</li>
+          <li>All 4 cover pages</li>
+        </ul>
+        <a class="btn" href="#next">Choose the full book</a>
+      </div>
+    </div>
+    <p class="note">All options are fixed amounts. <b>The recommended option is released in two parts</b>, each one after you have approved the work:</p>
+    <div class="ms">
+      <div><div class="k">RELEASE 1 · $45</div><b>Characters and cover</b><p>Two character sheets, then the front and back cover. Released after you approve them.</p></div>
+      <div><div class="k">RELEASE 2 · $50</div><b>Six spreads</b><p>6 interior spreads with text space and the print-ready A5 files with bleed.</p></div>
+      <div><div class="k">INCLUDED · $0</div><b>Page layout template</b><p>A5 portrait, text boxes and bleed set up, delivered with the spreads.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Next step</span>
+    <h2>Send the story, and meet your <span class="serif" style="color:var(--yellow)">characters</span> first.</h2>
+    <p>Reply on Behance with the option you want, the story text per page and a short description of the two main characters. <b>The character sheets come back first</b>, and nothing else is made until you approve them.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/580299/Illustration-For-Children-book" target="_blank" rel="noopener">Reply on Behance</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Valid 14 days · All amounts in USD · Updated 5 December 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>

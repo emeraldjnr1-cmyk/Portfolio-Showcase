@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Anam Sh · South Asian art illustration proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask>div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+
+  /* END RESULT MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .samples .full{grid-column:1 / -1;}
+  .stack{display:flex;flex-direction:column;gap:26px;min-width:0;}
+  .stack>div{min-width:0;}
+  /* concept brand tokens: one markup, two kits */
+  .bA{--b-bg:#2B1B14;--b-paper:#F4EBDD;--b-acc:#E2672B;--b-soft:#7A5A44;--b-line:#E3D6C3;--b-font:'Inter',sans-serif;--b-w:900;--b-ls:-.045em;}
+  .bB{--b-bg:#23392F;--b-paper:#E7EBE2;--b-acc:#E9B9A5;--b-soft:#6F8A7B;--b-line:#CFD8CC;--b-font:'Instrument Serif',Georgia,serif;--b-w:400;--b-ls:-.01em;}
+  .bh{font-family:var(--b-font);font-weight:var(--b-w);letter-spacing:var(--b-ls);line-height:.98;}
+  .lg{font-family:var(--b-font);font-weight:var(--b-w);letter-spacing:var(--b-ls);display:inline-flex;align-items:baseline;gap:.08em;}
+  .lg i{display:inline-block;width:.32em;height:.32em;border-radius:50%;background:var(--b-acc);}
+  /* brand kit board */
+  .kit{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .kbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .kbar b{font-size:14px;font-weight:800;}
+  .kbar span{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .kgrid{display:grid;grid-template-columns:1fr 1fr;}
+  .kgrid>div{padding:18px;border-bottom:1px solid #ECEAE5;min-width:0;}
+  .kgrid>div:nth-child(odd){border-right:1px solid #ECEAE5;}
+  .kk{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:10px;display:block;}
+  .klogo .lockups{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+  .klogo .lockups div{border-radius:12px;height:74px;display:flex;align-items:center;justify-content:center;font-size:24px;}
+  .klogo .lockups .d{background:var(--b-bg);color:var(--b-paper);}
+  .klogo .lockups .l{background:var(--b-paper);color:var(--b-bg);}
+  .klogo small{display:block;font-size:11.5px;color:var(--muted);margin-top:8px;line-height:1.4;}
+  .ktype .aa{font-size:54px;color:var(--b-bg);}
+  .ktype .tl{font-size:12px;color:var(--ink-soft);margin-top:6px;line-height:1.35;}
+  .ktype .tl b{color:var(--ink);font-weight:700;}
+  .scale{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px;}
+  .scale span{font-family:'JetBrains Mono',monospace;font-size:9.5px;background:var(--card);border-radius:999px;padding:2px 8px;color:var(--ink-soft);}
+  .sws{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;}
+  .sws div{min-width:0;}
+  .sws i{display:block;height:44px;border-radius:9px;border:1px solid rgba(10,10,10,.08);}
+  .sws b{display:block;font-size:10.5px;font-weight:700;margin-top:5px;line-height:1.2;}
+  .sws small{display:block;font-family:'JetBrains Mono',monospace;font-size:8.5px;color:var(--muted);overflow-wrap:anywhere;}
+  .krules ul{list-style:none;}
+  .krules li{position:relative;padding-left:16px;font-size:12px;color:var(--ink-soft);line-height:1.4;margin-bottom:6px;}
+  .krules li:before{content:"";position:absolute;left:0;top:7px;width:7px;height:1.5px;background:var(--b-acc);}
+  .krules li b{color:var(--ink);}
+  /* email */
+  .mail{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .mhead{display:grid;grid-template-columns:30px 1fr auto;gap:10px;align-items:center;padding:11px 14px;border-bottom:1px solid #ECEAE5;}
+  .mhead .av{width:30px;height:30px;border-radius:50%;background:var(--b-bg);color:var(--b-paper);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:13px;}
+  .mhead b{display:block;font-size:13px;font-weight:800;line-height:1.2;}
+  .mhead small{display:block;font-size:11.5px;color:var(--muted);line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .mhead div{min-width:0;}
+  .mhead em{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted);}
+  .em{container-type:inline-size;}
+  .em .in{aspect-ratio:600/260;background:var(--b-paper);display:grid;grid-template-columns:1.35fr 1fr;align-items:center;padding:0 6cqw;gap:3cqw;position:relative;overflow:hidden;}
+  .em small{font-family:'JetBrains Mono',monospace;font-size:2cqw;letter-spacing:.12em;color:var(--b-soft);display:block;margin-bottom:2cqw;}
+  .em .bh{font-size:6.6cqw;color:var(--b-bg);}
+  .em .c{display:inline-block;margin-top:3.2cqw;background:var(--b-acc);color:var(--b-bg);font-weight:800;font-size:2.3cqw;border-radius:99px;padding:1.4cqw 3.4cqw;}
+  .em .vis{position:relative;height:100%;display:flex;align-items:center;justify-content:center;}
+  .em .vis .disc{position:absolute;width:34cqw;height:34cqw;border-radius:50%;background:var(--b-acc);opacity:.9;right:-9cqw;top:50%;transform:translateY(-50%);}
+  .bag{position:relative;width:15cqw;height:21cqw;background:var(--b-bg);border-radius:1.6cqw 1.6cqw 2.2cqw 2.2cqw;display:flex;align-items:center;justify-content:center;box-shadow:0 2cqw 4cqw rgba(0,0,0,.18);}
+  .bag:before{content:"";position:absolute;top:2cqw;left:2cqw;right:2cqw;height:1px;background:rgba(255,255,255,.25);}
+  .bag span{background:var(--b-paper);color:var(--b-bg);font-family:'JetBrains Mono',monospace;font-size:1.6cqw;font-weight:700;letter-spacing:.1em;padding:.8cqw 1.4cqw;border-radius:.6cqw;}
+  /* square post + story */
+  .duo{display:grid;grid-template-columns:1.78fr 1fr;gap:12px;align-items:start;}
+  .post{container-type:inline-size;min-width:0;}
+  .post .in{aspect-ratio:1;background:var(--b-acc);color:var(--b-bg);border-radius:16px;padding:8cqw;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative;}
+  .post small{font-family:'JetBrains Mono',monospace;font-size:4cqw;letter-spacing:.1em;}
+  .post .bh{font-size:12.5cqw;position:relative;z-index:1;}
+  .post .ft{display:flex;justify-content:space-between;align-items:center;}
+  .post .ft .lg{font-size:7cqw;}
+  .post .ft .lg i{background:var(--b-paper);}
+  .post .dots{display:flex;gap:1.6cqw;}
+  .post .dots i{width:2.4cqw;height:2.4cqw;border-radius:50%;background:var(--b-bg);opacity:.3;}
+  .post .dots i.on{opacity:1;}
+  .post .ring{position:absolute;width:62cqw;height:62cqw;border-radius:50%;border:5cqw solid var(--b-paper);opacity:.35;right:-24cqw;top:-22cqw;}
+  .story{container-type:inline-size;min-width:0;}
+  .story .in{aspect-ratio:9/16;background:var(--b-bg);color:var(--b-paper);border-radius:16px;padding:7cqw;display:flex;flex-direction:column;overflow:hidden;position:relative;}
+  .story .pr{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;}
+  .story .pr i{height:1.4cqw;border-radius:9px;background:rgba(255,255,255,.3);}
+  .story .pr i.on{background:var(--b-paper);}
+  .story .who{display:flex;align-items:center;gap:3cqw;margin-top:5cqw;font-size:7.5cqw;}
+  .story .who small{font-family:'Inter',sans-serif;font-weight:400;font-size:5.4cqw;opacity:.65;letter-spacing:0;}
+  .story .cup{margin:auto auto 0;width:44cqw;height:36cqw;background:var(--b-paper);border-radius:0 0 18cqw 18cqw;position:relative;}
+  .story .cup:after{content:"";position:absolute;right:-12cqw;top:6cqw;width:12cqw;height:16cqw;border:3.4cqw solid var(--b-paper);border-left:0;border-radius:0 9cqw 9cqw 0;}
+  .story .cup:before{content:"";position:absolute;left:8cqw;right:8cqw;top:-10cqw;height:6cqw;border-radius:99px;background:var(--b-acc);opacity:.55;}
+  .story .cap{margin-top:9cqw;font-size:11cqw;text-align:center;}
+  .story .cap mark{-webkit-box-decoration-break:clone;box-decoration-break:clone;background:var(--b-acc);color:var(--b-bg);padding:0 1.6cqw;border-radius:2cqw;}
+  .story .sc{margin:6cqw auto 2cqw;background:var(--b-paper);color:var(--b-bg);font-weight:800;font-size:5.6cqw;border-radius:99px;padding:2.6cqw 7cqw;white-space:nowrap;}
+  .cut{margin-top:12px;background:#151312;border-radius:14px;padding:10px 12px 12px;font-family:'JetBrains Mono',monospace;font-size:10px;color:#A39D95;}
+  .cut .row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;}
+  .cut .trk{display:flex;gap:3px;margin-top:8px;height:22px;}
+  .cut .trk i{border-radius:4px;}
+  .cut .trk.t2{height:12px;margin-top:4px;}
+  /* website section */
+  .web{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .wbar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;}
+  .wbar i{width:9px;height:9px;border-radius:50%;background:#DAD7D0;flex:none;}
+  .wbar span{margin-left:10px;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);background:#fff;border:1px solid #ECEAE5;border-radius:99px;padding:2px 12px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-width:0;}
+  .wpage{container-type:inline-size;background:var(--b-paper);}
+  .wp{padding:0 5cqw 5cqw;}
+  .wnav{display:flex;align-items:center;justify-content:space-between;padding:3.6cqw 0;gap:3cqw;}
+  .wnav .lg{font-size:4cqw;color:var(--b-bg);}
+  .wnav .lk{display:flex;gap:3.4cqw;font-size:1.9cqw;color:var(--b-bg);font-weight:600;}
+  .wnav .ob{background:var(--b-bg);color:var(--b-paper);font-size:1.9cqw;font-weight:700;border-radius:99px;padding:1.2cqw 3cqw;}
+  .whero{display:grid;grid-template-columns:1.2fr 1fr;gap:4cqw;align-items:center;padding:3cqw 0 4cqw;}
+  .whero small{font-family:'JetBrains Mono',monospace;font-size:1.7cqw;letter-spacing:.14em;color:var(--b-soft);}
+  .whero .bh{font-size:6.8cqw;color:var(--b-bg);margin-top:1.6cqw;}
+  .whero p{font-size:2.1cqw;color:var(--b-soft);margin-top:2.2cqw;line-height:1.5;max-width:40ch;}
+  .whero .bt{display:flex;gap:1.6cqw;margin-top:3cqw;flex-wrap:wrap;}
+  .whero .bt span{font-size:1.9cqw;font-weight:700;border-radius:99px;padding:1.3cqw 3cqw;border:1.5px solid var(--b-bg);color:var(--b-bg);white-space:nowrap;}
+  .whero .bt span.p{background:var(--b-acc);border-color:var(--b-acc);}
+  .whero .vis{position:relative;height:34cqw;border-radius:2.4cqw;background:var(--b-bg);overflow:hidden;display:flex;align-items:center;justify-content:center;}
+  .whero .vis .disc{position:absolute;width:30cqw;height:30cqw;border-radius:50%;background:var(--b-acc);left:50%;top:50%;transform:translate(-50%,-50%);opacity:.95;}
+  .whero .vis .bag{z-index:1;width:14cqw;height:20cqw;background:var(--b-paper);}
+  .whero .vis .bag span{background:var(--b-bg);color:var(--b-paper);}
+  .wfeat{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;}
+  .wfeat div{background:#fff;border:1px solid var(--b-line);border-radius:1.8cqw;padding:2.2cqw 2.4cqw;}
+  .wfeat b{display:block;font-size:2.1cqw;font-weight:800;color:var(--b-bg);}
+  .wfeat span{display:block;font-size:1.7cqw;color:var(--b-soft);margin-top:.6cqw;line-height:1.35;}
+  .spec{display:flex;flex-wrap:wrap;gap:6px;padding:10px 14px;border-top:1px solid #ECEAE5;}
+  .spec span{font-family:'JetBrains Mono',monospace;font-size:9.5px;padding:2px 8px;border-radius:999px;background:#E6E6FF;color:var(--blue);}
+  .spec span.g{background:#E3F2E7;color:#2C7540;}
+  @container (max-width:520px){
+    .whero{grid-template-columns:1fr;}
+    .whero .bh{font-size:10cqw;}
+    .whero small{font-size:2.8cqw;}
+    .whero p{font-size:3.6cqw;}
+    .whero .bt span,.wnav .ob{font-size:3.2cqw;padding:2cqw 4.4cqw;}
+    .whero .vis{height:46cqw;}
+    .wnav .lk{display:none;}
+    .wnav .lg{font-size:6.4cqw;}
+    .wfeat{grid-template-columns:1fr;}
+    .wfeat b{font-size:3.6cqw;}
+    .wfeat span{font-size:3cqw;}
+    .wfeat div{padding:3cqw 3.6cqw;border-radius:2.6cqw;}
+  }
+  /* second brand row */
+  .trio{display:grid;grid-template-columns:2.31fr 1fr .5625fr;gap:14px;align-items:start;}
+  .trio>div{min-width:0;}
+  .trio .em .in{border-radius:16px;}
+  .kitnote{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;}
+  .kitnote span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 10px;border-radius:999px;background:#fff;border:1px solid rgba(10,10,10,.1);color:var(--ink-soft);}
+  .kitnote span b{color:var(--ink);font-weight:700;}
+  /* ClickUp board */
+  .cu{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .cubar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .cubar b{font-size:14px;font-weight:800;}
+  .cubar .vw{display:flex;gap:6px;}
+  .cubar .vw span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 9px;border-radius:7px;color:var(--muted);border:1px solid #ECEAE5;}
+  .cubar .vw span.on{background:#7B68EE;color:#fff;border-color:#7B68EE;}
+  .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:14px;background:#F6F5F2;}
+  .col{min-width:0;}
+  .col .ch{display:flex;align-items:center;gap:7px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:9px;}
+  .col .ch i{width:9px;height:9px;border-radius:3px;flex:none;}
+  .col .ch em{font-style:normal;margin-left:auto;color:var(--muted);}
+  .tk{background:#fff;border:1px solid #E6E3DC;border-radius:10px;padding:10px 11px;margin-bottom:8px;}
+  .tk .bt{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:700;letter-spacing:.05em;padding:1px 7px;border-radius:999px;}
+  .bt.a{background:#FBE3D6;color:#9A3F10;}
+  .bt.b{background:#DDE6DA;color:#23392F;}
+  .bt.c{background:#E6E6FF;color:var(--blue);}
+  .tk b{display:block;font-size:12.5px;font-weight:700;line-height:1.3;margin-top:6px;}
+  .tk .mt{display:flex;justify-content:space-between;align-items:center;gap:6px;margin-top:8px;font-family:'JetBrains Mono',monospace;font-size:9.5px;color:var(--muted);}
+  .tk .mt .u{width:18px;height:18px;border-radius:50%;background:var(--ink);color:var(--cream);font-family:'Inter',sans-serif;font-weight:900;font-size:9px;display:flex;align-items:center;justify-content:center;flex:none;}
+  .tk .mt .u span{color:var(--yellow);}
+  .tk .cm{margin-top:7px;font-size:11px;color:var(--ink-soft);background:#FAF9F6;border-radius:6px;padding:5px 7px;line-height:1.35;}
+
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;line-height:1.15;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide b{color:var(--cream);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .note{margin-top:28px;font-size:15px;color:var(--muted);max-width:820px;}
+  .note b{color:var(--ink);font-weight:600;}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .close .cta{margin-top:40px;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .ask{grid-template-columns:1fr 1fr;}
+    .pains,.get,.yes,.tiers,.ms{grid-template-columns:1fr;}
+    .yes .wide{grid-column:auto;}
+    .tier.feat{transform:none;}
+    .tier .who{min-height:0;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+    .cols{grid-template-columns:1fr 1fr;}
+  }
+  @media(max-width:700px){
+    .trio{grid-template-columns:1.78fr 1fr;}
+    .trio>div:first-child{grid-column:1 / -1;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.ask>div{padding:26px;}
+    .tier{padding:28px 26px;}
+    .roinote{padding:28px;}
+    .topbar .pill.client{white-space:normal;text-align:center;}
+    .ask{grid-template-columns:1fr;}
+    .kgrid{grid-template-columns:1fr;}
+    .kgrid>div:nth-child(odd){border-right:0;}
+    .cols{gap:8px;padding:10px;}
+    .tk{padding:9px;}
+    .duo{gap:10px;}
+    .f2{display:none;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .tiers{grid-template-columns:repeat(3,1fr)!important;}
+    .pains,.yes{grid-template-columns:repeat(2,1fr)!important;}
+    .ms,.get{grid-template-columns:repeat(3,1fr)!important;}
+    .ask,.cols{grid-template-columns:repeat(4,1fr)!important;}
+    .samples{grid-template-columns:1.1fr 1fr!important;}
+    .trio{grid-template-columns:2.31fr 1fr .5625fr!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .tier.feat{transform:none;}
+    section{padding:34px 0;break-inside:avoid;}
+    .tier,.find,.roinote,.kit,.mail,.web,.cu,.get>div,.yes>div,.ask>div,.ms>div{break-inside:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+
+  /* SOUTH ASIAN ART MOCKUPS */
+  .sb{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+  .tr{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;min-width:0;position:relative;--b-acc:var(--blue);}
+  .tr.on{border:2px solid var(--blue);}
+  .tr svg{display:block;width:100%;height:auto;}
+  .tr .tb{padding:16px 18px 18px;}
+  .tr h4{font-size:19px;font-weight:800;letter-spacing:-.02em;line-height:1.2;}
+  .tr .or{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.06em;color:var(--muted);margin:5px 0 14px;line-height:1.5;}
+  .tr .krules{margin-top:14px;}
+  .tr .pk{position:absolute;top:10px;left:10px;background:var(--blue);color:#fff;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:3px 10px;}
+  .art{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);padding:18px;}
+  .art svg{display:block;width:100%;height:auto;border-radius:4px;}
+  .mset{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
+  .mset>div{background:#fff;border:1px solid rgba(10,10,10,.1);border-radius:14px;padding:10px;min-width:0;}
+  .mset svg{display:block;width:100%;height:auto;border-radius:8px;}
+  .mset b{display:block;font-size:12px;font-weight:700;margin-top:8px;line-height:1.25;}
+  .mset small{display:block;font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--muted);margin-top:2px;overflow-wrap:anywhere;}
+  .mset .free{border:2px solid var(--yellow);}
+  .pspec{background:#151312;color:#E8E5DE;border-radius:18px;padding:22px 22px 18px;}
+  .pspec .ph{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline;margin-bottom:8px;}
+  .pspec .ph b{font-size:15px;font-weight:800;}
+  .pspec .ph span{font-family:'JetBrains Mono',monospace;font-size:10px;color:#A39D95;}
+  .pspec .r{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-top:1px solid rgba(255,255,255,.1);font-size:13px;flex-wrap:wrap;}
+  .pspec .r span{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:#A39D95;}
+  .pspec .r b{font-weight:700;text-align:right;}
+  .ms.two{grid-template-columns:repeat(2,1fr);}
+  .close .pill{white-space:normal;text-align:center;}
+  @media(max-width:900px){
+    .sb{grid-template-columns:1fr;}
+    .ms.two{grid-template-columns:1fr;}
+  }
+  @media print{
+    .sb{grid-template-columns:repeat(3,1fr)!important;}
+    .ms.two{grid-template-columns:repeat(2,1fr)!important;}
+    .tr,.art,.pspec,.mset>div{break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Available to start this week</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Proposal for Anam Sh · South Asian Art Illustration</span>
+    <h1>"South Asian"<br>is not one style.<br>Pick a <span class="serif blue">tradition</span>,<br>get art that <span class="serif coral">respects it</span>.</h1>
+    <p class="subhead">Hi Anam. You want original artwork <strong>informed by the South Asian visual tradition</strong>, delivered as high-resolution files. The risk with that brief is artwork that borrows a little from everywhere and belongs to nowhere. My way of avoiding it: before any final art, you get <strong>a style board comparing three named traditions</strong>, with their real motifs, palettes and borders side by side. You choose one, and the illustrations are built inside its rules, then delivered at <strong>6000px with a print PDF</strong>.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">See the style board</a>
+      <a class="pill ghost" href="#invest">See the three options</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">3</div><div class="l">named traditions compared on one style board before any final art is made</div></div>
+    <div class="stat"><div class="n">2</div><div class="l">original illustrations in the tradition you choose, on the recommended option</div></div>
+    <div class="stat"><div class="n">6000px</div><div class="l">on the long edge, enough for a 16 x 20 inch print at 300 dpi</div></div>
+    <div class="stat"><div class="n">$450</div><div class="l">for the recommended option, inside the US$250 to 500 you posted</div></div>
+  </div>
+
+  <div class="ask">
+    <div><div class="k">You asked · Original artwork</div><b>New compositions, not copies</b><p>Each illustration is a new composition made for you. Historic paintings are studied as references, never traced or reproduced.</p></div>
+    <div><div class="k">You asked · South Asian style</div><b>One tradition, chosen with you</b><p>Mughal miniature, Madhubani, Kalighat or truck art: each has its own line, palette and border. You pick, and the work stays inside it.</p></div>
+    <div><div class="k">You asked · High-res files</div><b>Print-ready, not screen-size</b><p>6000px masters and a print PDF on the recommended option, with the border and motifs supplied as separate files.</p></div>
+    <div class="straight"><div class="k">The honest part</div><b>Research-led, not a lifelong specialist</b><p>You asked for a specialist in South Asian art. I am not one, and the work is not hand-painted. My process is AI-assisted with my own refinement, held to a reference sheet for one named tradition that you approve first.</p></div>
+  </div>
+
+  <div class="divider"><span>MUGHAL · MADHUBANI · KALIGHAT · TRUCK ART</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Your problem</span>
+    <h2>"South Asian art" covers <span class="serif coral">many</span> traditions.</h2>
+    <div class="quote">
+      <p>"I’m looking for an illustration specialist with expertise in South Asian art to create artwork informed by this visual tradition."</p>
+      <span>Your post on Behance · South Asian Art Illustration</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Pain 01</div>
+        <h3>A loose "South Asian style" mixes traditions</h3>
+        <p>You want artwork "informed by this visual tradition". But a Mughal court miniature, a Madhubani wall painting and a painted truck panel share almost nothing in line, colour or subject. Artwork that samples all of them at once reads as a cliché to anyone who knows the source.</p>
+        <div class="cost">Cost today: <b>artwork that looks generic</b> to the audience you most want to recognise it.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 02</div>
+        <h3>Motifs, palettes and borders get guessed</h3>
+        <p>You asked for "Original illustration artwork in a South Asian art style". The style lives in the details: which flowers, which border, which pigments. When those are improvised, the piece is original but no longer belongs to any tradition.</p>
+        <div class="cost">Cost today: <b>revision rounds on details</b> that should have been settled before the drawing started.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 03</div>
+        <h3>Files that look sharp on screen and soft in print</h3>
+        <p>Your deliverables list "Final high-resolution digital artwork files". Fine linework and dense borders are the first things to break when a file is enlarged past its real size.</p>
+        <div class="cost">Cost today: <b>a print run you cannot use</b>, or artwork limited to small formats.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 04</div>
+        <h3>You only see the style when the final arrives</h3>
+        <p>With many applicants and a short post, the usual route is to brief once and wait. If the direction is wrong, you find out at the end, when the budget is already committed.</p>
+        <div class="cost">Cost today: <b>the whole fee at risk</b> on a direction you have not seen.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · The fix</span>
+    <h2>One pain, <span class="serif blue">one answer</span>, no extras.</h2>
+    <div class="fix">
+      <div class="frow h"><div>What hurts</div><div></div><div>What removes it</div></div>
+      <div class="frow"><div class="p">Traditions get mixed<small>Pain 01</small></div><div class="ar">→</div><div class="s"><b>A style board of three named traditions.</b> Each one shown with its own line, palette, border and typical subjects, side by side. You choose one, and nothing from the other two enters the work.</div></div>
+      <div class="frow"><div class="p">Details get guessed<small>Pain 02</small></div><div class="ar">→</div><div class="s"><b>A reference sheet and a border and motif set.</b> The motifs, border and five-colour palette for your tradition are fixed first, from museum and archive references. Both illustrations are then built from that set.</div></div>
+      <div class="frow"><div class="p">Soft in print<small>Pain 03</small></div><div class="ar">→</div><div class="s"><b>6000px masters and a print PDF.</b> Final files at 6000px on the long edge with a print-ready PDF. Borders and motifs are rebuilt cleanly, so edges stay crisp at size.</div></div>
+      <div class="frow"><div class="p">Style seen too late<small>Pain 04</small></div><div class="ar">→</div><div class="s"><b>Style board and sketches come first.</b> The first milestone covers the board and composition sketches only. You approve the direction before any final art is started.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>ONE TRADITION · DONE PROPERLY</span></div>
+
+  <section id="result">
+    <span class="label">04 · The end result</span>
+    <h2>What you receive, <span class="serif blue">step by step</span>.</h2>
+    <p class="lede">Everything below is a <strong>layout concept drawn in code for this proposal</strong>, to show what each deliverable contains. It is not the final artwork, which will be far more detailed. The traditions on your own board are chosen with you, and <strong>Kalighat or any tradition you name</strong> can replace one of the three shown.</p>
+
+    <div class="samples">
+      <div class="full">
+        <div class="mockcap">Deliverable 1 · style board · three traditions compared</div>
+        <div class="sb">
+          <div class="tr on">
+            <span class="pk">Chosen in this example</span>
+            <svg viewBox="0 0 240 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mughal miniature sample"><rect width="240" height="180" fill="#1F3A5F"/><circle cx="10" cy="7" r="2.2" fill="#C9A227"/><circle cx="10" cy="173" r="2.2" fill="#C9A227"/><circle cx="30" cy="7" r="2.2" fill="#C9A227"/><circle cx="30" cy="173" r="2.2" fill="#C9A227"/><circle cx="50" cy="7" r="2.2" fill="#C9A227"/><circle cx="50" cy="173" r="2.2" fill="#C9A227"/><circle cx="70" cy="7" r="2.2" fill="#C9A227"/><circle cx="70" cy="173" r="2.2" fill="#C9A227"/><circle cx="90" cy="7" r="2.2" fill="#C9A227"/><circle cx="90" cy="173" r="2.2" fill="#C9A227"/><circle cx="110" cy="7" r="2.2" fill="#C9A227"/><circle cx="110" cy="173" r="2.2" fill="#C9A227"/><circle cx="130" cy="7" r="2.2" fill="#C9A227"/><circle cx="130" cy="173" r="2.2" fill="#C9A227"/><circle cx="150" cy="7" r="2.2" fill="#C9A227"/><circle cx="150" cy="173" r="2.2" fill="#C9A227"/><circle cx="170" cy="7" r="2.2" fill="#C9A227"/><circle cx="170" cy="173" r="2.2" fill="#C9A227"/><circle cx="190" cy="7" r="2.2" fill="#C9A227"/><circle cx="190" cy="173" r="2.2" fill="#C9A227"/><circle cx="210" cy="7" r="2.2" fill="#C9A227"/><circle cx="210" cy="173" r="2.2" fill="#C9A227"/><circle cx="230" cy="7" r="2.2" fill="#C9A227"/><circle cx="230" cy="173" r="2.2" fill="#C9A227"/><circle cx="7" cy="27" r="2.2" fill="#C9A227"/><circle cx="233" cy="27" r="2.2" fill="#C9A227"/><circle cx="7" cy="45" r="2.2" fill="#C9A227"/><circle cx="233" cy="45" r="2.2" fill="#C9A227"/><circle cx="7" cy="63" r="2.2" fill="#C9A227"/><circle cx="233" cy="63" r="2.2" fill="#C9A227"/><circle cx="7" cy="81" r="2.2" fill="#C9A227"/><circle cx="233" cy="81" r="2.2" fill="#C9A227"/><circle cx="7" cy="99" r="2.2" fill="#C9A227"/><circle cx="233" cy="99" r="2.2" fill="#C9A227"/><circle cx="7" cy="117" r="2.2" fill="#C9A227"/><circle cx="233" cy="117" r="2.2" fill="#C9A227"/><circle cx="7" cy="135" r="2.2" fill="#C9A227"/><circle cx="233" cy="135" r="2.2" fill="#C9A227"/><circle cx="7" cy="153" r="2.2" fill="#C9A227"/><circle cx="233" cy="153" r="2.2" fill="#C9A227"/><rect x="14" y="14" width="212" height="152" fill="#F3E7CF" stroke="#C9A227" stroke-width="2"/><path d="M80 160 V85 Q80 70 92 68 Q92 52 106 52 Q110 38 120 32 Q130 38 134 52 Q148 52 148 68 Q160 70 160 85 V160Z" fill="#CFE3DC" stroke="#C9A227" stroke-width="2"/><path d="M120 158 V112" stroke="#3F7D5A" stroke-width="2.5"/><ellipse cx="112" cy="138" rx="4" ry="11" fill="#3F7D5A" transform="rotate(-35 112 138)"/><ellipse cx="128" cy="130" rx="4" ry="11" fill="#3F7D5A" transform="rotate(35 128 130)"/><ellipse cx="120" cy="85" rx="5.6" ry="10" fill="#B5382A" transform="rotate(0 120 96)"/><ellipse cx="120" cy="85" rx="5.6" ry="10" fill="#B5382A" transform="rotate(45 120 96)"/><ellipse cx="120" cy="85" rx="5.6" ry="10" fill="#B5382A" transform="rotate(90 120 96)"/><ellipse cx="120" cy="85" rx="5.6" ry="10" fill="#B5382A" transform="rotate(135 120 96)"/><ellipse cx="120" cy="85" rx="5.6" ry="10" fill="#B5382A" transform="rotate(180 120 96)"/><ellipse cx="120" cy="85" rx="5.6" ry="10" fill="#B5382A" transform="rotate(225 120 96)"/><ellipse cx="120" cy="85" rx="5.6" ry="10" fill="#B5382A" transform="rotate(270 120 96)"/><ellipse cx="120" cy="85" rx="5.6" ry="10" fill="#B5382A" transform="rotate(315 120 96)"/><circle cx="120" cy="96" r="4.8" fill="#C9A227"/><ellipse cx="48" cy="118" rx="8" ry="34" fill="#24543B"/><ellipse cx="192" cy="118" rx="8" ry="34" fill="#24543B"/><rect x="46" y="150" width="4" height="10" fill="#5A4030"/><rect x="190" y="150" width="4" height="10" fill="#5A4030"/><ellipse cx="48" cy="37.05" rx="2.52" ry="4.5" fill="#1F3A5F" transform="rotate(0 48 42)"/><ellipse cx="48" cy="37.05" rx="2.52" ry="4.5" fill="#1F3A5F" transform="rotate(60 48 42)"/><ellipse cx="48" cy="37.05" rx="2.52" ry="4.5" fill="#1F3A5F" transform="rotate(120 48 42)"/><ellipse cx="48" cy="37.05" rx="2.52" ry="4.5" fill="#1F3A5F" transform="rotate(180 48 42)"/><ellipse cx="48" cy="37.05" rx="2.52" ry="4.5" fill="#1F3A5F" transform="rotate(240 48 42)"/><ellipse cx="48" cy="37.05" rx="2.52" ry="4.5" fill="#1F3A5F" transform="rotate(300 48 42)"/><circle cx="48" cy="42" r="2.16" fill="#C9A227"/><ellipse cx="192" cy="37.05" rx="2.52" ry="4.5" fill="#1F3A5F" transform="rotate(0 192 42)"/><ellipse cx="192" cy="37.05" rx="2.52" ry="4.5" fill="#1F3A5F" transform="rotate(60 192 42)"/><ellipse cx="192" cy="37.05" rx="2.52" ry="4.5" fill="#1F3A5F" transform="rotate(120 192 42)"/><ellipse cx="192" cy="37.05" rx="2.52" ry="4.5" fill="#1F3A5F" transform="rotate(180 192 42)"/><ellipse cx="192" cy="37.05" rx="2.52" ry="4.5" fill="#1F3A5F" transform="rotate(240 192 42)"/><ellipse cx="192" cy="37.05" rx="2.52" ry="4.5" fill="#1F3A5F" transform="rotate(300 192 42)"/><circle cx="192" cy="42" r="2.16" fill="#C9A227"/></svg>
+            <div class="tb">
+              <h4>Mughal miniature</h4>
+              <div class="or">Court painting · Mughal India · 16th to 19th century</div>
+              <div class="sws"><div><i style="background:#1F3A5F"></i><b>Lapis</b><small>#1F3A5F</small></div><div><i style="background:#3F7D5A"></i><b>Malachite</b><small>#3F7D5A</small></div><div><i style="background:#B5382A"></i><b>Vermilion</b><small>#B5382A</small></div><div><i style="background:#C9A227"></i><b>Gold</b><small>#C9A227</small></div><div><i style="background:#F3E7CF"></i><b>Ivory</b><small>#F3E7CF</small></div></div>
+              <div class="krules"><ul><li><b>Line:</b> very fine, even, precise</li><li><b>Border:</b> wide floral margin with gold rules</li><li><b>Subjects:</b> court scenes, portraits, flower and bird studies</li><li><b>Feel:</b> calm, detailed, jewel-toned</li></ul></div>
+            </div>
+          </div>
+          <div class="tr">
+            <svg viewBox="0 0 240 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Madhubani sample"><rect width="240" height="180" fill="#F4E4BC"/><rect x="5" y="5" width="230" height="170" fill="none" stroke="#1A1A1A" stroke-width="2.2"/><rect x="20" y="20" width="200" height="140" fill="none" stroke="#1A1A1A" stroke-width="1.2"/><path d="M8 18 L14.6 8 L21.2 18Z" fill="#C6362C" stroke="#1A1A1A" stroke-width=".8"/><path d="M8 162 L14.6 172 L21.2 162Z" fill="#C6362C" stroke="#1A1A1A" stroke-width=".8"/><path d="M21.2 18 L27.8 8 L34.4 18Z" fill="#C6362C" stroke="#1A1A1A" stroke-width=".8"/><path d="M21.2 162 L27.8 172 L34.4 162Z" fill="#C6362C" stroke="#1A1A1A" stroke-width=".8"/><path d="M34.4 18 L41 8 L47.6 18Z" fill="#C6362C" stroke="#1A1A1A" stroke-width=".8"/><path d="M34.4 162 L41 172 L47.6 162Z" fill="#C6362C" stroke="#1A1A1A" stroke-width=".8"/><path d="M47.6 18 L54.2 8 L60.8 18Z" fill="#C6362C" stroke="#1A1A1A" stroke-width=".8"/><path d="M47.6 162 L54.2 172 L60.8 162Z" fill="#C6362C" stroke="#1A1A1A" stroke-width=".8"/><path d="M60.8 18 L67.4 8 L74 18Z" fill="#C6362C" stroke="#1A1A1A" stroke-width=".8"/><path d="M60.8 162 L67.4 172 L74 162Z" fill="#C6362C" stroke="#1A1A1A" stroke-width=".8"/><path d="M74 18 L80.6 8 L87.2 18Z" fill="#C6362C" stroke="#1A1A1A" stroke-width=".8"/><path d="M74 162 L80.6 172 L87.2 162Z" fill="#C6362C" stroke="#1A1A1A" stroke-width=".8"/><path d="M87.2 18 L93.8 8 L100.4 18Z" fill="#C6362C" stroke="#1A1A1A" stroke-width=".8"/><path d="M87.2 162 L93.8 172 L100.4 162Z" fill="#C6362C" stroke="#1A1A1A" stroke-width=".8"/><path d="M100.4 18 L107 8 L113.6 18Z" fill="#C6362C" stroke="#1A1A1A" stroke-width=".8"/><path d="M100.4 162 L107 172 L113.6 162Z" fill="#C6362C" stroke="#1A1A1A" stroke-width=".8"/><path d="M113.6 18 L120.2 8 L126.8 18Z" fill="#C6362C" stroke="#1A1A1A" stroke-width=".8"/><path d="M113.6 162 L120.2 172 L126.8 162Z" fill="#C6362C" stroke="#1A1A1A" stroke-width=".8"/><path d="M126.8 18 L133.4 8 L140 18Z" fill="#C6362C" stroke="#1A1A1A" stroke-width=".8"/><path d="M126.8 162 L133.4 172 L140 162Z" fill="#C6362C" stroke="#1A1A1A" stroke-width=".8"/><path d="M140 18 L146.6 8 L153.2 18Z" fill="#C6362C" stroke="#1A1A1A" stroke-width=".8"/><path d="M140 162 L146.6 172 L153.2 162Z" fill="#C6362C" stroke="#1A1A1A" stroke-width=".8"/><path d="M153.2 18 L159.8 8 L166.4 18Z" fill="#C6362C" stroke="#1A1A1A" stroke-width=".8"/><path d="M153.2 162 L159.8 172 L166.4 162Z" fill="#C6362C" stroke="#1A1A1A" stroke-width=".8"/><path d="M166.4 18 L173 8 L179.6 18Z" fill="#C6362C" stroke="#1A1A1A" stroke-width=".8"/><path d="M166.4 162 L173 172 L179.6 162Z" fill="#C6362C" stroke="#1A1A1A" stroke-width=".8"/><path d="M179.6 18 L186.2 8 L192.8 18Z" fill="#C6362C" stroke="#1A1A1A" stroke-width=".8"/><path d="M179.6 162 L186.2 172 L192.8 162Z" fill="#C6362C" stroke="#1A1A1A" stroke-width=".8"/><path d="M192.8 18 L199.4 8 L206 18Z" fill="#C6362C" stroke="#1A1A1A" stroke-width=".8"/><path d="M192.8 162 L199.4 172 L206 162Z" fill="#C6362C" stroke="#1A1A1A" stroke-width=".8"/><path d="M206 18 L212.6 8 L219.2 18Z" fill="#C6362C" stroke="#1A1A1A" stroke-width=".8"/><path d="M206 162 L212.6 172 L219.2 162Z" fill="#C6362C" stroke="#1A1A1A" stroke-width=".8"/><path d="M219.2 18 L225.8 8 L232.4 18Z" fill="#C6362C" stroke="#1A1A1A" stroke-width=".8"/><path d="M219.2 162 L225.8 172 L232.4 162Z" fill="#C6362C" stroke="#1A1A1A" stroke-width=".8"/><path d="M178 92 L210 68 L201 92 L210 116Z" fill="#C6362C" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round"/><path d="M108 64 L124 44 L140 62Z" fill="#2E6E4E" stroke="#1A1A1A" stroke-width="2"/><path d="M112 121 L124 138 L138 122Z" fill="#2E6E4E" stroke="#1A1A1A" stroke-width="2"/><path d="M58 92 C84 55 150 55 180 92 C150 129 84 129 58 92Z" fill="#E3A72F" stroke="#1A1A1A" stroke-width="2.6"/><path d="M68 92 C90 64 146 64 170 92 C146 120 90 120 68 92Z" fill="none" stroke="#1A1A1A" stroke-width="1"/><path d="M100 73 Q109 92 100 111" fill="none" stroke="#1A1A1A" stroke-width="1.1"/><path d="M112 73 Q121 92 112 111" fill="none" stroke="#1A1A1A" stroke-width="1.1"/><path d="M124 73 Q133 92 124 111" fill="none" stroke="#1A1A1A" stroke-width="1.1"/><path d="M136 73 Q145 92 136 111" fill="none" stroke="#1A1A1A" stroke-width="1.1"/><path d="M148 73 Q157 92 148 111" fill="none" stroke="#1A1A1A" stroke-width="1.1"/><path d="M160 73 Q169 92 160 111" fill="none" stroke="#1A1A1A" stroke-width="1.1"/><circle cx="82" cy="88" r="5.5" fill="#fff" stroke="#1A1A1A" stroke-width="1.6"/><circle cx="82" cy="88" r="2" fill="#1A1A1A"/><circle cx="42" cy="42" r="10" fill="#C6362C" stroke="#1A1A1A" stroke-width="1.6"/><line x1="54.5" y1="42.0" x2="59.5" y2="42.0" stroke="#1A1A1A" stroke-width="1.3"/><line x1="52.1" y1="49.3" x2="56.2" y2="52.3" stroke="#1A1A1A" stroke-width="1.3"/><line x1="45.9" y1="53.9" x2="47.4" y2="58.6" stroke="#1A1A1A" stroke-width="1.3"/><line x1="38.1" y1="53.9" x2="36.6" y2="58.6" stroke="#1A1A1A" stroke-width="1.3"/><line x1="31.9" y1="49.3" x2="27.8" y2="52.3" stroke="#1A1A1A" stroke-width="1.3"/><line x1="29.5" y1="42.0" x2="24.5" y2="42.0" stroke="#1A1A1A" stroke-width="1.3"/><line x1="31.9" y1="34.7" x2="27.8" y2="31.7" stroke="#1A1A1A" stroke-width="1.3"/><line x1="38.1" y1="30.1" x2="36.6" y2="25.4" stroke="#1A1A1A" stroke-width="1.3"/><line x1="45.9" y1="30.1" x2="47.4" y2="25.4" stroke="#1A1A1A" stroke-width="1.3"/><line x1="52.1" y1="34.7" x2="56.2" y2="31.7" stroke="#1A1A1A" stroke-width="1.3"/><circle cx="200" cy="40" r="4" fill="#27408B" stroke="#1A1A1A" stroke-width="1"/><circle cx="200" cy="40" r="1.3" fill="#F4E4BC"/><circle cx="196" cy="142" r="4" fill="#27408B" stroke="#1A1A1A" stroke-width="1"/><circle cx="196" cy="142" r="1.3" fill="#F4E4BC"/><circle cx="44" cy="140" r="4" fill="#27408B" stroke="#1A1A1A" stroke-width="1"/><circle cx="44" cy="140" r="1.3" fill="#F4E4BC"/><circle cx="150" cy="38" r="4" fill="#27408B" stroke="#1A1A1A" stroke-width="1"/><circle cx="150" cy="38" r="1.3" fill="#F4E4BC"/><circle cx="90" cy="144" r="4" fill="#27408B" stroke="#1A1A1A" stroke-width="1"/><circle cx="90" cy="144" r="1.3" fill="#F4E4BC"/><circle cx="164" cy="146" r="4" fill="#27408B" stroke="#1A1A1A" stroke-width="1"/><circle cx="164" cy="146" r="1.3" fill="#F4E4BC"/><circle cx="76" cy="40" r="4" fill="#27408B" stroke="#1A1A1A" stroke-width="1"/><circle cx="76" cy="40" r="1.3" fill="#F4E4BC"/><circle cx="30" cy="92" r="4" fill="#27408B" stroke="#1A1A1A" stroke-width="1"/><circle cx="30" cy="92" r="1.3" fill="#F4E4BC"/></svg>
+            <div class="tb">
+              <h4>Madhubani</h4>
+              <div class="or">Mithila painting · Bihar and Nepal · a living folk tradition</div>
+              <div class="sws"><div><i style="background:#1A1A1A"></i><b>Lamp black</b><small>#1A1A1A</small></div><div><i style="background:#E3A72F"></i><b>Turmeric</b><small>#E3A72F</small></div><div><i style="background:#C6362C"></i><b>Red</b><small>#C6362C</small></div><div><i style="background:#27408B"></i><b>Indigo</b><small>#27408B</small></div><div><i style="background:#2E6E4E"></i><b>Leaf</b><small>#2E6E4E</small></div></div>
+              <div class="krules"><ul><li><b>Line:</b> bold double outline, filled with hatching</li><li><b>Border:</b> geometric bands, no empty space left</li><li><b>Subjects:</b> fish, peacocks, sun, lotus, festivals</li><li><b>Feel:</b> flat, dense, graphic</li></ul></div>
+            </div>
+          </div>
+          <div class="tr">
+            <svg viewBox="0 0 240 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Truck art sample"><rect width="240" height="180" fill="#123C9C"/><polyline points="0,16 12,4 24,16 36,4 48,16 60,4 72,16 84,4 96,16 108,4 120,16 132,4 144,16 156,4 168,16 180,4 192,16 204,4 216,16 228,4 240,16" fill="none" stroke="#FFD400" stroke-width="3"/><polyline points="0,164 12,176 24,164 36,176 48,164 60,176 72,164 84,176 96,164 108,176 120,164 132,176 144,164 156,176 168,164 180,176 192,164 204,176 216,164 228,176 240,164" fill="none" stroke="#FFD400" stroke-width="3"/><polygon points="120,22 204,90 120,158 36,90" fill="#E4202A" stroke="#FFD400" stroke-width="4"/><polygon points="120,40 182,90 120,140 58,90" fill="#0F8A4B" stroke="#fff" stroke-width="1.5"/><ellipse cx="120" cy="71.3" rx="9.52" ry="17" fill="#FF4FA3" transform="rotate(0 120 90)"/><ellipse cx="120" cy="71.3" rx="9.52" ry="17" fill="#FF4FA3" transform="rotate(45 120 90)"/><ellipse cx="120" cy="71.3" rx="9.52" ry="17" fill="#FF4FA3" transform="rotate(90 120 90)"/><ellipse cx="120" cy="71.3" rx="9.52" ry="17" fill="#FF4FA3" transform="rotate(135 120 90)"/><ellipse cx="120" cy="71.3" rx="9.52" ry="17" fill="#FF4FA3" transform="rotate(180 120 90)"/><ellipse cx="120" cy="71.3" rx="9.52" ry="17" fill="#FF4FA3" transform="rotate(225 120 90)"/><ellipse cx="120" cy="71.3" rx="9.52" ry="17" fill="#FF4FA3" transform="rotate(270 120 90)"/><ellipse cx="120" cy="71.3" rx="9.52" ry="17" fill="#FF4FA3" transform="rotate(315 120 90)"/><circle cx="120" cy="90" r="8.16" fill="#FFD400"/><ellipse cx="36" cy="32.85" rx="3.64" ry="6.5" fill="#FFD400" transform="rotate(0 36 40)"/><ellipse cx="36" cy="32.85" rx="3.64" ry="6.5" fill="#FFD400" transform="rotate(60 36 40)"/><ellipse cx="36" cy="32.85" rx="3.64" ry="6.5" fill="#FFD400" transform="rotate(120 36 40)"/><ellipse cx="36" cy="32.85" rx="3.64" ry="6.5" fill="#FFD400" transform="rotate(180 36 40)"/><ellipse cx="36" cy="32.85" rx="3.64" ry="6.5" fill="#FFD400" transform="rotate(240 36 40)"/><ellipse cx="36" cy="32.85" rx="3.64" ry="6.5" fill="#FFD400" transform="rotate(300 36 40)"/><circle cx="36" cy="40" r="3.12" fill="#E4202A"/><ellipse cx="204" cy="32.85" rx="3.64" ry="6.5" fill="#FFD400" transform="rotate(0 204 40)"/><ellipse cx="204" cy="32.85" rx="3.64" ry="6.5" fill="#FFD400" transform="rotate(60 204 40)"/><ellipse cx="204" cy="32.85" rx="3.64" ry="6.5" fill="#FFD400" transform="rotate(120 204 40)"/><ellipse cx="204" cy="32.85" rx="3.64" ry="6.5" fill="#FFD400" transform="rotate(180 204 40)"/><ellipse cx="204" cy="32.85" rx="3.64" ry="6.5" fill="#FFD400" transform="rotate(240 204 40)"/><ellipse cx="204" cy="32.85" rx="3.64" ry="6.5" fill="#FFD400" transform="rotate(300 204 40)"/><circle cx="204" cy="40" r="3.12" fill="#E4202A"/><ellipse cx="36" cy="132.85" rx="3.64" ry="6.5" fill="#FFD400" transform="rotate(0 36 140)"/><ellipse cx="36" cy="132.85" rx="3.64" ry="6.5" fill="#FFD400" transform="rotate(60 36 140)"/><ellipse cx="36" cy="132.85" rx="3.64" ry="6.5" fill="#FFD400" transform="rotate(120 36 140)"/><ellipse cx="36" cy="132.85" rx="3.64" ry="6.5" fill="#FFD400" transform="rotate(180 36 140)"/><ellipse cx="36" cy="132.85" rx="3.64" ry="6.5" fill="#FFD400" transform="rotate(240 36 140)"/><ellipse cx="36" cy="132.85" rx="3.64" ry="6.5" fill="#FFD400" transform="rotate(300 36 140)"/><circle cx="36" cy="140" r="3.12" fill="#E4202A"/><ellipse cx="204" cy="132.85" rx="3.64" ry="6.5" fill="#FFD400" transform="rotate(0 204 140)"/><ellipse cx="204" cy="132.85" rx="3.64" ry="6.5" fill="#FFD400" transform="rotate(60 204 140)"/><ellipse cx="204" cy="132.85" rx="3.64" ry="6.5" fill="#FFD400" transform="rotate(120 204 140)"/><ellipse cx="204" cy="132.85" rx="3.64" ry="6.5" fill="#FFD400" transform="rotate(180 204 140)"/><ellipse cx="204" cy="132.85" rx="3.64" ry="6.5" fill="#FFD400" transform="rotate(240 204 140)"/><ellipse cx="204" cy="132.85" rx="3.64" ry="6.5" fill="#FFD400" transform="rotate(300 204 140)"/><circle cx="204" cy="140" r="3.12" fill="#E4202A"/><circle cx="50" cy="78.7" r="2.4" fill="#fff"/><circle cx="190" cy="78.7" r="2.4" fill="#fff"/><circle cx="50" cy="101.3" r="2.4" fill="#fff"/><circle cx="190" cy="101.3" r="2.4" fill="#fff"/><circle cx="64" cy="67.37" r="2.4" fill="#fff"/><circle cx="176" cy="67.37" r="2.4" fill="#fff"/><circle cx="64" cy="112.63" r="2.4" fill="#fff"/><circle cx="176" cy="112.63" r="2.4" fill="#fff"/><circle cx="78" cy="56.04" r="2.4" fill="#fff"/><circle cx="162" cy="56.04" r="2.4" fill="#fff"/><circle cx="78" cy="123.96" r="2.4" fill="#fff"/><circle cx="162" cy="123.96" r="2.4" fill="#fff"/><circle cx="92" cy="44.71" r="2.4" fill="#fff"/><circle cx="148" cy="44.71" r="2.4" fill="#fff"/><circle cx="92" cy="135.29" r="2.4" fill="#fff"/><circle cx="148" cy="135.29" r="2.4" fill="#fff"/><circle cx="106" cy="33.38" r="2.4" fill="#fff"/><circle cx="134" cy="33.38" r="2.4" fill="#fff"/><circle cx="106" cy="146.62" r="2.4" fill="#fff"/><circle cx="134" cy="146.62" r="2.4" fill="#fff"/></svg>
+            <div class="tb">
+              <h4>Truck art</h4>
+              <div class="or">Painted vehicles · Pakistan and the wider region · 20th century on</div>
+              <div class="sws"><div><i style="background:#123C9C"></i><b>Enamel blue</b><small>#123C9C</small></div><div><i style="background:#E4202A"></i><b>Signal red</b><small>#E4202A</small></div><div><i style="background:#FF4FA3"></i><b>Hot pink</b><small>#FF4FA3</small></div><div><i style="background:#FFD400"></i><b>Yellow</b><small>#FFD400</small></div><div><i style="background:#0F8A4B"></i><b>Parrot</b><small>#0F8A4B</small></div></div>
+              <div class="krules"><ul><li><b>Line:</b> thick, confident, sign-painted</li><li><b>Border:</b> zigzags, diamonds, reflective tape patterns</li><li><b>Subjects:</b> flowers, birds, eyes, lettering</li><li><b>Feel:</b> loud, joyful, saturated</li></ul></div>
+            </div>
+          </div>
+        </div>
+        <div class="kitnote"><span><b>Also available:</b> Kalighat, 19th century Kolkata, bold brush contours on a plain ground</span><span><b>Your call:</b> name a tradition and it goes on the board</span><span><b>Rule:</b> one tradition per artwork</span></div>
+      </div>
+
+      <div>
+        <div class="mockcap">Deliverable 2 · illustration in the chosen tradition · concept layout</div>
+        <div class="art"><svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Concept composition in a Mughal miniature manner: a flowering plant under a cusped arch inside a floral border"><defs><pattern id="bp" width="36" height="36" patternUnits="userSpaceOnUse"><rect width="36" height="36" fill="#1F3A5F"/><ellipse cx="18" cy="11.95" rx="3.08" ry="5.5" fill="#C9A227" transform="rotate(0 18 18)"/><ellipse cx="18" cy="11.95" rx="3.08" ry="5.5" fill="#C9A227" transform="rotate(45 18 18)"/><ellipse cx="18" cy="11.95" rx="3.08" ry="5.5" fill="#C9A227" transform="rotate(90 18 18)"/><ellipse cx="18" cy="11.95" rx="3.08" ry="5.5" fill="#C9A227" transform="rotate(135 18 18)"/><ellipse cx="18" cy="11.95" rx="3.08" ry="5.5" fill="#C9A227" transform="rotate(180 18 18)"/><ellipse cx="18" cy="11.95" rx="3.08" ry="5.5" fill="#C9A227" transform="rotate(225 18 18)"/><ellipse cx="18" cy="11.95" rx="3.08" ry="5.5" fill="#C9A227" transform="rotate(270 18 18)"/><ellipse cx="18" cy="11.95" rx="3.08" ry="5.5" fill="#C9A227" transform="rotate(315 18 18)"/><circle cx="18" cy="18" r="2.64" fill="#B5382A"/><circle cx="0" cy="0" r="2.4" fill="#C9A227"/><circle cx="36" cy="0" r="2.4" fill="#C9A227"/><circle cx="0" cy="36" r="2.4" fill="#C9A227"/><circle cx="36" cy="36" r="2.4" fill="#C9A227"/></pattern><pattern id="bp2" width="25" height="25" patternUnits="userSpaceOnUse"><rect width="25" height="25" fill="#F7EEDC"/><ellipse cx="12.5" cy="8.1" rx="2.24" ry="4" fill="#B5382A" transform="rotate(0 12.5 12.5)"/><ellipse cx="12.5" cy="8.1" rx="2.24" ry="4" fill="#B5382A" transform="rotate(60 12.5 12.5)"/><ellipse cx="12.5" cy="8.1" rx="2.24" ry="4" fill="#B5382A" transform="rotate(120 12.5 12.5)"/><ellipse cx="12.5" cy="8.1" rx="2.24" ry="4" fill="#B5382A" transform="rotate(180 12.5 12.5)"/><ellipse cx="12.5" cy="8.1" rx="2.24" ry="4" fill="#B5382A" transform="rotate(240 12.5 12.5)"/><ellipse cx="12.5" cy="8.1" rx="2.24" ry="4" fill="#B5382A" transform="rotate(300 12.5 12.5)"/><circle cx="12.5" cy="12.5" r="1.92" fill="#C9A227"/><circle cx="0" cy="0" r="1.8" fill="#1F3A5F"/><circle cx="25" cy="0" r="1.8" fill="#1F3A5F"/><circle cx="0" cy="25" r="1.8" fill="#1F3A5F"/><circle cx="25" cy="25" r="1.8" fill="#1F3A5F"/></pattern><clipPath id="ac"><path d="M80 430 V230 Q80 200 105 195 Q100 165 130 160 Q130 130 165 130 Q175 105 200 95 Q225 105 235 130 Q270 130 270 160 Q300 165 295 195 Q320 200 320 230 V430 Z"/></clipPath></defs><rect width="400" height="500" fill="#F3E7CF"/><rect x="10" y="10" width="380" height="480" fill="url(#bp)"/><rect x="10" y="10" width="380" height="480" fill="none" stroke="#C9A227" stroke-width="3"/><rect x="45" y="45" width="310" height="410" fill="#C9A227"/><rect x="50" y="50" width="300" height="400" fill="#F3E7CF"/><rect x="58" y="58" width="284" height="384" fill="none" stroke="#B5382A" stroke-width="1.5"/><ellipse cx="92" cy="87.75" rx="4.2" ry="7.5" fill="#1F3A5F" transform="rotate(0 92 96)"/><ellipse cx="92" cy="87.75" rx="4.2" ry="7.5" fill="#1F3A5F" transform="rotate(45 92 96)"/><ellipse cx="92" cy="87.75" rx="4.2" ry="7.5" fill="#1F3A5F" transform="rotate(90 92 96)"/><ellipse cx="92" cy="87.75" rx="4.2" ry="7.5" fill="#1F3A5F" transform="rotate(135 92 96)"/><ellipse cx="92" cy="87.75" rx="4.2" ry="7.5" fill="#1F3A5F" transform="rotate(180 92 96)"/><ellipse cx="92" cy="87.75" rx="4.2" ry="7.5" fill="#1F3A5F" transform="rotate(225 92 96)"/><ellipse cx="92" cy="87.75" rx="4.2" ry="7.5" fill="#1F3A5F" transform="rotate(270 92 96)"/><ellipse cx="92" cy="87.75" rx="4.2" ry="7.5" fill="#1F3A5F" transform="rotate(315 92 96)"/><circle cx="92" cy="96" r="3.6" fill="#C9A227"/><ellipse cx="308" cy="87.75" rx="4.2" ry="7.5" fill="#1F3A5F" transform="rotate(0 308 96)"/><ellipse cx="308" cy="87.75" rx="4.2" ry="7.5" fill="#1F3A5F" transform="rotate(45 308 96)"/><ellipse cx="308" cy="87.75" rx="4.2" ry="7.5" fill="#1F3A5F" transform="rotate(90 308 96)"/><ellipse cx="308" cy="87.75" rx="4.2" ry="7.5" fill="#1F3A5F" transform="rotate(135 308 96)"/><ellipse cx="308" cy="87.75" rx="4.2" ry="7.5" fill="#1F3A5F" transform="rotate(180 308 96)"/><ellipse cx="308" cy="87.75" rx="4.2" ry="7.5" fill="#1F3A5F" transform="rotate(225 308 96)"/><ellipse cx="308" cy="87.75" rx="4.2" ry="7.5" fill="#1F3A5F" transform="rotate(270 308 96)"/><ellipse cx="308" cy="87.75" rx="4.2" ry="7.5" fill="#1F3A5F" transform="rotate(315 308 96)"/><circle cx="308" cy="96" r="3.6" fill="#C9A227"/><path d="M80 430 V230 Q80 200 105 195 Q100 165 130 160 Q130 130 165 130 Q175 105 200 95 Q225 105 235 130 Q270 130 270 160 Q300 165 295 195 Q320 200 320 230 V430 Z" fill="#CFE3DC" stroke="#C9A227" stroke-width="3"/><g clip-path="url(#ac)"><circle cx="200" cy="140" r="13" fill="#C9A227"/><rect x="70" y="392" width="260" height="40" fill="#3F7D5A"/><rect x="109" y="385" width="6" height="14" fill="#5A4030"/><rect x="285" y="385" width="6" height="14" fill="#5A4030"/><ellipse cx="112" cy="335" rx="13" ry="58" fill="#24543B"/><ellipse cx="288" cy="335" rx="13" ry="58" fill="#24543B"/><g fill="none" stroke="#3F7D5A" stroke-width="3" stroke-linecap="round"><path d="M200 405 C196 350 204 300 200 240"/><path d="M200 350 C180 335 165 330 152 302"/><path d="M200 330 C222 315 238 305 250 282"/><path d="M200 290 C185 275 175 262 169 248"/><path d="M200 275 C215 262 226 250 231 240"/></g><ellipse cx="188" cy="378" rx="6" ry="16" fill="#3F7D5A" transform="rotate(-35 188 378)"/><ellipse cx="213" cy="366" rx="6" ry="16" fill="#3F7D5A" transform="rotate(35 213 366)"/><ellipse cx="186" cy="314" rx="6" ry="16" fill="#3F7D5A" transform="rotate(-40 186 314)"/><ellipse cx="215" cy="302" rx="6" ry="16" fill="#3F7D5A" transform="rotate(40 215 302)"/><ellipse cx="200" cy="211.7" rx="7.28" ry="13" fill="#B5382A" transform="rotate(0 200 226)"/><ellipse cx="200" cy="211.7" rx="7.28" ry="13" fill="#B5382A" transform="rotate(45 200 226)"/><ellipse cx="200" cy="211.7" rx="7.28" ry="13" fill="#B5382A" transform="rotate(90 200 226)"/><ellipse cx="200" cy="211.7" rx="7.28" ry="13" fill="#B5382A" transform="rotate(135 200 226)"/><ellipse cx="200" cy="211.7" rx="7.28" ry="13" fill="#B5382A" transform="rotate(180 200 226)"/><ellipse cx="200" cy="211.7" rx="7.28" ry="13" fill="#B5382A" transform="rotate(225 200 226)"/><ellipse cx="200" cy="211.7" rx="7.28" ry="13" fill="#B5382A" transform="rotate(270 200 226)"/><ellipse cx="200" cy="211.7" rx="7.28" ry="13" fill="#B5382A" transform="rotate(315 200 226)"/><circle cx="200" cy="226" r="6.24" fill="#C9A227"/><ellipse cx="150" cy="283" rx="5.6" ry="10" fill="#B5382A" transform="rotate(0 150 294)"/><ellipse cx="150" cy="283" rx="5.6" ry="10" fill="#B5382A" transform="rotate(45 150 294)"/><ellipse cx="150" cy="283" rx="5.6" ry="10" fill="#B5382A" transform="rotate(90 150 294)"/><ellipse cx="150" cy="283" rx="5.6" ry="10" fill="#B5382A" transform="rotate(135 150 294)"/><ellipse cx="150" cy="283" rx="5.6" ry="10" fill="#B5382A" transform="rotate(180 150 294)"/><ellipse cx="150" cy="283" rx="5.6" ry="10" fill="#B5382A" transform="rotate(225 150 294)"/><ellipse cx="150" cy="283" rx="5.6" ry="10" fill="#B5382A" transform="rotate(270 150 294)"/><ellipse cx="150" cy="283" rx="5.6" ry="10" fill="#B5382A" transform="rotate(315 150 294)"/><circle cx="150" cy="294" r="4.8" fill="#C9A227"/><ellipse cx="250" cy="263" rx="5.6" ry="10" fill="#B5382A" transform="rotate(0 250 274)"/><ellipse cx="250" cy="263" rx="5.6" ry="10" fill="#B5382A" transform="rotate(45 250 274)"/><ellipse cx="250" cy="263" rx="5.6" ry="10" fill="#B5382A" transform="rotate(90 250 274)"/><ellipse cx="250" cy="263" rx="5.6" ry="10" fill="#B5382A" transform="rotate(135 250 274)"/><ellipse cx="250" cy="263" rx="5.6" ry="10" fill="#B5382A" transform="rotate(180 250 274)"/><ellipse cx="250" cy="263" rx="5.6" ry="10" fill="#B5382A" transform="rotate(225 250 274)"/><ellipse cx="250" cy="263" rx="5.6" ry="10" fill="#B5382A" transform="rotate(270 250 274)"/><ellipse cx="250" cy="263" rx="5.6" ry="10" fill="#B5382A" transform="rotate(315 250 274)"/><circle cx="250" cy="274" r="4.8" fill="#C9A227"/><ellipse cx="168" cy="233.3" rx="3.92" ry="7" fill="#D9705F" transform="rotate(0 168 241)"/><ellipse cx="168" cy="233.3" rx="3.92" ry="7" fill="#D9705F" transform="rotate(60 168 241)"/><ellipse cx="168" cy="233.3" rx="3.92" ry="7" fill="#D9705F" transform="rotate(120 168 241)"/><ellipse cx="168" cy="233.3" rx="3.92" ry="7" fill="#D9705F" transform="rotate(180 168 241)"/><ellipse cx="168" cy="233.3" rx="3.92" ry="7" fill="#D9705F" transform="rotate(240 168 241)"/><ellipse cx="168" cy="233.3" rx="3.92" ry="7" fill="#D9705F" transform="rotate(300 168 241)"/><circle cx="168" cy="241" r="3.36" fill="#C9A227"/><ellipse cx="232" cy="225.3" rx="3.92" ry="7" fill="#D9705F" transform="rotate(0 232 233)"/><ellipse cx="232" cy="225.3" rx="3.92" ry="7" fill="#D9705F" transform="rotate(60 232 233)"/><ellipse cx="232" cy="225.3" rx="3.92" ry="7" fill="#D9705F" transform="rotate(120 232 233)"/><ellipse cx="232" cy="225.3" rx="3.92" ry="7" fill="#D9705F" transform="rotate(180 232 233)"/><ellipse cx="232" cy="225.3" rx="3.92" ry="7" fill="#D9705F" transform="rotate(240 232 233)"/><ellipse cx="232" cy="225.3" rx="3.92" ry="7" fill="#D9705F" transform="rotate(300 232 233)"/><circle cx="232" cy="233" r="3.36" fill="#C9A227"/><ellipse cx="140" cy="404.15" rx="1.96" ry="3.5" fill="#F3E7CF" transform="rotate(0 140 408)"/><ellipse cx="140" cy="404.15" rx="1.96" ry="3.5" fill="#F3E7CF" transform="rotate(60 140 408)"/><ellipse cx="140" cy="404.15" rx="1.96" ry="3.5" fill="#F3E7CF" transform="rotate(120 140 408)"/><ellipse cx="140" cy="404.15" rx="1.96" ry="3.5" fill="#F3E7CF" transform="rotate(180 140 408)"/><ellipse cx="140" cy="404.15" rx="1.96" ry="3.5" fill="#F3E7CF" transform="rotate(240 140 408)"/><ellipse cx="140" cy="404.15" rx="1.96" ry="3.5" fill="#F3E7CF" transform="rotate(300 140 408)"/><circle cx="140" cy="408" r="1.68" fill="#C9A227"/><ellipse cx="165" cy="404.15" rx="1.96" ry="3.5" fill="#F3E7CF" transform="rotate(0 165 408)"/><ellipse cx="165" cy="404.15" rx="1.96" ry="3.5" fill="#F3E7CF" transform="rotate(60 165 408)"/><ellipse cx="165" cy="404.15" rx="1.96" ry="3.5" fill="#F3E7CF" transform="rotate(120 165 408)"/><ellipse cx="165" cy="404.15" rx="1.96" ry="3.5" fill="#F3E7CF" transform="rotate(180 165 408)"/><ellipse cx="165" cy="404.15" rx="1.96" ry="3.5" fill="#F3E7CF" transform="rotate(240 165 408)"/><ellipse cx="165" cy="404.15" rx="1.96" ry="3.5" fill="#F3E7CF" transform="rotate(300 165 408)"/><circle cx="165" cy="408" r="1.68" fill="#C9A227"/><ellipse cx="235" cy="404.15" rx="1.96" ry="3.5" fill="#F3E7CF" transform="rotate(0 235 408)"/><ellipse cx="235" cy="404.15" rx="1.96" ry="3.5" fill="#F3E7CF" transform="rotate(60 235 408)"/><ellipse cx="235" cy="404.15" rx="1.96" ry="3.5" fill="#F3E7CF" transform="rotate(120 235 408)"/><ellipse cx="235" cy="404.15" rx="1.96" ry="3.5" fill="#F3E7CF" transform="rotate(180 235 408)"/><ellipse cx="235" cy="404.15" rx="1.96" ry="3.5" fill="#F3E7CF" transform="rotate(240 235 408)"/><ellipse cx="235" cy="404.15" rx="1.96" ry="3.5" fill="#F3E7CF" transform="rotate(300 235 408)"/><circle cx="235" cy="408" r="1.68" fill="#C9A227"/><ellipse cx="260" cy="404.15" rx="1.96" ry="3.5" fill="#F3E7CF" transform="rotate(0 260 408)"/><ellipse cx="260" cy="404.15" rx="1.96" ry="3.5" fill="#F3E7CF" transform="rotate(60 260 408)"/><ellipse cx="260" cy="404.15" rx="1.96" ry="3.5" fill="#F3E7CF" transform="rotate(120 260 408)"/><ellipse cx="260" cy="404.15" rx="1.96" ry="3.5" fill="#F3E7CF" transform="rotate(180 260 408)"/><ellipse cx="260" cy="404.15" rx="1.96" ry="3.5" fill="#F3E7CF" transform="rotate(240 260 408)"/><ellipse cx="260" cy="404.15" rx="1.96" ry="3.5" fill="#F3E7CF" transform="rotate(300 260 408)"/><circle cx="260" cy="408" r="1.68" fill="#C9A227"/></g></svg></div>
+        <div class="kitnote"><span><b>Ratio:</b> 4:5 portrait shown, any ratio on request</span><span><b>Border:</b> part of the art, also supplied separately</span></div>
+      </div>
+
+      <div class="stack">
+        <div>
+          <div class="mockcap">Deliverable 3 · border and motif set · separate files</div>
+          <div class="mset">
+            <div><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rosette motif"><rect width="100" height="100" fill="#F7EEDC"/><circle cx="50" cy="50" r="40" fill="none" stroke="#C9A227" stroke-width="1.5"/><ellipse cx="50" cy="31.3" rx="9.52" ry="17" fill="#1F3A5F" transform="rotate(0 50 50)"/><ellipse cx="50" cy="31.3" rx="9.52" ry="17" fill="#1F3A5F" transform="rotate(45 50 50)"/><ellipse cx="50" cy="31.3" rx="9.52" ry="17" fill="#1F3A5F" transform="rotate(90 50 50)"/><ellipse cx="50" cy="31.3" rx="9.52" ry="17" fill="#1F3A5F" transform="rotate(135 50 50)"/><ellipse cx="50" cy="31.3" rx="9.52" ry="17" fill="#1F3A5F" transform="rotate(180 50 50)"/><ellipse cx="50" cy="31.3" rx="9.52" ry="17" fill="#1F3A5F" transform="rotate(225 50 50)"/><ellipse cx="50" cy="31.3" rx="9.52" ry="17" fill="#1F3A5F" transform="rotate(270 50 50)"/><ellipse cx="50" cy="31.3" rx="9.52" ry="17" fill="#1F3A5F" transform="rotate(315 50 50)"/><circle cx="50" cy="50" r="8.16" fill="#C9A227"/></svg><b>Rosette</b><small>motif_01.png</small></div>
+            <div><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Buta motif"><rect width="100" height="100" fill="#F7EEDC"/><path d="M62 12 C40 22 18 45 23 67 C27 88 60 94 73 73 C85 53 67 40 62 12Z" fill="#B5382A"/><path d="M58 30 C44 40 32 52 35 66 C38 79 58 82 65 69 C71 57 61 48 58 30Z" fill="none" stroke="#C9A227" stroke-width="2"/><ellipse cx="50" cy="57.05" rx="2.52" ry="4.5" fill="#F3E7CF" transform="rotate(0 50 62)"/><ellipse cx="50" cy="57.05" rx="2.52" ry="4.5" fill="#F3E7CF" transform="rotate(60 50 62)"/><ellipse cx="50" cy="57.05" rx="2.52" ry="4.5" fill="#F3E7CF" transform="rotate(120 50 62)"/><ellipse cx="50" cy="57.05" rx="2.52" ry="4.5" fill="#F3E7CF" transform="rotate(180 50 62)"/><ellipse cx="50" cy="57.05" rx="2.52" ry="4.5" fill="#F3E7CF" transform="rotate(240 50 62)"/><ellipse cx="50" cy="57.05" rx="2.52" ry="4.5" fill="#F3E7CF" transform="rotate(300 50 62)"/><circle cx="50" cy="62" r="2.16" fill="#C9A227"/></svg><b>Buta</b><small>motif_02.png</small></div>
+            <div><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cusped arch motif"><rect width="100" height="100" fill="#F7EEDC"/><path d="M22 92 V48 Q22 36 32 34 Q31 22 42 21 Q45 12 50 9 Q55 12 58 21 Q69 22 68 34 Q78 36 78 48 V92Z" fill="#CFE3DC" stroke="#1F3A5F" stroke-width="2.5"/><ellipse cx="50" cy="49.4" rx="3.36" ry="6" fill="#B5382A" transform="rotate(0 50 56)"/><ellipse cx="50" cy="49.4" rx="3.36" ry="6" fill="#B5382A" transform="rotate(60 50 56)"/><ellipse cx="50" cy="49.4" rx="3.36" ry="6" fill="#B5382A" transform="rotate(120 50 56)"/><ellipse cx="50" cy="49.4" rx="3.36" ry="6" fill="#B5382A" transform="rotate(180 50 56)"/><ellipse cx="50" cy="49.4" rx="3.36" ry="6" fill="#B5382A" transform="rotate(240 50 56)"/><ellipse cx="50" cy="49.4" rx="3.36" ry="6" fill="#B5382A" transform="rotate(300 50 56)"/><circle cx="50" cy="56" r="2.88" fill="#C9A227"/></svg><b>Cusped arch</b><small>motif_03.png</small></div>
+            <div><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cypress motif"><rect width="100" height="100" fill="#F7EEDC"/><rect x="47" y="80" width="6" height="12" fill="#5A4030"/><ellipse cx="50" cy="47" rx="14" ry="38" fill="#24543B"/><ellipse cx="50" cy="47" rx="7" ry="30" fill="none" stroke="#C9A227" stroke-width="1"/></svg><b>Cypress</b><small>motif_04.png</small></div>
+            <div><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Border strip"><rect width="100" height="100" fill="#F7EEDC"/><rect x="0" y="32" width="100" height="36" fill="url(#bp)"/><rect x="0" y="29" width="100" height="3" fill="#C9A227"/><rect x="0" y="68" width="100" height="3" fill="#C9A227"/></svg><b>Border strip</b><small>border_repeat.png</small></div>
+            <div class="free"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Repeat pattern tile"><rect width="100" height="100" fill="#F7EEDC"/><rect width="100" height="100" fill="url(#bp2)"/></svg><b>Pattern tile</b><small>free with Option 02</small></div>
+          </div>
+        </div>
+        <div>
+          <div class="mockcap">Deliverable 4 · print spec card · sent with the finals</div>
+          <div class="pspec">
+            <div class="ph"><b>Print spec · illustration 01</b><span>4:5 portrait</span></div>
+            <div class="r"><span>Master file</span><b>4800 x 6000 px · PNG</b></div>
+            <div class="r"><span>At 300 dpi</span><b>16 x 20 in · 40.6 x 50.8 cm</b></div>
+            <div class="r"><span>At 150 dpi</span><b>32 x 40 in · large wall print</b></div>
+            <div class="r"><span>Print file</span><b>PDF with 3 mm bleed</b></div>
+            <div class="r"><span>Colour</span><b>sRGB master · 5-colour palette listed</b></div>
+            <div class="r"><span>Also included</span><b>Web JPG · border and motif PNGs</b></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="roi">
+      <div class="rrow h"><div>What changes</div><div>A loose brief</div><div>This plan</div></div>
+      <div class="rrow"><div class="m">The style<small>What "South Asian" means on the page</small></div><div class="rv was">A blend</div><div class="rv now">One tradition<span>NAMED AND CHOSEN BY YOU</span></div></div>
+      <div class="rrow"><div class="m">Motifs and borders<small>Flowers, frames, repeats</small></div><div class="rv was">Improvised</div><div class="rv now">From references<span>FIXED ON A REFERENCE SHEET FIRST</span></div></div>
+      <div class="rrow"><div class="m">Palette<small>Colours across both pieces</small></div><div class="rv was">Whatever fits</div><div class="rv now">5 colours<span>TAKEN FROM THE TRADITION</span></div></div>
+      <div class="rrow"><div class="m">When you see the direction<small>Before or after the fee is committed</small></div><div class="rv was">At the end</div><div class="rv now">First<span>STYLE BOARD AND SKETCHES IN MILESTONE 1</span></div></div>
+      <div class="rrow"><div class="m">Print size<small>Largest clean print</small></div><div class="rv was">Unknown</div><div class="rv now">16 x 20 in<span>AT 300 DPI, 32 x 40 IN AT 150 DPI</span></div></div>
+      <div class="rrow"><div class="m">What you can reuse<small>After the project ends</small></div><div class="rv was">One image</div><div class="rv now">A full set<span>ART, BORDER, MOTIFS, PATTERN TILE</span></div></div>
+    </div>
+    <div class="roinote">
+      <div class="k">The maths against your own budget</div>
+      <p>You posted <b>US$250 to 500</b>. The recommended option is <b>$450</b>, inside that range. It covers <b>two original illustrations</b>, which works out at $225 each, and the style board, the border and motif set, the 6000px files and the print PDF come with them. The first release is <b>$150</b>, and it buys the style board and sketches before any final art exists.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">You get 01</div><b>A style you chose knowingly</b><p>Three traditions compared on one board, so the decision is yours and it is made with the differences in front of you.</p></div>
+      <div><div class="k">You get 02</div><b>Artwork with a clear source</b><p>Two original illustrations whose line, palette and border all belong to one tradition, with the references listed.</p></div>
+      <div><div class="k">You get 03</div><b>Files ready for large print</b><p>6000px masters, a print PDF with bleed, and the border and motifs as separate files you can reuse.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · How the work runs</span>
+    <h2>Three steps, about <span class="serif blue">ten days</span>.</h2>
+    <p class="lede">You approve at the end of every step. <strong>No final art is started</strong> until the tradition and the sketches are signed off.</p>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Days 1 to 3 · style board and reference sheet</h3>
+        <p>You tell me the subject, where the artwork will be used and the print size you have in mind. I research the traditions and build the board.</p>
+        <ul>
+          <li><b>Style board</b> comparing three traditions, agreed with you up front</li>
+          <li><b>Reference sheet</b> for each: motifs, border types and palette, with sources named</li>
+          <li><b>Your choice</b> of one tradition for the artwork</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Days 4 to 5 · composition sketches</h3>
+        <p>Rough compositions for both illustrations in the chosen tradition, so layout and subject are settled early.</p>
+        <ul>
+          <li><b>Two sketch options</b> per illustration</li>
+          <li><b>Border and palette</b> shown on the sketch</li>
+          <li><b>First milestone ends here</b>, with your approval of the direction</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>Days 6 to 10 · final artwork and files</h3>
+        <p>The finals are produced with AI-assisted tools and then refined by me: motifs corrected against the reference sheet, borders rebuilt cleanly, palette locked to the five colours.</p>
+        <ul>
+          <li><b>Two final illustrations</b>, with two rounds of changes each</li>
+          <li><b>Border and motif set</b> exported as separate files</li>
+          <li><b>6000px masters, print PDF and print spec card</b></li>
+          <li><b>Free pattern tile</b> made from the artwork's motifs</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>BOARD · SKETCH · FINAL · PRINT</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Why this is an easy yes</span>
+    <h2>Low risk by <span class="serif blue">design</span>, not by promise.</h2>
+    <div class="yes">
+      <div><div class="k">The value maths</div><b>Two illustrations inside your range</b><p>At $450 you get two original illustrations at $225 each, with the style board, border and motif set, 6000px files and print PDF included in that figure.</p></div>
+      <div><div class="k">What you keep</div><b>Every file, from the first milestone</b><p>The style board, reference sheet and sketches are yours once milestone one is released. The finals, motif set and print files are yours on the second.</p></div>
+      <div><div class="k">The stop rule</div><b>Stop after the sketches if it is wrong</b><p>Milestone one is $150 and covers the board and sketches. If the direction does not feel right, you stop there, keep both, and owe nothing more.</p></div>
+      <div><div class="k">Honest process</div><b>You know exactly how it is made</b><p>Your post sits under Behance's AI-assisted field, and that is how I work: AI-assisted drafts, refined by me against a reference sheet. I do not claim hand-painted work or specialist heritage. My other work is at behance.net/emeraldjnr, with an illustrated character system sample at denvernocode.com/p/fariha-kids-apparel.html.</p></div>
+      <div class="wide"><div class="k">Bonus on the recommended option</div><b>A free repeat pattern tile from your artwork</b><p>Pick Option 02 and I turn the motifs from your illustrations into a seamless pattern tile at no extra cost. It repeats cleanly in every direction, so you can use it for backgrounds, packaging, wrapping or fabric alongside the artwork.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Investment</span>
+    <h2>Three ways to do it. <span class="serif coral">Most people pick the middle.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Option 01</div>
+        <h3>Single piece</h3>
+        <div class="who">One illustration in one tradition you already have in mind.</div>
+        <div class="amt">$220</div>
+        <div class="cur">USD · fixed · about 5 days</div>
+        <ul>
+          <li>1 original illustration in one chosen tradition</li>
+          <li>Short reference sheet for that tradition</li>
+          <li>High-resolution artwork file</li>
+          <li>One round of changes</li>
+          <li class="no">Style board comparing 3 traditions</li>
+          <li class="no">Border and motif set as separate files</li>
+          <li class="no">6000px files and print PDF</li>
+          <li class="no">Free motif pattern tile</li>
+        </ul>
+        <a class="btn" href="#next">Choose Single piece</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Option 02 · Recommended</div>
+        <h3>Tradition set</h3>
+        <div class="who">Compare three traditions, choose one, and get two illustrations ready for large print.</div>
+        <div class="amt">$450</div>
+        <div class="cur">USD · fixed · about 10 days</div>
+        <ul>
+          <li>Style board comparing 3 traditions</li>
+          <li>2 original illustrations in the chosen one</li>
+          <li>Border and motif set as separate files</li>
+          <li>6000px files and a print PDF</li>
+          <li>Print spec card with sizes and palette</li>
+          <li>Two rounds of changes per illustration</li>
+          <li>Free motif pattern tile from the artwork (bonus)</li>
+        </ul>
+        <a class="btn" href="#next">Choose Tradition set</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Option 03</div>
+        <h3>Full series</h3>
+        <div class="who">A matching series of five, for a collection, a campaign or a product range.</div>
+        <div class="amt">$850</div>
+        <div class="cur">USD · fixed · about 3 weeks</div>
+        <ul>
+          <li>Everything in Tradition set</li>
+          <li>5 original illustrations as one series</li>
+          <li>Pattern set built from the series motifs</li>
+          <li>6000px files and print PDFs for all five</li>
+          <li>One shared palette and border across the series</li>
+        </ul>
+        <a class="btn" href="#next">Choose Full series</a>
+      </div>
+    </div>
+    <p class="note">All three are fixed prices. <b>The recommended option is released in two milestones</b>, each one after you have seen the work:</p>
+    <div class="ms two">
+      <div><div class="k">MILESTONE 1 · $150</div><b>Style board and sketches</b><p>Three traditions compared, reference sheets, your choice of one, and composition sketches for both illustrations.</p></div>
+      <div><div class="k">MILESTONE 2 · $300</div><b>Final artwork and files</b><p>Two final illustrations, border and motif set, 6000px files, print PDF, print spec card and the free pattern tile.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Next step</span>
+    <h2>Tell me the subject and <span class="serif" style="color:var(--yellow)">where it will hang</span>.</h2>
+    <p>Reply on Behance with the option you want, what the artwork should show, and where it will be used or printed. If a tradition already speaks to you, name it. <b>The style board comes back within three days</b>, and nothing final is made until you have chosen.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/580205/South-Asian-Art-Illustration" target="_blank" rel="noopener">Reply on Behance</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Valid 14 days · All amounts in USD · Updated 5 December 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>

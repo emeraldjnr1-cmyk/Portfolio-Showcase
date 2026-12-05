@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Hainie Macasindil · Social video editing proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+
+  /* END RESULT MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .samples .full{grid-column:1 / -1;}
+
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  .yes .wide b{color:var(--cream);}
+  .wrow .s{font-size:15px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+    .rq{grid-template-columns:1fr;}
+    .rq .doc{max-width:320px;}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .pains,.get,.yes,.proof,.report{grid-template-columns:1fr;}
+    .yes .wide,.pf.main{grid-column:auto;}
+    .pf .cols{grid-template-columns:1fr;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h,.prow.h,.mrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+    .prow{grid-template-columns:1fr;gap:6px;}
+    .mrow{grid-template-columns:1fr;gap:6px;}
+    .wrow{grid-template-columns:44px 1fr;gap:6px 16px;}
+    .wrow .s{grid-column:2;}
+    .rq .sig{grid-template-columns:1fr;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.pf{padding:26px;}
+    .roinote,.report{padding:28px;}
+    .erow{grid-template-columns:28px 1fr 60px;gap:12px;}
+    .erow .usd{display:none;}
+    .erow.h .usd-h{display:none;}
+    .rq{padding:18px;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .pains,.yes,.proof{grid-template-columns:repeat(2,1fr)!important;}
+    .get{grid-template-columns:repeat(3,1fr)!important;}
+    .samples{grid-template-columns:1.1fr 1fr!important;}
+    .rq{grid-template-columns:230px 1fr!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h,.prow.h,.mrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .report{grid-template-columns:1fr 1.3fr!important;}
+    section{padding:34px 0;}
+    .find,.roinote,.sl,.wd,.rq,.get>div,.yes>div,.pf,.sys,.frow,.rrow,.prow,.erow,.mrow,.wrow,.report,.close,.quote{break-inside:avoid;}
+    h2,.sub h3,.label{break-after:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  @media(max-width:900px){.tiers,.ms{grid-template-columns:1fr;}.tier.feat{transform:none;}.tier .who{min-height:0;}}
+  @media(max-width:600px){.tier{padding:28px 26px;}}
+  @media print{.tiers,.ms{grid-template-columns:repeat(3,1fr)!important;}.tier.feat{transform:none;}.tier,.ms>div{break-inside:avoid;}}
+  .ms div div{border-top:0;padding-top:0;}
+  .ask .straight div{color:var(--yellow);}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+  @media(max-width:900px){.ask{grid-template-columns:1fr 1fr;}}
+  @media(max-width:600px){.ask{grid-template-columns:1fr;}.ask div{padding:22px;}}
+  @media print{.ask{grid-template-columns:repeat(4,1fr)!important;}.ask div{break-inside:avoid;}}
+  .ask div div{background:none;padding:0;border-radius:0;}
+
+  /* ===== Video editing mockups ===== */
+  .note{max-width:820px;font-size:15.5px;color:var(--ink-soft);}
+  .note b{color:var(--ink);}
+  .pains.three{grid-template-columns:repeat(3,1fr);}
+  .samples{grid-template-columns:1.15fr 1fr;}
+  .samples>div{min-width:0;}
+  /* Timeline */
+  .tl{background:var(--ink);color:var(--cream);border-radius:22px;padding:22px;overflow:hidden;}
+  .tl .bar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:16px;}
+  .tl .bar b{font-size:15px;font-weight:800;letter-spacing:-.01em;}
+  .tl .bar small{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:rgba(232,229,222,.6);}
+  .tl .trk{display:grid;grid-template-columns:54px 1fr;gap:10px;align-items:center;margin-bottom:7px;}
+  .tl .nm{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.1em;color:rgba(232,229,222,.55);text-transform:uppercase;}
+  .tl .lane{display:flex;gap:3px;height:30px;min-width:0;position:relative;}
+  .tl .lane.thin{height:16px;}
+  .tl .lane.rule{height:16px;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:9px;color:rgba(232,229,222,.45);align-items:center;}
+  .tl .c{min-width:0;border-radius:5px;font-size:9.5px;font-weight:700;display:flex;align-items:center;padding:0 7px;white-space:nowrap;overflow:hidden;color:rgba(255,255,255,.92);}
+  .tl .c.hk{background:var(--yellow);color:var(--ink);}
+  .tl .c.a{background:#3A3AE0;} .tl .c.b{background:#5656F0;} .tl .c.d{background:#2A2AB8;}
+  .tl .c.cp{background:rgba(232,229,222,.85);color:var(--ink);}
+  .tl .c.fx{background:var(--coral);}
+  .tl .c.gap{background:transparent;}
+  .tl .c.mu{background:#1E3A28;border:1px solid rgba(74,159,95,.6);padding:0;position:relative;}
+  .tl .c.mu:before{content:"";position:absolute;left:6px;right:6px;top:5px;bottom:5px;background:repeating-linear-gradient(90deg,#7FCB92 0 2px,transparent 2px 5px);opacity:.75;-webkit-mask:linear-gradient(180deg,transparent 0,#000 35%,#000 65%,transparent 100%);mask:linear-gradient(180deg,transparent 0,#000 35%,#000 65%,transparent 100%);}
+  .tl .x{width:9px;height:9px;background:var(--cream);transform:rotate(45deg);align-self:center;flex:none;margin:0 -1px;}
+  .tl .head{position:absolute;left:9.4%;top:-4px;bottom:-4px;width:2px;background:var(--yellow);}
+  .tl .lg{display:flex;gap:8px 16px;flex-wrap:wrap;margin-top:16px;padding-top:14px;border-top:1px solid rgba(232,229,222,.14);font-size:12.5px;color:rgba(232,229,222,.8);}
+  .tl .lg span{display:inline-flex;align-items:center;gap:7px;}
+  .tl .lg i{width:10px;height:10px;border-radius:3px;display:inline-block;flex:none;}
+  /* Phone frames */
+  .phs{display:flex;gap:14px;align-items:flex-start;}
+  .phs>div{flex:1;min-width:0;max-width:190px;}
+  .pf9{aspect-ratio:9/16;background:var(--ink);border-radius:20px;padding:5px;box-shadow:0 24px 44px -26px rgba(10,10,10,.5);}
+  .pf9 .in{height:100%;border-radius:15px;position:relative;overflow:hidden;color:#fff;}
+  .pf9 .g1{background:linear-gradient(170deg,#2A2AB8,#0A0A0A 75%);}
+  .pf9 .g2{background:linear-gradient(170deg,#7B7770,#0A0A0A 80%);}
+  .pf9 .g3{background:linear-gradient(170deg,#E85445,#0A0A0A 85%);}
+  .pf9 .ts{position:absolute;left:8px;top:8px;font-family:'JetBrains Mono',monospace;font-size:8px;color:rgba(255,255,255,.8);}
+  .pf9 .safe{position:absolute;left:7%;right:17%;top:12%;bottom:21%;border:1.5px dashed rgba(245,200,66,.75);border-radius:5px;}
+  .pf9 .hook{position:absolute;left:12%;right:22%;top:30%;font-weight:900;font-size:clamp(11px,1.5vw,16px);line-height:1.05;letter-spacing:-.02em;}
+  .pf9 .hook span{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;color:var(--yellow);}
+  .pf9 .sub{position:absolute;left:10%;right:20%;bottom:25%;text-align:center;font-weight:900;font-size:clamp(9px,1.2vw,13px);line-height:1.15;text-transform:uppercase;text-shadow:0 2px 0 rgba(0,0,0,.6);}
+  .pf9 .sub span{color:var(--yellow);}
+  .pf9 .ui{position:absolute;right:6%;bottom:24%;display:grid;gap:7px;}
+  .pf9 .ui i{width:11px;height:11px;border-radius:50%;background:rgba(255,255,255,.5);display:block;}
+  .pf9 .end{position:absolute;left:12%;right:22%;top:36%;text-align:center;}
+  .pf9 .end b{display:block;font-weight:900;font-size:clamp(10px,1.4vw,15px);letter-spacing:-.02em;line-height:1.1;}
+  .pf9 .end i{display:inline-block;margin-top:8px;font-style:normal;font-size:8.5px;font-weight:700;background:#fff;color:var(--ink);padding:3px 8px;border-radius:99px;}
+  .phs .cap{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted);text-align:center;margin-top:10px;line-height:1.45;}
+  .phs .cap b{display:block;color:var(--ink);font-weight:700;}
+  /* Caption style card */
+  .cs{background:#fff;border-radius:20px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .cs .bar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .cs .bar b{font-size:14.5px;font-weight:800;}
+  .cs .bar small{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .cs .demo{background:linear-gradient(160deg,#2B2A28,#0A0A0A);padding:30px 18px;text-align:center;color:#fff;font-weight:900;font-size:clamp(18px,2.2vw,24px);line-height:1.15;text-transform:uppercase;letter-spacing:-.01em;}
+  .cs .demo span{background:var(--yellow);color:var(--ink);padding:0 7px;border-radius:5px;}
+  .cs .spec{padding:6px 18px;}
+  .cs .spec div{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid #F0EEE9;font-size:13px;color:var(--ink-soft);line-height:1.4;}
+  .cs .spec div:last-child{border-bottom:0;}
+  .cs .spec b{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);font-weight:500;padding-top:2px;}
+  .cs .io{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:14px 18px 18px;border-top:1px solid #ECEAE5;background:#FAF9F6;}
+  .cs .io div{aspect-ratio:16/9;border-radius:9px;background:var(--ink);color:var(--cream);display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;font-size:14px;letter-spacing:-.02em;}
+  .cs .io div.o{background:var(--blue);color:#fff;}
+  .cs .io small{font-family:'JetBrains Mono',monospace;font-size:8.5px;font-weight:400;letter-spacing:.08em;opacity:.75;margin-top:3px;}
+  /* Format grid */
+  .fg{background:#fff;border-radius:20px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .fg .bar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 20px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .fg .bar b{font-size:14.5px;font-weight:800;}
+  .fg .bar small{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .fg .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+  .fg table{width:100%;min-width:600px;border-collapse:collapse;}
+  .fg th{font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-align:left;padding:11px 20px;border-bottom:1px solid #ECEAE5;}
+  .fg td{padding:11px 20px;border-bottom:1px solid #F0EEE9;font-size:13.5px;color:var(--ink-soft);vertical-align:middle;}
+  .fg tr:last-child td{border-bottom:0;}
+  .fg td b{color:var(--ink);font-weight:700;}
+  .fg .sh{display:inline-flex;align-items:center;gap:8px;font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--ink);}
+  .fg .sh i{display:inline-block;border-radius:3px;background:var(--blue);flex:none;}
+  .fg .sh i.v{width:11px;height:19px;}
+  .fg .sh i.h{width:24px;height:14px;background:var(--ink);}
+  .fg .ft{display:flex;gap:6px;flex-wrap:wrap;padding:12px 20px;border-top:1px solid #ECEAE5;background:#FAF9F6;}
+  .fg .ft span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 8px;border-radius:999px;background:#ECEAE5;color:var(--ink-soft);}
+  .chip{font-family:'JetBrains Mono',monospace;font-size:9.5px;font-weight:700;letter-spacing:.06em;padding:2px 7px;border-radius:999px;white-space:nowrap;}
+  .chip.ok{background:#E3F2E7;color:#2C7540;}
+  .chip.wait{background:#FCF1CF;color:#8A6A07;}
+  .ms.two{grid-template-columns:repeat(3,1fr);}
+  .tiers + .note{margin-top:44px;}
+  h2 + .sys{margin-top:40px;}
+  .close .cta{margin-top:40px;}
+  .close .pill{white-space:normal;text-align:center;max-width:100%;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+  }
+  @media(max-width:900px){
+    .pains.three{grid-template-columns:1fr;}
+    .ms.two{grid-template-columns:1fr;}
+  }
+  @media(max-width:600px){
+    .f2{display:none;}
+    .topbar .pill{white-space:normal;text-align:left;}
+    .tl{padding:16px;}
+    .tl .trk{grid-template-columns:38px 1fr;gap:7px;}
+    .tl .nm{font-size:8px;letter-spacing:.04em;}
+    .tl .c{font-size:8.5px;padding:0 4px;}
+    .phs{gap:8px;}
+    .pf9{border-radius:14px;padding:3px;}
+    .pf9 .in{border-radius:11px;}
+    .cs .spec div{grid-template-columns:80px 1fr;}
+  }
+  @media print{
+    .pains.three{grid-template-columns:repeat(3,1fr)!important;}
+    .samples{grid-template-columns:1.15fr 1fr!important;}
+    .ms.two{grid-template-columns:repeat(3,1fr)!important;}
+    .tl,.phs,.cs,.fg{break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Available to start this week</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Proposal for Hainie Macasindil · Social Media and Online Video Editing</span>
+    <h1>The first seconds decide the view.<br>Give every video a <span class="serif blue">hook-first cut</span>,<br>that <span class="serif coral">keeps people watching</span>.</h1>
+    <p class="subhead">You asked for clean cuts, smooth transitions, effects, background music and a polished finish. This plan delivers <strong>six finished edits of up to 60 seconds</strong>, each one cut hook-first, captioned, colour corrected, set to licensed music and exported in <strong>both 9:16 and 16:9</strong>, so the same video is ready for vertical feeds and for online publishing. The whole set sits <strong>inside your budget of under US$100</strong>.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">See how an edit is built</a>
+      <a class="pill ghost" href="#invest">See the three options</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">6</div><div class="l">finished edits of up to 60 seconds each, on the recommended option</div></div>
+    <div class="stat"><div class="n">2</div><div class="l">formats per edit: 9:16 for vertical feeds and 16:9 for online publishing</div></div>
+    <div class="stat"><div class="n">12</div><div class="l">ready-to-post files in total, named and sorted on one delivery sheet</div></div>
+    <div class="stat"><div class="n">$95</div><div class="l">for the full set, split into two milestones, under your US$100 budget</div></div>
+  </div>
+
+  <div class="ask">
+    <div><div class="k">You asked · Clean cuts, smooth transitions</div><b>Cut on the beat</b><p>Dead air and repeated takes come out. Cuts and transitions land on the music, so the video moves without the viewer noticing the edit.</p></div>
+    <div><div class="k">You asked · Effects and background music</div><b>Planned, not piled on</b><p>Each effect has a job: point at something, mark a change, or land a punchline. Music is licensed for social use and mixed under the voice.</p></div>
+    <div><div class="k">You asked · Polished professional finish</div><b>Captions, colour, two formats</b><p>One caption style across every video, colour corrected clips, and exports framed properly for vertical and widescreen.</p></div>
+    <div class="straight"><div class="k">The honest part</div><b>My video work, stated plainly</b><p>I cut AI video ads and 3D animated story shorts with captions, shown on behance.net/emeraldjnr, and I built an FFmpeg pipeline that cuts, captions and exports reels in batches. I have no named video clients to quote, and I will not invent any. Your first edit is the proof.</p></div>
+  </div>
+
+  <div class="divider"><span>HOOK · CUT · CAPTION · MUSIC · EXPORT</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Your problem</span>
+    <h2>Raw clips do not <span class="serif coral">hold attention</span> by themselves.</h2>
+    <div class="quote">
+      <p>"The edits should include smooth transitions, attractive effects, background music, clean cuts, and a polished professional finish."</p>
+      <span>Your job post on Behance</span>
+    </div>
+    <div class="pains three">
+      <div class="find">
+        <div class="k">Pain 01</div>
+        <h3>Without pacing, viewers leave in the first seconds</h3>
+        <p>You asked for videos that are "engaging". A clip that opens with a slow intro, a pause or a logo gives people a reason to scroll before the good part arrives.</p>
+        <div class="cost">Cost today: <b>the best moment of the video is seen by the fewest people</b>.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 02</div>
+        <h3>Effects and music without a plan look amateur</h3>
+        <p>"Attractive effects" and "background music" only read as professional when they follow the content. Random transitions, loud tracks and mismatched captions do the opposite.</p>
+        <div class="cost">Cost today: <b>effort goes in, and the video still looks home-made</b>.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 03</div>
+        <h3>Each platform needs its own format</h3>
+        <p>Your videos are for "social media and online publishing". Those are two shapes. A widescreen video on a vertical feed is small and cropped, and a vertical video on a web page leaves black bars.</p>
+        <div class="cost">Cost today: <b>one export that fits one place and looks wrong everywhere else</b>.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · The fix</span>
+    <h2>One pain, <span class="serif blue">one answer</span>, no extras.</h2>
+    <div class="fix">
+      <div class="frow h"><div>What hurts</div><div></div><div>What removes it</div></div>
+      <div class="frow"><div class="p">Viewers leave in the first seconds<small>Pain 01</small></div><div class="ar">→</div><div class="s"><b>A hook-first cut.</b> I find the strongest moment in your footage and open with it, inside the first three seconds. Pauses and repeats come out, and every cut lands on the beat.</div></div>
+      <div class="frow"><div class="p">Effects and music look amateur<small>Pain 02</small></div><div class="ar">→</div><div class="s"><b>One edit plan before any cutting.</b> Transition set, caption style, music mood and colour look are agreed on the first edit, then held across the rest. Music is licensed for social use.</div></div>
+      <div class="frow"><div class="p">One export does not fit every platform<small>Pain 03</small></div><div class="ar">→</div><div class="s"><b>Two formats of every edit.</b> A 9:16 version with captions and text inside the safe zone, and a 16:9 version reframed for online publishing. Reframed shot by shot, not cropped in one pass.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>0:00 · HOOK · 0:03 · STORY · 0:60</span></div>
+
+  <section id="result">
+    <span class="label">04 · The end result</span>
+    <h2>What a finished edit looks like, <span class="serif blue">built here</span> so you can judge it.</h2>
+    <p class="lede">Everything below is a <strong>concept made for this proposal</strong>, not past client work and not your footage. The words on screen are placeholders. Your clips, your topic and your colours replace them on the first edit.</p>
+
+    <div class="samples">
+      <div class="full">
+        <div class="mockcap">Edit timeline · the hook comes first</div>
+        <div class="tl">
+          <div class="bar"><b>Edit 01 · 0:32 · hook-first cut</b><small>5 tracks · 9 cuts · 4 transitions</small></div>
+          <div class="trk"><div class="nm"></div><div class="lane rule"><span>0:00</span><span>0:08</span><span>0:16</span><span>0:24</span><span>0:32</span></div></div>
+          <div class="trk"><div class="nm">Hook</div><div class="lane"><div class="c hk" style="flex:3">HOOK · 0:00 to 0:03</div><div class="c gap" style="flex:29"></div><span class="head"></span></div></div>
+          <div class="trk"><div class="nm">Video</div><div class="lane"><div class="c a" style="flex:3">Best moment</div><div class="c b" style="flex:6">Set-up</div><span class="x"></span><div class="c d" style="flex:5">Detail</div><div class="c a" style="flex:4">B-roll</div><span class="x"></span><div class="c b" style="flex:7">Main point</div><span class="x"></span><div class="c d" style="flex:4">Result</div><span class="x"></span><div class="c a" style="flex:3">End card</div></div></div>
+          <div class="trk"><div class="nm">Caption</div><div class="lane thin"><div class="c cp" style="flex:3"></div><div class="c gap" style="flex:1"></div><div class="c cp" style="flex:4"></div><div class="c cp" style="flex:5"></div><div class="c gap" style="flex:3"></div><div class="c cp" style="flex:6"></div><div class="c cp" style="flex:5"></div><div class="c gap" style="flex:2"></div><div class="c cp" style="flex:3"></div></div></div>
+          <div class="trk"><div class="nm">Effects</div><div class="lane thin"><div class="c fx" style="flex:2"></div><div class="c gap" style="flex:11"></div><div class="c fx" style="flex:2"></div><div class="c gap" style="flex:9"></div><div class="c fx" style="flex:3"></div><div class="c gap" style="flex:5"></div></div></div>
+          <div class="trk"><div class="nm">Music</div><div class="lane"><div class="c mu" style="flex:32"></div></div></div>
+          <div class="lg">
+            <span><i style="background:var(--yellow)"></i>Hook in the first 3 seconds</span>
+            <span><i style="background:#5656F0"></i>Clean cuts, pauses removed</span>
+            <span><i style="background:var(--cream);transform:rotate(45deg);border-radius:0"></i>Transition on the beat</span>
+            <span><i style="background:rgba(232,229,222,.85)"></i>Captions</span>
+            <span><i style="background:var(--coral)"></i>Effect with a job</span>
+            <span><i style="background:#7FCB92"></i>Licensed music under the voice</span>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="mockcap">Vertical 9:16 · three moments of one edit</div>
+        <div class="phs">
+          <div>
+            <div class="pf9"><div class="in g1"><span class="ts">0:01</span><div class="safe"></div><div class="hook">Your strongest line, <span>on screen first</span></div><div class="ui"><i></i><i></i><i></i></div></div></div>
+            <div class="cap"><b>0:01 · Hook</b>inside the safe zone</div>
+          </div>
+          <div>
+            <div class="pf9"><div class="in g2"><span class="ts">0:14</span><div class="sub">Captions that land <span>on the beat</span></div><div class="ui"><i></i><i></i><i></i></div></div></div>
+            <div class="cap"><b>0:14 · Captions</b>clear of the buttons</div>
+          </div>
+          <div>
+            <div class="pf9"><div class="in g3"><span class="ts">0:30</span><div class="end"><b>Your call to action</b><i>Follow for more</i></div><div class="ui"><i></i><i></i><i></i></div></div></div>
+            <div class="cap"><b>0:30 · End card</b>from your outro template</div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="mockcap">Caption style card · free with the recommended option</div>
+        <div class="cs">
+          <div class="bar"><b>Your caption style</b><small>one look, every video</small></div>
+          <div class="demo">This is the part<br>nobody <span>tells you</span></div>
+          <div class="spec">
+            <div><b>Type</b><span>Bold sans, upper case, two lines at most</span></div>
+            <div><b>Highlight</b><span>One key word per line, in your accent colour</span></div>
+            <div><b>Position</b><span>Lower third, inside the safe zone on 9:16</span></div>
+            <div><b>Timing</b><span>Words appear with the voice, cut on the beat</span></div>
+          </div>
+          <div class="io"><div>INTRO<small>TEMPLATE · REUSABLE</small></div><div class="o">OUTRO<small>TEMPLATE · REUSABLE</small></div></div>
+        </div>
+      </div>
+
+      <div class="full">
+        <div class="mockcap">Format grid · every edit in two shapes</div>
+        <div class="fg">
+          <div class="bar"><b>Delivery sheet · 6 edits · 12 files</b><small>example layout</small></div>
+          <div class="scroll">
+            <table>
+              <tr><th>Edit</th><th>Length</th><th>Vertical</th><th>Widescreen</th><th>Finish</th><th>Status</th></tr>
+              <tr><td><b>Edit 01</b></td><td>up to 60 s</td><td><span class="sh"><i class="v"></i>9:16</span></td><td><span class="sh"><i class="h"></i>16:9</span></td><td>Captions · music · colour</td><td><span class="chip ok">MILESTONE 1</span></td></tr>
+              <tr><td><b>Edit 02</b></td><td>up to 60 s</td><td><span class="sh"><i class="v"></i>9:16</span></td><td><span class="sh"><i class="h"></i>16:9</span></td><td>Captions · music · colour</td><td><span class="chip ok">MILESTONE 1</span></td></tr>
+              <tr><td><b>Edit 03</b></td><td>up to 60 s</td><td><span class="sh"><i class="v"></i>9:16</span></td><td><span class="sh"><i class="h"></i>16:9</span></td><td>Captions · music · colour</td><td><span class="chip ok">MILESTONE 1</span></td></tr>
+              <tr><td><b>Edit 04</b></td><td>up to 60 s</td><td><span class="sh"><i class="v"></i>9:16</span></td><td><span class="sh"><i class="h"></i>16:9</span></td><td>Captions · music · colour</td><td><span class="chip wait">MILESTONE 2</span></td></tr>
+              <tr><td><b>Edit 05</b></td><td>up to 60 s</td><td><span class="sh"><i class="v"></i>9:16</span></td><td><span class="sh"><i class="h"></i>16:9</span></td><td>Captions · music · colour</td><td><span class="chip wait">MILESTONE 2</span></td></tr>
+              <tr><td><b>Edit 06</b></td><td>up to 60 s</td><td><span class="sh"><i class="v"></i>9:16</span></td><td><span class="sh"><i class="h"></i>16:9</span></td><td>Captions · music · colour</td><td><span class="chip wait">MILESTONE 2</span></td></tr>
+            </table>
+          </div>
+          <div class="ft"><span>9:16 for vertical feeds</span><span>16:9 for online publishing</span><span>Files named by edit and format</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="roi">
+      <div class="rrow h"><div>What changes</div><div>Raw clip</div><div>Finished edit</div></div>
+      <div class="rrow"><div class="m">The first three seconds<small>Where people decide to stay</small></div><div class="rv was">Slow start</div><div class="rv now">Hook first<span>STRONGEST MOMENT OPENS THE VIDEO</span></div></div>
+      <div class="rrow"><div class="m">Cuts and transitions<small>Pacing through the video</small></div><div class="rv was">As filmed</div><div class="rv now">On the beat<span>PAUSES AND REPEATS REMOVED</span></div></div>
+      <div class="rrow"><div class="m">Captions<small>For viewers with sound off</small></div><div class="rv was">None</div><div class="rv now">One style<span>SAME LOOK ON EVERY VIDEO</span></div></div>
+      <div class="rrow"><div class="m">Music and sound<small>Background track and voice level</small></div><div class="rv was">Camera audio</div><div class="rv now">Licensed<span>MIXED UNDER THE VOICE</span></div></div>
+      <div class="rrow"><div class="m">Colour<small>Clip to clip</small></div><div class="rv was">Mixed</div><div class="rv now">Corrected<span>ONE LOOK ACROSS THE EDIT</span></div></div>
+      <div class="rrow"><div class="m">Formats per video<small>Where it can be published</small></div><div class="rv was">1</div><div class="rv now">2<span>9:16 AND 16:9</span></div></div>
+    </div>
+    <div class="roinote">
+      <div class="k">The maths against your own budget</div>
+      <p>Your post sets the budget at <b>under US$100</b>. The recommended option is <b>$95 for six finished edits</b>, which is <b>under $16 an edit</b>. Each edit comes in two formats, so that is <b>12 ready-to-post files at under $8 a file</b>, with the caption style and the intro and outro template added free. The first milestone is <b>$45 for three edits</b>, so you see finished work before the second half begins.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">You get 01</div><b>Videos that open strong</b><p>Six edits of up to 60 seconds, each one cut hook-first with clean cuts and transitions on the beat.</p></div>
+      <div><div class="k">You get 02</div><b>A finish that looks planned</b><p>Captions, licensed music and colour correction, held to one style so the six videos look like one series.</p></div>
+      <div><div class="k">You get 03</div><b>Files for every placement</b><p>A 9:16 and a 16:9 export of every edit, plus a caption style and an intro and outro template you can reuse.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · How the work runs</span>
+    <h2>Three steps, <span class="serif blue">about eight days</span> from your clips.</h2>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Day 1 · Brief and edit plan</h3>
+        <p>Timing counts from the day your clips arrive. Nothing is cut until the plan is agreed.</p>
+        <ul>
+          <li>You send the raw clips, where each video will be published, and any videos whose style you like</li>
+          <li>I send back a short <b>edit plan</b>: the hook for each video, music mood, caption style and transition set</li>
+          <li>You confirm it or change it in one reply</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Days 2 to 4 · First three edits</h3>
+        <p>Edit 01 arrives first, alone, so the style is settled before the rest are cut.</p>
+        <ul>
+          <li><b>Edit 01 for your comments</b>: pacing, captions, music and colour</li>
+          <li>Your comments are applied, then edits 02 and 03 follow in the same style</li>
+          <li>Three edits delivered in 9:16 and 16:9, which completes milestone 1</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>Days 5 to 8 · Next three edits and handover</h3>
+        <p>The second half starts when you say go, and runs faster because the style is already set.</p>
+        <ul>
+          <li>Edits 04 to 06 in 9:16 and 16:9</li>
+          <li><b>Your caption style and the intro and outro template</b>, handed over to reuse</li>
+          <li>All 12 files named and listed on one delivery sheet</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>ENGAGING · CREATIVE · POLISHED</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Why this is an easy yes</span>
+    <h2>Low risk by <span class="serif blue">design</span>, not by promise.</h2>
+    <div class="yes">
+      <div><div class="k">The value maths</div><b>Six edits inside your budget</b><p>$95 covers six finished edits, each in two formats. That is under $16 an edit and under $8 a file, with everything your post lists: clean cuts, transitions, effects, music and a polished finish.</p></div>
+      <div><div class="k">What you keep</div><b>Every file, and the style</b><p>All final videos in both formats, the caption style and the intro and outro template are yours to use on future videos, with or without me.</p></div>
+      <div><div class="k">The milestone order</div><b>Edit 01 sets the style first</b><p>You see one finished edit before the other five are cut. Any change to pacing, captions or music is made once, on that first edit, and carried through the rest.</p></div>
+      <div><div class="k">The stop rule</div><b>You can stop after three</b><p>Milestone 1 is $45 for three finished edits. If you want to end there, you do, and you keep those three edits in both formats. Milestone 2 only starts when you say go.</p></div>
+      <div class="wide"><div class="k">Bonus on the recommended option</div><b>A free caption style and intro and outro template</b><p>Pick the six-edit set and I also build a caption style for your videos and a reusable intro and outro template, at no extra cost. Your next videos start from a look that is already yours.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Investment</span>
+    <h2>Three ways to start. <span class="serif coral">Most people pick the middle.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Option 01 · Basic</div>
+        <h3>Three edits</h3>
+        <div class="who">For when you want a small first batch of clean, finished videos.</div>
+        <div class="amt">$45</div>
+        <div class="cur">USD · fixed · 3 edits</div>
+        <ul>
+          <li>3 edits of up to 60 seconds each</li>
+          <li>Clean cuts and background music</li>
+          <li>One export format per edit</li>
+          <li class="no">No hook-first cut or captions</li>
+          <li class="no">No colour correction</li>
+          <li class="no">No second format</li>
+          <li class="no">No caption style or intro and outro template</li>
+        </ul>
+        <a class="btn" href="#next">Choose Three edits</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Option 02 · Recommended</div>
+        <h3>Six edits, fully finished</h3>
+        <div class="who">Everything in your post, on six videos, in both formats, under your budget.</div>
+        <div class="amt">$95</div>
+        <div class="cur">USD · fixed · 2 milestones</div>
+        <ul>
+          <li>6 edits of up to 60 seconds each</li>
+          <li>Hook-first cut on every edit</li>
+          <li>Smooth transitions on the beat</li>
+          <li>Captions in one style</li>
+          <li>Licensed background music</li>
+          <li>Colour correction</li>
+          <li>9:16 and 16:9 export of every edit</li>
+          <li>Free caption style (bonus)</li>
+          <li>Free intro and outro template (bonus)</li>
+        </ul>
+        <a class="btn" href="#next">Choose Six edits</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Option 03 · Premium</div>
+        <h3>Twelve edits + one long-form</h3>
+        <div class="who">For when you want a full month of short videos and one longer piece.</div>
+        <div class="amt">$180</div>
+        <div class="cur">USD · fixed · 12 edits + 1 long-form</div>
+        <ul>
+          <li>Everything in Six edits, fully finished</li>
+          <li>12 edits of up to 60 seconds each</li>
+          <li>1 long-form video of up to 10 minutes</li>
+          <li>Caption style and intro and outro template included</li>
+        </ul>
+        <a class="btn" href="#next">Choose Twelve edits</a>
+      </div>
+    </div>
+    <p class="note"><b>Milestones shown for the recommended option.</b> $45 covers the first three edits and $50 covers the next three, so the work is always split into two halves you can judge separately. Filming stays with you: I work from the clips you send.</p>
+    <div class="ms two">
+      <div><div class="k">MILESTONE 1 · $45</div><b>First three edits</b><p>Edit plan, edit 01 for your comments, then edits 02 and 03, each in 9:16 and 16:9.</p></div>
+      <div><div class="k">MILESTONE 2 · $50</div><b>Next three edits</b><p>Edits 04 to 06 in both formats, and the delivery sheet listing all 12 files.</p></div>
+      <div><div class="k">INCLUDED · $0</div><b>Caption style and template</b><p>Your caption style and a reusable intro and outro template, handed over with milestone 2.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Next step</span>
+    <h2>Pick an option and send your <span class="serif" style="color:var(--yellow)">first clips</span>.</h2>
+    <p>Reply on Behance with the option you want, where the videos will be published, and one video whose style you like. You get the <b>edit plan on day 1</b> and <b>edit 01 for your comments</b> before the rest are cut.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/579459/Professional-Social-Media-and-Online-Video-Editing" target="_blank" rel="noopener">Reply on Behance</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Valid 14 days · All amounts in USD · Updated 5 December 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>

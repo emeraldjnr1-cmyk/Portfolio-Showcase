@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Emanuell Tomes · Premium-Kurzvideo-Schnitt · Angebot</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+
+  /* END RESULT MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .samples .full{grid-column:1 / -1;}
+
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  .yes .wide b{color:var(--cream);}
+  .wrow .s{font-size:15px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+    .rq{grid-template-columns:1fr;}
+    .rq .doc{max-width:320px;}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .pains,.get,.yes,.proof,.report{grid-template-columns:1fr;}
+    .yes .wide,.pf.main{grid-column:auto;}
+    .pf .cols{grid-template-columns:1fr;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h,.prow.h,.mrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+    .prow{grid-template-columns:1fr;gap:6px;}
+    .mrow{grid-template-columns:1fr;gap:6px;}
+    .wrow{grid-template-columns:44px 1fr;gap:6px 16px;}
+    .wrow .s{grid-column:2;}
+    .rq .sig{grid-template-columns:1fr;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.pf{padding:26px;}
+    .roinote,.report{padding:28px;}
+    .erow{grid-template-columns:28px 1fr 60px;gap:12px;}
+    .erow .usd{display:none;}
+    .erow.h .usd-h{display:none;}
+    .rq{padding:18px;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .pains,.yes,.proof{grid-template-columns:repeat(2,1fr)!important;}
+    .get{grid-template-columns:repeat(3,1fr)!important;}
+    .samples{grid-template-columns:1.1fr 1fr!important;}
+    .rq{grid-template-columns:230px 1fr!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h,.prow.h,.mrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .report{grid-template-columns:1fr 1.3fr!important;}
+    section{padding:34px 0;}
+    .find,.roinote,.sl,.wd,.rq,.get>div,.yes>div,.pf,.sys,.frow,.rrow,.prow,.erow,.mrow,.wrow,.report,.close,.quote{break-inside:avoid;}
+    h2,.sub h3,.label{break-after:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  @media(max-width:900px){.tiers,.ms{grid-template-columns:1fr;}.tier.feat{transform:none;}.tier .who{min-height:0;}}
+  @media(max-width:600px){.tier{padding:28px 26px;}}
+  @media print{.tiers,.ms{grid-template-columns:repeat(3,1fr)!important;}.tier.feat{transform:none;}.tier,.ms>div{break-inside:avoid;}}
+  .ms div div{border-top:0;padding-top:0;}
+  .ask .straight div{color:var(--yellow);}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+  @media(max-width:900px){.ask{grid-template-columns:1fr 1fr;}}
+  @media(max-width:600px){.ask{grid-template-columns:1fr;}.ask div{padding:22px;}}
+  @media print{.ask{grid-template-columns:repeat(4,1fr)!important;}.ask div{break-inside:avoid;}}
+  .ask div div{background:none;padding:0;border-radius:0;}
+
+  /* ===== Video mockups ===== */
+  .samples>div{min-width:0;}
+  .note{max-width:760px;font-size:15.5px;color:var(--ink-soft);}
+  .note b{color:var(--ink);}
+  .tb{display:grid;grid-template-columns:1fr 1fr;gap:22px;}
+  .dir{background:#fff;border-radius:20px;border:1px solid rgba(10,10,10,.1);overflow:hidden;min-width:0;}
+  .dir .frames{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;background:#111;}
+  .dir .fr{aspect-ratio:9/14;position:relative;overflow:hidden;}
+  .dir .fr em{position:absolute;left:7px;top:7px;font-style:normal;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.06em;color:rgba(255,255,255,.85);}
+  .dir .fr .sun{position:absolute;width:46%;aspect-ratio:1;border-radius:50%;left:27%;top:26%;}
+  .dir .fr .bar{position:absolute;left:0;right:0;bottom:0;height:30%;}
+  .dir .fr .ln{position:absolute;left:14%;right:14%;bottom:12%;display:grid;gap:4px;}
+  .dir .fr .ln i{display:block;height:3px;border-radius:2px;background:rgba(255,255,255,.7);}
+  .dir .fr .col{position:absolute;top:0;bottom:0;width:26%;left:37%;}
+  .dir.a .f1x{background:linear-gradient(180deg,#D9B48F,#8C5A3C 70%,#2A211B);}
+  .dir.a .f2x{background:linear-gradient(160deg,#F2E8DA,#D9B48F 55%,#8C5A3C);}
+  .dir.a .f3x{background:linear-gradient(180deg,#2A211B,#8C5A3C);}
+  .dir.a .sun{background:#F2E8DA;opacity:.9;}
+  .dir.a .bar{background:#2A211B;}
+  .dir.a .col{background:rgba(42,33,27,.75);}
+  .dir.b .f1x{background:linear-gradient(180deg,#0E1420,#23406B);}
+  .dir.b .f2x{background:linear-gradient(200deg,#23406B,#0E1420 60%);}
+  .dir.b .f3x{background:linear-gradient(180deg,#9AB4D6,#23406B 60%,#0E1420);}
+  .dir.b .sun{background:#E85445;opacity:.92;width:30%;left:35%;top:30%;}
+  .dir.b .bar{background:#06090F;}
+  .dir.b .col{background:rgba(233,238,245,.8);}
+  .dir .body{padding:20px 22px 22px;}
+  .dir .k{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);}
+  .dir h4{font-size:21px;font-weight:800;letter-spacing:-.02em;margin:5px 0 4px;line-height:1.2;}
+  .dir h4 .serif{font-size:25px;}
+  .dir .body>p{font-size:13.5px;color:var(--ink-soft);line-height:1.5;}
+  .dir .sw{display:flex;gap:6px;margin:14px 0;}
+  .dir .sw i{flex:1;height:22px;border-radius:6px;display:block;border:1px solid rgba(10,10,10,.08);}
+  .dir dl{display:grid;grid-template-columns:86px 1fr;gap:6px 12px;font-size:12.5px;line-height:1.45;}
+  .dir dt{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding-top:2px;}
+  .dir dd{color:var(--ink);}
+  .phs{background:var(--card);border-radius:20px;padding:26px 20px;display:flex;gap:20px;justify-content:center;align-items:flex-end;flex-wrap:wrap;}
+  .pfr{text-align:center;}
+  .pfr .bz{background:var(--ink);border-radius:22px;padding:7px;box-shadow:0 24px 44px -26px rgba(10,10,10,.5);}
+  .pfr .sc{border-radius:16px;position:relative;overflow:hidden;background:linear-gradient(180deg,#D9B48F,#8C5A3C 62%,#2A211B);}
+  .pfr.v .sc{width:132px;aspect-ratio:9/16;}
+  .pfr.p .sc{width:168px;aspect-ratio:4/5;}
+  .pfr .sc .sun{position:absolute;width:44%;aspect-ratio:1;border-radius:50%;background:#F2E8DA;left:28%;top:20%;opacity:.9;}
+  .pfr .sc .gd{position:absolute;left:0;right:0;bottom:0;height:26%;background:#2A211B;}
+  .pfr .sc .ttl{position:absolute;left:10%;right:10%;bottom:9%;color:#F2E8DA;font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:17px;line-height:1.05;text-align:left;}
+  .pfr .sc .safe{position:absolute;left:7%;right:15%;top:11%;bottom:20%;border:1.5px dashed rgba(245,200,66,.85);border-radius:4px;}
+  .pfr.p .sc .safe{right:7%;top:8%;bottom:8%;}
+  .pfr small{display:block;margin-top:10px;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);letter-spacing:.04em;line-height:1.5;}
+  .pfr small b{display:block;color:var(--ink);font-size:12px;}
+  .gr{background:#fff;border-radius:20px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .gr .view{position:relative;aspect-ratio:16/9;overflow:hidden;background:#111;}
+  .gr .half{position:absolute;top:0;bottom:0;width:50%;overflow:hidden;}
+  .gr .half.l{left:0;filter:saturate(.18) contrast(.62) brightness(1.22);}
+  .gr .half.r{right:0;}
+  .gr .scene{position:absolute;top:0;bottom:0;width:200%;background:linear-gradient(180deg,#E9C39A 0%,#B87348 48%,#3A261C 80%,#1A120D 100%);}
+  .gr .half.l .scene{left:0;} .gr .half.r .scene{right:0;}
+  .gr .scene .sun{position:absolute;width:17%;aspect-ratio:1;border-radius:50%;background:#FBEBD2;left:41.5%;top:17%;}
+  .gr .scene .fig{position:absolute;left:46%;width:8%;bottom:14%;height:46%;border-radius:40px 40px 6px 6px;background:#16100C;}
+  .gr .scene .fig:before{content:"";position:absolute;left:22%;right:22%;top:-17%;aspect-ratio:1;border-radius:50%;background:#16100C;}
+  .gr .scene .hz{position:absolute;left:0;right:0;bottom:0;height:18%;background:#120C09;}
+  .gr .mid{position:absolute;top:0;bottom:0;left:50%;width:2px;background:#fff;transform:translateX(-1px);}
+  .gr .tg{position:absolute;top:10px;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.1em;padding:3px 8px;border-radius:999px;background:rgba(0,0,0,.6);color:#fff;}
+  .gr .tg.l{left:10px;} .gr .tg.r{right:10px;background:var(--yellow);color:var(--ink);font-weight:700;}
+  .gr .ft{padding:14px 18px;display:flex;gap:6px;flex-wrap:wrap;align-items:center;}
+  .gr .ft b{font-size:13.5px;font-weight:800;margin-right:6px;}
+  .gr .ft span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 8px;border-radius:999px;background:#ECEAE5;color:var(--ink-soft);}
+  .sm{background:var(--ink);color:var(--cream);border-radius:20px;padding:22px 22px 18px;}
+  .sm .hd{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline;margin-bottom:16px;}
+  .sm .hd b{font-size:15px;font-weight:800;}
+  .sm .hd small{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:rgba(232,229,222,.6);}
+  .sm .tr{display:grid;grid-template-columns:78px 1fr;gap:12px;align-items:center;margin-bottom:8px;}
+  .sm .nm{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--yellow);}
+  .sm .lane{position:relative;height:40px;border-radius:8px;background:rgba(232,229,222,.07);overflow:hidden;min-width:0;}
+  .sm .cut{display:flex;gap:2px;height:100%;}
+  .sm .cut span{display:flex;align-items:center;padding:0 7px;font-size:10px;font-weight:700;white-space:nowrap;overflow:hidden;border-radius:5px;color:#fff;min-width:0;}
+  .sm .wv{display:flex;align-items:center;gap:2px;height:100%;padding:0 4px;}
+  .sm .wv i{flex:1;min-width:0;border-radius:2px;background:#8C8CFF;display:block;}
+  .sm .mk{position:absolute;top:6px;bottom:6px;width:2px;background:var(--coral);}
+  .sm .mk b{position:absolute;left:6px;top:50%;transform:translateY(-50%);font-family:'JetBrains Mono',monospace;font-size:9.5px;font-weight:500;color:rgba(232,229,222,.9);white-space:nowrap;}
+  .sm .at{position:absolute;top:10px;bottom:10px;border-radius:6px;background:rgba(74,159,95,.45);}
+  .sm .at.q{background:repeating-linear-gradient(90deg,rgba(232,229,222,.25) 0 4px,transparent 4px 8px);}
+  .sm .rl{display:grid;grid-template-columns:78px 1fr;gap:12px;margin-top:4px;}
+  .sm .rl div{display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:9.5px;color:rgba(232,229,222,.55);}
+  .sm .lg{margin-top:14px;padding-top:14px;border-top:1px solid rgba(232,229,222,.14);font-size:13px;color:rgba(232,229,222,.8);line-height:1.5;}
+  .sm .lg b{color:var(--cream);}
+  .close .pill{white-space:normal;text-align:center;max-width:100%;}
+  .ms.two{grid-template-columns:repeat(3,1fr);}
+  @media(max-width:980px){.tb{grid-template-columns:1fr;}}
+  @media(max-width:600px){
+    .pill.client{white-space:normal;padding:11px 18px;font-size:13px;line-height:1.3;}
+    .cta .pill{white-space:normal;text-align:center;}
+    .sm{padding:18px 14px 14px;}
+    .sm .tr,.sm .rl{grid-template-columns:52px 1fr;gap:8px;}
+    .sm .nm{font-size:8.5px;letter-spacing:.04em;}
+    .sm .cut span{padding:0 4px;font-size:8.5px;}
+    .sm .mk b{font-size:8px;left:4px;}
+    .phs{gap:14px;padding:22px 12px;}
+    .pfr.v .sc{width:112px;} .pfr.p .sc{width:140px;}
+    .dir dl{grid-template-columns:1fr;gap:2px;}
+    .dir dd{margin-bottom:6px;}
+    h1{font-size:clamp(38px,11vw,46px);}
+  }
+  @media print{
+    .tb{grid-template-columns:1fr 1fr!important;}
+    .samples{grid-template-columns:1fr 1fr!important;}
+    .dir,.phs,.gr,.sm{break-inside:avoid;}
+  }
+  .tiers + .note{margin-top:44px;}
+  h2 + .sys{margin-top:40px;}
+  .close .cta{margin-top:40px;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  @media(max-width:600px){.f2{display:none;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Start diese Woche möglich</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Angebot für Emanuell Tomes · Kreativer Videoschnitt für Premium-Kurzvideos</span>
+    <h1>Das Rohmaterial haben Sie.<br>Geben Sie ihm eine <span class="serif blue">eigene Handschrift</span>,<br>die <span class="serif coral">nach Kampagne aussieht</span>.</h1>
+    <p class="subhead">Sie suchen keine Hände, die Schnittanweisungen abarbeiten, sondern eine kreative Haltung. Deshalb beginnt diese Arbeit nicht in der Timeline: Sie sehen zuerst <strong>zwei ausgearbeitete kreative Richtungen</strong>, wählen eine, und erst dann schneide ich. <strong>Musik und Sounddesign stehen vor dem ersten Schnitt fest</strong>, und <strong>ein gemeinsamer cineastischer Look</strong> zieht sich durch alle Videos. Ehrlich vorab: Meine Videoarbeit sind bisher KI-Videoanzeigen und animierte Kurzfilme, keine gedrehten Fashion-Kampagnen namentlicher Marken. Die vier Karten unten sagen genau, was ich mitbringe.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">Treatment und Look ansehen</a>
+      <a class="pill ghost" href="#invest">Die drei Optionen ansehen</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">2</div><div class="l">kreative Richtungen als Treatment, bevor ein einziger Schnitt gesetzt wird</div></div>
+    <div class="stat"><div class="n">6</div><div class="l">fertige Kurzvideos von 15 bis 30 Sekunden in der empfohlenen Option</div></div>
+    <div class="stat"><div class="n">1</div><div class="l">cineastischer Look als LUT, identisch über alle sechs Videos</div></div>
+    <div class="stat"><div class="n">2</div><div class="l">Formate je Video: 9:16 für Reels, TikTok und Shorts, 4:5 für den Feed</div></div>
+  </div>
+
+  <div class="ask">
+    <div><div class="k">Ihr Wunsch · Eigene Vision</div><b>Erst die Idee, dann der Schnitt</b><p>Jedes Projekt beginnt mit einem Treatment in zwei Richtungen: Stimmung, Tempo, Farbwelt, Musik. Sie wählen, ich setze um. So sehen Sie meine Haltung, bevor Sie sich festlegen.</p></div>
+    <div><div class="k">Ihr Wunsch · Musik und Sound</div><b>Der Ton führt das Bild</b><p>Der Titel wird zuerst gewählt und der Schnitt auf Takt und Pausen gelegt. Darüber kommen Atmo und gezielte Effekte, damit ein Stoff, ein Schritt oder ein Atemzug hörbar wird.</p></div>
+    <div><div class="k">Ihr Wunsch · Color Grading</div><b>Ein Look für alle Videos</b><p>Ich entwickle einen Look am ersten Video, speichere ihn als LUT und lege ihn auf alle weiteren. Hauttöne, Schwarzwert und Kontrast bleiben von Video zu Video gleich.</p></div>
+    <div class="straight"><div class="k">Der ehrliche Teil</div><b>Keine namentlichen Fashion-Kunden</b><p>Sie bitten um drei Arbeitsproben. Meine Videoarbeiten, darunter KI-Videoanzeigen, stehen unter den 47 Projekten auf <a href="https://www.behance.net/emeraldjnr" target="_blank" rel="noopener" style="color:var(--yellow)">behance.net/emeraldjnr</a>. Eine Kampagne für eine bekannte Modemarke ist nicht dabei, und ich erfinde keine. Das Treatment zeigt Ihnen meinen Blick an Ihrem eigenen Material.</p></div>
+  </div>
+
+  <div class="divider"><span>TREATMENT · MUSIK · SCHNITT · SOUND · GRADING</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Ihr Problem</span>
+    <h2>Ein sauberer Schnitt ist noch <span class="serif coral">keine Kampagne</span>.</h2>
+    <div class="quote">
+      <p>"Sämtliches Raw Footage wird bereitgestellt; wir erwarten eigene kreative Vision statt einer rein instruktionstreuen Umsetzung."</p>
+      <span>Ihre Ausschreibung auf Behance</span>
+    </div>
+    <div class="quote">
+      <p>"Es wird ein eigenständiger kreativer Ansatz erwartet, der über das bloße Befolgen von Schnittanweisungen hinausgeht."</p>
+      <span>Ihre Ausschreibung, Abschnitt Additional Details</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Schmerzpunkt 01</div>
+        <h3>Nach Anweisung geschnitten sieht es aus wie bei allen anderen</h3>
+        <p>Wer nur Clips in der bestellten Reihenfolge zusammensetzt, liefert genau das, was Sie ausschließen: "generische Social-Media-Edits" und "templatebasierte Videos". Ohne eigene Idee hat das Video keinen Grund, im Gedächtnis zu bleiben.</p>
+        <div class="cost">Kosten heute: <b>gutes Rohmaterial, das wie beliebiger Content wirkt</b>, und Korrekturschleifen, weil die Richtung erst im Schnitt gesucht wird.</div>
+      </div>
+      <div class="find">
+        <div class="k">Schmerzpunkt 02</div>
+        <h3>Musik und Sound kommen zuletzt, und das Video bleibt flach</h3>
+        <p>Sie nennen "Musikauswahl, Rhythmus, Sounddesign" als entscheidend. Wird der Titel erst unter den fertigen Schnitt gelegt, trifft kein Schnitt den Takt, und ohne Atmo und Effekte fehlt dem Bild die Nähe.</p>
+        <div class="cost">Kosten heute: <b>Videos, die stumm genauso wirken wie mit Ton</b>, also ohne den Sog, den ein Fashion-Film hat.</div>
+      </div>
+      <div class="find">
+        <div class="k">Schmerzpunkt 03</div>
+        <h3>Uneinheitliches Grading bricht den Premium-Eindruck</h3>
+        <p>Sie verlangen "cineastisches Color Grading". Wird jedes Video einzeln und nach Gefühl korrigiert, wechseln Hauttöne, Kontrast und Schwarzwert von Clip zu Clip. Nebeneinander im Feed wirkt das zufällig.</p>
+        <div class="cost">Kosten heute: <b>eine Reihe von Einzelvideos statt einer erkennbaren Markenwelt</b>.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · Die Lösung</span>
+    <h2>Ein Schmerzpunkt, <span class="serif blue">eine Antwort</span>, nichts dazu.</h2>
+    <div class="fix">
+      <div class="frow h"><div>Was stört</div><div></div><div>Was es behebt</div></div>
+      <div class="frow"><div class="p">Schnitt nach Anweisung wirkt beliebig<small>Schmerzpunkt 01</small></div><div class="ar">→</div><div class="s"><b>Ein Treatment in zwei Richtungen.</b> Nach Sichtung Ihres Materials erhalten Sie zwei ausgearbeitete Ansätze mit Stimmung, Tempo, Farbwelt, Musik und Schlüsselbildern aus Ihrem eigenen Footage. Sie wählen eine Richtung, erst dann beginnt der Schnitt.</div></div>
+      <div class="frow"><div class="p">Musik und Sound kommen zuletzt<small>Schmerzpunkt 02</small></div><div class="ar">→</div><div class="s"><b>Ton zuerst, in drei Ebenen.</b> Der Musiktitel steht im Treatment fest. Der Schnitt folgt Takt und Pausen, darüber liegen Atmo und gezielte Effekte. Zu jedem Video gibt es eine Sound-Map, die zeigt, was wann zu hören ist.</div></div>
+      <div class="frow"><div class="p">Grading wechselt von Video zu Video<small>Schmerzpunkt 03</small></div><div class="ar">→</div><div class="s"><b>Ein cineastischer Look als LUT.</b> Der Look wird am ersten Video entwickelt, von Ihnen freigegeben und dann auf alle weiteren gelegt. Jedes Video wird einzeln angeglichen, damit Hauttöne und Schwarzwert übereinstimmen.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>SICHTEN · WÄHLEN · SCHNEIDEN · VEREDELN</span></div>
+
+  <section id="result">
+    <span class="label">04 · Das Ergebnis</span>
+    <h2>Was Sie in die Hand bekommen, <span class="serif blue">hier gebaut</span>, damit Sie es beurteilen können.</h2>
+    <p class="lede">Alles unten ist ein <strong>Konzept für dieses Angebot</strong>, keine frühere Kundenarbeit und nicht Ihr Material. Farben, Titel und Musikangaben sind Platzhalter. Das echte Treatment entsteht aus Ihrem Rohmaterial und Ihrer Marke.</p>
+
+    <div class="samples">
+      <div class="full">
+        <div class="mockcap">Treatment-Board · zwei Richtungen, Sie wählen eine</div>
+        <div class="tb">
+          <div class="dir a">
+            <div class="frames">
+              <div class="fr f1x"><em>0:00 HOOK</em><span class="sun"></span><span class="bar"></span></div>
+              <div class="fr f2x"><em>0:06 DETAIL</em><span class="col"></span></div>
+              <div class="fr f3x"><em>0:17 MARKE</em><span class="ln"><i></i><i style="width:60%"></i></span></div>
+            </div>
+            <div class="body">
+              <div class="k">Richtung A</div>
+              <h4><span class="serif">Stille Stunde</span></h4>
+              <p>Langsam, warm, nah am Material. Lange Einstellungen, wenige Schnitte, jeder davon auf einer Pause in der Musik.</p>
+              <div class="sw"><i style="background:#2A211B"></i><i style="background:#8C5A3C"></i><i style="background:#D9B48F"></i><i style="background:#F2E8DA"></i></div>
+              <dl>
+                <dt>Tempo</dt><dd>Ruhig, etwa 7 Schnitte in 20 Sekunden</dd>
+                <dt>Musik</dt><dd>Klavier und Streicher, sparsam, um 70 BPM</dd>
+                <dt>Sound</dt><dd>Stoff, Schritte, Raumklang im Vordergrund</dd>
+                <dt>Look</dt><dd>Warme Lichter, weiche Schwarztöne, feines Korn</dd>
+                <dt>Schrift</dt><dd>Eine Serifenzeile am Ende, sonst kein Text</dd>
+              </dl>
+            </div>
+          </div>
+          <div class="dir b">
+            <div class="frames">
+              <div class="fr f1x"><em>0:00 HOOK</em><span class="sun"></span></div>
+              <div class="fr f2x"><em>0:04 BEWEGUNG</em><span class="col"></span></div>
+              <div class="fr f3x"><em>0:16 MARKE</em><span class="bar"></span><span class="ln"><i></i><i style="width:45%"></i></span></div>
+            </div>
+            <div class="body">
+              <div class="k">Richtung B</div>
+              <h4><span class="serif">Nachtschicht</span></h4>
+              <p>Schnell, kühl, kontrastreich. Kurze Einstellungen im Takt, harte Wechsel zwischen Bewegung und Stillstand.</p>
+              <div class="sw"><i style="background:#0E1420"></i><i style="background:#23406B"></i><i style="background:#9AB4D6"></i><i style="background:#E85445"></i></div>
+              <dl>
+                <dt>Tempo</dt><dd>Schnell, etwa 16 Schnitte in 20 Sekunden</dd>
+                <dt>Musik</dt><dd>Elektronisch, klarer Bass, um 120 BPM</dd>
+                <dt>Sound</dt><dd>Whooshes, Impacts, kurze Stille vor dem Logo</dd>
+                <dt>Look</dt><dd>Kühle Schatten, hoher Kontrast, ein Farbakzent</dd>
+                <dt>Schrift</dt><dd>Fette Grotesk, einzelne Wörter im Takt</dd>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="mockcap">Lieferformate · jedes Video zweimal</div>
+        <div class="phs">
+          <div class="pfr v"><div class="bz"><div class="sc"><span class="sun"></span><span class="gd"></span><span class="safe"></span><span class="ttl">Stille Stunde</span></div></div><small><b>9:16</b>Reels, TikTok, Shorts<br>1080 × 1920</small></div>
+          <div class="pfr p"><div class="bz"><div class="sc"><span class="sun"></span><span class="gd"></span><span class="safe"></span><span class="ttl">Stille Stunde</span></div></div><small><b>4:5</b>Feed und Anzeigen<br>1080 × 1350</small></div>
+        </div>
+      </div>
+
+      <div>
+        <div class="mockcap">Grading · vorher und nachher, ein Look für alle</div>
+        <div class="gr">
+          <div class="view">
+            <div class="half l"><div class="scene"><span class="sun"></span><span class="fig"></span><span class="hz"></span></div></div>
+            <div class="half r"><div class="scene"><span class="sun"></span><span class="fig"></span><span class="hz"></span></div></div>
+            <span class="mid"></span>
+            <span class="tg l">ROHMATERIAL · FLACH</span><span class="tg r">MARKEN-LUT</span>
+          </div>
+          <div class="ft"><b>Gleich in allen 6 Videos</b><span>Hauttöne</span><span>Schwarzwert</span><span>Kontrastkurve</span><span>Farbtemperatur</span><span>Korn</span></div>
+        </div>
+      </div>
+
+      <div class="full">
+        <div class="mockcap">Sound-Map · was wann zu hören ist</div>
+        <div class="sm">
+          <div class="hd"><b>Video 01 · Richtung A · 20 Sekunden</b><small>Schnitt folgt der Musik, nicht umgekehrt</small></div>
+          <div class="tr"><div class="nm">Schnitt</div><div class="lane"><div class="cut"><span style="flex:3;background:#8C5A3C">Hook</span><span style="flex:4;background:#5E4636">Detail</span><span style="flex:5;background:#8C5A3C">Bewegung</span><span style="flex:5;background:#5E4636">Produkt</span><span style="flex:3;background:#1B1BFF">Marke</span></div></div></div>
+          <div class="tr"><div class="nm">Musik</div><div class="lane"><div class="wv"><i style="height:48%"></i><i style="height:48%"></i><i style="height:53%"></i><i style="height:40%"></i><i style="height:41%"></i><i style="height:56%"></i><i style="height:51%"></i><i style="height:30%"></i><i style="height:53%"></i><i style="height:78%"></i><i style="height:43%"></i><i style="height:45%"></i><i style="height:63%"></i><i style="height:56%"></i><i style="height:31%"></i><i style="height:59%"></i><i style="height:65%"></i><i style="height:44%"></i><i style="height:66%"></i><i style="height:68%"></i><i style="height:59%"></i><i style="height:32%"></i><i style="height:63%"></i><i style="height:69%"></i><i style="height:46%"></i><i style="height:50%"></i><i style="height:72%"></i><i style="height:80%"></i><i style="height:32%"></i><i style="height:66%"></i><i style="height:72%"></i><i style="height:46%"></i><i style="height:52%"></i><i style="height:74%"></i><i style="height:62%"></i><i style="height:33%"></i><i style="height:85%"></i><i style="height:72%"></i><i style="height:45%"></i><i style="height:53%"></i><i style="height:74%"></i><i style="height:61%"></i><i style="height:34%"></i><i style="height:67%"></i><i style="height:71%"></i><i style="height:62%"></i><i style="height:52%"></i><i style="height:72%"></i><i style="height:59%"></i><i style="height:34%"></i><i style="height:64%"></i><i style="height:67%"></i><i style="height:42%"></i><i style="height:51%"></i><i style="height:86%"></i><i style="height:56%"></i><i style="height:6%"></i><i style="height:6%"></i><i style="height:6%"></i><i style="height:6%"></i><i style="height:48%"></i><i style="height:62%"></i><i style="height:51%"></i><i style="height:52%"></i><i style="height:56%"></i><i style="height:57%"></i><i style="height:38%"></i><i style="height:45%"></i><i style="height:56%"></i><i style="height:46%"></i><i style="height:34%"></i><i style="height:50%"></i></div></div></div>
+          <div class="tr"><div class="nm">Effekte</div><div class="lane"><span class="mk" style="left:1%"><b>Atem</b></span><span class="mk" style="left:15%"><b>Stoff</b></span><span class="mk" style="left:35%"><b>Schritt</b></span><span class="mk" style="left:60%"><b>Stoff</b></span><span class="mk" style="left:84%"><b>Impact</b></span></div></div>
+          <div class="tr"><div class="nm">Atmo</div><div class="lane"><span class="at" style="left:0;width:78%"></span><span class="at q" style="left:78%;width:6%"></span><span class="at" style="left:84%;width:16%"></span></div></div>
+          <div class="rl"><span></span><div><span>0 s</span><span>5 s</span><span>10 s</span><span>15 s</span><span>20 s</span></div></div>
+          <div class="lg"><b>So lesen Sie die Karte:</b> Jeder Schnitt liegt auf einem Takt oder einer Pause. Effekte machen Material und Bewegung hörbar. Kurz vor dem Markenbild wird es einen Moment still, damit der letzte Akzent sitzt.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="roi">
+      <div class="rrow h"><div>Was sich ändert</div><div>Üblicher Edit</div><div>Mit diesem Plan</div></div>
+      <div class="rrow"><div class="m">Kreative Richtung<small>Wer die Idee mitbringt</small></div><div class="rv was">Ihre Anweisung</div><div class="rv now">2 Richtungen<span>ALS TREATMENT VOR DEM ERSTEN SCHNITT</span></div></div>
+      <div class="rrow"><div class="m">Musik<small>Wann der Titel gewählt wird</small></div><div class="rv was">Am Ende</div><div class="rv now">Zuerst<span>DER SCHNITT FOLGT DEM TAKT</span></div></div>
+      <div class="rrow"><div class="m">Sounddesign<small>Was zu hören ist</small></div><div class="rv was">Nur Musik</div><div class="rv now">3 Ebenen<span>MUSIK, EFFEKTE, ATMO</span></div></div>
+      <div class="rrow"><div class="m">Color Grading<small>Hauttöne, Kontrast, Schwarzwert</small></div><div class="rv was">Clip für Clip</div><div class="rv now">1 LUT<span>IDENTISCH ÜBER ALLE VIDEOS</span></div></div>
+      <div class="rrow"><div class="m">Formate<small>Je Video</small></div><div class="rv was">1 Format</div><div class="rv now">9:16 + 4:5<span>NEU KADRIERT, NICHT BESCHNITTEN</span></div></div>
+      <div class="rrow"><div class="m">Rechte und Dateien<small>Videos, Projektdateien, LUT</small></div><div class="rv was">Bei Ihnen</div><div class="rv now">Bei Ihnen<span>ALLES AUF IHREN NAMEN</span></div></div>
+    </div>
+    <div class="roinote">
+      <div class="k">Die Rechnung gegen Ihr eigenes Budget</div>
+      <p>Sie haben <b>US$100 bis US$250</b> ausgeschrieben. Die empfohlene Option liegt bei <b>US$240</b>, also innerhalb dieses Rahmens. Das sind <b>sechs fertige Videos zu je US$40</b>, jedes in zwei Formaten, also zwölf Dateien. Im selben Betrag enthalten: das Treatment in zwei Richtungen, Musikauswahl, Sounddesign und der gemeinsame Look. Die LUT-Datei bleibt bei Ihnen, sodass jedes spätere Video denselben Look tragen kann, egal wer es schneidet.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">Sie erhalten 01</div><b>Eine Richtung, die Ihre ist</b><p>Ein Treatment in zwei Ansätzen aus Ihrem Material. Die gewählte Richtung gilt als Leitlinie für alle sechs Videos.</p></div>
+      <div><div class="k">Sie erhalten 02</div><b>Sechs Videos, zwölf Dateien</b><p>Jedes Video 15 bis 30 Sekunden, mit Musik, Sounddesign und Grading, geliefert in 9:16 und 4:5.</p></div>
+      <div><div class="k">Sie erhalten 03</div><b>Ihren Look als Datei</b><p>Die Marken-LUT und eine Sound-Map je Video, damit der Stil nachvollziehbar und wiederholbar ist.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · So läuft die Arbeit</span>
+    <h2>Drei Schritte, <span class="serif blue">zehn Arbeitstage</span>.</h2>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Tag 1 bis 2 · Sichtung und Treatment</h3>
+        <p>Sie teilen das Rohmaterial und, falls vorhanden, Markenrichtlinien und Referenzen. Ich sichte alles und markiere die stärksten Momente.</p>
+        <ul>
+          <li><b>Treatment in zwei Richtungen</b>: Stimmung, Tempo, Farbwelt, Schrift, Schlüsselbilder aus Ihrem Material</li>
+          <li>Zwei bis drei Musikvorschläge je Richtung aus lizenzierbaren Bibliotheken</li>
+          <li>Sie wählen eine Richtung oder mischen beide, schriftlich im Behance-Chat</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Tag 3 bis 5 · Erstes Video und der Look</h3>
+        <p>Das erste Video wird komplett fertiggestellt. An ihm legen wir alles fest, was für die weiteren gilt.</p>
+        <ul>
+          <li>Schnitt auf die gewählte Musik, Sounddesign in drei Ebenen, Sound-Map</li>
+          <li><b>Cineastischer Look</b>, an diesem Video entwickelt und als LUT gespeichert</li>
+          <li>Lieferung in 9:16 und 4:5, zwei Korrekturrunden</li>
+          <li>Ihre Freigabe des ersten Videos schließt den ersten Meilenstein ab</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>Tag 6 bis 10 · Die übrigen fünf Videos</h3>
+        <p>Mit freigegebener Richtung und festem Look entstehen die weiteren Videos ohne Stilbruch.</p>
+        <ul>
+          <li>Fünf Videos von 15 bis 30 Sekunden, jedes mit eigener Idee innerhalb der Richtung</li>
+          <li>Derselbe Look auf allen, je Video einzeln angeglichen</li>
+          <li>Zwei Korrekturrunden je Video</li>
+          <li><b>Übergabe</b>: zwölf Videodateien, Projektdateien, Sound-Maps und die Marken-LUT</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>HOCHWERTIG · CINEASTISCH · IHRES</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Warum das ein leichtes Ja ist</span>
+    <h2>Wenig Risiko durch <span class="serif blue">Aufbau</span>, nicht durch Versprechen.</h2>
+    <div class="yes">
+      <div><div class="k">Die Rechnung</div><b>Sechs Videos innerhalb Ihres Budgets</b><p>US$240 liegt in dem Rahmen, den Sie selbst gesetzt haben. Das sind US$40 je fertigem Video, mit Treatment, Musikauswahl, Sounddesign, Grading und zwei Formaten.</p></div>
+      <div><div class="k">Was Sie behalten</div><b>Alles, auf Ihren Namen</b><p>Die fertigen Videos, die Projektdateien, das Treatment, die Sound-Maps und die LUT. Musik wird über Ihr eigenes Bibliothekskonto lizenziert, damit die Nutzungsrechte bei Ihnen liegen.</p></div>
+      <div><div class="k">Die Reihenfolge nimmt das Risiko</div><b>Meilenstein eins beweist die Richtung</b><p>Für US$90 sehen Sie das Treatment und ein komplett fertiges Video aus Ihrem eigenen Material. Die übrigen US$150 werden erst danach fällig.</p></div>
+      <div><div class="k">Die Stopp-Regel</div><b>Nach dem ersten Video können Sie aufhören</b><p>Trifft das erste Video Ihre Marke nicht, endet die Arbeit dort. Sie behalten Treatment und Video, und der zweite Meilenstein wird nicht gestartet.</p></div>
+      <div class="wide"><div class="k">Bonus in der empfohlenen Option</div><b>Ihre Marken-LUT als Datei, ohne Aufpreis</b><p>Der Look, den wir am ersten Video entwickeln, geht als LUT-Datei an Sie. Sie lässt sich in gängigen Schnittprogrammen laden, sodass künftige Inhalte denselben Look tragen, auch wenn jemand anderes sie schneidet.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Investition</span>
+    <h2>Drei Wege zum Ergebnis. <span class="serif coral">Die meisten wählen die Mitte.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Option 01 · Basic</div>
+        <h3>Drei Edits</h3>
+        <div class="who">Für einen ersten kleinen Satz Videos, wenn die Richtung von Ihnen kommt.</div>
+        <div class="amt">$120</div>
+        <div class="cur">USD · Festpreis</div>
+        <ul>
+          <li>3 Kurzvideos von 15 bis 30 Sekunden</li>
+          <li>Schnitt aus Ihrem Rohmaterial</li>
+          <li>Ein Musiktitel je Video</li>
+          <li>Grundlegende Farbkorrektur, Format 9:16</li>
+          <li class="no">Kein Treatment in zwei Richtungen</li>
+          <li class="no">Kein Sounddesign</li>
+          <li class="no">Kein gemeinsamer Look als LUT</li>
+          <li class="no">Kein zweites Format 4:5</li>
+        </ul>
+        <a class="btn" href="#next">Drei Edits wählen</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Option 02 · Empfohlen</div>
+        <h3>Sechs Edits mit Treatment</h3>
+        <div class="who">Alles aus Ihrer Ausschreibung: eigene Vision, Musik, Sounddesign und cineastisches Grading.</div>
+        <div class="amt">$240</div>
+        <div class="cur">USD · Festpreis · 2 Meilensteine</div>
+        <ul>
+          <li>6 Kurzvideos von 15 bis 30 Sekunden</li>
+          <li>Kreatives Treatment zuerst, in 2 Richtungen</li>
+          <li>Musikauswahl für jedes Video</li>
+          <li>Sounddesign: Musik, Effekte, Atmo</li>
+          <li>Cineastischer Look als LUT, gleich über alle Videos</li>
+          <li>Jedes Video in 9:16 und 4:5</li>
+          <li>Zwei Korrekturrunden je Video</li>
+          <li>Marken-LUT als Datei für künftige Inhalte (Bonus)</li>
+        </ul>
+        <a class="btn" href="#next">Sechs Edits wählen</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Option 03 · Premium</div>
+        <h3>Zwölf Edits und ein Fashion-Film</h3>
+        <div class="who">Für eine ganze Kampagne: ein Hauptfilm und die Kurzvideos, die aus ihm hervorgehen.</div>
+        <div class="amt">$460</div>
+        <div class="cur">USD · Festpreis</div>
+        <ul>
+          <li>Alles aus Option 02</li>
+          <li>12 Kurzvideos statt 6</li>
+          <li>1 Fashion-Film von 45 bis 60 Sekunden</li>
+          <li>Ein Treatment für die gesamte Kampagne</li>
+          <li>Derselbe Look über Film und alle Kurzvideos</li>
+        </ul>
+        <a class="btn" href="#next">Zwölf Edits wählen</a>
+      </div>
+    </div>
+    <p class="note"><b>Meilensteine der empfohlenen Option.</b> Jeder Meilenstein wird erst nach Ihrer Freigabe abgeschlossen. Das Drehen des Materials bleibt bei Ihnen; Lizenzkosten für Musik sind nicht im Betrag enthalten und laufen über Ihr eigenes Konto.</p>
+    <div class="ms">
+      <div><div class="k">MEILENSTEIN 1 · $90</div><b>Treatment und erstes Video</b><p>Sichtung, zwei Richtungen, Musikvorschläge, ein fertiges Video in beiden Formaten, der Look als LUT. Tag 1 bis 5.</p></div>
+      <div><div class="k">MEILENSTEIN 2 · $150</div><b>Die übrigen fünf Videos</b><p>Fünf Videos in der freigegebenen Richtung, Sounddesign, Grading, beide Formate, Übergabe aller Dateien. Tag 6 bis 10.</p></div>
+      <div><div class="k">BONUS · $0</div><b>Marken-LUT als Datei</b><p>Mit der Übergabe erhalten Sie die LUT-Datei für alle künftigen Inhalte, ohne Aufpreis.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Nächster Schritt</span>
+    <h2>Wählen Sie eine Option und teilen Sie Ihr <span class="serif" style="color:var(--yellow)">Rohmaterial</span>.</h2>
+    <p>Antworten Sie auf Behance mit der gewünschten Option und einem Link zu Ihrem Material, dazu Markenrichtlinien oder Referenzen, falls vorhanden. Innerhalb von zwei Arbeitstagen erhalten Sie das <b>Treatment in zwei Richtungen</b>, bevor ein einziger Schnitt gesetzt ist.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/580073/Creative-Video-Editing-for-Premium-Short-Form-Brand-Content" target="_blank" rel="noopener">Auf Behance antworten</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Gültig 14 Tage · Alle Beträge in USD · Aktualisiert 5. Dezember 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>

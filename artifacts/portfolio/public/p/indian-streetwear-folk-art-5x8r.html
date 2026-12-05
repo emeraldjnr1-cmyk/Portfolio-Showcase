@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Gaurav Pandey · Indian streetwear folk art designs proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask>div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+
+  /* END RESULT MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .samples .full{grid-column:1 / -1;}
+  .stack{display:flex;flex-direction:column;gap:26px;min-width:0;}
+  .stack>div{min-width:0;}
+  /* concept brand tokens: one markup, two kits */
+  .bA{--b-bg:#2B1B14;--b-paper:#F4EBDD;--b-acc:#E2672B;--b-soft:#7A5A44;--b-line:#E3D6C3;--b-font:'Inter',sans-serif;--b-w:900;--b-ls:-.045em;}
+  .bB{--b-bg:#23392F;--b-paper:#E7EBE2;--b-acc:#E9B9A5;--b-soft:#6F8A7B;--b-line:#CFD8CC;--b-font:'Instrument Serif',Georgia,serif;--b-w:400;--b-ls:-.01em;}
+  .bh{font-family:var(--b-font);font-weight:var(--b-w);letter-spacing:var(--b-ls);line-height:.98;}
+  .lg{font-family:var(--b-font);font-weight:var(--b-w);letter-spacing:var(--b-ls);display:inline-flex;align-items:baseline;gap:.08em;}
+  .lg i{display:inline-block;width:.32em;height:.32em;border-radius:50%;background:var(--b-acc);}
+  /* brand kit board */
+  .kit{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .kbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .kbar b{font-size:14px;font-weight:800;}
+  .kbar span{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .kgrid{display:grid;grid-template-columns:1fr 1fr;}
+  .kgrid>div{padding:18px;border-bottom:1px solid #ECEAE5;min-width:0;}
+  .kgrid>div:nth-child(odd){border-right:1px solid #ECEAE5;}
+  .kk{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:10px;display:block;}
+  .klogo .lockups{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+  .klogo .lockups div{border-radius:12px;height:74px;display:flex;align-items:center;justify-content:center;font-size:24px;}
+  .klogo .lockups .d{background:var(--b-bg);color:var(--b-paper);}
+  .klogo .lockups .l{background:var(--b-paper);color:var(--b-bg);}
+  .klogo small{display:block;font-size:11.5px;color:var(--muted);margin-top:8px;line-height:1.4;}
+  .ktype .aa{font-size:54px;color:var(--b-bg);}
+  .ktype .tl{font-size:12px;color:var(--ink-soft);margin-top:6px;line-height:1.35;}
+  .ktype .tl b{color:var(--ink);font-weight:700;}
+  .scale{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px;}
+  .scale span{font-family:'JetBrains Mono',monospace;font-size:9.5px;background:var(--card);border-radius:999px;padding:2px 8px;color:var(--ink-soft);}
+  .sws{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;}
+  .sws div{min-width:0;}
+  .sws i{display:block;height:44px;border-radius:9px;border:1px solid rgba(10,10,10,.08);}
+  .sws b{display:block;font-size:10.5px;font-weight:700;margin-top:5px;line-height:1.2;}
+  .sws small{display:block;font-family:'JetBrains Mono',monospace;font-size:8.5px;color:var(--muted);overflow-wrap:anywhere;}
+  .krules ul{list-style:none;}
+  .krules li{position:relative;padding-left:16px;font-size:12px;color:var(--ink-soft);line-height:1.4;margin-bottom:6px;}
+  .krules li:before{content:"";position:absolute;left:0;top:7px;width:7px;height:1.5px;background:var(--b-acc);}
+  .krules li b{color:var(--ink);}
+  /* email */
+  .mail{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .mhead{display:grid;grid-template-columns:30px 1fr auto;gap:10px;align-items:center;padding:11px 14px;border-bottom:1px solid #ECEAE5;}
+  .mhead .av{width:30px;height:30px;border-radius:50%;background:var(--b-bg);color:var(--b-paper);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:13px;}
+  .mhead b{display:block;font-size:13px;font-weight:800;line-height:1.2;}
+  .mhead small{display:block;font-size:11.5px;color:var(--muted);line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .mhead div{min-width:0;}
+  .mhead em{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted);}
+  .em{container-type:inline-size;}
+  .em .in{aspect-ratio:600/260;background:var(--b-paper);display:grid;grid-template-columns:1.35fr 1fr;align-items:center;padding:0 6cqw;gap:3cqw;position:relative;overflow:hidden;}
+  .em small{font-family:'JetBrains Mono',monospace;font-size:2cqw;letter-spacing:.12em;color:var(--b-soft);display:block;margin-bottom:2cqw;}
+  .em .bh{font-size:6.6cqw;color:var(--b-bg);}
+  .em .c{display:inline-block;margin-top:3.2cqw;background:var(--b-acc);color:var(--b-bg);font-weight:800;font-size:2.3cqw;border-radius:99px;padding:1.4cqw 3.4cqw;}
+  .em .vis{position:relative;height:100%;display:flex;align-items:center;justify-content:center;}
+  .em .vis .disc{position:absolute;width:34cqw;height:34cqw;border-radius:50%;background:var(--b-acc);opacity:.9;right:-9cqw;top:50%;transform:translateY(-50%);}
+  .bag{position:relative;width:15cqw;height:21cqw;background:var(--b-bg);border-radius:1.6cqw 1.6cqw 2.2cqw 2.2cqw;display:flex;align-items:center;justify-content:center;box-shadow:0 2cqw 4cqw rgba(0,0,0,.18);}
+  .bag:before{content:"";position:absolute;top:2cqw;left:2cqw;right:2cqw;height:1px;background:rgba(255,255,255,.25);}
+  .bag span{background:var(--b-paper);color:var(--b-bg);font-family:'JetBrains Mono',monospace;font-size:1.6cqw;font-weight:700;letter-spacing:.1em;padding:.8cqw 1.4cqw;border-radius:.6cqw;}
+  /* square post + story */
+  .duo{display:grid;grid-template-columns:1.78fr 1fr;gap:12px;align-items:start;}
+  .post{container-type:inline-size;min-width:0;}
+  .post .in{aspect-ratio:1;background:var(--b-acc);color:var(--b-bg);border-radius:16px;padding:8cqw;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative;}
+  .post small{font-family:'JetBrains Mono',monospace;font-size:4cqw;letter-spacing:.1em;}
+  .post .bh{font-size:12.5cqw;position:relative;z-index:1;}
+  .post .ft{display:flex;justify-content:space-between;align-items:center;}
+  .post .ft .lg{font-size:7cqw;}
+  .post .ft .lg i{background:var(--b-paper);}
+  .post .dots{display:flex;gap:1.6cqw;}
+  .post .dots i{width:2.4cqw;height:2.4cqw;border-radius:50%;background:var(--b-bg);opacity:.3;}
+  .post .dots i.on{opacity:1;}
+  .post .ring{position:absolute;width:62cqw;height:62cqw;border-radius:50%;border:5cqw solid var(--b-paper);opacity:.35;right:-24cqw;top:-22cqw;}
+  .story{container-type:inline-size;min-width:0;}
+  .story .in{aspect-ratio:9/16;background:var(--b-bg);color:var(--b-paper);border-radius:16px;padding:7cqw;display:flex;flex-direction:column;overflow:hidden;position:relative;}
+  .story .pr{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;}
+  .story .pr i{height:1.4cqw;border-radius:9px;background:rgba(255,255,255,.3);}
+  .story .pr i.on{background:var(--b-paper);}
+  .story .who{display:flex;align-items:center;gap:3cqw;margin-top:5cqw;font-size:7.5cqw;}
+  .story .who small{font-family:'Inter',sans-serif;font-weight:400;font-size:5.4cqw;opacity:.65;letter-spacing:0;}
+  .story .cup{margin:auto auto 0;width:44cqw;height:36cqw;background:var(--b-paper);border-radius:0 0 18cqw 18cqw;position:relative;}
+  .story .cup:after{content:"";position:absolute;right:-12cqw;top:6cqw;width:12cqw;height:16cqw;border:3.4cqw solid var(--b-paper);border-left:0;border-radius:0 9cqw 9cqw 0;}
+  .story .cup:before{content:"";position:absolute;left:8cqw;right:8cqw;top:-10cqw;height:6cqw;border-radius:99px;background:var(--b-acc);opacity:.55;}
+  .story .cap{margin-top:9cqw;font-size:11cqw;text-align:center;}
+  .story .cap mark{-webkit-box-decoration-break:clone;box-decoration-break:clone;background:var(--b-acc);color:var(--b-bg);padding:0 1.6cqw;border-radius:2cqw;}
+  .story .sc{margin:6cqw auto 2cqw;background:var(--b-paper);color:var(--b-bg);font-weight:800;font-size:5.6cqw;border-radius:99px;padding:2.6cqw 7cqw;white-space:nowrap;}
+  .cut{margin-top:12px;background:#151312;border-radius:14px;padding:10px 12px 12px;font-family:'JetBrains Mono',monospace;font-size:10px;color:#A39D95;}
+  .cut .row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;}
+  .cut .trk{display:flex;gap:3px;margin-top:8px;height:22px;}
+  .cut .trk i{border-radius:4px;}
+  .cut .trk.t2{height:12px;margin-top:4px;}
+  /* website section */
+  .web{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .wbar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;}
+  .wbar i{width:9px;height:9px;border-radius:50%;background:#DAD7D0;flex:none;}
+  .wbar span{margin-left:10px;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);background:#fff;border:1px solid #ECEAE5;border-radius:99px;padding:2px 12px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-width:0;}
+  .wpage{container-type:inline-size;background:var(--b-paper);}
+  .wp{padding:0 5cqw 5cqw;}
+  .wnav{display:flex;align-items:center;justify-content:space-between;padding:3.6cqw 0;gap:3cqw;}
+  .wnav .lg{font-size:4cqw;color:var(--b-bg);}
+  .wnav .lk{display:flex;gap:3.4cqw;font-size:1.9cqw;color:var(--b-bg);font-weight:600;}
+  .wnav .ob{background:var(--b-bg);color:var(--b-paper);font-size:1.9cqw;font-weight:700;border-radius:99px;padding:1.2cqw 3cqw;}
+  .whero{display:grid;grid-template-columns:1.2fr 1fr;gap:4cqw;align-items:center;padding:3cqw 0 4cqw;}
+  .whero small{font-family:'JetBrains Mono',monospace;font-size:1.7cqw;letter-spacing:.14em;color:var(--b-soft);}
+  .whero .bh{font-size:6.8cqw;color:var(--b-bg);margin-top:1.6cqw;}
+  .whero p{font-size:2.1cqw;color:var(--b-soft);margin-top:2.2cqw;line-height:1.5;max-width:40ch;}
+  .whero .bt{display:flex;gap:1.6cqw;margin-top:3cqw;flex-wrap:wrap;}
+  .whero .bt span{font-size:1.9cqw;font-weight:700;border-radius:99px;padding:1.3cqw 3cqw;border:1.5px solid var(--b-bg);color:var(--b-bg);white-space:nowrap;}
+  .whero .bt span.p{background:var(--b-acc);border-color:var(--b-acc);}
+  .whero .vis{position:relative;height:34cqw;border-radius:2.4cqw;background:var(--b-bg);overflow:hidden;display:flex;align-items:center;justify-content:center;}
+  .whero .vis .disc{position:absolute;width:30cqw;height:30cqw;border-radius:50%;background:var(--b-acc);left:50%;top:50%;transform:translate(-50%,-50%);opacity:.95;}
+  .whero .vis .bag{z-index:1;width:14cqw;height:20cqw;background:var(--b-paper);}
+  .whero .vis .bag span{background:var(--b-bg);color:var(--b-paper);}
+  .wfeat{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;}
+  .wfeat div{background:#fff;border:1px solid var(--b-line);border-radius:1.8cqw;padding:2.2cqw 2.4cqw;}
+  .wfeat b{display:block;font-size:2.1cqw;font-weight:800;color:var(--b-bg);}
+  .wfeat span{display:block;font-size:1.7cqw;color:var(--b-soft);margin-top:.6cqw;line-height:1.35;}
+  .spec{display:flex;flex-wrap:wrap;gap:6px;padding:10px 14px;border-top:1px solid #ECEAE5;}
+  .spec span{font-family:'JetBrains Mono',monospace;font-size:9.5px;padding:2px 8px;border-radius:999px;background:#E6E6FF;color:var(--blue);}
+  .spec span.g{background:#E3F2E7;color:#2C7540;}
+  @container (max-width:520px){
+    .whero{grid-template-columns:1fr;}
+    .whero .bh{font-size:10cqw;}
+    .whero small{font-size:2.8cqw;}
+    .whero p{font-size:3.6cqw;}
+    .whero .bt span,.wnav .ob{font-size:3.2cqw;padding:2cqw 4.4cqw;}
+    .whero .vis{height:46cqw;}
+    .wnav .lk{display:none;}
+    .wnav .lg{font-size:6.4cqw;}
+    .wfeat{grid-template-columns:1fr;}
+    .wfeat b{font-size:3.6cqw;}
+    .wfeat span{font-size:3cqw;}
+    .wfeat div{padding:3cqw 3.6cqw;border-radius:2.6cqw;}
+  }
+  /* second brand row */
+  .trio{display:grid;grid-template-columns:2.31fr 1fr .5625fr;gap:14px;align-items:start;}
+  .trio>div{min-width:0;}
+  .trio .em .in{border-radius:16px;}
+  .kitnote{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;}
+  .kitnote span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 10px;border-radius:999px;background:#fff;border:1px solid rgba(10,10,10,.1);color:var(--ink-soft);}
+  .kitnote span b{color:var(--ink);font-weight:700;}
+  /* ClickUp board */
+  .cu{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .cubar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .cubar b{font-size:14px;font-weight:800;}
+  .cubar .vw{display:flex;gap:6px;}
+  .cubar .vw span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 9px;border-radius:7px;color:var(--muted);border:1px solid #ECEAE5;}
+  .cubar .vw span.on{background:#7B68EE;color:#fff;border-color:#7B68EE;}
+  .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:14px;background:#F6F5F2;}
+  .col{min-width:0;}
+  .col .ch{display:flex;align-items:center;gap:7px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:9px;}
+  .col .ch i{width:9px;height:9px;border-radius:3px;flex:none;}
+  .col .ch em{font-style:normal;margin-left:auto;color:var(--muted);}
+  .tk{background:#fff;border:1px solid #E6E3DC;border-radius:10px;padding:10px 11px;margin-bottom:8px;}
+  .tk .bt{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:700;letter-spacing:.05em;padding:1px 7px;border-radius:999px;}
+  .bt.a{background:#FBE3D6;color:#9A3F10;}
+  .bt.b{background:#DDE6DA;color:#23392F;}
+  .bt.c{background:#E6E6FF;color:var(--blue);}
+  .tk b{display:block;font-size:12.5px;font-weight:700;line-height:1.3;margin-top:6px;}
+  .tk .mt{display:flex;justify-content:space-between;align-items:center;gap:6px;margin-top:8px;font-family:'JetBrains Mono',monospace;font-size:9.5px;color:var(--muted);}
+  .tk .mt .u{width:18px;height:18px;border-radius:50%;background:var(--ink);color:var(--cream);font-family:'Inter',sans-serif;font-weight:900;font-size:9px;display:flex;align-items:center;justify-content:center;flex:none;}
+  .tk .mt .u span{color:var(--yellow);}
+  .tk .cm{margin-top:7px;font-size:11px;color:var(--ink-soft);background:#FAF9F6;border-radius:6px;padding:5px 7px;line-height:1.35;}
+
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;line-height:1.15;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide b{color:var(--cream);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .note{margin-top:28px;font-size:15px;color:var(--muted);max-width:820px;}
+  .note b{color:var(--ink);font-weight:600;}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .close .cta{margin-top:40px;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .ask{grid-template-columns:1fr 1fr;}
+    .pains,.get,.yes,.tiers,.ms{grid-template-columns:1fr;}
+    .yes .wide{grid-column:auto;}
+    .tier.feat{transform:none;}
+    .tier .who{min-height:0;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+    .cols{grid-template-columns:1fr 1fr;}
+  }
+  @media(max-width:700px){
+    .trio{grid-template-columns:1.78fr 1fr;}
+    .trio>div:first-child{grid-column:1 / -1;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.ask>div{padding:26px;}
+    .tier{padding:28px 26px;}
+    .roinote{padding:28px;}
+    .topbar .pill.client{white-space:normal;text-align:center;}
+    .ask{grid-template-columns:1fr;}
+    .kgrid{grid-template-columns:1fr;}
+    .kgrid>div:nth-child(odd){border-right:0;}
+    .cols{gap:8px;padding:10px;}
+    .tk{padding:9px;}
+    .duo{gap:10px;}
+    .f2{display:none;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .tiers{grid-template-columns:repeat(3,1fr)!important;}
+    .pains,.yes{grid-template-columns:repeat(2,1fr)!important;}
+    .ms,.get{grid-template-columns:repeat(3,1fr)!important;}
+    .ask,.cols{grid-template-columns:repeat(4,1fr)!important;}
+    .samples{grid-template-columns:1.1fr 1fr!important;}
+    .trio{grid-template-columns:2.31fr 1fr .5625fr!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .tier.feat{transform:none;}
+    section{padding:34px 0;break-inside:avoid;}
+    .tier,.find,.roinote,.kit,.mail,.web,.cu,.get>div,.yes>div,.ask>div,.ms>div{break-inside:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+
+  /* STREETWEAR MOCKUPS (added after the base block) */
+  .sprite{position:absolute;width:0;height:0;overflow:hidden;}
+  .mk{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;min-width:0;display:flex;flex-direction:column;}
+  .mk .stage{padding:18px;background:#F6F3EC;flex:1;display:flex;align-items:center;justify-content:center;}
+  .mk svg{display:block;width:100%;height:auto;max-width:100%;}
+  .mk .spec{background:#fff;}
+  .sk3{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#ECEAE5;}
+  .sk3>div{background:#FBFAF7;padding:14px;min-width:0;position:relative;}
+  .sk3 svg{display:block;width:100%;height:auto;}
+  .sk3 b{display:block;font-size:13.5px;font-weight:800;letter-spacing:-.01em;margin-top:8px;line-height:1.25;}
+  .sk3 small{display:block;font-size:12px;color:var(--ink-soft);line-height:1.4;margin-top:3px;}
+  .sk3 .pick{position:absolute;top:10px;right:10px;font-family:'JetBrains Mono',monospace;font-size:9.5px;font-weight:700;letter-spacing:.08em;background:var(--blue);color:#fff;border-radius:999px;padding:2px 9px;}
+  .prod{display:grid;grid-template-columns:1.7fr 1fr .78fr;gap:18px;align-items:stretch;}
+  .prod>div{min-width:0;display:flex;flex-direction:column;}
+  .prod .mk{flex:1;}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:14px;width:100%;}
+  .two>div{min-width:0;}
+  .pack{display:grid;grid-template-columns:1.2fr 1fr;}
+  .pack>div{padding:20px;min-width:0;}
+  .pack>div:first-child{border-right:1px solid #ECEAE5;}
+  .files{list-style:none;}
+  .files li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid #F0EEE9;font-size:13px;color:var(--ink);font-weight:600;}
+  .files li span{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);font-weight:400;text-align:right;}
+  .story-note{margin-top:14px;font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:17px;line-height:1.35;color:var(--ink);}
+  .close .pill{white-space:normal;text-align:center;max-width:100%;}
+  .tier .amt{font-size:clamp(34px,4vw,46px);white-space:nowrap;}
+  @media(max-width:900px){
+    .prod{grid-template-columns:1fr 1fr;}
+    .prod>div:first-child{grid-column:1 / -1;}
+    .pack{grid-template-columns:1fr;}
+    .pack>div:first-child{border-right:0;border-bottom:1px solid #ECEAE5;}
+  }
+  @media(max-width:600px){
+    .sk3>div{padding:9px;}
+    .sk3 b{font-size:11.5px;}
+    .sk3 small{font-size:10.5px;}
+    .sk3 .pick{position:static;display:inline-block;margin-bottom:6px;}
+    .mk .stage{padding:12px;}
+    .cta .pill{white-space:normal;text-align:center;}
+  }
+  @media print{
+    .prod{grid-template-columns:1.7fr 1fr .78fr!important;}
+    .prod>div:first-child{grid-column:auto!important;}
+    .pack{grid-template-columns:1.2fr 1fr!important;}
+    .mk{break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="wf" viewBox="0 0 40 60"><g fill="currentColor"><circle cx="20" cy="7" r="5"/><path d="M8,15 L32,15 L20,33 Z"/><path d="M20,31 L9,50 L31,50 Z"/></g><path d="M8,15 L1,26 M32,15 L39,5 M13,50 L11,59 M27,50 L29,59" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" fill="none"/></symbol>
+    <symbol id="wsk" viewBox="0 0 40 70"><g fill="currentColor"><circle cx="20" cy="9" r="5"/><path d="M8,17 L32,17 L20,35 Z"/><path d="M20,33 L9,52 L31,52 Z"/><rect x="11.5" y="6" width="3.4" height="7" rx="1.6"/><rect x="25.1" y="6" width="3.4" height="7" rx="1.6"/><circle cx="10" cy="66" r="2.6"/><circle cx="30" cy="66" r="2.6"/></g><path d="M13,8 A7,7.5 0 0 1 27,8" stroke="currentColor" stroke-width="2" fill="none"/><path d="M8,17 L0,24 M32,17 L40,24 M13,52 L11,60 M27,52 L29,60" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" fill="none"/><path d="M1,58 L6,61.5 L34,61.5 L39,58" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
+    <symbol id="art" viewBox="0 0 200 200">
+      <circle cx="100" cy="100" r="95" fill="none" stroke="currentColor" stroke-width="3.2" stroke-dasharray="1 8" stroke-linecap="round"/>
+      <g>
+        <use href="#wf" x="87" y="14" width="26" height="39"/>
+        <use href="#wf" x="87" y="14" width="26" height="39" transform="rotate(45 100 100)"/>
+        <use href="#wf" x="87" y="14" width="26" height="39" transform="rotate(90 100 100)"/>
+        <use href="#wf" x="87" y="14" width="26" height="39" transform="rotate(135 100 100)"/>
+        <use href="#wf" x="87" y="14" width="26" height="39" transform="rotate(180 100 100)"/>
+        <use href="#wf" x="87" y="14" width="26" height="39" transform="rotate(225 100 100)"/>
+        <use href="#wf" x="87" y="14" width="26" height="39" transform="rotate(270 100 100)"/>
+        <use href="#wf" x="87" y="14" width="26" height="39" transform="rotate(315 100 100)"/>
+      </g>
+      <circle cx="100" cy="100" r="41" style="fill:var(--acc,currentColor)"/>
+      <circle cx="100" cy="100" r="46" fill="none" stroke="currentColor" stroke-width="2.4"/>
+      <g style="color:var(--in,currentColor)"><use href="#wsk" x="82" y="68" width="36" height="63"/></g>
+    </symbol>
+    <pattern id="tri" width="14" height="10" patternUnits="userSpaceOnUse"><path d="M0,10 L7,0 L14,10 Z" fill="#1B1712"/></pattern>
+    <pattern id="gdots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#6B6660"/><path d="M4.5,5.5 l2,0" stroke="#6B6660" stroke-width=".8"/></pattern>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20,0 L0,0 L0,20" fill="none" stroke="#E4E0D8" stroke-width="1"/></pattern>
+  </defs>
+</svg>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Available to start this week</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Proposal for Gaurav Pandey · Indian streetwear merchandise design</span>
+    <h1>Folk art, not clichés.<br>Five designs with a <span class="serif blue">street voice</span>,<br>that <span class="serif coral">print small</span>.</h1>
+    <p class="subhead">Hi Gaurav. You want <strong>original artwork rooted in traditional Indian art forms</strong>, made for everyday Gen Z wear, on accessories. My way of doing that: learn the drawing rules of each form first (Warli, Madhubani, Gond, Kalamkari), then build <strong>one modern idea per design</strong> on top of those rules, and size every line for <strong>a tote, a cap patch and a phone case</strong> from the first sketch. Your terms, your rate, exactly as posted.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">See the product mockups</a>
+      <a class="pill ghost" href="#invest">See the three options</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">5</div><div class="l">final designs, each rooted in one named Indian folk art form</div></div>
+    <div class="stat"><div class="n">2 to 3</div><div class="l">concept sketches per design before anything is finalised, as you asked</div></div>
+    <div class="stat"><div class="n">2</div><div class="l">revision rounds included on every design, at your posted rate</div></div>
+    <div class="stat"><div class="n">3</div><div class="l">accessories each design is mocked up on at no charge: tote, cap and phone case</div></div>
+  </div>
+
+  <div class="ask">
+    <div><div class="k">You asked · Concept sketches</div><b>2 to 3 directions per design</b><p>You pick one direction, or mix two. Only the chosen direction goes to final artwork.</p></div>
+    <div><div class="k">You asked · Print and embroidery</div><b>Two versions, separate layers</b><p>A full print version and a simplified embroidery version with thicker lines and fewer colours.</p></div>
+    <div><div class="k">You asked · Rights and credit</div><b>Full transfer, as posted</b><p>Full rights to the final artwork move to your label. Credit by name on the product, and the 5% royalty, on your terms.</p></div>
+    <div class="straight"><div class="k">The honest part</div><b>AI-assisted, refined by me</b><p>Concepts start with AI-assisted tools. I then refine and rebuild each chosen design as clean vector myself. I do not sell it as hand-painted work, and my samples are concept work, not printed products.</p></div>
+  </div>
+
+  <div class="divider"><span>WARLI · MADHUBANI · GOND · KALAMKARI · TOTE · CAP · CASE</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Your problem</span>
+    <h2>Rooted in tradition, <span class="serif coral">worn every day</span>.</h2>
+    <div class="quote">
+      <p>"Original artwork rooted in traditional Indian art forms, reimagined for everyday Gen Z wear."</p>
+      <span>Your post, Behance</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Pain 01</div>
+        <h3>Folk art gets flattened into clichés</h3>
+        <p>You asked for work "inspired by Indian folk and traditional art". The easy version of that is a copied Madhubani fish or a row of Warli dancers placed on a product, the same motif buyers have already seen on souvenirs and gift wrap.</p>
+        <div class="cost">Cost today: <b>a new label that looks like every other "ethnic print"</b>, with nothing a buyer can point to as yours.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 02</div>
+        <h3>It has to feel Gen Z, not museum</h3>
+        <p>Your words are "reimagined for everyday Gen Z wear". A faithful reproduction is respectful, but it reads as craft, not streetwear. The design needs a modern idea in it, something a 20-year-old would carry daily.</p>
+        <div class="cost">Cost today: <b>products people admire and do not wear</b>, which is the opposite of a streetwear accessory.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 03</div>
+        <h3>Fine detail dies on small accessories</h3>
+        <p>You asked for "print and embroidery versions" with "a simplified version for embroidery". Folk art is dense: Gond dot fills and Kalamkari pen lines close up when the artwork shrinks to a cap patch a few centimetres wide.</p>
+        <div class="cost">Cost today: <b>samples that come back muddy</b>, then another round of redrawing after the sample has already been made.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 04</div>
+        <h3>Picking a direction from one finished piece</h3>
+        <p>Your post asks for 2 to 3 concept sketches to start and "up to 2 revision rounds". If an artist skips the sketches and sends one finished design, both of your revision rounds get spent on fixing the idea, not polishing it.</p>
+        <div class="cost">Cost today: <b>revision rounds used up on direction</b>, with none left for colour, sizing and finish.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · The fix</span>
+    <h2>One pain, <span class="serif blue">one answer</span>, no extras.</h2>
+    <div class="fix">
+      <div class="frow h"><div>What hurts</div><div></div><div>What removes it</div></div>
+      <div class="frow"><div class="p">Flattened into clichés<small>Pain 01</small></div><div class="ar">→</div><div class="s"><b>Start from the rules of the form, not its famous motifs.</b> Warli is built from circles, triangles and lines. Madhubani uses double outlines and leaves no empty ground. Gond fills shapes with dots and dashes. Kalamkari is pen line and plant-dye colour. Each design keeps the rules and draws a new subject with them.</div></div>
+      <div class="frow"><div class="p">Gen Z, not museum<small>Pain 02</small></div><div class="ar">→</div><div class="s"><b>One modern idea per design.</b> For example: the Warli dance circle, with a skater in headphones at the centre. Flat, bold colour, generous empty space, and a placement that works as a streetwear graphic. Each design comes with its 50 to 100 word story.</div></div>
+      <div class="frow"><div class="p">Detail dies when small<small>Pain 03</small></div><div class="ar">→</div><div class="s"><b>Sized for the smallest product first.</b> Every design is checked at cap-patch size before it is finalised. You get a print version and a separate embroidery version: thicker lines, fewer colours, no fine fills, on their own layers.</div></div>
+      <div class="frow"><div class="p">Direction from one piece<small>Pain 04</small></div><div class="ar">→</div><div class="s"><b>2 to 3 concept sketches per design, first.</b> Each sketch uses a different art form or idea, so you compare real options. Your two revision rounds are then spent on the direction you chose.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>SKETCH · PICK · REFINE · PRINT</span></div>
+
+  <section id="result">
+    <span class="label">04 · The end result</span>
+    <h2>What one design looks like, <span class="serif blue">on product</span>.</h2>
+    <p class="lede">Everything below is a <strong>concept made for this proposal</strong> before seeing your full brief. The label tag is a placeholder because you have not shared the name yet. It shows the process for one design, "Tarpa Loop": <strong>three sketches, one pick, then the same artwork on a tote, a cap patch and a phone case</strong>.</p>
+
+    <div class="samples">
+      <div class="full">
+        <div class="mockcap">Step 1 · concept sketch strip · three directions for design 01</div>
+        <div class="mk">
+          <div class="sk3">
+            <div>
+              <span class="pick">PICKED</span>
+              <svg viewBox="0 0 200 200" role="img" aria-label="Sketch A: Warli dance circle with a skater at the centre"><rect width="200" height="200" fill="url(#grid)"/><line x1="100" y1="0" x2="100" y2="200" stroke="#D5D0C6" stroke-dasharray="3 4"/><line x1="0" y1="100" x2="200" y2="100" stroke="#D5D0C6" stroke-dasharray="3 4"/><use href="#art" x="14" y="14" width="172" height="172" style="color:#6B6660;--acc:#DDD8CE;--in:#3A3633"/></svg>
+              <b>A · Tarpa Loop</b><small>Warli. The dance circle, with a skater in headphones at the centre.</small>
+            </div>
+            <div>
+              <svg viewBox="0 0 200 200" role="img" aria-label="Sketch B: Madhubani style fish with a double outline"><rect width="200" height="200" fill="url(#grid)"/><g fill="none" stroke="#6B6660" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="16" y="16" width="168" height="168" rx="4" stroke-dasharray="1 6" stroke-width="3"/><ellipse cx="106" cy="100" rx="62" ry="34"/><ellipse cx="106" cy="100" rx="55" ry="27"/><path d="M46,100 L20,74 L28,100 L20,126 Z"/><path d="M92,67 q14,-22 34,-2"/><path d="M96,133 q12,18 28,2"/><circle cx="144" cy="92" r="8"/><path d="M128,78 q-12,22 0,44"/><path d="M70,90 q7,8 14,0 M86,90 q7,8 14,0 M102,90 q7,8 14,0 M62,104 q7,8 14,0 M78,104 q7,8 14,0 M94,104 q7,8 14,0 M110,104 q7,8 14,0 M72,116 q7,7 14,0 M90,116 q7,7 14,0"/><path d="M168,60 q8,-10 0,-20 M160,52 q6,-8 0,-16"/></g><circle cx="144" cy="92" r="3" fill="#3A3633"/></svg>
+              <b>B · Fish Tank</b><small>Madhubani. Double outline and filled ground, cropped like a sticker.</small>
+            </div>
+            <div>
+              <svg viewBox="0 0 200 200" role="img" aria-label="Sketch C: Gond style bird filled with dots and dashes"><rect width="200" height="200" fill="url(#grid)"/><g stroke="#6B6660" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M56,118 Q60,70 108,72 Q150,74 150,112 Q148,146 104,148 Q62,148 56,118 Z" fill="url(#gdots)"/><circle cx="150" cy="70" r="20" fill="url(#gdots)"/><path d="M168,64 L188,70 L168,78 Z" fill="none"/><path d="M58,112 Q28,96 14,62 M58,120 Q26,116 10,92 M60,128 Q30,134 14,122" fill="none"/><path d="M92,148 L88,172 L78,176 M88,172 L98,177 M118,146 L122,172 L112,176 M122,172 L132,177" fill="none"/><path d="M84,104 Q104,86 128,104 Q106,124 84,104 Z" fill="#FBFAF7"/></g><circle cx="154" cy="66" r="3.4" fill="#3A3633"/></svg>
+              <b>C · Dot Bird</b><small>Gond. One bold shape, filled with dot and dash texture.</small>
+            </div>
+          </div>
+          <div class="spec"><span>3 directions</span><span>3 art forms</span><span>checked at cap-patch size</span><span class="g">You pick one, then it goes to final</span></div>
+        </div>
+      </div>
+
+      <div class="full">
+        <div class="mockcap">Step 2 · the picked design on your accessories · free mockups on the recommended option</div>
+        <div class="prod">
+          <div>
+            <div class="mk">
+              <div class="kbar"><b>Tote · print version</b><span>2 colourways</span></div>
+              <div class="stage"><div class="two">
+                <div><svg viewBox="0 0 300 370" role="img" aria-label="Natural canvas tote bag with the Tarpa Loop design in indigo and coral"><path d="M96,120 C96,10 204,10 204,120" fill="none" stroke="#D9CDB2" stroke-width="13" stroke-linecap="round"/><rect x="34" y="112" width="232" height="246" rx="7" fill="#EFE6D2" stroke="#D9CDB2" stroke-width="2"/><path d="M34,128 L266,128" stroke="#E2D7BE" stroke-width="1.5" stroke-dasharray="5 4"/><use href="#art" x="68" y="150" width="164" height="164" style="color:#23307A;--acc:#E85445;--in:#EFE6D2"/><rect x="226" y="320" width="28" height="14" rx="2" fill="#23307A"/><text x="240" y="330" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="5" fill="#EFE6D2">LABEL</text></svg></div>
+                <div><svg viewBox="0 0 300 370" role="img" aria-label="Black tote bag with the Tarpa Loop design in cream and marigold"><path d="M96,120 C96,10 204,10 204,120" fill="none" stroke="#2A2724" stroke-width="13" stroke-linecap="round"/><rect x="34" y="112" width="232" height="246" rx="7" fill="#171514" stroke="#2A2724" stroke-width="2"/><path d="M34,128 L266,128" stroke="#34302C" stroke-width="1.5" stroke-dasharray="5 4"/><use href="#art" x="68" y="150" width="164" height="164" style="color:#F4EBDD;--acc:#F2B32E;--in:#171514"/><rect x="226" y="320" width="28" height="14" rx="2" fill="#F2B32E"/><text x="240" y="330" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="5" fill="#171514">LABEL</text></svg></div>
+              </div></div>
+              <div class="spec"><span>Indigo + coral on natural</span><span>Cream + marigold on black</span><span class="g">2 spot colours per colourway</span></div>
+            </div>
+          </div>
+          <div>
+            <div class="mk">
+              <div class="kbar"><b>Cap patch</b><span>embroidery</span></div>
+              <div class="stage"><svg viewBox="0 0 300 300" role="img" aria-label="Indigo cap with a round embroidered patch of the skater figure"><path d="M40,196 C40,70 260,70 260,196 Z" fill="#23307A"/><path d="M150,102 L150,196 M96,116 Q78,150 76,196 M204,116 Q222,150 224,196" stroke="#1A2460" stroke-width="2" fill="none"/><circle cx="150" cy="100" r="7" fill="#1A2460"/><path d="M40,196 Q150,176 260,196 Q282,232 150,246 Q18,232 40,196 Z" fill="#1A2460"/><path d="M58,206 Q150,190 242,206" stroke="#2D3B8E" stroke-width="1.5" fill="none" stroke-dasharray="4 4"/><circle cx="150" cy="152" r="37" fill="#F4EBDD"/><circle cx="150" cy="152" r="32" fill="none" stroke="#E85445" stroke-width="2.2" stroke-dasharray="4 3"/><use href="#wsk" x="134" y="124" width="32" height="56" style="color:#23307A"/></svg></div>
+              <div class="spec"><span>Centre figure only</span><span>3 thread colours</span><span class="g">Thicker lines, no fine fills</span></div>
+            </div>
+          </div>
+          <div>
+            <div class="mk">
+              <div class="kbar"><b>Phone case</b><span>print</span></div>
+              <div class="stage"><svg viewBox="0 0 180 340" role="img" aria-label="Marigold phone case with the Tarpa Loop design" style="max-width:170px"><rect x="8" y="6" width="164" height="328" rx="30" fill="#F2B32E" stroke="#D99A1C" stroke-width="2"/><rect x="22" y="20" width="62" height="62" rx="16" fill="#1B1712"/><circle cx="41" cy="39" r="10" fill="#34302C"/><circle cx="65" cy="63" r="10" fill="#34302C"/><circle cx="66" cy="38" r="4" fill="#4A453F"/><rect x="24" y="98" width="132" height="10" fill="url(#tri)"/><use href="#art" x="24" y="122" width="132" height="132" style="color:#1B1712;--acc:#F4EBDD;--in:#E85445"/><rect x="24" y="270" width="132" height="10" fill="url(#tri)"/><text x="90" y="306" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="13" letter-spacing="-.4" fill="#1B1712">TARPA LOOP</text></svg></div>
+              <div class="spec"><span>Full design</span><span class="g">Safe zone clear of camera</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="full">
+        <div class="mockcap">Step 3 · what lands in your folder for each design</div>
+        <div class="mk">
+          <div class="kbar"><b>Design 01 · Tarpa Loop · handover pack</b><span>concept · full rights transfer to your label</span></div>
+          <div class="pack">
+            <div>
+              <span class="kk">Final files, as listed in your post</span>
+              <ul class="files">
+                <li>Vector artwork <span>.AI + .SVG</span></li>
+                <li>Layered source file <span>.PSD</span></li>
+                <li>High-res transparent PNG <span>300 DPI</span></li>
+                <li>Print version <span>separate colour layers</span></li>
+                <li>Embroidery version <span>simplified, own layer</span></li>
+                <li>Product mockups <span>2 colourways</span></li>
+              </ul>
+            </div>
+            <div>
+              <span class="kk">Colour codes · hex here, Pantone matched in the final pack</span>
+              <div class="sws" style="grid-template-columns:repeat(4,1fr)"><div><i style="background:#23307A"></i><b>Indigo</b><small>#23307A</small></div><div><i style="background:#E85445"></i><b>Coral</b><small>#E85445</small></div><div><i style="background:#F2B32E"></i><b>Marigold</b><small>#F2B32E</small></div><div><i style="background:#F4EBDD"></i><b>Rice</b><small>#F4EBDD</small></div></div>
+              <span class="kk" style="margin-top:18px">Design story · 50 to 100 words</span>
+              <p class="story-note">"Warli painters draw the tarpa dance as a ring of people moving around one musician. Tarpa Loop keeps the ring and the rice-white geometry, and puts today's musician in the middle: headphones on, board under her feet."</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="roi">
+      <div class="rrow h"><div>What changes</div><div>The usual folk-art merch</div><div>With this process</div></div>
+      <div class="rrow"><div class="m">Where the design starts<small>The source of the idea</small></div><div class="rv was">A copied motif</div><div class="rv now">The form's rules<span>NEW SUBJECT, TRADITIONAL GRAMMAR</span></div></div>
+      <div class="rrow"><div class="m">Who it is drawn for<small>The person wearing it</small></div><div class="rv was">Gift shop</div><div class="rv now">Gen Z daily wear<span>ONE MODERN IDEA PER DESIGN</span></div></div>
+      <div class="rrow"><div class="m">At cap-patch size<small>The smallest product you sell</small></div><div class="rv was">Fills in</div><div class="rv now">Reads clean<span>CHECKED SMALL BEFORE FINAL</span></div></div>
+      <div class="rrow"><div class="m">Embroidery<small>What the embroiderer receives</small></div><div class="rv was">The print file</div><div class="rv now">Its own version<span>THICKER LINES, FEWER COLOURS</span></div></div>
+      <div class="rrow"><div class="m">Choosing a direction<small>Before revisions begin</small></div><div class="rv was">One take</div><div class="rv now">2 to 3 sketches<span>REVISIONS GO INTO POLISH</span></div></div>
+      <div class="rrow"><div class="m">Colour at the printer<small>What the vendor matches to</small></div><div class="rv was">A screen guess</div><div class="rv now">Pantone + hex<span>PER COLOUR, PER COLOURWAY</span></div></div>
+    </div>
+    <div class="roinote">
+      <div class="k">The maths against your own budget</div>
+      <p>You posted <b>Rs 3,500 per finalised design</b> for <b>5 designs</b>. The recommended option is exactly that: <b>5 × Rs 3,500 = Rs 17,500</b>, plus your <b>5% royalty on net revenue</b>, paid quarterly as you described. No markup, no extra fee for the sketches, the embroidery versions or the two revision rounds. The mockups on tote, cap and phone case are added at no charge.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">You get 01</div><b>Five designs that are yours alone</b><p>Each one rooted in a named art form and built on a modern idea, with a short story you can print on the tag or post.</p></div>
+      <div><div class="k">You get 02</div><b>Files a vendor can use as sent</b><p>Vector, layered source, 300 DPI PNG, Pantone and hex codes, and separate print and embroidery versions.</p></div>
+      <div><div class="k">You get 03</div><b>Each design shown on product</b><p>Mockups in 2 colourways, plus every design on a tote, a cap and a phone case so you can plan the range.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · How the work runs</span>
+    <h2>Sketch, first two, then <span class="serif blue">the other three</span>.</h2>
+    <p class="lede">The timings below start from the day you share the full brief. <strong>You release each amount only after the designs in it are finalised</strong>, which is how you posted the job.</p>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Days 1 to 4 · brief and concept sketches</h3>
+        <p>I read your full brief, your product list and any references, then send the sketches for the first two designs.</p>
+        <ul>
+          <li><b>2 to 3 concept sketches</b> for each of the first two designs</li>
+          <li><b>Each sketch names its art form</b> and the modern idea behind it</li>
+          <li><b>Checked at small size</b> so nothing is proposed that cannot be printed or stitched</li>
+          <li>You pick a direction per design, or ask for a mix of two</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Days 5 to 11 · first two designs, finalised</h3>
+        <p>The two picked directions become final artwork, with up to 2 revision rounds each.</p>
+        <ul>
+          <li><b>Final vector artwork</b> for designs 01 and 02</li>
+          <li><b>Print and embroidery versions</b> on separate layers</li>
+          <li><b>Pantone and hex codes</b>, mockups in 2 colourways and the design story</li>
+          <li><b>Milestone 1: Rs 7,000</b> on your approval of both</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>Days 12 to 24 · the remaining three designs</h3>
+        <p>Same steps for designs 03 to 05, now shaped by what you liked in the first two, so the five read as one collection.</p>
+        <ul>
+          <li><b>2 to 3 concept sketches</b> for each of the three designs</li>
+          <li><b>Final files</b> for all three, with up to 2 revision rounds each</li>
+          <li><b>Free mockups</b> of all five designs on tote, cap and phone case</li>
+          <li><b>Milestone 2: Rs 10,500</b> on your approval, then the full rights transfer for all five</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>YOUR RATE · YOUR TERMS · YOUR RIGHTS</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Why this is an easy yes</span>
+    <h2>Low risk by <span class="serif blue">design</span>, not by promise.</h2>
+    <div class="yes">
+      <div><div class="k">The value maths</div><b>Your posted rate, nothing added</b><p>Rs 3,500 per finalised design and 5% royalty, exactly as you wrote it. Sketches, two revision rounds, embroidery versions and colour codes are all inside that rate.</p></div>
+      <div><div class="k">What you keep</div><b>Full rights and every source file</b><p>Vector, layered source and PNG files for each finalised design are yours, with the full rights transfer you asked for. You credit me by name on the product, as posted.</p></div>
+      <div><div class="k">The milestone order</div><b>Two designs prove it before three more</b><p>You see sketches before any final work, and two finished designs before the other three begin. Rs 7,000 is released first, Rs 10,500 only after the remaining three are approved.</p></div>
+      <div><div class="k">The stop rule</div><b>Stop after any finalised design</b><p>You release funds per finalised design. If the first two are not right for the label after both revision rounds, we stop there and nothing further is owed for the rest.</p></div>
+      <div><div class="k">Real proof</div><b>Two apparel samples you can open now</b><p>A kids apparel character system: <a href="https://www.denvernocode.com/p/fariha-kids-apparel.html" target="_blank" rel="noopener" style="color:var(--blue)">denvernocode.com/p/fariha-kids-apparel.html</a>. A linen collection with flats and a tech pack: <a href="https://www.denvernocode.com/p/the-long-afternoon.html" target="_blank" rel="noopener" style="color:var(--blue)">denvernocode.com/p/the-long-afternoon.html</a>. Both are samples, not printed products.</p></div>
+      <div><div class="k">The royalty</div><b>I earn more only if the design sells</b><p>Your 5% royalty means my interest is the same as yours: designs people buy and wear. That is why each one is checked on real product shapes before it is finalised. Wider portfolio, 47 projects: behance.net/emeraldjnr.</p></div>
+      <div class="wide"><div class="k">Bonus on the recommended option</div><b>Free mockups of every design on a tote, a cap and a phone case</b><p>Your post asks for the design shown on the product in 2 colourways. On the recommended option I go further at no charge: all five designs mocked up on all three accessory types, so you can see which design suits which product before you order a single sample.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Investment</span>
+    <h2>Three ways to start. <span class="serif coral">The middle one is your own brief.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Option 01</div>
+        <h3>First three</h3>
+        <div class="who">A smaller start: three designs at your posted rate.</div>
+        <div class="amt">Rs 10,500</div>
+        <div class="cur">INR · 3 designs × Rs 3,500</div>
+        <ul>
+          <li>3 final designs, each rooted in a named folk art form</li>
+          <li>Up to 2 revision rounds per design</li>
+          <li>Vector, layered source and 300 DPI PNG files</li>
+          <li>Full rights transfer, credit by name</li>
+          <li class="no">Designs 04 and 05</li>
+          <li class="no">2 to 3 concept sketches per design</li>
+          <li class="no">Colour separations for print</li>
+          <li class="no">Free mockups on tote, cap and phone case</li>
+        </ul>
+        <a class="btn" href="#next">Choose First three</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Option 02 · Recommended</div>
+        <h3>Your five designs</h3>
+        <div class="who">Your brief exactly as posted: 5 designs, your rate, your royalty.</div>
+        <div class="amt">Rs 17,500</div>
+        <div class="cur">INR · 5 designs × Rs 3,500 · plus 5% royalty</div>
+        <ul>
+          <li>5 final designs, each rooted in a named folk art form</li>
+          <li>2 to 3 concept sketches per design before final work</li>
+          <li>Up to 2 revision rounds per design</li>
+          <li>Print-ready files: vector, PNG and colour separations</li>
+          <li>Print and embroidery versions, Pantone and hex codes</li>
+          <li>Design story for each design</li>
+          <li>5% royalty on net revenue, paid quarterly, as posted</li>
+          <li>Free mockups of each design on tote, cap and phone case (bonus)</li>
+          <li>Full rights transfer, credit by name</li>
+        </ul>
+        <a class="btn" href="#next">Choose your five designs</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Option 03</div>
+        <h3>Launch collection</h3>
+        <div class="who">Eight designs at the same rate, plus a matching label graphic set.</div>
+        <div class="amt">Rs 28,000</div>
+        <div class="cur">INR · 8 designs × Rs 3,500</div>
+        <ul>
+          <li>Everything in Your five designs</li>
+          <li>3 more final designs, 8 in total</li>
+          <li>A matching label graphic set, drawn in the same style as the collection</li>
+          <li>Mockups of all eight on tote, cap and phone case</li>
+        </ul>
+        <a class="btn" href="#next">Choose Launch collection</a>
+      </div>
+    </div>
+    <p class="note">Every option uses your rate of Rs 3,500 per finalised design. <b>The recommended option is released in two milestones</b>, each one after you have approved the designs in it. The concept sketches come first and carry no separate charge.</p>
+    <div class="ms">
+      <div><div class="k">START · NO RELEASE</div><b>Concept sketches</b><p>2 to 3 sketches for each of the first two designs. You pick the directions before any final work begins.</p></div>
+      <div><div class="k">MILESTONE 1 · RS 7,000</div><b>First 2 designs, finalised</b><p>Final files, print and embroidery versions, colour codes and mockups for designs 01 and 02.</p></div>
+      <div><div class="k">MILESTONE 2 · RS 10,500</div><b>Remaining 3 designs</b><p>Designs 03 to 05 finalised, all five mocked up on tote, cap and phone case, full rights transferred.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Next step</span>
+    <h2>Share the brief. Sketches come back <span class="serif" style="color:var(--yellow)">first</span>.</h2>
+    <p>Reply on Behance with the option you want and the full brief you mentioned: your product list, the label name and any art forms you want covered. <b>The concept sketches for the first two designs</b> come back within four days, before any amount is released.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/580203/Indian-streetwear-Merchandise-design" target="_blank" rel="noopener">Reply on Behance</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Valid 14 days · All amounts in INR as posted · Updated 5 December 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>
