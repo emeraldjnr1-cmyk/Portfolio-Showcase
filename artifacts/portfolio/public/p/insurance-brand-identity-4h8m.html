@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Insurance startup · Brand identity and guidelines proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+
+  /* END RESULT MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .samples .full{grid-column:1 / -1;}
+
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  .yes .wide b{color:var(--cream);}
+  .wrow .s{font-size:15px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+    .rq{grid-template-columns:1fr;}
+    .rq .doc{max-width:320px;}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .pains,.get,.yes,.proof,.report{grid-template-columns:1fr;}
+    .yes .wide,.pf.main{grid-column:auto;}
+    .pf .cols{grid-template-columns:1fr;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h,.prow.h,.mrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+    .prow{grid-template-columns:1fr;gap:6px;}
+    .mrow{grid-template-columns:1fr;gap:6px;}
+    .wrow{grid-template-columns:44px 1fr;gap:6px 16px;}
+    .wrow .s{grid-column:2;}
+    .rq .sig{grid-template-columns:1fr;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.pf{padding:26px;}
+    .roinote,.report{padding:28px;}
+    .erow{grid-template-columns:28px 1fr 60px;gap:12px;}
+    .erow .usd{display:none;}
+    .erow.h .usd-h{display:none;}
+    .rq{padding:18px;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .pains,.yes,.proof{grid-template-columns:repeat(2,1fr)!important;}
+    .get{grid-template-columns:repeat(3,1fr)!important;}
+    .samples{grid-template-columns:1.1fr 1fr!important;}
+    .rq{grid-template-columns:230px 1fr!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h,.prow.h,.mrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .report{grid-template-columns:1fr 1.3fr!important;}
+    section{padding:34px 0;}
+    .find,.roinote,.sl,.wd,.rq,.get>div,.yes>div,.pf,.sys,.frow,.rrow,.prow,.erow,.mrow,.wrow,.report,.close,.quote{break-inside:avoid;}
+    h2,.sub h3,.label{break-after:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  @media(max-width:900px){.tiers,.ms{grid-template-columns:1fr;}.tier.feat{transform:none;}.tier .who{min-height:0;}}
+  @media(max-width:600px){.tier{padding:28px 26px;}}
+  @media print{.tiers,.ms{grid-template-columns:repeat(3,1fr)!important;}.tier.feat{transform:none;}.tier,.ms>div{break-inside:avoid;}}
+  .ms div div{border-top:0;padding-top:0;}
+  .ask .straight div{color:var(--yellow);}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+  @media(max-width:900px){.ask{grid-template-columns:1fr 1fr;}}
+  @media(max-width:600px){.ask{grid-template-columns:1fr;}.ask div{padding:22px;}}
+  @media print{.ask{grid-template-columns:repeat(4,1fr)!important;}.ask div{break-inside:avoid;}}
+  .ask div div{background:none;padding:0;border-radius:0;}
+
+  /* ===== Insurance brand mockups ===== */
+  :root{--n1:#0E2A47;--n2:#0B7A7C;--n3:#F3EDE2;--n4:#F2A541;--n5:#14202B;--n6:#DCE6EA;}
+  .note{margin-top:28px;font-size:15px;color:var(--muted);max-width:820px;}
+  .note b{color:var(--ink);font-weight:600;}
+  .samples{grid-template-columns:320px 1fr;}
+  .right{display:flex;flex-direction:column;gap:26px;min-width:0;}
+  .samples>div{min-width:0;}
+  .wm{display:inline-flex;align-items:center;gap:7px;font-weight:800;letter-spacing:-.03em;line-height:1;}
+  .wm i{width:.95em;height:1.05em;border-radius:3px 3px 50% 50%;background:var(--n2);display:block;flex:none;}
+  .wm.lt{color:#fff;} .wm.lt i{background:var(--n4);}
+  .wm.dk{color:var(--n1);}
+  /* Phone app */
+  .ph{background:var(--ink);border-radius:42px;padding:12px;max-width:320px;margin:0 auto;box-shadow:0 30px 60px -30px rgba(10,10,10,.45);}
+  .ph .scr{background:var(--n3);border-radius:32px;overflow:hidden;}
+  .ph .sb{display:flex;justify-content:space-between;align-items:center;padding:10px 22px 6px;font-size:11px;font-weight:700;background:var(--n1);color:#fff;}
+  .ph .sb i{width:70px;height:18px;background:#000;border-radius:99px;display:block;}
+  .app .hd{background:var(--n1);color:#fff;padding:12px 18px 54px;}
+  .app .hd .wm{font-size:14px;}
+  .app .hd p{font-size:19px;font-weight:800;letter-spacing:-.03em;line-height:1.15;margin-top:14px;}
+  .app .hd p span{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;color:var(--n4);}
+  .app .pc{margin:-40px 14px 0;background:linear-gradient(135deg,var(--n2),#075E60);color:#fff;border-radius:18px;padding:16px;position:relative;box-shadow:0 14px 26px -14px rgba(14,42,71,.6);}
+  .app .pc .r1{display:flex;justify-content:space-between;align-items:center;gap:8px;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.1em;text-transform:uppercase;}
+  .app .pc .r1 em{font-style:normal;background:rgba(255,255,255,.18);border-radius:99px;padding:3px 8px;display:inline-flex;align-items:center;gap:5px;}
+  .app .pc .r1 em:before{content:"";width:5px;height:5px;border-radius:50%;background:#9FE3B1;}
+  .app .pc b{display:block;font-size:18px;font-weight:800;letter-spacing:-.03em;margin-top:14px;line-height:1.15;}
+  .app .pc small{display:block;font-size:11px;opacity:.82;margin-top:3px;}
+  .app .pc .r2{display:flex;gap:8px;margin-top:14px;}
+  .app .pc .r2 span{flex:1;text-align:center;font-size:11px;font-weight:700;padding:8px 6px;border-radius:99px;background:#fff;color:var(--n1);}
+  .app .pc .r2 span + span{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55);}
+  .app .qa{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:16px 14px 6px;}
+  .app .qa div{background:#fff;border-radius:12px;padding:10px 4px 8px;text-align:center;font-size:9.5px;font-weight:600;color:var(--n5);line-height:1.2;}
+  .app .qa i{display:block;width:20px;height:20px;border-radius:6px;margin:0 auto 6px;background:var(--n6);border:1.5px solid var(--n1);}
+  .app .qa div:nth-child(2) i{border-radius:50%;}
+  .app .qa div:nth-child(3) i{border-color:var(--n2);background:#fff;border-radius:50% 50% 6px 6px;}
+  .app .qa div:nth-child(4) i{border-color:var(--n4);background:#FCEFD9;}
+  .app .cl{margin:8px 14px 14px;background:#fff;border-radius:14px;padding:13px 14px;}
+  .app .cl .t{display:flex;justify-content:space-between;gap:8px;font-size:11.5px;font-weight:700;color:var(--n5);}
+  .app .cl .t span{font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:500;color:var(--n2);}
+  .app .cl .pg{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:9px;}
+  .app .cl .pg i{height:5px;border-radius:9px;background:var(--n6);display:block;}
+  .app .cl .pg i.on{background:var(--n2);}
+  .app .cl p{font-size:10.5px;color:#5A6670;margin-top:8px;line-height:1.4;}
+  .app .tb{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border-top:1px solid var(--n6);padding:9px 0 12px;font-size:9px;text-align:center;color:#8A949B;font-weight:600;}
+  .app .tb span.on{color:var(--n1);}
+  .app .tb i{display:block;width:16px;height:3px;border-radius:9px;margin:0 auto 5px;background:transparent;}
+  .app .tb span.on i{background:var(--n4);}
+  .phcap{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);text-align:center;margin-top:14px;letter-spacing:.04em;line-height:1.5;}
+  /* Colour system */
+  .cs{background:#fff;border-radius:20px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .cs .bar,.bk .bar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .cs .bar b,.bk .bar b{font-size:14.5px;font-weight:800;}
+  .cs .bar small,.bk .bar small{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .cs .sw{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;padding:18px;}
+  .cs .sw div{min-width:0;}
+  .cs .sw i{display:block;aspect-ratio:1/1.05;border-radius:12px;border:1px solid rgba(10,10,10,.08);}
+  .cs .sw b{display:block;font-size:12.5px;font-weight:700;margin-top:9px;line-height:1.2;}
+  .cs .sw span{display:block;font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted);margin-top:3px;}
+  .cs .sw p{font-size:11px;color:var(--ink-soft);line-height:1.35;margin-top:4px;}
+  .cs .mix{display:flex;height:16px;margin:0 18px;border-radius:99px;overflow:hidden;}
+  .cs .mix i{display:block;height:100%;}
+  .cs .mixl{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:8px 18px 16px;font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted);}
+  .cs .pairs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:0 18px 18px;}
+  .cs .pairs div{border-radius:10px;padding:11px 12px;font-size:12.5px;font-weight:700;line-height:1.25;}
+  .cs .pairs small{display:block;font-family:'JetBrains Mono',monospace;font-size:9.5px;font-weight:500;margin-top:4px;opacity:.85;}
+  /* Guidelines book spread */
+  .bk{background:#fff;border-radius:20px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .bk .sp{background:#CFCBC2;padding:22px;}
+  .bk .pp{display:grid;grid-template-columns:1fr 1fr;box-shadow:0 18px 34px -18px rgba(10,10,10,.5);}
+  .bk .pg{padding:22px 20px 16px;min-height:300px;display:flex;flex-direction:column;min-width:0;}
+  .bk .pg.a{background:var(--n1);color:#fff;}
+  .bk .pg.b{background:var(--n3);color:var(--n5);box-shadow:inset 14px 0 18px -14px rgba(10,10,10,.28);}
+  .bk .ey{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;opacity:.7;}
+  .bk h5{font-size:24px;font-weight:900;letter-spacing:-.04em;line-height:1;margin:10px 0 12px;}
+  .bk h5 span{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;color:var(--n4);}
+  .bk .pg.b h5 span{color:var(--n2);}
+  .bk .pg p{font-size:11.5px;line-height:1.5;opacity:.85;}
+  .bk .chips{display:flex;gap:6px;margin-top:14px;}
+  .bk .chips i{flex:1;height:40px;border-radius:6px;display:block;border:1px solid rgba(255,255,255,.2);}
+  .bk .rule{margin-top:12px;display:grid;gap:6px;font-size:11px;line-height:1.4;}
+  .bk .rule div{display:flex;gap:7px;align-items:baseline;}
+  .bk .rule b{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.06em;padding:1px 6px;border-radius:99px;flex:none;}
+  .bk .rule .y b{background:#DDEFE2;color:#2C7540;}
+  .bk .rule .n b{background:#FBE5E2;color:#B8382B;}
+  .bk .pg.a .rule .y b{background:rgba(159,227,177,.2);color:#9FE3B1;}
+  .bk .pg.a .rule .n b{background:rgba(243,167,158,.2);color:#F3A79E;}
+  .bk .fo{margin-top:auto;padding-top:14px;display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:9px;opacity:.6;}
+  /* Trio: stationery, social, emailer */
+  .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:start;}
+  .trio>div{min-width:0;}
+  .st{background:#D8D3C8;border-radius:20px;padding:22px;aspect-ratio:1/1;display:grid;grid-template-columns:1.25fr 1fr;gap:14px;align-items:center;overflow:hidden;}
+  .st .lh{background:#fff;aspect-ratio:1/1.414;padding:12% 11%;display:flex;flex-direction:column;box-shadow:0 14px 26px -14px rgba(10,10,10,.5);min-width:0;}
+  .st .lh .wm{font-size:11px;}
+  .st .lh hr{border:0;height:2px;background:var(--n2);width:26%;margin:10% 0 9%;}
+  .st .lh .ln{display:grid;gap:5px;}
+  .st .lh .ln i{display:block;height:3px;border-radius:2px;background:#DAD7D0;}
+  .st .lh .ft{margin-top:auto;font-family:'JetBrains Mono',monospace;font-size:6.5px;color:#8A949B;line-height:1.5;border-top:1px solid var(--n6);padding-top:6px;}
+  .st .cards{display:grid;gap:12px;min-width:0;}
+  .st .bc{aspect-ratio:1.75/1;border-radius:5px;padding:10%;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 12px 22px -12px rgba(10,10,10,.55);min-width:0;overflow:hidden;}
+  .st .bc.f{background:var(--n1);align-items:flex-start;}
+  .st .bc.f .wm{font-size:12px;}
+  .st .bc.f u{display:block;width:22px;height:3px;border-radius:3px;background:var(--n4);text-decoration:none;}
+  .st .bc.k{background:#fff;}
+  .st .bc.k b{font-size:9.5px;font-weight:800;color:var(--n1);line-height:1.2;display:block;}
+  .st .bc.k small{display:block;font-size:7px;color:var(--n2);font-weight:600;}
+  .st .bc.k span{font-family:'JetBrains Mono',monospace;font-size:6.5px;color:#6B757C;line-height:1.5;display:block;}
+  .igt{aspect-ratio:1/1;border-radius:20px;background:var(--n1);color:#fff;padding:9%;display:flex;flex-direction:column;position:relative;overflow:hidden;}
+  .igt:before{content:"";position:absolute;right:-18%;bottom:-18%;width:62%;aspect-ratio:1/1;border-radius:50%;background:var(--n2);opacity:.9;}
+  .igt:after{content:"";position:absolute;right:12%;bottom:30%;width:9%;aspect-ratio:1/1;border-radius:50%;background:var(--n4);}
+  .igt .tp{display:flex;justify-content:space-between;align-items:center;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;position:relative;z-index:1;}
+  .igt .tp em{font-style:normal;background:rgba(255,255,255,.14);padding:3px 9px;border-radius:99px;}
+  .igt h5{font-size:clamp(24px,2.9vw,34px);font-weight:900;letter-spacing:-.04em;line-height:1;margin-top:12%;max-width:9.5em;position:relative;z-index:1;}
+  .igt h5 span{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;color:var(--n4);}
+  .igt p{font-size:12.5px;line-height:1.45;margin-top:12px;max-width:17em;opacity:.85;position:relative;z-index:1;}
+  .igt .wm{margin-top:auto;font-size:14px;position:relative;z-index:1;}
+  .em{background:#fff;border-radius:20px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .em .mh{padding:12px 16px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;font-size:11.5px;color:var(--muted);line-height:1.5;}
+  .em .mh b{display:block;color:var(--ink);font-size:13px;font-weight:700;}
+  .em .hero2{background:var(--n3);padding:18px 18px 20px;border-bottom:3px solid var(--n2);}
+  .em .hero2 .wm{font-size:12px;}
+  .em .hero2 h5{font-size:21px;font-weight:900;letter-spacing:-.035em;line-height:1.05;color:var(--n1);margin-top:14px;}
+  .em .hero2 h5 span{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;color:var(--n2);}
+  .em .bd{padding:16px 18px 18px;font-size:12.5px;color:#3D4850;line-height:1.55;}
+  .em .bd .kv{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0;}
+  .em .bd .kv div{background:#F4F7F8;border-radius:9px;padding:9px 10px;font-size:12px;font-weight:700;color:var(--n1);}
+  .em .bd .kv small{display:block;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:500;color:#7B868D;margin-bottom:2px;}
+  .em .bd .bt{display:inline-block;background:var(--n1);color:#fff;font-weight:700;font-size:12px;padding:10px 18px;border-radius:99px;margin-top:4px;}
+  .em .fx{padding:11px 18px;border-top:1px solid #ECEAE5;font-family:'JetBrains Mono',monospace;font-size:8.5px;color:#8A949B;line-height:1.5;}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+    .trio{grid-template-columns:1fr;}
+    .trio>div{max-width:460px;width:100%;margin:0 auto;}
+    .igt h5{font-size:32px;}
+  }
+  @media(max-width:600px){
+    .cs .sw{grid-template-columns:repeat(3,1fr);padding:14px;}
+    .cs .pairs{grid-template-columns:1fr;padding:0 14px 14px;}
+    .cs .mix{margin:0 14px;}
+    .cs .mixl{padding:8px 14px 14px;}
+    .bk .sp{padding:12px;}
+    .bk .pp{grid-template-columns:1fr;}
+    .bk .pg{min-height:0;}
+    .bk .pg.b{box-shadow:none;}
+    .ph{max-width:300px;}
+    .st{padding:16px;}
+    .igt h5{font-size:27px;}
+    .topbar .pill.client{white-space:normal;text-align:center;}
+  }
+  @media print{
+    .samples{grid-template-columns:320px 1fr!important;}
+    .trio{grid-template-columns:repeat(3,1fr)!important;}
+    .cs .sw{grid-template-columns:repeat(6,1fr)!important;}
+    .bk .pp{grid-template-columns:1fr 1fr!important;}
+    .ph,.cs,.bk,.st,.igt,.em{break-inside:avoid;}
+    .igt h5{font-size:26px;}
+  }
+  .tiers + .note{margin-top:44px;}
+  h2 + .sys{margin-top:40px;}
+  .close .cta{margin-top:40px;}
+  .close .pill{white-space:normal;text-align:center;max-width:100%;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  @media(max-width:600px){.f2{display:none;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Available to start this week</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Proposal for Virat Tandon · Brand Identity and Guidelines for an Insurance Startup</span>
+    <h1>A chosen name is not yet a brand.<br>Give it a <span class="serif blue">single system</span>,<br>that <span class="serif coral">holds on every screen</span>.</h1>
+    <p class="subhead">Insurance is bought on trust, and a new name earns it by looking and sounding the same everywhere a customer meets it. This plan gives your insurance startup <strong>a brand strategy document</strong>, <strong>a colour system with contrast checked</strong>, <strong>a 48-page guidelines book covering visual and verbal identity</strong>, and the extensions you listed: website and app direction, stationery, static communications, social templates and emailers. One system you can hand to your client, in three milestones.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">See the system drawn out</a>
+      <a class="pill ghost" href="#invest">See the three options</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">7/7</div><div class="l">deliverables from your post covered on the recommended option, nothing left for a second freelancer</div></div>
+    <div class="stat"><div class="n">48</div><div class="l">pages in the guidelines book, visual and verbal identity in one place</div></div>
+    <div class="stat"><div class="n">16</div><div class="l">ready templates: 12 for social and 4 emailers, plus the static communication set</div></div>
+    <div class="stat"><div class="n">3</div><div class="l">milestones, each one approved by you before the next begins</div></div>
+  </div>
+
+  <div class="ask">
+    <div><div class="k">You asked · Strategy and voice</div><b>Strategy before colour</b><p>Positioning, story and voice are written and agreed first. Every colour, template and screen after that is checked against the same document.</p></div>
+    <div><div class="k">You asked · Website and app</div><b>Direction a developer can build</b><p>I design and build dashboards, CRMs and booking apps myself, so the key screens arrive with real components, spacing and states, not mood boards.</p></div>
+    <div><div class="k">You asked · Guidelines book</div><b>Written to be used</b><p>Every rule comes with a do and a do not, and the source files sit beside it, so the next designer or agency can pick it up without a briefing from me.</p></div>
+    <div class="straight"><div class="k">The honest part</div><b>No insurance clients to show you</b><p>I have not branded an insurer before and will not claim one. The closest proof is Cashout, an AI property platform in Singapore that I built and run end to end, where trust and careful wording decide whether people sign up. Regulatory wording stays with your client's compliance team; I design the space for it.</p></div>
+  </div>
+
+  <div class="divider"><span>STRATEGY · COLOUR · VOICE · GUIDELINES · TEMPLATES</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Your problem</span>
+    <h2>The name is chosen. <span class="serif coral">Everything else</span> is still open.</h2>
+    <div class="quote">
+      <p>"We need a complete colour system, brand story and voice, followed by branded extensions for the website and app, stationery, static communications, social media templates, and email templates."</p>
+      <span>Your post on Behance</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Pain 01</div>
+        <h3>A new insurer has to look trustworthy on day one</h3>
+        <p>You wrote that the startup "has already chosen its brand name". A name with no colour system and no voice reads like every other policy app. In insurance, people hand over personal details and premiums before they have ever needed a claim, so the first impression has to carry the trust.</p>
+        <div class="cost">Cost today: <b>a launch that looks like one more unknown insurer</b>, with nothing a customer can recognise twice.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 02</div>
+        <h3>Seven deliverables, built by different hands, will drift</h3>
+        <p>Your list runs from "website and app visual design direction" to "emailer templates". The web team, the app team, the printer and whoever runs social will each make their own choices unless one system decides for them.</p>
+        <div class="cost">Cost today: <b>a different blue on every surface</b>, and rework each time someone notices.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 03</div>
+        <h3>Without a written voice, every message sounds different</h3>
+        <p>You asked for a "brand story and voice". A claims update, a renewal reminder and a welcome emailer are the moments customers remember. If each is written from scratch, one sounds like a bank, the next like an advert.</p>
+        <div class="cost">Cost today: <b>the moments that matter most are improvised</b> by whoever is writing that day.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 04</div>
+        <h3>You have to hand your client one system, not loose files</h3>
+        <p>You are "supporting a startup client", and the project "should conclude with a brand strategy document and a comprehensive brand guidelines book". A folder of unconnected files leaves you answering usage questions long after delivery.</p>
+        <div class="cost">Cost today: <b>your time</b>, every time someone on the client side asks which file or which colour is the right one.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · The fix</span>
+    <h2>One pain, <span class="serif blue">one answer</span>, no extras.</h2>
+    <div class="fix">
+      <div class="frow h"><div>What hurts</div><div></div><div>What removes it</div></div>
+      <div class="frow"><div class="p">An unknown name that has to earn trust<small>Pain 01</small></div><div class="ar">→</div><div class="s"><b>A brand strategy document and a colour system.</b> Positioning, story and voice agreed first, then a six-colour system with a role for each colour and contrast checked for small text on screens.</div></div>
+      <div class="frow"><div class="p">Seven deliverables that will drift<small>Pain 02</small></div><div class="ar">→</div><div class="s"><b>One guidelines book and one source file set.</b> 48 pages covering colour, type, layout, imagery and voice. The website and app direction, stationery, social templates and emailers are all built from the same tokens.</div></div>
+      <div class="frow"><div class="p">Every message sounds different<small>Pain 03</small></div><div class="ar">→</div><div class="s"><b>A verbal identity with rules and examples.</b> Voice principles, words the brand uses and avoids, and worked examples for claims, renewals and onboarding. The recommended option adds a cheat-sheet of 30 ready-to-use lines.</div></div>
+      <div class="frow"><div class="p">Loose files instead of a system<small>Pain 04</small></div><div class="ar">→</div><div class="s"><b>A handover built for your client.</b> Strategy document, guidelines book as PDF, and editable source files in named folders, all in your client's name, so usage questions are answered by the book.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>POSITION · DEFINE · EXTEND · HAND OVER</span></div>
+
+  <section id="result">
+    <span class="label">04 · The end result</span>
+    <h2>What your client receives, <span class="serif blue">drawn here</span> so you can judge it.</h2>
+    <p class="lede">Everything below is a <strong>concept made for this proposal</strong>, not past client work. The palette and wording are placeholders: the real ones come out of the strategy in milestone one. The brand name is not public, so the mark reads "your name" until you share it.</p>
+
+    <div class="samples">
+      <div>
+        <div class="mockcap">App direction · home screen with policy card</div>
+        <div class="ph">
+          <div class="scr app">
+            <div class="sb"><span>9:41</span><i></i><span>5G</span></div>
+            <div class="hd">
+              <span class="wm lt"><i></i>your name</span>
+              <p>Good morning.<br>You are <span>covered</span>.</p>
+            </div>
+            <div class="pc">
+              <div class="r1"><span>Family health cover</span><em>Active</em></div>
+              <b>Policy ending 4821</b>
+              <small>Renews 14 March 2027</small>
+              <div class="r2"><span>Make a claim</span><span>View policy</span></div>
+            </div>
+            <div class="qa">
+              <div><i></i>Make a claim</div>
+              <div><i></i>Documents</div>
+              <div><i></i>Renew cover</div>
+              <div><i></i>Get help</div>
+            </div>
+            <div class="cl">
+              <div class="t">Claim in review<span>STEP 2 OF 4</span></div>
+              <div class="pg"><i class="on"></i><i class="on"></i><i></i><i></i></div>
+              <p>We have your documents. You will hear from us by Friday.</p>
+            </div>
+            <div class="tb"><span class="on"><i></i>Home</span><span><i></i>Policies</span><span><i></i>Claims</span><span><i></i>Account</span></div>
+          </div>
+        </div>
+        <div class="phcap">Same colours, type and voice as the<br>book, the website and the emailers</div>
+      </div>
+
+      <div class="right">
+        <div>
+          <div class="mockcap">Colour system · a role for every colour</div>
+          <div class="cs">
+            <div class="bar"><b>Brand colour system</b><small>6 colours · contrast checked · concept palette</small></div>
+            <div class="sw">
+              <div><i style="background:var(--n1)"></i><b>Deep Navy</b><span>#0E2A47</span><p>Primary. Headers, buttons.</p></div>
+              <div><i style="background:var(--n2)"></i><b>Trust Teal</b><span>#0B7A7C</span><p>Policy cards, links.</p></div>
+              <div><i style="background:var(--n3)"></i><b>Warm Sand</b><span>#F3EDE2</span><p>Backgrounds, paper.</p></div>
+              <div><i style="background:var(--n4)"></i><b>Signal Amber</b><span>#F2A541</span><p>One accent per layout.</p></div>
+              <div><i style="background:var(--n5)"></i><b>Ink</b><span>#14202B</span><p>Body text.</p></div>
+              <div><i style="background:var(--n6)"></i><b>Mist</b><span>#DCE6EA</span><p>Dividers, quiet fills.</p></div>
+            </div>
+            <div class="mix"><i style="width:60%;background:var(--n3)"></i><i style="width:30%;background:var(--n1)"></i><i style="width:10%;background:var(--n4)"></i></div>
+            <div class="mixl"><span>60% NEUTRAL</span><span>30% PRIMARY</span><span>10% ACCENT</span></div>
+            <div class="pairs">
+              <div style="background:var(--n1);color:#fff">White on Deep Navy<small>PASSES AA · ALL TEXT SIZES</small></div>
+              <div style="background:var(--n2);color:#fff">White on Trust Teal<small>PASSES AA · BODY TEXT</small></div>
+              <div style="background:var(--n3);color:var(--n5)">Ink on Warm Sand<small>PASSES AA · ALL TEXT SIZES</small></div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="mockcap">Guidelines book · one spread of 48 pages</div>
+          <div class="bk">
+            <div class="bar"><b>Brand guidelines book</b><small>Visual + verbal · PDF and source file</small></div>
+            <div class="sp">
+              <div class="pp">
+                <div class="pg a">
+                  <div class="ey">04 · Colour</div>
+                  <h5>Calm first, <span>bright once</span>.</h5>
+                  <p>Navy and sand carry every layout. Amber appears once, on the thing we want noticed.</p>
+                  <div class="chips"><i style="background:var(--n3)"></i><i style="background:var(--n2)"></i><i style="background:var(--n4)"></i><i style="background:var(--n6)"></i></div>
+                  <div class="rule">
+                    <div class="y"><b>DO</b><span>Use amber for one action per screen.</span></div>
+                    <div class="n"><b>DO NOT</b><span>Set body text in teal on navy.</span></div>
+                  </div>
+                  <div class="fo"><span>YOUR NAME · GUIDELINES</span><span>18</span></div>
+                </div>
+                <div class="pg b">
+                  <div class="ey">07 · Voice</div>
+                  <h5>Plain words, <span>kept promises</span>.</h5>
+                  <p>We explain cover the way a good adviser would across a table.</p>
+                  <div class="rule">
+                    <div class="y"><b>WE SAY</b><span>"We have your claim. Here is what happens next."</span></div>
+                    <div class="n"><b>NOT</b><span>"Your request has been logged for processing."</span></div>
+                    <div class="y"><b>WE SAY</b><span>"Your cover renews on 14 March. Nothing to do today."</span></div>
+                    <div class="n"><b>NOT</b><span>"Act now to avoid a lapse in your policy."</span></div>
+                  </div>
+                  <div class="fo"><span>VERBAL IDENTITY</span><span>19</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="full">
+        <div class="trio">
+          <div>
+            <div class="mockcap">Stationery · letterhead and business card</div>
+            <div class="st">
+              <div class="lh">
+                <span class="wm dk"><i></i>your name</span>
+                <hr>
+                <div class="ln"><i style="width:38%"></i><i style="width:0;height:6px"></i><i></i><i></i><i style="width:92%"></i><i></i><i style="width:64%"></i><i style="width:0;height:6px"></i><i></i><i style="width:88%"></i><i style="width:46%"></i></div>
+                <div class="ft">REGISTERED ADDRESS LINE<br>LICENCE AND REGISTRATION LINE</div>
+              </div>
+              <div class="cards">
+                <div class="bc f"><span class="wm lt"><i></i>your name</span><u></u></div>
+                <div class="bc k"><div><b>Full name</b><small>Role title</small></div><span>PHONE · MAIL<br>WEB ADDRESS</span></div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="mockcap">Social template · 1 of 12</div>
+            <div class="igt">
+              <div class="tp"><span>Claims, explained</span><em>1/5</em></div>
+              <h5>Your claim, in <span>three steps</span>.</h5>
+              <p>Tell us what happened. Send the documents. Track every stage in the app.</p>
+              <span class="wm lt"><i></i>your name</span>
+            </div>
+          </div>
+          <div>
+            <div class="mockcap">Emailer · renewal reminder, 1 of 4</div>
+            <div class="em">
+              <div class="mh"><b>Your cover renews in 30 days</b>From: your name · To: policyholder</div>
+              <div class="hero2">
+                <span class="wm dk"><i></i>your name</span>
+                <h5>Nothing changes <span>unless you want it to</span>.</h5>
+              </div>
+              <div class="bd">
+                Your family health cover renews next month. Here is what stays the same and the one date to remember.
+                <div class="kv"><div><small>Renews</small>14 March 2027</div><div><small>Policy</small>Ending 4821</div></div>
+                <span class="bt">Review my cover</span>
+              </div>
+              <div class="fx">LICENCE AND DISCLAIMER LINE FROM COMPLIANCE<br>UNSUBSCRIBE · PRIVACY</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="roi">
+      <div class="rrow h"><div>What changes</div><div>Today</div><div>With this plan</div></div>
+      <div class="rrow"><div class="m">Brand strategy<small>Positioning, story and voice</small></div><div class="rv was">A name</div><div class="rv now">1 document<span>AGREED BEFORE ANY DESIGN</span></div></div>
+      <div class="rrow"><div class="m">Colour system<small>Roles, proportions, contrast</small></div><div class="rv was">None yet</div><div class="rv now">1 system<span>EVERY COLOUR HAS A JOB</span></div></div>
+      <div class="rrow"><div class="m">Guidelines book<small>Visual and verbal identity usage</small></div><div class="rv was">0 pages</div><div class="rv now">48 pages<span>DO AND DO NOT ON EVERY RULE</span></div></div>
+      <div class="rrow"><div class="m">Website and app<small>Visual design direction</small></div><div class="rv was">Open</div><div class="rv now">Key screens<span>BUILT FROM THE SAME TOKENS</span></div></div>
+      <div class="rrow"><div class="m">Templates ready for launch<small>Social, emailers, static communications</small></div><div class="rv was">0</div><div class="rv now">16 + set<span>12 SOCIAL, 4 EMAILERS, STATIC COMMS</span></div></div>
+      <div class="rrow"><div class="m">What you hand your client<small>At the end of the project</small></div><div class="rv was">Loose files</div><div class="rv now">One system<span>ALL SOURCE FILES IN THEIR NAME</span></div></div>
+    </div>
+    <div class="roinote">
+      <div class="k">The maths against your own budget</div>
+      <p>You posted a budget of <b>US$1,000 to US$2,500</b>. The recommended option is <b>US$2,150</b>, inside that range, and it covers <b>all seven deliverables in your post</b>: strategy document, colour system, guidelines book, website and app direction, stationery, static and social templates, and emailers. That works out at about <b>US$307 per deliverable</b>. The Basic option at US$1,050 sits at the bottom of your range and covers four of the seven. The Premium option goes above your range, and I have priced it only so you can see what a launch-ready version would include.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">You get 01</div><b>A brand people recognise twice</b><p>The same colours, type and tone on the app, the website, a letter and a social post, so a new insurer starts to feel familiar.</p></div>
+      <div><div class="k">You get 02</div><b>One book that answers the questions</b><p>A guidelines book with rules and examples, so developers, printers and writers on the client side stop asking you which version is right.</p></div>
+      <div><div class="k">You get 03</div><b>Templates ready on launch day</b><p>Social, emailer and static communication templates as editable files, so the first month of communication is filled in, not designed from zero.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · How the work runs</span>
+    <h2>Three milestones, <span class="serif blue">six weeks</span>, one approval each.</h2>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Weeks 1 to 2 · strategy and colour system</h3>
+        <p>Nothing is designed until the positioning is agreed. You approve the strategy document and the colour system before milestone two begins.</p>
+        <ul>
+          <li>A short written brief from you: the name, the products, the audience and three competitors</li>
+          <li><b>Brand strategy document</b>: positioning, brand story and voice principles</li>
+          <li><b>Colour system</b>: palette, roles, proportions and contrast checks for screen and print</li>
+          <li>Two colour directions shown on a real screen and a real page, you pick one</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Weeks 3 to 4 · guidelines book and stationery</h3>
+        <p>The approved strategy and colours become rules that anyone can follow, and the first printed pieces.</p>
+        <ul>
+          <li><b>48-page guidelines book</b>: colour, type, layout, imagery, wordmark usage and verbal identity</li>
+          <li>Stationery set: business card, letterhead and envelope, with print-ready files</li>
+          <li>The voice cheat-sheet of 30 ready-to-use lines (bonus on the recommended option)</li>
+          <li>One round of changes on the book before it is signed off</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>Weeks 5 to 6 · website, app, social and emailers</h3>
+        <p>The system is extended to every surface in your post, then handed over as one package.</p>
+        <ul>
+          <li>Website and app visual direction: key screens with components, spacing and states</li>
+          <li>12 social templates, 4 emailer templates and the static communication templates</li>
+          <li>The guidelines book updated with the digital and template pages</li>
+          <li><b>Handover</b>: PDFs plus editable source files in named folders, in your client's name</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>CLEAR · CONSISTENT · THEIRS</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Why this is an easy yes</span>
+    <h2>Low risk by <span class="serif blue">design</span>, not by promise.</h2>
+    <div class="yes">
+      <div><div class="k">The value maths</div><b>All seven deliverables, inside your range</b><p>US$2,150 sits within the US$1,000 to US$2,500 you posted and covers every line of your deliverables list. You do not need a second freelancer for the app direction or the emailers.</p></div>
+      <div><div class="k">What your client keeps</div><b>Everything, in their name</b><p>The strategy document, the guidelines book, every template and all editable source files. Nothing is locked to me, and any designer or agency can continue from the files.</p></div>
+      <div><div class="k">The milestone order</div><b>Strategy and colour are proven first</b><p>Milestone one is US$650 and produces the two things everything else depends on. You and your client see the direction on a real screen and a real page before the larger share of the work begins.</p></div>
+      <div><div class="k">The stop rule</div><b>Stop after any milestone</b><p>If the strategy and colour system do not feel right for the brand after milestone one, you stop there. Only milestone one is released, and your client keeps the strategy document and the colour system.</p></div>
+      <div class="wide"><div class="k">Bonus on the recommended option</div><b>A voice cheat-sheet of 30 ready-to-use lines</b><p>Pick the recommended option and the handover includes 30 finished lines in the brand voice for the three moments insurers are judged on: claims, renewals and onboarding. Your client's team can paste them into the app, the emailers and support replies from day one, subject to their compliance review.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Investment</span>
+    <h2>Three ways to build the brand. <span class="serif coral">Most people pick the middle.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Option 01 · Basic</div>
+        <h3>Foundation</h3>
+        <div class="who">For when your client's teams will design the website, app and templates themselves.</div>
+        <div class="amt">$1,050</div>
+        <div class="cur">USD · fixed</div>
+        <ul>
+          <li>Brand strategy document: positioning, story and voice</li>
+          <li>Colour system</li>
+          <li>20-page guidelines</li>
+          <li>Stationery set</li>
+          <li class="no">No website and app visual direction</li>
+          <li class="no">No social or static communication templates</li>
+          <li class="no">No emailer templates</li>
+        </ul>
+        <a class="btn" href="#next">Choose Foundation</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Option 02 · Recommended</div>
+        <h3>The full system</h3>
+        <div class="who">Every deliverable in your post, built as one system and handed over in three milestones.</div>
+        <div class="amt">$2,150</div>
+        <div class="cur">USD · fixed · 3 milestones</div>
+        <ul>
+          <li>Everything in Foundation</li>
+          <li>48-page guidelines book, visual and verbal</li>
+          <li>Website and app visual direction, key screens</li>
+          <li>12 social templates</li>
+          <li>4 emailer templates</li>
+          <li>Static communication templates</li>
+          <li>Voice cheat-sheet of 30 ready-to-use lines for claims, renewals and onboarding (bonus)</li>
+        </ul>
+        <a class="btn" href="#next">Choose The full system</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Option 03 · Premium</div>
+        <h3>Full system + launch</h3>
+        <div class="who">For when your client wants the app kit and the launch visuals ready, not only the direction.</div>
+        <div class="amt">$4,100</div>
+        <div class="cur">USD · fixed</div>
+        <ul>
+          <li>Everything in The full system</li>
+          <li>Full app UI kit</li>
+          <li>30 social templates</li>
+          <li>Launch campaign key visuals</li>
+          <li>2 rounds of brand audit after launch</li>
+        </ul>
+        <a class="btn" href="#next">Choose Full system + launch</a>
+      </div>
+    </div>
+    <p class="note">Each milestone is released only after you have approved its work. <b>The split below is for the recommended option.</b> Your post does not list a logo, so I have assumed the wordmark exists or is being handled separately. If it is still open, say so in your reply and I will scope it with you before milestone one begins.</p>
+    <div class="ms">
+      <div><div class="k">MILESTONE 1 · $650</div><b>Strategy and colour system</b><p>Brand strategy document with positioning, story and voice, plus the colour system. Weeks 1 to 2.</p></div>
+      <div><div class="k">MILESTONE 2 · $800</div><b>Guidelines book and stationery</b><p>48-page guidelines book, stationery set and the bonus voice cheat-sheet. Weeks 3 to 4.</p></div>
+      <div><div class="k">MILESTONE 3 · $700</div><b>Web and app direction, social, emailers</b><p>Key screens, 12 social templates, 4 emailer templates, static communication templates and the handover. Weeks 5 to 6.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Next step</span>
+    <h2>Pick an option and send <span class="serif" style="color:var(--yellow)">the brand name</span>.</h2>
+    <p>Reply on Behance with the option you want, the brand name, and anything your client has already decided: products, audience, competitors. Within the first two weeks you get the <b>brand strategy document and the colour system</b> to approve, before any other work begins.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/580387/Comprehensive-Brand-Identity-and-Guidelines-for-an-Insurance" target="_blank" rel="noopener">Reply on Behance</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Valid 14 days · All amounts in USD · Updated 5 December 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>
