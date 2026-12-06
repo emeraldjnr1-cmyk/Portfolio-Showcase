@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ayan Khan · Clothing brand identity proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask>div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+
+  /* END RESULT MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .samples .full{grid-column:1 / -1;}
+  .stack{display:flex;flex-direction:column;gap:26px;min-width:0;}
+  .stack>div{min-width:0;}
+  /* concept brand tokens: one markup, two kits */
+  .bA{--b-bg:#2B1B14;--b-paper:#F4EBDD;--b-acc:#E2672B;--b-soft:#7A5A44;--b-line:#E3D6C3;--b-font:'Inter',sans-serif;--b-w:900;--b-ls:-.045em;}
+  .bB{--b-bg:#23392F;--b-paper:#E7EBE2;--b-acc:#E9B9A5;--b-soft:#6F8A7B;--b-line:#CFD8CC;--b-font:'Instrument Serif',Georgia,serif;--b-w:400;--b-ls:-.01em;}
+  .bh{font-family:var(--b-font);font-weight:var(--b-w);letter-spacing:var(--b-ls);line-height:.98;}
+  .lg{font-family:var(--b-font);font-weight:var(--b-w);letter-spacing:var(--b-ls);display:inline-flex;align-items:baseline;gap:.08em;}
+  .lg i{display:inline-block;width:.32em;height:.32em;border-radius:50%;background:var(--b-acc);}
+  /* brand kit board */
+  .kit{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .kbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .kbar b{font-size:14px;font-weight:800;}
+  .kbar span{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .kgrid{display:grid;grid-template-columns:1fr 1fr;}
+  .kgrid>div{padding:18px;border-bottom:1px solid #ECEAE5;min-width:0;}
+  .kgrid>div:nth-child(odd){border-right:1px solid #ECEAE5;}
+  .kk{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:10px;display:block;}
+  .klogo .lockups{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+  .klogo .lockups div{border-radius:12px;height:74px;display:flex;align-items:center;justify-content:center;font-size:24px;}
+  .klogo .lockups .d{background:var(--b-bg);color:var(--b-paper);}
+  .klogo .lockups .l{background:var(--b-paper);color:var(--b-bg);}
+  .klogo small{display:block;font-size:11.5px;color:var(--muted);margin-top:8px;line-height:1.4;}
+  .ktype .aa{font-size:54px;color:var(--b-bg);}
+  .ktype .tl{font-size:12px;color:var(--ink-soft);margin-top:6px;line-height:1.35;}
+  .ktype .tl b{color:var(--ink);font-weight:700;}
+  .scale{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px;}
+  .scale span{font-family:'JetBrains Mono',monospace;font-size:9.5px;background:var(--card);border-radius:999px;padding:2px 8px;color:var(--ink-soft);}
+  .sws{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;}
+  .sws div{min-width:0;}
+  .sws i{display:block;height:44px;border-radius:9px;border:1px solid rgba(10,10,10,.08);}
+  .sws b{display:block;font-size:10.5px;font-weight:700;margin-top:5px;line-height:1.2;}
+  .sws small{display:block;font-family:'JetBrains Mono',monospace;font-size:8.5px;color:var(--muted);overflow-wrap:anywhere;}
+  .krules ul{list-style:none;}
+  .krules li{position:relative;padding-left:16px;font-size:12px;color:var(--ink-soft);line-height:1.4;margin-bottom:6px;}
+  .krules li:before{content:"";position:absolute;left:0;top:7px;width:7px;height:1.5px;background:var(--b-acc);}
+  .krules li b{color:var(--ink);}
+  /* email */
+  .mail{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .mhead{display:grid;grid-template-columns:30px 1fr auto;gap:10px;align-items:center;padding:11px 14px;border-bottom:1px solid #ECEAE5;}
+  .mhead .av{width:30px;height:30px;border-radius:50%;background:var(--b-bg);color:var(--b-paper);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:13px;}
+  .mhead b{display:block;font-size:13px;font-weight:800;line-height:1.2;}
+  .mhead small{display:block;font-size:11.5px;color:var(--muted);line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .mhead div{min-width:0;}
+  .mhead em{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted);}
+  .em{container-type:inline-size;}
+  .em .in{aspect-ratio:600/260;background:var(--b-paper);display:grid;grid-template-columns:1.35fr 1fr;align-items:center;padding:0 6cqw;gap:3cqw;position:relative;overflow:hidden;}
+  .em small{font-family:'JetBrains Mono',monospace;font-size:2cqw;letter-spacing:.12em;color:var(--b-soft);display:block;margin-bottom:2cqw;}
+  .em .bh{font-size:6.6cqw;color:var(--b-bg);}
+  .em .c{display:inline-block;margin-top:3.2cqw;background:var(--b-acc);color:var(--b-bg);font-weight:800;font-size:2.3cqw;border-radius:99px;padding:1.4cqw 3.4cqw;}
+  .em .vis{position:relative;height:100%;display:flex;align-items:center;justify-content:center;}
+  .em .vis .disc{position:absolute;width:34cqw;height:34cqw;border-radius:50%;background:var(--b-acc);opacity:.9;right:-9cqw;top:50%;transform:translateY(-50%);}
+  .bag{position:relative;width:15cqw;height:21cqw;background:var(--b-bg);border-radius:1.6cqw 1.6cqw 2.2cqw 2.2cqw;display:flex;align-items:center;justify-content:center;box-shadow:0 2cqw 4cqw rgba(0,0,0,.18);}
+  .bag:before{content:"";position:absolute;top:2cqw;left:2cqw;right:2cqw;height:1px;background:rgba(255,255,255,.25);}
+  .bag span{background:var(--b-paper);color:var(--b-bg);font-family:'JetBrains Mono',monospace;font-size:1.6cqw;font-weight:700;letter-spacing:.1em;padding:.8cqw 1.4cqw;border-radius:.6cqw;}
+  /* square post + story */
+  .duo{display:grid;grid-template-columns:1.78fr 1fr;gap:12px;align-items:start;}
+  .post{container-type:inline-size;min-width:0;}
+  .post .in{aspect-ratio:1;background:var(--b-acc);color:var(--b-bg);border-radius:16px;padding:8cqw;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative;}
+  .post small{font-family:'JetBrains Mono',monospace;font-size:4cqw;letter-spacing:.1em;}
+  .post .bh{font-size:12.5cqw;position:relative;z-index:1;}
+  .post .ft{display:flex;justify-content:space-between;align-items:center;}
+  .post .ft .lg{font-size:7cqw;}
+  .post .ft .lg i{background:var(--b-paper);}
+  .post .dots{display:flex;gap:1.6cqw;}
+  .post .dots i{width:2.4cqw;height:2.4cqw;border-radius:50%;background:var(--b-bg);opacity:.3;}
+  .post .dots i.on{opacity:1;}
+  .post .ring{position:absolute;width:62cqw;height:62cqw;border-radius:50%;border:5cqw solid var(--b-paper);opacity:.35;right:-24cqw;top:-22cqw;}
+  .story{container-type:inline-size;min-width:0;}
+  .story .in{aspect-ratio:9/16;background:var(--b-bg);color:var(--b-paper);border-radius:16px;padding:7cqw;display:flex;flex-direction:column;overflow:hidden;position:relative;}
+  .story .pr{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;}
+  .story .pr i{height:1.4cqw;border-radius:9px;background:rgba(255,255,255,.3);}
+  .story .pr i.on{background:var(--b-paper);}
+  .story .who{display:flex;align-items:center;gap:3cqw;margin-top:5cqw;font-size:7.5cqw;}
+  .story .who small{font-family:'Inter',sans-serif;font-weight:400;font-size:5.4cqw;opacity:.65;letter-spacing:0;}
+  .story .cup{margin:auto auto 0;width:44cqw;height:36cqw;background:var(--b-paper);border-radius:0 0 18cqw 18cqw;position:relative;}
+  .story .cup:after{content:"";position:absolute;right:-12cqw;top:6cqw;width:12cqw;height:16cqw;border:3.4cqw solid var(--b-paper);border-left:0;border-radius:0 9cqw 9cqw 0;}
+  .story .cup:before{content:"";position:absolute;left:8cqw;right:8cqw;top:-10cqw;height:6cqw;border-radius:99px;background:var(--b-acc);opacity:.55;}
+  .story .cap{margin-top:9cqw;font-size:11cqw;text-align:center;}
+  .story .cap mark{-webkit-box-decoration-break:clone;box-decoration-break:clone;background:var(--b-acc);color:var(--b-bg);padding:0 1.6cqw;border-radius:2cqw;}
+  .story .sc{margin:6cqw auto 2cqw;background:var(--b-paper);color:var(--b-bg);font-weight:800;font-size:5.6cqw;border-radius:99px;padding:2.6cqw 7cqw;white-space:nowrap;}
+  .cut{margin-top:12px;background:#151312;border-radius:14px;padding:10px 12px 12px;font-family:'JetBrains Mono',monospace;font-size:10px;color:#A39D95;}
+  .cut .row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;}
+  .cut .trk{display:flex;gap:3px;margin-top:8px;height:22px;}
+  .cut .trk i{border-radius:4px;}
+  .cut .trk.t2{height:12px;margin-top:4px;}
+  /* website section */
+  .web{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .wbar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;}
+  .wbar i{width:9px;height:9px;border-radius:50%;background:#DAD7D0;flex:none;}
+  .wbar span{margin-left:10px;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);background:#fff;border:1px solid #ECEAE5;border-radius:99px;padding:2px 12px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-width:0;}
+  .wpage{container-type:inline-size;background:var(--b-paper);}
+  .wp{padding:0 5cqw 5cqw;}
+  .wnav{display:flex;align-items:center;justify-content:space-between;padding:3.6cqw 0;gap:3cqw;}
+  .wnav .lg{font-size:4cqw;color:var(--b-bg);}
+  .wnav .lk{display:flex;gap:3.4cqw;font-size:1.9cqw;color:var(--b-bg);font-weight:600;}
+  .wnav .ob{background:var(--b-bg);color:var(--b-paper);font-size:1.9cqw;font-weight:700;border-radius:99px;padding:1.2cqw 3cqw;}
+  .whero{display:grid;grid-template-columns:1.2fr 1fr;gap:4cqw;align-items:center;padding:3cqw 0 4cqw;}
+  .whero small{font-family:'JetBrains Mono',monospace;font-size:1.7cqw;letter-spacing:.14em;color:var(--b-soft);}
+  .whero .bh{font-size:6.8cqw;color:var(--b-bg);margin-top:1.6cqw;}
+  .whero p{font-size:2.1cqw;color:var(--b-soft);margin-top:2.2cqw;line-height:1.5;max-width:40ch;}
+  .whero .bt{display:flex;gap:1.6cqw;margin-top:3cqw;flex-wrap:wrap;}
+  .whero .bt span{font-size:1.9cqw;font-weight:700;border-radius:99px;padding:1.3cqw 3cqw;border:1.5px solid var(--b-bg);color:var(--b-bg);white-space:nowrap;}
+  .whero .bt span.p{background:var(--b-acc);border-color:var(--b-acc);}
+  .whero .vis{position:relative;height:34cqw;border-radius:2.4cqw;background:var(--b-bg);overflow:hidden;display:flex;align-items:center;justify-content:center;}
+  .whero .vis .disc{position:absolute;width:30cqw;height:30cqw;border-radius:50%;background:var(--b-acc);left:50%;top:50%;transform:translate(-50%,-50%);opacity:.95;}
+  .whero .vis .bag{z-index:1;width:14cqw;height:20cqw;background:var(--b-paper);}
+  .whero .vis .bag span{background:var(--b-bg);color:var(--b-paper);}
+  .wfeat{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;}
+  .wfeat div{background:#fff;border:1px solid var(--b-line);border-radius:1.8cqw;padding:2.2cqw 2.4cqw;}
+  .wfeat b{display:block;font-size:2.1cqw;font-weight:800;color:var(--b-bg);}
+  .wfeat span{display:block;font-size:1.7cqw;color:var(--b-soft);margin-top:.6cqw;line-height:1.35;}
+  .spec{display:flex;flex-wrap:wrap;gap:6px;padding:10px 14px;border-top:1px solid #ECEAE5;}
+  .spec span{font-family:'JetBrains Mono',monospace;font-size:9.5px;padding:2px 8px;border-radius:999px;background:#E6E6FF;color:var(--blue);}
+  .spec span.g{background:#E3F2E7;color:#2C7540;}
+  @container (max-width:520px){
+    .whero{grid-template-columns:1fr;}
+    .whero .bh{font-size:10cqw;}
+    .whero small{font-size:2.8cqw;}
+    .whero p{font-size:3.6cqw;}
+    .whero .bt span,.wnav .ob{font-size:3.2cqw;padding:2cqw 4.4cqw;}
+    .whero .vis{height:46cqw;}
+    .wnav .lk{display:none;}
+    .wnav .lg{font-size:6.4cqw;}
+    .wfeat{grid-template-columns:1fr;}
+    .wfeat b{font-size:3.6cqw;}
+    .wfeat span{font-size:3cqw;}
+    .wfeat div{padding:3cqw 3.6cqw;border-radius:2.6cqw;}
+  }
+  /* second brand row */
+  .trio{display:grid;grid-template-columns:2.31fr 1fr .5625fr;gap:14px;align-items:start;}
+  .trio>div{min-width:0;}
+  .trio .em .in{border-radius:16px;}
+  .kitnote{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;}
+  .kitnote span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 10px;border-radius:999px;background:#fff;border:1px solid rgba(10,10,10,.1);color:var(--ink-soft);}
+  .kitnote span b{color:var(--ink);font-weight:700;}
+  /* ClickUp board */
+  .cu{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .cubar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .cubar b{font-size:14px;font-weight:800;}
+  .cubar .vw{display:flex;gap:6px;}
+  .cubar .vw span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 9px;border-radius:7px;color:var(--muted);border:1px solid #ECEAE5;}
+  .cubar .vw span.on{background:#7B68EE;color:#fff;border-color:#7B68EE;}
+  .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:14px;background:#F6F5F2;}
+  .col{min-width:0;}
+  .col .ch{display:flex;align-items:center;gap:7px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:9px;}
+  .col .ch i{width:9px;height:9px;border-radius:3px;flex:none;}
+  .col .ch em{font-style:normal;margin-left:auto;color:var(--muted);}
+  .tk{background:#fff;border:1px solid #E6E3DC;border-radius:10px;padding:10px 11px;margin-bottom:8px;}
+  .tk .bt{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:700;letter-spacing:.05em;padding:1px 7px;border-radius:999px;}
+  .bt.a{background:#FBE3D6;color:#9A3F10;}
+  .bt.b{background:#DDE6DA;color:#23392F;}
+  .bt.c{background:#E6E6FF;color:var(--blue);}
+  .tk b{display:block;font-size:12.5px;font-weight:700;line-height:1.3;margin-top:6px;}
+  .tk .mt{display:flex;justify-content:space-between;align-items:center;gap:6px;margin-top:8px;font-family:'JetBrains Mono',monospace;font-size:9.5px;color:var(--muted);}
+  .tk .mt .u{width:18px;height:18px;border-radius:50%;background:var(--ink);color:var(--cream);font-family:'Inter',sans-serif;font-weight:900;font-size:9px;display:flex;align-items:center;justify-content:center;flex:none;}
+  .tk .mt .u span{color:var(--yellow);}
+  .tk .cm{margin-top:7px;font-size:11px;color:var(--ink-soft);background:#FAF9F6;border-radius:6px;padding:5px 7px;line-height:1.35;}
+
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;line-height:1.15;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide b{color:var(--cream);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .note{margin-top:28px;font-size:15px;color:var(--muted);max-width:820px;}
+  .note b{color:var(--ink);font-weight:600;}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .close .cta{margin-top:40px;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .ask{grid-template-columns:1fr 1fr;}
+    .pains,.get,.yes,.tiers,.ms{grid-template-columns:1fr;}
+    .yes .wide{grid-column:auto;}
+    .tier.feat{transform:none;}
+    .tier .who{min-height:0;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+    .cols{grid-template-columns:1fr 1fr;}
+  }
+  @media(max-width:700px){
+    .trio{grid-template-columns:1.78fr 1fr;}
+    .trio>div:first-child{grid-column:1 / -1;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.ask>div{padding:26px;}
+    .tier{padding:28px 26px;}
+    .roinote{padding:28px;}
+    .topbar .pill.client{white-space:normal;text-align:center;}
+    .ask{grid-template-columns:1fr;}
+    .kgrid{grid-template-columns:1fr;}
+    .kgrid>div:nth-child(odd){border-right:0;}
+    .cols{gap:8px;padding:10px;}
+    .tk{padding:9px;}
+    .duo{gap:10px;}
+    .f2{display:none;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .tiers{grid-template-columns:repeat(3,1fr)!important;}
+    .pains,.yes{grid-template-columns:repeat(2,1fr)!important;}
+    .ms,.get{grid-template-columns:repeat(3,1fr)!important;}
+    .ask,.cols{grid-template-columns:repeat(4,1fr)!important;}
+    .samples{grid-template-columns:1.1fr 1fr!important;}
+    .trio{grid-template-columns:2.31fr 1fr .5625fr!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .tier.feat{transform:none;}
+    section{padding:34px 0;break-inside:avoid;}
+    .tier,.find,.roinote,.kit,.mail,.web,.cu,.get>div,.yes>div,.ask>div,.ms>div{break-inside:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+
+  /* CB MOCKUPS (clothing brand) */
+  .cb-wrap{display:grid;grid-template-columns:1.35fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .cb-wrap>div{min-width:0;}
+  .cb-full{grid-column:1 / -1;}
+  .cb-board{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+  .cb-board>div{min-width:0;}
+  .cb-tile{border-radius:18px;overflow:hidden;border:1px solid rgba(10,10,10,.1);aspect-ratio:4/3;}
+  .cb-tile.cb-sq{aspect-ratio:1/1;}
+  .cb-tile.cb-box{aspect-ratio:16/10;}
+  .cb-tile svg{display:block;width:100%;height:100%;}
+  .cb-tcap{font-size:13px;color:var(--ink-soft);margin-top:10px;line-height:1.4;}
+  .cb-tcap b{color:var(--ink);font-weight:700;}
+  .cb-spec{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;display:grid;grid-template-columns:1.25fr 1fr;}
+  .cb-spec>div{padding:24px;min-width:0;}
+  .cb-spec>div:first-child{border-right:1px solid #ECEAE5;}
+  .cb-kk{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;display:block;}
+  .cb-sws{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;}
+  .cb-sws>div{min-width:0;}
+  .cb-sws i{display:block;aspect-ratio:1/1.1;border-radius:10px;border:1px solid rgba(10,10,10,.08);}
+  .cb-sws b{display:block;font-size:12px;font-weight:700;margin-top:7px;line-height:1.2;}
+  .cb-sws small{display:block;font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--muted);line-height:1.45;overflow-wrap:anywhere;}
+  .cb-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px;}
+  .cb-chips span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 10px;border-radius:999px;background:var(--card);color:var(--ink-soft);}
+  .cb-chips span b{color:var(--ink);font-weight:700;}
+  .cb-aa{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;}
+  .cb-aa .cb-a1{font-weight:900;font-size:62px;letter-spacing:-.04em;line-height:1;color:#17161A;}
+  .cb-aa .cb-a2{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:62px;line-height:1;color:#B5553C;}
+  .cb-tl{font-size:12.5px;color:var(--ink-soft);margin-top:8px;line-height:1.4;}
+  .cb-tl b{color:var(--ink);font-weight:700;}
+  .cb-sample{margin-top:14px;padding-top:14px;border-top:1px solid #ECEAE5;}
+  .cb-sample .cb-h{font-weight:900;font-size:22px;letter-spacing:.08em;line-height:1.1;color:#17161A;}
+  .cb-sample .cb-p{font-size:13px;color:var(--ink-soft);margin-top:6px;line-height:1.5;}
+  .cb-apps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+  .cb-apps>div{min-width:0;}
+  .cb-phone{container-type:inline-size;max-width:300px;margin:0 auto;}
+  .cb-phone .cb-in{aspect-ratio:9/17;background:#fff;border:2.6cqw solid #0A0A0A;border-radius:11cqw;overflow:hidden;display:flex;flex-direction:column;}
+  .cb-phone .cb-top{display:flex;align-items:center;gap:3cqw;padding:7cqw 5cqw 3.5cqw;}
+  .cb-phone .cb-av{width:9cqw;height:9cqw;border-radius:50%;background:#17161A;color:#EFE9DD;display:flex;align-items:center;justify-content:center;font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:4.6cqw;flex:none;}
+  .cb-phone .cb-top b{font-size:4.2cqw;font-weight:700;line-height:1.1;display:block;}
+  .cb-phone .cb-top small{font-size:3.2cqw;color:var(--muted);display:block;line-height:1.2;}
+  .cb-phone .cb-art{aspect-ratio:1/1;background:#B5553C;color:#EFE9DD;padding:7cqw;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;flex:none;}
+  .cb-phone .cb-art:before{content:"";position:absolute;width:70cqw;height:70cqw;border-radius:50%;border:1px solid rgba(239,233,221,.45);right:-28cqw;bottom:-26cqw;}
+  .cb-phone .cb-art small{font-family:'JetBrains Mono',monospace;font-size:3.2cqw;letter-spacing:.14em;}
+  .cb-phone .cb-art .cb-big{font-weight:900;font-size:19cqw;letter-spacing:-.04em;line-height:.9;}
+  .cb-phone .cb-art .cb-big em{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-style:italic;letter-spacing:-.01em;}
+  .cb-phone .cb-art .cb-ft{display:flex;justify-content:space-between;align-items:center;font-weight:900;font-size:3.6cqw;letter-spacing:.2em;position:relative;}
+  .cb-phone .cb-act{display:flex;gap:3.4cqw;padding:3.6cqw 5cqw 2cqw;}
+  .cb-phone .cb-act i{width:5cqw;height:5cqw;border-radius:50%;border:.5cqw solid #0A0A0A;display:block;}
+  .cb-phone .cb-txt{padding:0 5cqw;font-size:3.5cqw;line-height:1.45;color:var(--ink-soft);}
+  .cb-phone .cb-txt b{color:var(--ink);font-weight:700;}
+  .close .pill{white-space:normal;text-align:center;}
+  .pains .find.cb-full{grid-column:1 / -1;}
+  @media(max-width:900px){
+    .cb-wrap{grid-template-columns:1fr;}
+    .cb-board,.cb-apps{grid-template-columns:1fr;}
+    .cb-spec{grid-template-columns:1fr;}
+    .cb-spec>div:first-child{border-right:0;border-bottom:1px solid #ECEAE5;}
+    .pains .find.cb-full{grid-column:auto;}
+  }
+  @media(max-width:600px){
+    .cb-spec>div{padding:18px;}
+    .cb-sws{gap:5px;}
+    .cb-sws b{font-size:10.5px;}
+    .cb-sws small{font-size:8px;}
+    .cb-aa .cb-a1,.cb-aa .cb-a2{font-size:48px;}
+  }
+  @media print{
+    .cb-wrap{grid-template-columns:1.35fr 1fr!important;}
+    .cb-board,.cb-apps{grid-template-columns:repeat(3,1fr)!important;}
+    .cb-spec{grid-template-columns:1.25fr 1fr!important;}
+    .cb-tile,.cb-spec,.cb-phone{break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Available to start this week</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Proposal for Ayan Khan · Brand Design for a Clothing Brand</span>
+    <h1>A clothing brand<br>lives on fabric.<br>Get a <span class="serif blue">brand system</span>,<br>that <span class="serif coral">holds on every label</span>.</h1>
+    <p class="subhead">Hi Ayan. You asked for <strong>a cohesive visual identity</strong> for your clothing brand, with a colour palette and typography. On clothing, the identity has to work at the size of <strong>a woven neck label, a hang tag and an embroidered chest mark</strong>, not only on a screen. So I design it as one system: three logo marks, colours with fabric-friendly codes, a type system, and the label, tag, mailer and social templates that prove it works together. You see <strong>three routes before anything is polished</strong>.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">See the identity mockups</a>
+      <a class="pill ghost" href="#invest">See the three options</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">3</div><div class="l">identity routes to choose from in milestone 1, before any polishing</div></div>
+    <div class="stat"><div class="n">3</div><div class="l">logo marks in the suite: primary, secondary and a monogram for labels and embroidery</div></div>
+    <div class="stat"><div class="n">6</div><div class="l">editable social templates on the recommended option, so every drop looks like you</div></div>
+    <div class="stat"><div class="n">$900</div><div class="l">for the recommended Brand System, inside your US$500 to 1,000 budget</div></div>
+  </div>
+
+  <div class="divider"><span>LOGO · COLOUR · TYPE · LABEL · TAG · MAILER · SOCIAL</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Your problem</span>
+    <h2>One brand, <span class="serif coral">many surfaces</span>, no rules yet.</h2>
+    <div class="quote">
+      <p>"I need a cohesive visual identity that represents the brand effectively."</p>
+      <span>Your post, Behance · Brand Design for a Clothing Brand</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Pain 01</div>
+        <h3>A logo that works on a screen can fail on fabric</h3>
+        <p>A clothing logo ends up on a woven label about two centimetres tall, a hang tag and an embroidered chest mark. Thin lines and small details that look fine on a screen fill in or break up when they are woven or stitched.</p>
+        <div class="cost">Cost today: <b>a logo redrawn later</b>, when the first labels or samples show it does not hold at small sizes.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 02</div>
+        <h3>Colours and fonts picked one piece at a time</h3>
+        <p>You asked for "Core visual branding assets, including color palette and typography". Without a set palette and type system, each drop, post and package gets its own choices and they stop matching.</p>
+        <div class="cost">Cost today: <b>every drop looks like a different brand</b>, so customers do not recognise yours when they see it again.</div>
+      </div>
+      <div class="find cb-full">
+        <div class="k">Pain 03</div>
+        <h3>A pretty logo with no rules is not an identity</h3>
+        <p>Your post is short, and that is fine. The risk with a short brief is a designer who guesses the direction, polishes one logo and hands it over with nothing that says how to use it. You asked for "Cohesive brand identity for the clothing brand", and cohesive needs rules.</p>
+        <div class="cost">Cost today: <b>a budget spent on one file</b>, with the label, tag, packaging and social look still to be worked out.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · The fix</span>
+    <h2>One pain, <span class="serif blue">one answer</span>, no extras.</h2>
+    <div class="fix">
+      <div class="frow h"><div>What hurts</div><div></div><div>What removes it</div></div>
+      <div class="frow"><div class="p">Logo fails on fabric<small>Pain 01</small></div><div class="ar">→</div><div class="s"><b>A logo suite built for small sizes.</b> A primary wordmark, a secondary lockup and a monogram drawn for labels and embroidery. Each mark is checked at label size and shown on a woven label, a hang tag and a chest mark before you sign it off.</div></div>
+      <div class="frow"><div class="p">Colours and fonts drift<small>Pain 02</small></div><div class="ar">→</div><div class="s"><b>One palette, one type system.</b> Each colour comes with HEX, RGB and CMYK codes and Pantone suggestions for fabric and print. The type system sets a headline font, a body font and the sizes to use, so every drop starts from the same choices.</div></div>
+      <div class="frow"><div class="p">Pretty logo, no rules<small>Pain 03</small></div><div class="ar">→</div><div class="s"><b>A short brief and three routes first.</b> Milestone 1 is a short written brief (name, customer, style, price point) and three different identity routes. You choose one before any polishing. The work ends with a brand guide PDF that says how everything is used.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>ONE SYSTEM · EVERY SURFACE</span></div>
+
+  <section id="result">
+    <span class="label">04 · The end result</span>
+    <h2>What the system looks like, <span class="serif blue">in use</span>.</h2>
+    <p class="lede">Everything below is a <strong>concept drawn for this proposal</strong>. "YOUR BRAND" is a placeholder, because your post does not name the brand. Your real name, style and customer are set in the milestone 1 brief, and the colours and type here are <strong>one example direction, not a decision</strong>.</p>
+
+    <div class="cb-wrap">
+      <div class="cb-full">
+        <div class="mockcap">Logo suite · three marks, one family</div>
+        <div class="cb-board">
+          <div>
+            <div class="cb-tile">
+              <svg viewBox="0 0 400 300" role="img" aria-label="Primary wordmark, placeholder name">
+                <rect width="400" height="300" fill="#EFE9DD"/>
+                <text x="200" y="162" text-anchor="middle" font-family="Inter,sans-serif" font-weight="900" font-size="42" fill="#17161A" textLength="290" lengthAdjust="spacing">YOUR BRAND</text>
+                <text x="200" y="196" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#7B7770" textLength="230" lengthAdjust="spacing">PLACEHOLDER NAME · SET IN M1</text>
+              </svg>
+            </div>
+            <p class="cb-tcap"><b>Primary wordmark.</b> Website header, packaging and the main hang tag face.</p>
+          </div>
+          <div>
+            <div class="cb-tile">
+              <svg viewBox="0 0 400 300" role="img" aria-label="Secondary stacked lockup">
+                <rect width="400" height="300" fill="#17161A"/>
+                <text x="200" y="138" text-anchor="middle" font-family="Instrument Serif,Georgia,serif" font-style="italic" font-size="64" fill="#EFE9DD">Your</text>
+                <line x1="140" y1="158" x2="260" y2="158" stroke="#B5553C" stroke-width="2"/>
+                <text x="200" y="196" text-anchor="middle" font-family="Inter,sans-serif" font-weight="900" font-size="28" fill="#EFE9DD" textLength="150" lengthAdjust="spacing">BRAND</text>
+                <text x="200" y="226" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#D3C3A5" textLength="110" lengthAdjust="spacing">CLOTHING</text>
+              </svg>
+            </div>
+            <p class="cb-tcap"><b>Secondary lockup.</b> Stacked version for square spaces, stickers and social.</p>
+          </div>
+          <div>
+            <div class="cb-tile">
+              <svg viewBox="0 0 400 300" role="img" aria-label="Monogram in a circle">
+                <rect width="400" height="300" fill="#B5553C"/>
+                <circle cx="200" cy="150" r="84" fill="none" stroke="#EFE9DD" stroke-width="3"/>
+                <circle cx="200" cy="150" r="74" fill="none" stroke="#EFE9DD" stroke-width="1"/>
+                <text x="200" y="176" text-anchor="middle" font-family="Instrument Serif,Georgia,serif" font-style="italic" font-size="84" fill="#EFE9DD">YB</text>
+              </svg>
+            </div>
+            <p class="cb-tcap"><b>Monogram.</b> Drawn for woven labels, embroidery, buttons and profile pictures.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="cb-full">
+        <div class="mockcap">Colour palette and type specimen · example direction</div>
+        <div class="cb-spec">
+          <div>
+            <span class="cb-kk">Colour · with codes for screen, print and fabric</span>
+            <div class="cb-sws">
+              <div><i style="background:#17161A"></i><b>Ink</b><small>#17161A<br>23 22 26</small></div>
+              <div><i style="background:#EFE9DD"></i><b>Bone</b><small>#EFE9DD<br>239 233 221</small></div>
+              <div><i style="background:#B5553C"></i><b>Clay</b><small>#B5553C<br>181 85 60</small></div>
+              <div><i style="background:#5B6145"></i><b>Olive</b><small>#5B6145<br>91 97 69</small></div>
+              <div><i style="background:#D3C3A5"></i><b>Sand</b><small>#D3C3A5<br>211 195 165</small></div>
+            </div>
+            <div class="cb-chips"><span><b>HEX + RGB</b> for screens</span><span><b>CMYK</b> for tags and packaging</span><span><b>Pantone suggestions</b> for fabric and thread</span></div>
+          </div>
+          <div>
+            <span class="cb-kk">Typography · two fonts, set sizes</span>
+            <div class="cb-aa"><span class="cb-a1">Aa</span><span class="cb-a2">Aa</span></div>
+            <div class="cb-tl"><b>Headline</b> heavy sans, wide tracking, capitals</div>
+            <div class="cb-tl"><b>Accent</b> italic serif for drop names and quotes</div>
+            <div class="cb-sample"><div class="cb-h">DROP 01 IS HERE</div><div class="cb-p">Body text in a clean sans at 16px, used on the website, care cards and captions.</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cb-full">
+        <div class="mockcap">Apparel applications · where the marks get tested</div>
+        <div class="cb-apps">
+          <div>
+            <div class="cb-tile cb-sq">
+              <svg viewBox="0 0 300 300" role="img" aria-label="Woven neck label">
+                <rect width="300" height="300" fill="#D3C3A5"/>
+                <path d="M0 0 H300 V70 Q150 130 0 70 Z" fill="#C4B292"/>
+                <rect x="62" y="98" width="176" height="112" rx="4" fill="#17161A"/>
+                <line x1="74" y1="104" x2="74" y2="204" stroke="#EFE9DD" stroke-width="1.5" stroke-dasharray="5 4"/>
+                <line x1="226" y1="104" x2="226" y2="204" stroke="#EFE9DD" stroke-width="1.5" stroke-dasharray="5 4"/>
+                <text x="150" y="152" text-anchor="middle" font-family="Inter,sans-serif" font-weight="900" font-size="18" fill="#EFE9DD" textLength="118" lengthAdjust="spacing">YOUR BRAND</text>
+                <line x1="130" y1="166" x2="170" y2="166" stroke="#B5553C" stroke-width="1.5"/>
+                <text x="150" y="188" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" fill="#D3C3A5">M</text>
+              </svg>
+            </div>
+            <p class="cb-tcap"><b>Woven neck label.</b> The wordmark at its smallest, with the size mark.</p>
+          </div>
+          <div>
+            <div class="cb-tile cb-sq">
+              <svg viewBox="0 0 300 300" role="img" aria-label="Hang tag with string">
+                <rect width="300" height="300" fill="#5B6145"/>
+                <g transform="rotate(-6 150 160)">
+                  <path d="M150 78 C150 40 196 22 226 -14" fill="none" stroke="#EFE9DD" stroke-width="1.5"/>
+                  <path d="M150 78 C142 44 176 16 206 -14" fill="none" stroke="#EFE9DD" stroke-width="1.5"/>
+                  <rect x="94" y="56" width="112" height="204" rx="8" fill="#EFE9DD"/>
+                  <circle cx="150" cy="78" r="6" fill="#5B6145"/>
+                  <circle cx="150" cy="140" r="27" fill="none" stroke="#17161A" stroke-width="1.5"/>
+                  <text x="150" y="150" text-anchor="middle" font-family="Instrument Serif,Georgia,serif" font-style="italic" font-size="28" fill="#17161A">YB</text>
+                  <text x="150" y="196" text-anchor="middle" font-family="Inter,sans-serif" font-weight="900" font-size="11" fill="#17161A" textLength="80" lengthAdjust="spacing">YOUR BRAND</text>
+                  <line x1="112" y1="210" x2="188" y2="210" stroke="#17161A" stroke-width="1"/>
+                  <text x="150" y="228" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="7" fill="#4A4A4A" textLength="76" lengthAdjust="spacing">STYLE 001 · SIZE M</text>
+                </g>
+              </svg>
+            </div>
+            <p class="cb-tcap"><b>Hang tag.</b> Monogram on the front, style and size on the same grid.</p>
+          </div>
+          <div>
+            <div class="cb-tile cb-sq">
+              <svg viewBox="0 0 300 300" role="img" aria-label="T-shirt with chest monogram">
+                <rect width="300" height="300" fill="#EFE9DD"/>
+                <path d="M110 40 L60 58 L22 100 L54 132 L78 112 L78 262 L222 262 L222 112 L246 132 L278 100 L240 58 L190 40 Q150 72 110 40 Z" fill="#17161A"/>
+                <path d="M104 39 Q150 82 196 39" fill="none" stroke="#3A383F" stroke-width="5"/>
+                <circle cx="188" cy="116" r="14" fill="none" stroke="#EFE9DD" stroke-width="1.5"/>
+                <text x="188" y="121" text-anchor="middle" font-family="Instrument Serif,Georgia,serif" font-style="italic" font-size="14" fill="#EFE9DD">YB</text>
+              </svg>
+            </div>
+            <p class="cb-tcap"><b>Chest monogram.</b> Simple enough to embroider or print at 3 cm.</p>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="mockcap">Mailer and shipping sticker</div>
+        <div class="cb-tile cb-box">
+          <svg viewBox="0 0 480 300" role="img" aria-label="Mailer box with sticker">
+            <rect width="480" height="300" fill="#E4DCCB"/>
+            <ellipse cx="235" cy="262" rx="190" ry="12" fill="#17161A" opacity=".08"/>
+            <polygon points="80,140 140,95 380,95 320,140" fill="#D8B98F"/>
+            <polygon points="320,140 380,95 380,210 320,255" fill="#B08E63"/>
+            <rect x="80" y="140" width="240" height="115" fill="#C8A67A"/>
+            <polygon points="188,140 248,95 276,95 216,140" fill="#EFE9DD" opacity=".75"/>
+            <ellipse cx="232" cy="118" rx="22" ry="9" fill="#B5553C"/>
+            <text x="200" y="206" text-anchor="middle" font-family="Inter,sans-serif" font-weight="900" font-size="22" fill="#17161A" textLength="150" lengthAdjust="spacing">YOUR BRAND</text>
+            <circle cx="398" cy="212" r="54" fill="#B5553C"/>
+            <circle cx="398" cy="212" r="46" fill="none" stroke="#EFE9DD" stroke-width="1"/>
+            <text x="398" y="222" text-anchor="middle" font-family="Instrument Serif,Georgia,serif" font-style="italic" font-size="44" fill="#EFE9DD">YB</text>
+            <text x="398" y="243" text-anchor="middle" font-family="Inter,sans-serif" font-weight="900" font-size="7" fill="#EFE9DD" textLength="50" lengthAdjust="spacing">YOUR BRAND</text>
+          </svg>
+        </div>
+        <p class="cb-tcap"><b>Mailer and sticker.</b> The wordmark on the box, the monogram as the seal. The same two marks, so the parcel matches the label inside.</p>
+        <div class="cb-chips"><span><b>Files:</b> SVG, PDF, PNG</span><span><b>Guide:</b> brand guide PDF</span><span><b>Templates:</b> 6 editable social posts</span></div>
+      </div>
+
+      <div>
+        <div class="mockcap">Drop announcement · social template</div>
+        <div class="cb-phone">
+          <div class="cb-in">
+            <div class="cb-top"><span class="cb-av">YB</span><div><b>yourbrand</b><small>Placeholder account</small></div></div>
+            <div class="cb-art">
+              <small>NEW DROP</small>
+              <div class="cb-big">Drop <em>01</em></div>
+              <div class="cb-ft"><span>YOUR BRAND</span><span>DATE HERE</span></div>
+            </div>
+            <div class="cb-act"><i></i><i></i><i></i></div>
+            <div class="cb-txt"><b>yourbrand</b> Drop 01 lands this week. Change the name, date and photo, and the post stays on brand.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="roi">
+      <div class="rrow h"><div>What changes</div><div>Logo only</div><div>Brand system</div></div>
+      <div class="rrow"><div class="m">The logo at label size<small>Woven label, embroidery, hang tag</small></div><div class="rv was">Untested</div><div class="rv now">3 marks<span>EACH CHECKED SMALL BEFORE SIGN-OFF</span></div></div>
+      <div class="rrow"><div class="m">Colour on fabric and print<small>Thread, labels, tags, packaging</small></div><div class="rv was">HEX only</div><div class="rv now">4 codes<span>HEX, RGB, CMYK, PANTONE SUGGESTIONS</span></div></div>
+      <div class="rrow"><div class="m">Fonts across the brand<small>Website, tags, posts, care cards</small></div><div class="rv was">Ad hoc</div><div class="rv now">1 system<span>HEADLINE, BODY AND SET SIZES</span></div></div>
+      <div class="rrow"><div class="m">A new drop post<small>Announcement, restock, lookbook teaser</small></div><div class="rv was">Blank file</div><div class="rv now">Template<span>6 EDITABLE LAYOUTS, ALREADY ON BRAND</span></div></div>
+      <div class="rrow"><div class="m">Briefing a printer or label maker<small>What you send them</small></div><div class="rv was">A PNG</div><div class="rv now">Guide PDF<span>MARKS, CODES, SIZES AND SPACING</span></div></div>
+    </div>
+    <div class="roinote">
+      <div class="k">The maths against your own budget</div>
+      <p>You posted <b>US$500 to 1,000</b>. The recommended Brand System is <b>$900</b>, inside that range. It covers both lines of your post, the <b>cohesive identity</b> and the <b>colour palette and typography</b>, and it adds the pieces a clothing brand needs straight after: a label, a hang tag, a mailer sticker, six social templates and a guide. If you only need the mark, palette and type for now, the Mark option is <b>$450</b>.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">You get 01</div><b>A logo suite that works small</b><p>Primary wordmark, secondary lockup and monogram, delivered as vector and PNG files in dark, light and single-colour versions.</p></div>
+      <div><div class="k">You get 02</div><b>Colour and type with codes</b><p>A palette with HEX, RGB, CMYK and Pantone suggestions, plus a type system with the fonts, sizes and where each is used.</p></div>
+      <div><div class="k">You get 03</div><b>Proof it works together</b><p>Woven label, hang tag and mailer sticker mockups, six editable social templates and a brand guide PDF you can send to any supplier.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · How the work runs</span>
+    <h2>Three milestones, about <span class="serif blue">three weeks</span>.</h2>
+    <p class="lede">Timings below are for the recommended option and assume feedback within two days at each step. <strong>You approve each milestone before the next one starts.</strong></p>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Days 1 to 4 · short brief and three routes</h3>
+        <p>I send a short set of questions. Your answers become a one-page brief, and I design three different identity routes from it.</p>
+        <ul>
+          <li><b>One-page brief</b>: brand name, customer, style, price point, brands you like and dislike</li>
+          <li><b>Three routes</b>, each with a wordmark idea, a colour direction and a type direction</li>
+          <li><b>Each route shown small</b>, on a label and a tag, so you judge it where it will live</li>
+          <li><b>You choose one route</b>, or ask for one round of changes to get there</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Days 5 to 10 · logo suite, palette and type</h3>
+        <p>The chosen route is drawn properly and turned into the core system.</p>
+        <ul>
+          <li><b>Logo suite</b>: primary, secondary and monogram, in dark, light and single-colour versions</li>
+          <li><b>Colour palette</b> with HEX, RGB, CMYK and Pantone suggestions</li>
+          <li><b>Typography system</b>: headline and body fonts, sizes and usage</li>
+          <li><b>Two rounds of changes</b> on the chosen route</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>Days 11 to 15 · applications, templates and guide</h3>
+        <p>The system is applied to the things your customer touches, then packed for handover.</p>
+        <ul>
+          <li><b>Woven label, hang tag and shipping sticker/mailer</b> mockups</li>
+          <li><b>Six editable social templates</b> for drops, restocks and announcements</li>
+          <li><b>Brand guide PDF</b>: marks, codes, type, spacing, do and do-not</li>
+          <li><b>Bonus</b>: three T-shirt graphic concepts in the new brand style</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>BRIEF · ROUTES · SYSTEM · HANDOVER</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Why this is an easy yes</span>
+    <h2>Low risk by <span class="serif blue">design</span>, not by promise.</h2>
+    <div class="yes">
+      <div><div class="k">The value maths</div><b>The whole system, inside your range</b><p>At $900 you get the identity you asked for and the label, tag, sticker, templates and guide that come next. Each of those is designed once here, from the same marks, not bought one by one later.</p></div>
+      <div><div class="k">What you keep</div><b>Every file, in your hands</b><p>Vector logo files, PNG exports, the colour codes, the editable templates and the guide PDF are yours at handover. Any designer, printer or label maker can work from them without me.</p></div>
+      <div><div class="k">The milestone order</div><b>$270 shows you three routes first</b><p>The first milestone is the brief and three routes. You see the direction on a label and a tag before the larger part of the budget is released, so nothing is polished on a guess.</p></div>
+      <div><div class="k">The stop rule</div><b>No route fits, you stop there</b><p>If none of the three routes is right after one round of changes, you stop after milestone 1. You keep the brief and the routes, and nothing more is due.</p></div>
+      <div><div class="k">Real proof</div><b>Apparel samples you can open now</b><p>A linen fashion collection sample with flats and a tech pack: <a href="https://www.denvernocode.com/p/the-long-afternoon.html" target="_blank" rel="noopener" style="color:var(--blue)">The Long Afternoon</a>. A kids apparel character system sample: <a href="https://www.denvernocode.com/p/fariha-kids-apparel.html" target="_blank" rel="noopener" style="color:var(--blue)">Fariha kids apparel</a>. Both are samples, not manufactured ranges. Brand work sits among 47 projects on behance.net/emeraldjnr.</p></div>
+      <div><div class="k">How I work</div><b>AI-assisted, vector finished</b><p>Your post is tagged AI-assisted. I use AI tools to explore directions quickly in milestone 1. The final marks are drawn as clean vector files, so they scale from a label to a shop sign.</p></div>
+      <div class="wide"><div class="k">Bonus on the recommended option</div><b>Three T-shirt graphic concepts, free</b><p>Pick the Brand System and at handover you also get three T-shirt graphic concepts in the new brand style, built from your marks, colours and type. They are a starting point for your first drop and yours to keep.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Investment</span>
+    <h2>Three ways to build it. <span class="serif coral">Most people pick the middle.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Option 01</div>
+        <h3>Mark</h3>
+        <div class="who">The logo, colours and fonts, without the applications or the guide.</div>
+        <div class="amt">$450</div>
+        <div class="cur">USD · fixed price</div>
+        <ul>
+          <li>Primary logo</li>
+          <li>Colour palette</li>
+          <li>Typography pairing</li>
+          <li>Logo files</li>
+          <li class="no">Secondary lockup and monogram</li>
+          <li class="no">Woven label, hang tag and mailer mockups</li>
+          <li class="no">Editable social templates</li>
+          <li class="no">Brand guide PDF</li>
+          <li class="no">Three T-shirt graphic concepts</li>
+        </ul>
+        <a class="btn" href="#next">Choose Mark</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Option 02 · Recommended</div>
+        <h3>Brand System</h3>
+        <div class="who">The cohesive identity in your post, tested on labels, tags, packaging and social.</div>
+        <div class="amt">$900</div>
+        <div class="cur">USD · fixed price · three milestones</div>
+        <ul>
+          <li>Logo suite: primary, secondary and a monogram for labels and embroidery</li>
+          <li>Colour palette with fabric-friendly codes: HEX, RGB, CMYK and Pantone suggestions</li>
+          <li>Typography system</li>
+          <li>Woven label mockup</li>
+          <li>Hang tag mockup</li>
+          <li>Shipping sticker/mailer mockups</li>
+          <li>6 editable social templates</li>
+          <li>Brand guide PDF</li>
+          <li>3 T-shirt graphic concepts in the new brand style (free bonus)</li>
+        </ul>
+        <a class="btn" href="#next">Choose Brand System</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Option 03</div>
+        <h3>Launch Identity</h3>
+        <div class="who">The Brand System, plus the lookbook, website hero and packaging for launch.</div>
+        <div class="amt">$1,700</div>
+        <div class="cur">USD · fixed price</div>
+        <ul>
+          <li>Everything in Brand System</li>
+          <li>12-page lookbook layout</li>
+          <li>Website homepage hero design</li>
+          <li>12 social templates</li>
+          <li>Packaging: box and tissue pattern</li>
+          <li>Pattern/monogram repeat</li>
+        </ul>
+        <a class="btn" href="#next">Choose Launch Identity</a>
+      </div>
+    </div>
+    <p class="note">The free T-shirt concepts come with the Brand System only. <b>The Brand System is released in three milestones</b>, each one after you have seen the work:</p>
+    <div class="ms">
+      <div><div class="k">MILESTONE 1 · $270</div><b>At start: brief and three routes</b><p>Short brief and three identity routes, each shown at label size. You choose one.</p></div>
+      <div><div class="k">MILESTONE 2 · $360</div><b>After the chosen route: core system</b><p>Logo suite, colour palette with codes and the typography system.</p></div>
+      <div><div class="k">MILESTONE 3 · $270</div><b>On handover: applications and guide</b><p>Label, hang tag and mailer mockups, six social templates, brand guide PDF and the three T-shirt concepts.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Next step</span>
+    <h2>Tell me the name, and I start <span class="serif" style="color:var(--yellow)">the three routes</span>.</h2>
+    <p>Reply on Behance with the option you want and the name of your brand. I send the short brief questions the same day, and <b>three identity routes</b> come back within four days of your answers.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/581039/Brand-Design-for-a-Clothing-Brand" target="_blank" rel="noopener">Reply on Behance</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Valid 14 days · All amounts in USD · Updated 6 December 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>

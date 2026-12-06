@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mercury's Not the Problem · Podcast brand proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+
+  /* END RESULT MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .samples .full{grid-column:1 / -1;}
+
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  .yes .wide b{color:var(--cream);}
+  .wrow .s{font-size:15px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+    .rq{grid-template-columns:1fr;}
+    .rq .doc{max-width:320px;}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .pains,.get,.yes,.proof,.report{grid-template-columns:1fr;}
+    .yes .wide,.pf.main{grid-column:auto;}
+    .pf .cols{grid-template-columns:1fr;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h,.prow.h,.mrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+    .prow{grid-template-columns:1fr;gap:6px;}
+    .mrow{grid-template-columns:1fr;gap:6px;}
+    .wrow{grid-template-columns:44px 1fr;gap:6px 16px;}
+    .wrow .s{grid-column:2;}
+    .rq .sig{grid-template-columns:1fr;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.pf{padding:26px;}
+    .roinote,.report{padding:28px;}
+    .erow{grid-template-columns:28px 1fr 60px;gap:12px;}
+    .erow .usd{display:none;}
+    .erow.h .usd-h{display:none;}
+    .rq{padding:18px;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .pains,.yes,.proof{grid-template-columns:repeat(2,1fr)!important;}
+    .get{grid-template-columns:repeat(3,1fr)!important;}
+    .samples{grid-template-columns:1.1fr 1fr!important;}
+    .rq{grid-template-columns:230px 1fr!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h,.prow.h,.mrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .report{grid-template-columns:1fr 1.3fr!important;}
+    section{padding:34px 0;}
+    .find,.roinote,.sl,.wd,.rq,.get>div,.yes>div,.pf,.sys,.frow,.rrow,.prow,.erow,.mrow,.wrow,.report,.close,.quote{break-inside:avoid;}
+    h2,.sub h3,.label{break-after:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  @media(max-width:900px){.tiers,.ms{grid-template-columns:1fr;}.tier.feat{transform:none;}.tier .who{min-height:0;}}
+  @media(max-width:600px){.tier{padding:28px 26px;}}
+  @media print{.tiers,.ms{grid-template-columns:repeat(3,1fr)!important;}.tier.feat{transform:none;}.tier,.ms>div{break-inside:avoid;}}
+  .ms div div{border-top:0;padding-top:0;}
+  .ask .straight div{color:var(--yellow);}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+  @media(max-width:900px){.ask{grid-template-columns:1fr 1fr;}}
+  @media(max-width:600px){.ask{grid-template-columns:1fr;}.ask div{padding:22px;}}
+  @media print{.ask{grid-template-columns:repeat(4,1fr)!important;}.ask div{break-inside:avoid;}}
+  .ask div div{background:none;padding:0;border-radius:0;}
+  .tiers + .note{margin-top:44px;}
+  h2 + .sys{margin-top:40px;}
+  .close .cta{margin-top:40px;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  @media(max-width:600px){.f2{display:none;}}
+  .note{margin-top:28px;font-size:15px;color:var(--muted);max-width:820px;}
+  .note b{color:var(--ink);font-weight:600;}
+  .close .pill{white-space:normal;text-align:center;max-width:100%;}
+  .stat .n{white-space:nowrap;}
+
+  /* ===== Mercury mockups (all classes prefixed mp-) ===== */
+  :root{--mp-navy:#0E1730;--mp-gold:#C9A24B;--mp-parch:#EFE6D0;}
+  .mp-sprite{position:absolute;width:0;height:0;overflow:hidden;}
+  .mp-top{display:grid;grid-template-columns:1.25fr .9fr;gap:28px;margin-top:50px;align-items:start;}
+  .mp-top>div{min-width:0;}
+  .mp-cover{aspect-ratio:1/1;width:100%;border-radius:18px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(10,10,10,.45);background:var(--mp-navy);}
+  .mp-cover svg,.mp-art svg,.mp-post svg,.mp-thumb svg{display:block;width:100%;height:100%;}
+  .mp-under{display:grid;grid-template-columns:auto 1fr;gap:22px;margin-top:22px;align-items:center;}
+  .mp-under>div{min-width:0;}
+  .mp-thumbs{display:flex;gap:12px;align-items:flex-end;}
+  .mp-thumb{aspect-ratio:1/1;border-radius:8px;overflow:hidden;flex:none;background:var(--mp-navy);}
+  .mp-thumb.mp-t1{width:112px;}
+  .mp-thumb.mp-t2{width:60px;border-radius:5px;}
+  .mp-sw{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;}
+  .mp-sw>div{min-width:0;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.04em;color:var(--muted);line-height:1.4;}
+  .mp-sw i{display:block;aspect-ratio:3/2;border-radius:8px;margin-bottom:6px;border:1px solid rgba(10,10,10,.12);}
+  .mp-type{margin-top:12px;font-family:'Instrument Serif',Georgia,serif;font-size:24px;line-height:1.1;color:var(--ink);}
+  .mp-type small{display:block;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.08em;color:var(--muted);margin-top:5px;}
+  .mp-ph{background:var(--ink);border-radius:42px;padding:12px;max-width:330px;margin:0 auto;box-shadow:0 30px 60px -30px rgba(10,10,10,.45);}
+  .mp-scr{background:#fff;border-radius:32px;overflow:hidden;}
+  .mp-sb{display:flex;justify-content:space-between;align-items:center;padding:10px 22px 6px;font-size:11px;font-weight:700;}
+  .mp-sb i{width:70px;height:18px;background:var(--ink);border-radius:99px;display:block;}
+  .mp-hd{display:flex;align-items:center;gap:10px;padding:8px 14px 10px;min-width:0;}
+  .mp-av{width:34px;height:34px;border-radius:50%;background:var(--mp-navy);color:var(--mp-gold);flex:none;padding:3px;}
+  .mp-av svg{display:block;width:100%;height:100%;}
+  .mp-hd b{display:block;font-size:12.5px;font-weight:700;line-height:1.2;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+  .mp-hd small{display:block;font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--muted);}
+  .mp-hd>span{min-width:0;}
+  .mp-post{aspect-ratio:4/5;width:100%;background:var(--mp-navy);}
+  .mp-act{display:flex;gap:12px;padding:11px 14px 4px;}
+  .mp-act i{width:17px;height:17px;border:1.6px solid var(--ink);border-radius:50%;display:block;}
+  .mp-act i:last-child{margin-left:auto;border-radius:3px;}
+  .mp-capt{padding:6px 14px 18px;font-size:11.5px;line-height:1.45;color:var(--ink-soft);}
+  .mp-capt b{color:var(--ink);}
+  .mp-phcap{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);text-align:center;margin-top:14px;letter-spacing:.04em;line-height:1.5;}
+  .mp-row{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:14px;}
+  .mp-row>div{min-width:0;}
+  .mp-block{margin-top:40px;}
+  .mp-tile{background:#fff;border:1px solid rgba(10,10,10,.1);border-radius:20px;padding:18px;}
+  .mp-art{width:100%;}
+  .mp-art.mp-sq{aspect-ratio:1/1;}
+  .mp-art.mp-card{aspect-ratio:7/4;}
+  .mp-tile p{margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.04em;color:var(--muted);line-height:1.5;}
+  .mp-tile p b{color:var(--ink);font-weight:700;}
+  @media(max-width:900px){
+    .mp-top,.mp-row{grid-template-columns:1fr;}
+    .mp-row .mp-tile{max-width:420px;width:100%;margin:0 auto;}
+    .mp-cover{max-width:520px;margin:0 auto;}
+  }
+  @media(max-width:600px){
+    .mp-under{grid-template-columns:1fr;}
+    .mp-ph{max-width:300px;}
+    .mp-thumb.mp-t1{width:96px;}
+  }
+  @media print{
+    .mp-top{grid-template-columns:1.25fr .9fr!important;}
+    .mp-row{grid-template-columns:repeat(3,1fr)!important;}
+    .mp-under{grid-template-columns:auto 1fr!important;}
+    .mp-cover,.mp-ph,.mp-tile,.mp-under{break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+
+<svg class="mp-sprite" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="mp-hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="5" stroke="#0E1730" stroke-width="1.6"/></pattern>
+    <clipPath id="mp-oval"><ellipse cx="70" cy="75" rx="54" ry="62"/></clipPath>
+    <path id="mp-star" d="M0 -8 L2 -2 L8 0 L2 2 L0 8 L-2 2 L-8 0 L-2 -2 Z"/>
+    <path id="mp-arc" d="M150 66 A84 84 0 1 1 149.9 66"/>
+  </defs>
+  <symbol id="mp-merc" viewBox="0 0 40 60">
+    <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M10 5 A10 10 0 0 0 30 5"/><circle cx="20" cy="26" r="10"/><line x1="20" y1="36" x2="20" y2="56"/><line x1="11" y1="47" x2="29" y2="47"/></g>
+  </symbol>
+  <symbol id="mp-mono" viewBox="0 0 100 100">
+    <g fill="none" stroke="currentColor"><circle cx="50" cy="50" r="46" stroke-width="1.6"/><circle cx="50" cy="50" r="41" stroke-width="5" stroke-dasharray="0.8 6.356"/><circle cx="50" cy="50" r="36" stroke-width=".7"/></g>
+    <text x="50" y="68" text-anchor="middle" font-family="'Instrument Serif',Georgia,serif" font-size="50" fill="currentColor">M</text>
+    <use href="#mp-star" transform="translate(50 23) scale(.5)" fill="currentColor"/>
+  </symbol>
+  <symbol id="mp-host" viewBox="0 0 140 150">
+    <ellipse cx="70" cy="75" rx="62" ry="70" fill="#0E1730" stroke="#C9A24B" stroke-width="2"/>
+    <g clip-path="url(#mp-oval)">
+      <rect x="0" y="0" width="140" height="150" fill="#1A2647"/>
+      <circle cx="70" cy="60" r="23" fill="#C9A24B"/>
+      <path d="M20 150 Q20 96 70 96 Q120 96 120 150 Z" fill="#C9A24B"/>
+      <rect x="0" y="0" width="140" height="150" fill="url(#mp-hatch)" opacity=".55"/>
+    </g>
+    <ellipse cx="70" cy="75" rx="54" ry="62" fill="none" stroke="#C9A24B" stroke-width=".8"/>
+  </symbol>
+  <symbol id="mp-cv" viewBox="0 0 600 600">
+    <rect width="600" height="600" fill="#0E1730"/>
+    <rect x="14" y="14" width="572" height="572" fill="none" stroke="#C9A24B" stroke-width="2"/>
+    <rect x="21" y="21" width="558" height="558" fill="none" stroke="#C9A24B" stroke-width=".75"/>
+    <g fill="#C9A24B"><use href="#mp-star" transform="translate(40 40) scale(.8)"/><use href="#mp-star" transform="translate(560 40) scale(.8)"/><use href="#mp-star" transform="translate(40 400) scale(.6)"/><use href="#mp-star" transform="translate(560 400) scale(.6)"/></g>
+    <text x="300" y="46" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="9.5" letter-spacing="3" fill="#C9A24B">THE REVENUE COLLECTIVE ACADEMY PRESENTS</text>
+    <g transform="translate(300 228)" fill="none" stroke="#C9A24B">
+      <circle r="172" stroke-width=".75"/>
+      <circle r="165" stroke-width="1.5"/>
+      <circle r="157" stroke-width="10" stroke-dasharray="1.2 12.5"/>
+      <circle r="149" stroke-width=".75"/>
+      <ellipse rx="149" ry="46" transform="rotate(-18)" stroke-width=".8" opacity=".4"/>
+      <ellipse rx="149" ry="46" transform="rotate(18)" stroke-width=".8" opacity=".25"/>
+      <polyline points="-112,-72 -60,-108 0,-128 62,-104 108,-80" stroke-width=".7" opacity=".55"/>
+      <polyline points="-122,58 -78,96 -20,122" stroke-width=".7" opacity=".55"/>
+      <g fill="#C9A24B" stroke="none"><use href="#mp-star" transform="translate(0 -128) scale(.7)"/><circle cx="-112" cy="-72" r="2.2"/><circle cx="-60" cy="-108" r="1.6"/><circle cx="62" cy="-104" r="1.6"/><circle cx="108" cy="-80" r="2.2"/><circle cx="-122" cy="58" r="2"/><circle cx="-78" cy="96" r="1.6"/><circle cx="-20" cy="122" r="2"/><circle cx="118" cy="64" r="1.6"/><circle cx="86" cy="100" r="1.2"/></g>
+    </g>
+    <text x="300" y="212" text-anchor="middle" font-family="'Instrument Serif',Georgia,serif" font-size="58" fill="#EFE6D0">Mercury&rsquo;s</text>
+    <text x="300" y="246" text-anchor="middle" font-family="'Instrument Serif',Georgia,serif" font-style="italic" font-size="28" fill="#C9A24B">not the</text>
+    <text x="300" y="300" text-anchor="middle" font-family="'Instrument Serif',Georgia,serif" font-size="58" fill="#EFE6D0">Problem</text>
+    <text x="300" y="338" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="9" letter-spacing="2.5" fill="#C9A24B">GTM, UNFILTERED</text>
+    <use href="#mp-host" x="38" y="420" width="124" height="133"/>
+    <use href="#mp-host" x="438" y="420" width="124" height="133"/>
+    <text x="100" y="570" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="9" letter-spacing="2" fill="#C9A24B">HOST I</text>
+    <text x="500" y="570" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="9" letter-spacing="2" fill="#C9A24B">HOST II</text>
+    <use href="#mp-merc" x="286" y="412" width="28" height="42" style="color:#C9A24B"/>
+    <line x1="230" y1="468" x2="370" y2="468" stroke="#C9A24B" stroke-width=".8"/>
+    <text x="300" y="490" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-weight="700" font-size="13" letter-spacing="3" fill="#EFE6D0">BLAME THE SYSTEM,</text>
+    <text x="300" y="510" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-weight="700" font-size="13" letter-spacing="3" fill="#EFE6D0">NOT THE STARS.</text>
+    <line x1="230" y1="524" x2="370" y2="524" stroke="#C9A24B" stroke-width=".8"/>
+    <text x="300" y="548" text-anchor="middle" font-family="'Instrument Serif',Georgia,serif" font-style="italic" font-size="15" fill="#C9A24B">how go-to-market teams really work</text>
+  </symbol>
+</svg>
+
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Available to start this week</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Proposal for The Revenue Collective Academy · Podcast brand for Mercury's Not the Problem</span>
+    <h1>Mercury's not the problem. A borrowed look is.<br>Give the show an <span class="serif blue">almanac of its own</span>,<br>that <span class="serif coral">still nods to the Academy</span>.</h1>
+    <p class="subhead">A podcast spun out of a parent brand usually ends up looking like a slide from the parent deck. This plan gives Mercury's Not the Problem <strong>one identity built as a single system</strong>: logo, cover art with your hosts, palette and type, guest episode and social templates, conference merch and print. It is drawn from <strong>antique almanacs, star charts and engraving, in gold</strong>, with the wit of the name left intact, and it is planned to land <strong>before mid-January</strong>.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">See the cover and the kit</a>
+      <a class="pill ghost" href="#invest">See the three options</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">3</div><div class="l">concept routes on one board first, so you choose the direction before anything is finished</div></div>
+    <div class="stat"><div class="n">7</div><div class="l">lines in your deliverables list, all seven covered in the recommended option</div></div>
+    <div class="stat"><div class="n">$1,950</div><div class="l">for the full identity, inside the $2,000 budget you posted</div></div>
+    <div class="stat"><div class="n">19 Dec</div><div class="l">the date to choose a route by, so the handover lands before mid-January</div></div>
+  </div>
+
+  <div class="ask">
+    <div><div class="k">You asked · Bold</div><b>Three routes, not one safe one</b><p>Milestone one is a single board with three different directions, from closest to the Academy to furthest from it. You pick how bold the show goes.</p></div>
+    <div><div class="k">You asked · Evolve the parent</div><b>Related, not duplicated</b><p>Each route states what it borrows from the Academy brand and what it leaves behind, so the link is a decision you can see, not an accident.</p></div>
+    <div><div class="k">You asked · Standalone</div><b>One system, every piece</b><p>Cover, templates, merch and print are built from the same marks, palette and type in one run, so nothing drifts between January and your first conference.</p></div>
+    <div class="straight"><div class="k">The honest part</div><b>No podcast clients to name yet</b><p>I have not branded a podcast for a client before, and I will not pretend otherwise. My proof is brand work, AI video ads and dashboards across 47 projects on behance.net/emeraldjnr, and Cashout, an AI property platform in Singapore that I built and run.</p></div>
+  </div>
+
+  <div class="divider"><span>LOGO · COVER · TEMPLATES · MERCH · PRINT</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Your problem</span>
+    <h2>A spin-off show that looks <span class="serif coral">like the parent deck</span> never earns its own audience.</h2>
+    <div class="quote">
+      <p>"It should build on The Revenue Collective Academy&rsquo;s existing brand while taking it in a creative, unexpected direction that still feels connected."</p>
+      <span>Your post, Behance</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Pain 01</div>
+        <h3>A parent brand that swallows the show</h3>
+        <p>You wrote that the identity "must relate to The Revenue Collective Academy&rsquo;s main brand without duplicating it". Reuse too much and the podcast reads as an Academy announcement. Reuse nothing and listeners cannot tell who is behind it.</p>
+        <div class="cost">Cost today: <b>a show that looks like a company update gets scrolled past</b> in a podcast app, however good the conversation is.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 02</div>
+        <h3>Celestial slides into horoscope app</h3>
+        <p>You asked for "antique almanacs, star charts, engraving details, and gold with a witty, modern edge" and said to "Avoid tech gradients and cartoon zodiac imagery". The moment the art looks like a zodiac app, the joke in the name stops landing.</p>
+        <div class="cost">Cost today: <b>the wrong tone tells a revenue leader this is astrology content</b>, not a straight talk about go-to-market.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 03</div>
+        <h3>Many pieces, made apart, drift apart</h3>
+        <p>Your list runs from cover art "incorporating the hosts" to templates, conference merchandise, a one-pager, a folder and a business card. Made at different times, they stop matching. And a cover with real host photos has to survive at thumbnail size.</p>
+        <div class="cost">Cost today: <b>every mismatched piece makes the show look smaller than it is</b>, and each new guest graphic starts from a blank page.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 04</div>
+        <h3>A hard date across the holidays</h3>
+        <p>You need "completion required by mid-January". Between now and then sit two holiday weeks, when feedback is slow and decisions wait. A brand that needs approvals in late December misses the date.</p>
+        <div class="cost">Cost today: <b>every decision left for the holiday weeks pushes the launch past mid-January</b>.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · The fix</span>
+    <h2>One pain, <span class="serif blue">one answer</span>, no extras.</h2>
+    <div class="fix">
+      <div class="frow h"><div>What hurts</div><div></div><div>What removes it</div></div>
+      <div class="frow"><div class="p">The parent brand swallows the show<small>Pain 01</small></div><div class="ar">→</div><div class="s"><b>Three concept routes on one board.</b> Each one names what it keeps from the Academy brand (a colour, a typeface or a shape) and what it changes. You choose the distance from the parent, in writing, before any final artwork exists.</div></div>
+      <div class="frow"><div class="p">Celestial slides into horoscope app<small>Pain 02</small></div><div class="ar">→</div><div class="s"><b>An almanac rulebook.</b> Engraved line work, star-chart rings, serif type and gold on deep ink. No gradients, no cartoon signs. The wit sits in the words and the small details, such as a Mercury mark that is plainly not guilty.</div></div>
+      <div class="frow"><div class="p">Many pieces drift apart<small>Pain 03</small></div><div class="ar">→</div><div class="s"><b>One system, built in one run.</b> The same monogram, palette and type carry the cover, the guest template, the social templates, the merch and the print. The cover is checked with your real host photos at podcast-app thumbnail sizes before you sign it off.</div></div>
+      <div class="frow"><div class="p">A hard date across the holidays<small>Pain 04</small></div><div class="ar">→</div><div class="s"><b>Your decisions first, production after.</b> The route is chosen by 19 December. The templates, merch and print files, which need little from you, are built across the holiday weeks. That is the plan that puts the handover before mid-January.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>ALMANAC · STAR CHART · ENGRAVING · GOLD</span></div>
+
+  <section id="result">
+    <span class="label">04 · The end result</span>
+    <h2>What the show could look like, <span class="serif blue">drawn here</span> so you can judge it.</h2>
+    <p class="lede">Everything below is a <strong>concept drawn for this proposal</strong>, not past client work and not final art. I could not find the Academy's brand guidelines in public, so the colours are placeholders: send your guidelines and route one starts from your own palette and type. The host portraits are silhouettes until I have your photos.</p>
+
+    <div class="mp-top">
+      <div>
+        <div class="mockcap">Podcast cover · 3000 × 3000 px master</div>
+        <div class="mp-cover"><svg viewBox="0 0 600 600" role="img" aria-label="Concept podcast cover: a gold star-chart ring on deep navy with the title Mercury's Not the Problem and two engraved host portraits"><use href="#mp-cv"/></svg></div>
+        <div class="mp-under">
+          <div>
+            <div class="mockcap" style="margin-bottom:10px">Thumbnail test</div>
+            <div class="mp-thumbs">
+              <div class="mp-thumb mp-t1"><svg viewBox="0 0 600 600" aria-hidden="true"><use href="#mp-cv"/></svg></div>
+              <div class="mp-thumb mp-t2"><svg viewBox="0 0 600 600" aria-hidden="true"><use href="#mp-cv"/></svg></div>
+            </div>
+          </div>
+          <div>
+            <div class="mockcap" style="margin-bottom:10px">Palette and type · placeholder</div>
+            <div class="mp-sw">
+              <div><i style="background:#0E1730"></i>Ink navy</div>
+              <div><i style="background:#C9A24B"></i>Almanac gold</div>
+              <div><i style="background:#EFE6D0"></i>Parchment</div>
+              <div><i style="background:#7A2E2A"></i>Seal red</div>
+            </div>
+            <div class="mp-type">Blame the system, <i>not the stars.</i><small>CLASSIC SERIF FOR TITLES · MONO CAPS FOR LABELS</small></div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="mockcap">Guest episode template · Instagram</div>
+        <div class="mp-ph">
+          <div class="mp-scr">
+            <div class="mp-sb"><span>9:41</span><i></i><span>5G</span></div>
+            <div class="mp-hd">
+              <div class="mp-av"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#mp-mono"/></svg></div>
+              <span><b>Mercury's Not the Problem</b><small>placeholder profile</small></span>
+            </div>
+            <div class="mp-post">
+              <svg viewBox="0 0 400 500" role="img" aria-label="Concept guest episode post with an engraved guest portrait, name and pull quote">
+                <rect width="400" height="500" fill="#0E1730"/>
+                <rect x="12" y="12" width="376" height="476" fill="none" stroke="#C9A24B" stroke-width="1.6"/>
+                <rect x="18" y="18" width="364" height="464" fill="none" stroke="#C9A24B" stroke-width=".6"/>
+                <use href="#mp-mono" x="180" y="30" width="40" height="40" style="color:#C9A24B"/>
+                <text x="200" y="92" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="9" letter-spacing="2.5" fill="#C9A24B">EPISODE 00 · IN CONVERSATION WITH</text>
+                <use href="#mp-host" x="135" y="106" width="130" height="139"/>
+                <text x="200" y="290" text-anchor="middle" font-family="'Instrument Serif',Georgia,serif" font-size="40" fill="#EFE6D0">Guest Name</text>
+                <text x="200" y="312" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="9.5" letter-spacing="2" fill="#C9A24B">TITLE, COMPANY</text>
+                <line x1="150" y1="330" x2="250" y2="330" stroke="#C9A24B" stroke-width=".8"/>
+                <text x="200" y="364" text-anchor="middle" font-family="'Instrument Serif',Georgia,serif" font-style="italic" font-size="21" fill="#EFE6D0">&ldquo;The pull quote goes here,</text>
+                <text x="200" y="390" text-anchor="middle" font-family="'Instrument Serif',Georgia,serif" font-style="italic" font-size="21" fill="#EFE6D0">in the guest&rsquo;s own words.&rdquo;</text>
+                <rect x="150" y="414" width="100" height="24" rx="12" fill="none" stroke="#C9A24B" stroke-width="1"/>
+                <text x="200" y="430" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8.5" letter-spacing="2" fill="#C9A24B">NEW EPISODE</text>
+                <text x="200" y="466" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8" letter-spacing="2" fill="#EFE6D0">BLAME THE SYSTEM, NOT THE STARS.</text>
+              </svg>
+            </div>
+            <div class="mp-act"><i></i><i></i><i></i><i></i></div>
+            <div class="mp-capt"><b>New episode.</b> Swap the photo, the name and the quote, and the post is ready. The same template is sized 9:16 for TikTok.</div>
+          </div>
+        </div>
+        <div class="mp-phcap">Three editable fields per guest:<br>photo, name and title, pull quote</div>
+      </div>
+    </div>
+
+    <div class="mp-block">
+      <div class="mockcap">Conference merch · designs only, ready for your printer</div>
+      <div class="mp-row">
+        <div class="mp-tile">
+          <div class="mp-art mp-sq"><svg viewBox="0 0 300 300" role="img" aria-label="Concept tote bag in navy with the gold monogram">
+            <path d="M108 112 Q108 34 150 34 Q192 34 192 112" fill="none" stroke="#0E1730" stroke-width="9"/>
+            <rect x="62" y="106" width="176" height="168" rx="4" fill="#0E1730"/>
+            <rect x="70" y="114" width="160" height="152" fill="none" stroke="#C9A24B" stroke-width=".8"/>
+            <use href="#mp-mono" x="105" y="130" width="90" height="90" style="color:#C9A24B"/>
+            <text x="150" y="246" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8" letter-spacing="2" fill="#C9A24B">NOT THE PROBLEM</text>
+          </svg></div>
+          <p><b>Tote.</b> Gold monogram on ink navy.</p>
+        </div>
+        <div class="mp-tile">
+          <div class="mp-art mp-sq"><svg viewBox="0 0 300 300" role="img" aria-label="Concept tee in parchment with the navy monogram on the chest">
+            <path d="M96 48 L60 60 L18 104 L50 136 L76 114 L76 262 L224 262 L224 114 L250 136 L282 104 L240 60 L204 48 Q150 84 96 48 Z" fill="#EFE6D0" stroke="#0E1730" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="M96 48 Q150 96 204 48" fill="none" stroke="#0E1730" stroke-width="1"/>
+            <use href="#mp-mono" x="112" y="104" width="76" height="76" style="color:#0E1730"/>
+            <text x="150" y="204" text-anchor="middle" font-family="'Instrument Serif',Georgia,serif" font-style="italic" font-size="15" fill="#0E1730">Blame the system.</text>
+          </svg></div>
+          <p><b>Tee.</b> Navy mark, tagline under the chest.</p>
+        </div>
+        <div class="mp-tile">
+          <div class="mp-art mp-sq"><svg viewBox="0 0 300 300" role="img" aria-label="Concept round sticker with the monogram and the tagline set around the edge">
+            <circle cx="150" cy="150" r="118" fill="#EFE6D0" stroke="#C9A24B" stroke-width="3"/>
+            <circle cx="150" cy="150" r="108" fill="#0E1730"/>
+            <text font-family="'JetBrains Mono',monospace" font-size="10.5" letter-spacing="2" fill="#C9A24B"><textPath href="#mp-arc">BLAME THE SYSTEM, NOT THE STARS · MERCURY&rsquo;S NOT THE PROBLEM ·</textPath></text>
+            <use href="#mp-mono" x="92" y="92" width="116" height="116" style="color:#C9A24B"/>
+          </svg></div>
+          <p><b>Round sticker.</b> Monogram with the tagline on the rim.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="mp-block">
+      <div class="mockcap">Print · business card, folder and one-pager</div>
+      <div class="mp-row">
+        <div class="mp-tile">
+          <div class="mp-art mp-card"><svg viewBox="0 0 350 200" role="img" aria-label="Concept business card front in navy with the monogram and show title">
+            <rect width="350" height="200" rx="6" fill="#0E1730"/>
+            <rect x="9" y="9" width="332" height="182" fill="none" stroke="#C9A24B" stroke-width="1"/>
+            <use href="#mp-mono" x="28" y="60" width="80" height="80" style="color:#C9A24B"/>
+            <text x="128" y="92" font-family="'Instrument Serif',Georgia,serif" font-size="26" fill="#EFE6D0">Mercury&rsquo;s Not</text>
+            <text x="128" y="120" font-family="'Instrument Serif',Georgia,serif" font-size="26" fill="#EFE6D0">the Problem</text>
+            <text x="128" y="144" font-family="'JetBrains Mono',monospace" font-size="6.5" letter-spacing="1.4" fill="#C9A24B">BLAME THE SYSTEM, NOT THE STARS.</text>
+          </svg></div>
+          <p><b>Business card, front.</b></p>
+        </div>
+        <div class="mp-tile">
+          <div class="mp-art mp-card"><svg viewBox="0 0 350 200" role="img" aria-label="Concept business card back in parchment with placeholder contact lines">
+            <rect width="350" height="200" rx="6" fill="#EFE6D0"/>
+            <rect x="9" y="9" width="332" height="182" fill="none" stroke="#0E1730" stroke-width=".8"/>
+            <text x="28" y="66" font-family="'Instrument Serif',Georgia,serif" font-size="28" fill="#0E1730">Host Name</text>
+            <text x="28" y="86" font-family="'JetBrains Mono',monospace" font-size="7.5" letter-spacing="1.6" fill="#7A6326">CO-HOST · MERCURY&rsquo;S NOT THE PROBLEM</text>
+            <line x1="28" y1="104" x2="120" y2="104" stroke="#C9A24B" stroke-width="1"/>
+            <text x="28" y="130" font-family="'JetBrains Mono',monospace" font-size="8" letter-spacing="1" fill="#0E1730">PHONE NUMBER</text>
+            <text x="28" y="148" font-family="'JetBrains Mono',monospace" font-size="8" letter-spacing="1" fill="#0E1730">WEB ADDRESS</text>
+            <text x="28" y="166" font-family="'JetBrains Mono',monospace" font-size="8" letter-spacing="1" fill="#0E1730">LISTEN LINK</text>
+            <use href="#mp-mono" x="272" y="122" width="52" height="52" style="color:#0E1730"/>
+          </svg></div>
+          <p><b>Business card, back.</b> Placeholder lines.</p>
+        </div>
+        <div class="mp-tile">
+          <div class="mp-art mp-card"><svg viewBox="0 0 350 200" role="img" aria-label="Concept presentation folder in navy beside a one-page collateral sheet">
+            <rect x="44" y="12" width="128" height="176" rx="3" fill="#0E1730"/>
+            <rect x="52" y="20" width="112" height="160" fill="none" stroke="#C9A24B" stroke-width=".8"/>
+            <use href="#mp-mono" x="78" y="54" width="60" height="60" style="color:#C9A24B"/>
+            <text x="108" y="136" text-anchor="middle" font-family="'Instrument Serif',Georgia,serif" font-size="12" fill="#EFE6D0">Mercury&rsquo;s Not the Problem</text>
+            <rect x="196" y="18" width="118" height="164" fill="#EFE6D0" stroke="#0E1730" stroke-width=".8"/>
+            <rect x="196" y="18" width="118" height="36" fill="#0E1730"/>
+            <text x="255" y="41" text-anchor="middle" font-family="'Instrument Serif',Georgia,serif" font-style="italic" font-size="12" fill="#C9A24B">The show, on one page</text>
+            <g fill="#0E1730" opacity=".7"><rect x="208" y="68" width="94" height="3"/><rect x="208" y="78" width="80" height="3"/><rect x="208" y="88" width="88" height="3"/><rect x="208" y="112" width="42" height="3"/><rect x="208" y="122" width="38" height="3"/><rect x="208" y="132" width="42" height="3"/><rect x="208" y="158" width="94" height="3"/><rect x="208" y="168" width="60" height="3"/></g>
+            <use href="#mp-mono" x="262" y="104" width="38" height="38" style="color:#7A6326"/>
+          </svg></div>
+          <p><b>Folder and one-pager.</b></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="roi">
+      <div class="rrow h"><div>What changes</div><div>Today</div><div>With this plan</div></div>
+      <div class="rrow"><div class="m">The show's own look<small>Related to the Academy, not a copy</small></div><div class="rv was">A brief</div><div class="rv now">1 system<span>CHOSEN FROM 3 ROUTES</span></div></div>
+      <div class="rrow"><div class="m">Pieces from your deliverables list<small>Logo to business card</small></div><div class="rv was">0 of 7</div><div class="rv now">7 of 7<span>ON THE RECOMMENDED OPTION</span></div></div>
+      <div class="rrow"><div class="m">Cover art with the hosts<small>At podcast-app thumbnail sizes</small></div><div class="rv was">Untested</div><div class="rv now">Checked<span>WITH YOUR REAL HOST PHOTOS</span></div></div>
+      <div class="rrow"><div class="m">A graphic for each new guest<small>Episode, Instagram, TikTok</small></div><div class="rv was">From scratch</div><div class="rv now">3 fields<span>PHOTO, NAME AND TITLE, QUOTE</span></div></div>
+      <div class="rrow"><div class="m">Ready for launch<small>Your date is mid-January</small></div><div class="rv was">Open</div><div class="rv now">Mid-Jan<span>BEFORE IT, IF THE ROUTE IS CHOSEN BY 19 DEC</span></div></div>
+    </div>
+    <div class="roinote">
+      <div class="k">The maths against your own budget</div>
+      <p>You posted a budget of <b>$2,000</b>. The recommended option is <b>$1,950</b> and covers <b>all seven lines of your deliverables list</b>: the logo, the cover art with your hosts, palette and typography, the guest episode template, Instagram and TikTok templates, conference merch designs, and the one-pager, folder and business card. It also adds a short brand guide and an animated cover loop at no extra cost. Only <b>$585</b> is committed before you have seen three routes and chosen one.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">You get 01</div><b>A show with its own face</b><p>A logo, monogram and cover that belong to Mercury's Not the Problem, with a link to the Academy you chose on purpose.</p></div>
+      <div><div class="k">You get 02</div><b>Templates your team can run</b><p>Editable guest episode, Instagram and TikTok templates, so a new episode graphic is three fields, not a new design job.</p></div>
+      <div><div class="k">You get 03</div><b>Conference and print, ready to send</b><p>Merch designs for a tee, a tote and a sticker, plus the one-pager, folder and business card as print files for the printer you choose.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · How the work runs</span>
+    <h2>Three milestones, <span class="serif blue">your decisions</span> before the holidays.</h2>
+    <p class="lede">This is the timing plan, not a guarantee: the handover lands before mid-January <strong>if the route is chosen by 19 December</strong>. A later choice moves the handover by the same number of days.</p>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Concept routes · from the start to 19 December</h3>
+        <p>Three directions on one board, so the big decision is made early and in one place.</p>
+        <ul>
+          <li>You send the Academy brand guidelines, host photos and any references you like or dislike</li>
+          <li><b>Three routes on one board</b>: mark sketch, cover rough, palette and type for each</li>
+          <li>Each route states what it keeps from the Academy brand and what it changes</li>
+          <li>You choose one route, or one with parts of another, by 19 December</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>The core identity · late December to early January</h3>
+        <p>The chosen route is finished into the pieces everything else depends on.</p>
+        <ul>
+          <li><b>Logo</b>: primary mark and monogram</li>
+          <li><b>Podcast cover art</b> with your hosts, checked at thumbnail sizes</li>
+          <li>Palette and typography sheet</li>
+          <li>You review the set once, in one message, when you are back at your desk</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>The full kit and handover · before mid-January</h3>
+        <p>Every remaining piece is built from the approved core, so they match without extra rounds.</p>
+        <ul>
+          <li>Guest episode template, Instagram and TikTok post templates, all editable</li>
+          <li>Conference merch designs: tee, tote and sticker</li>
+          <li>One-page collateral, folder and business card as print files</li>
+          <li><b>A short brand guide PDF</b>, and the animated cover loop</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>RELATED · NOT DUPLICATED · WITTY</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Why this is an easy yes</span>
+    <h2>Low risk by <span class="serif blue">design</span>, not by promise.</h2>
+    <div class="yes">
+      <div><div class="k">The value maths</div><b>Your whole list, inside your budget</b><p>$1,950 against the $2,000 you posted, for every line in your deliverables list plus a brand guide. Nothing on your list is moved to a later invoice.</p></div>
+      <div><div class="k">What you keep</div><b>Every finished piece, in your name</b><p>The logo, the cover art, the editable templates, the merch designs, the print files and the brand guide are yours to use with any printer, editor or agency, with or without me.</p></div>
+      <div><div class="k">Milestone order</div><b>You see three routes for $585</b><p>The first milestone is the smallest part of the budget and answers the biggest question: can this look bold, feel old-money and still read as part of the Academy. The larger milestones only start once you have chosen.</p></div>
+      <div><div class="k">The stop rule</div><b>No route, no next milestone</b><p>If none of the three routes is right for the show, you stop after milestone one. You keep the board, and nothing further is due.</p></div>
+      <div class="wide"><div class="k">Included on the recommended option only</div><b>An animated cover for Instagram and TikTok</b><p>Choose Full Identity and the handover also includes an animated version of the cover art: a slow star-chart loop, sized for Instagram and TikTok, at no extra cost. Short animated pieces are work I already make for AI video ads.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Investment</span>
+    <h2>Three ways to brand the show. <span class="serif coral">Most people pick the middle.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Basic</div>
+        <h3>Core Mark</h3>
+        <div class="who">For when your team will build the templates, merch and print in-house.</div>
+        <div class="amt">$950</div>
+        <div class="cur">USD · fixed</div>
+        <ul>
+          <li>Logo: primary mark and monogram</li>
+          <li>Podcast cover art with the hosts</li>
+          <li>Palette and typography sheet</li>
+          <li class="no">No guest episode template</li>
+          <li class="no">No Instagram or TikTok templates</li>
+          <li class="no">No conference merch designs</li>
+          <li class="no">No one-pager, folder or business card</li>
+          <li class="no">No brand guide</li>
+        </ul>
+        <a class="btn" href="#next">Choose Core Mark</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Recommended</div>
+        <h3>Full Identity</h3>
+        <div class="who">Every line in your deliverables list, built as one system, inside your budget.</div>
+        <div class="amt">$1,950</div>
+        <div class="cur">USD · fixed · 3 milestones</div>
+        <ul>
+          <li>Everything in Core Mark</li>
+          <li>Guest episode template</li>
+          <li>Instagram and TikTok post templates, editable</li>
+          <li>Conference merch designs: tee, tote, sticker</li>
+          <li>One-page collateral</li>
+          <li>Folder and business card</li>
+          <li>Short brand guide PDF</li>
+          <li>Animated cover art, a slow star-chart loop for Instagram and TikTok (included free)</li>
+        </ul>
+        <a class="btn" href="#next">Choose Full Identity</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Premium</div>
+        <h3>Launch Kit</h3>
+        <div class="who">For when you want the first season and the sponsor pitch ready on launch day.</div>
+        <div class="amt">$3,700</div>
+        <div class="cur">USD · fixed</div>
+        <ul>
+          <li>Everything in Full Identity</li>
+          <li>10 episode cover variants, made in advance</li>
+          <li>Trailer title card and lower-thirds for video clips</li>
+          <li>Pitch-deck one-pager for sponsors</li>
+          <li>Source files for every piece</li>
+        </ul>
+        <a class="btn" href="#next">Choose Launch Kit</a>
+      </div>
+    </div>
+    <p class="note">The milestone split below is <b>shown for the recommended option</b>: $585 + $780 + $585 = $1,950. Printing and merch production are not included; you receive the designs and print files to use with the printer you choose.</p>
+    <div class="ms">
+      <div><div class="k">MILESTONE 1 · $585</div><b>At the start</b><p>Concept routes: three directions on one board.</p></div>
+      <div><div class="k">MILESTONE 2 · $780</div><b>After the chosen route</b><p>Logo, cover art, palette and type.</p></div>
+      <div><div class="k">MILESTONE 3 · $585</div><b>On handover</b><p>Templates, merch, print files and the brand guide.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Next step</span>
+    <h2>Pick an option and send the <span class="serif" style="color:var(--yellow)">Academy guidelines</span>.</h2>
+    <p>Reply on Behance with the option you want, the Academy brand guidelines and your host photos. The <b>three concept routes come back on one board</b>, in time for you to choose one by 19 December.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/581003/Bold-Podcast-Brand-Design-for-Mercurys-Not-the-Problem" target="_blank" rel="noopener">Reply on Behance</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Valid 14 days · All amounts in USD · Updated 6 December 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>
