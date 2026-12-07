@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI UGC Videos · Proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+
+  /* END RESULT MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .samples .full{grid-column:1 / -1;}
+
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  .yes .wide b{color:var(--cream);}
+  .wrow .s{font-size:15px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+    .rq{grid-template-columns:1fr;}
+    .rq .doc{max-width:320px;}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .pains,.get,.yes,.proof,.report{grid-template-columns:1fr;}
+    .yes .wide,.pf.main{grid-column:auto;}
+    .pf .cols{grid-template-columns:1fr;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h,.prow.h,.mrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+    .prow{grid-template-columns:1fr;gap:6px;}
+    .mrow{grid-template-columns:1fr;gap:6px;}
+    .wrow{grid-template-columns:44px 1fr;gap:6px 16px;}
+    .wrow .s{grid-column:2;}
+    .rq .sig{grid-template-columns:1fr;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.pf{padding:26px;}
+    .roinote,.report{padding:28px;}
+    .erow{grid-template-columns:28px 1fr 60px;gap:12px;}
+    .erow .usd{display:none;}
+    .erow.h .usd-h{display:none;}
+    .rq{padding:18px;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .pains,.yes,.proof{grid-template-columns:repeat(2,1fr)!important;}
+    .get{grid-template-columns:repeat(3,1fr)!important;}
+    .samples{grid-template-columns:1.1fr 1fr!important;}
+    .rq{grid-template-columns:230px 1fr!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h,.prow.h,.mrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .report{grid-template-columns:1fr 1.3fr!important;}
+    section{padding:34px 0;}
+    .find,.roinote,.sl,.wd,.rq,.get>div,.yes>div,.pf,.sys,.frow,.rrow,.prow,.erow,.mrow,.wrow,.report,.close,.quote{break-inside:avoid;}
+    h2,.sub h3,.label{break-after:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  @media(max-width:900px){.tiers,.ms{grid-template-columns:1fr;}.tier.feat{transform:none;}.tier .who{min-height:0;}}
+  @media(max-width:600px){.tier{padding:28px 26px;}}
+  @media print{.tiers,.ms{grid-template-columns:repeat(3,1fr)!important;}.tier.feat{transform:none;}.tier,.ms>div{break-inside:avoid;}}
+  .ms div div{border-top:0;padding-top:0;}
+  .ask .straight div{color:var(--yellow);}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+  @media(max-width:900px){.ask{grid-template-columns:1fr 1fr;}}
+  @media(max-width:600px){.ask{grid-template-columns:1fr;}.ask div{padding:22px;}}
+  @media print{.ask{grid-template-columns:repeat(4,1fr)!important;}.ask div{break-inside:avoid;}}
+  .ask div div{background:none;padding:0;border-radius:0;}
+
+  /* ===== AI UGC mockups ===== */
+  :root{--tt:#FE2C55;--shop:#FF6A13;--sand:#D8C3A0;--linen:#EFE6D6;--olive:#6F7458;--clay:#B9785A;--char:#2B2A28;}
+  .phones{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:50px;}
+  .phones>div{min-width:0;}
+  .uph{background:var(--ink);border-radius:36px;padding:9px;max-width:262px;margin:0 auto;box-shadow:0 30px 60px -30px rgba(10,10,10,.45);}
+  .uph .scr{position:relative;aspect-ratio:9/16;border-radius:28px;overflow:hidden;background:#222;}
+  .uph svg.scene{position:absolute;inset:0;width:100%;height:100%;display:block;}
+  .uph .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.28) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 58%,rgba(0,0,0,.55) 100%);}
+  .uph .tabs{position:absolute;top:12px;left:0;right:0;display:flex;justify-content:center;gap:14px;font-size:10.5px;font-weight:700;color:rgba(255,255,255,.7);}
+  .uph .tabs b{color:#fff;border-bottom:2px solid #fff;padding-bottom:2px;}
+  .uph .aitag{position:absolute;top:34px;left:10px;font-family:'JetBrains Mono',monospace;font-size:7.5px;letter-spacing:.06em;background:rgba(10,10,10,.55);color:#fff;padding:2px 6px;border-radius:4px;}
+  .uph .hk{position:absolute;top:20%;left:8%;right:20%;text-align:center;font-weight:900;font-size:14px;line-height:1.12;letter-spacing:-.01em;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.75),0 0 1px rgba(0,0,0,.9);}
+  .uph .hk span{display:inline;background:#fff;color:var(--ink);text-shadow:none;padding:0 4px;border-radius:3px;-webkit-box-decoration-break:clone;box-decoration-break:clone;}
+  .uph .rail{position:absolute;right:8px;bottom:24%;display:grid;gap:11px;justify-items:center;}
+  .uph .rail i{width:22px;height:22px;border-radius:50%;background:rgba(255,255,255,.85);display:block;}
+  .uph .rail i.av{width:26px;height:26px;border:2px solid #fff;}
+  .uph .rail i.bag{background:var(--shop);border-radius:7px;}
+  .uph .meta{position:absolute;left:10px;right:44px;bottom:12px;color:#fff;font-size:9.5px;line-height:1.35;}
+  .uph .meta b{display:block;font-size:10.5px;}
+  .uph .meta .mus{opacity:.85;font-family:'JetBrains Mono',monospace;font-size:8px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .pin{display:flex;align-items:center;gap:7px;background:rgba(255,255,255,.95);color:var(--ink);border-radius:8px;padding:5px 8px 5px 5px;margin-bottom:7px;max-width:100%;}
+  .pin .bg{width:22px;height:22px;border-radius:5px;background:var(--shop);flex:none;display:flex;align-items:center;justify-content:center;}
+  .pin .bg svg{width:13px;height:13px;display:block;}
+  .pin div{min-width:0;}
+  .pin b{font-size:9.5px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block;}
+  .pin small{display:block;font-size:8.5px;color:var(--shop);font-weight:700;}
+  .uph .prog{position:absolute;left:0;right:0;bottom:0;height:2px;background:rgba(255,255,255,.3);}
+  .uph .prog i{display:block;height:100%;background:#fff;}
+  .phcap{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);text-align:center;margin-top:14px;letter-spacing:.04em;line-height:1.5;}
+  .phcap b{color:var(--ink);font-family:'Inter',sans-serif;font-size:13px;letter-spacing:-.01em;display:block;margin-bottom:2px;}
+
+  .duo{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:46px;align-items:start;}
+  .duo>div{min-width:0;}
+  .board{background:#fff;border-radius:20px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .board .bar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .board .bar b{font-size:14.5px;font-weight:800;}
+  .board .bar small{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  /* calendar */
+  .cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;padding:14px 18px 6px;}
+  .cal .dh{font-family:'JetBrains Mono',monospace;font-size:9.5px;color:var(--muted);text-align:center;padding-bottom:2px;}
+  .cal .d{aspect-ratio:1/1;border-radius:7px;background:#F4F2EE;font-size:11px;font-weight:600;color:var(--ink-soft);padding:4px 5px;position:relative;min-width:0;}
+  .cal .d.e{background:transparent;}
+  .cal .d.m1{background:#E6E6FF;color:var(--blue);}
+  .cal .d.m2{background:#FCF1CF;color:#8A6A07;}
+  .cal .d.m3{background:var(--ink);color:var(--yellow);}
+  .cal .d.m4{background:#E3F2E7;color:#2C7540;}
+  .cal .d i{position:absolute;right:5px;bottom:5px;width:6px;height:6px;border-radius:50%;background:currentColor;}
+  .evs{padding:8px 18px 16px;display:grid;gap:8px;}
+  .ev{display:grid;grid-template-columns:52px 1fr;gap:10px;align-items:baseline;font-size:12.5px;color:var(--ink-soft);line-height:1.4;}
+  .ev .chip{text-align:center;}
+  .ev b{color:var(--ink);}
+  .chip{font-family:'JetBrains Mono',monospace;font-size:9.5px;font-weight:700;letter-spacing:.06em;padding:2px 7px;border-radius:999px;white-space:nowrap;flex:none;}
+  .chip.ok{background:#E3F2E7;color:#2C7540;}
+  .chip.bad{background:#FBE5E2;color:#B8382B;}
+  .chip.wait{background:#FCF1CF;color:#8A6A07;}
+  .chip.ty{background:#E6E6FF;color:var(--blue);}
+  .chip.dk{background:var(--ink);color:var(--yellow);}
+  /* creators */
+  .cast{display:grid;grid-template-columns:repeat(3,1fr);gap:0;}
+  .cr{padding:16px 14px;border-right:1px solid #F0EEE9;min-width:0;}
+  .cr:last-child{border-right:0;}
+  .cr .pt{width:64px;height:64px;border-radius:50%;overflow:hidden;margin:0 auto 10px;display:block;}
+  .cr .pt svg{width:100%;height:100%;display:block;}
+  .cr h5{text-align:center;font-size:14px;font-weight:800;letter-spacing:-.01em;}
+  .cr .role{text-align:center;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin:2px 0 10px;}
+  .cr dl{display:grid;gap:5px;}
+  .cr dt{font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);}
+  .cr dd{font-size:11.5px;color:var(--ink);line-height:1.3;margin-bottom:3px;}
+  .lockrow{display:flex;gap:6px;flex-wrap:wrap;padding:12px 18px;border-top:1px solid #ECEAE5;background:#FAF9F6;}
+  .lockrow span{font-family:'JetBrains Mono',monospace;font-size:9.5px;padding:3px 8px;border-radius:999px;background:#ECEAE5;color:var(--ink-soft);}
+  /* QC */
+  .qc{background:var(--ink);color:var(--cream);border-radius:20px;padding:22px;display:grid;grid-template-columns:150px 1fr;gap:24px;align-items:start;margin-top:28px;}
+  .qc .frame{aspect-ratio:9/16;border-radius:12px;overflow:hidden;position:relative;background:#333;}
+  .qc .frame svg{position:absolute;inset:0;width:100%;height:100%;display:block;}
+  .qc .frame .ring{position:absolute;left:8%;top:52%;width:34%;height:16%;border:2px solid var(--coral);border-radius:50%;}
+  .qc .frame .ts{position:absolute;left:8px;top:8px;font-family:'JetBrains Mono',monospace;font-size:8px;color:#fff;background:rgba(10,10,10,.5);padding:1px 5px;border-radius:3px;}
+  .qc .frame .safe{position:absolute;left:7%;right:17%;top:12%;bottom:21%;border:1.5px dashed rgba(245,200,66,.85);border-radius:4px;}
+  .qc .k{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--yellow);}
+  .qc h4{font-size:18px;font-weight:800;letter-spacing:-.02em;margin:4px 0 14px;line-height:1.25;}
+  .qc .ck{display:grid;grid-template-columns:1fr 1fr;gap:8px 22px;}
+  .qc .ck div{display:flex;gap:9px;align-items:baseline;font-size:12.5px;color:rgba(232,229,222,.86);line-height:1.4;min-width:0;}
+  .qc .ck .chip{min-width:34px;text-align:center;}
+  .qc .ck .chip.ok{background:rgba(74,159,95,.22);color:#9FD8AE;}
+  .qc .ck .chip.bad{background:rgba(232,84,69,.22);color:#F3A79E;}
+  .qc .fixnote{margin-top:14px;padding-top:12px;border-top:1px solid rgba(232,229,222,.14);font-size:12.5px;color:rgba(232,229,222,.7);}
+  .qc .fixnote b{color:var(--cream);}
+  .tiers + .note{margin-top:44px;}
+  .note{max-width:900px;font-size:15px;color:var(--ink-soft);}
+  .note b{color:var(--ink);}
+  h2 + .sys{margin-top:40px;}
+  .close .cta{margin-top:40px;}
+  .close .pill{white-space:normal;text-align:center;max-width:100%;line-height:1.35;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  .tbl{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+  @media(max-width:980px){
+    .duo{grid-template-columns:1fr;}
+  }
+  @media(max-width:900px){
+    .phones{grid-template-columns:1fr;gap:34px;}
+    .qc{grid-template-columns:120px 1fr;}
+    .qc .ck{grid-template-columns:1fr;}
+  }
+  @media(max-width:600px){
+    .f2{display:none;}
+    .cast{grid-template-columns:1fr;}
+    .cr{border-right:0;border-bottom:1px solid #F0EEE9;display:grid;grid-template-columns:64px 1fr;gap:4px 14px;align-items:start;}
+    .cr:last-child{border-bottom:0;}
+    .cr .pt{grid-row:span 3;margin:0;}
+    .cr h5,.cr .role{text-align:left;}
+    .cr .role{margin:0 0 4px;}
+    .qc{grid-template-columns:1fr;padding:18px;}
+    .qc .frame{max-width:150px;}
+    .cal{padding:12px 12px 6px;gap:3px;}
+    .evs{padding:8px 12px 14px;}
+    .board .bar{padding:12px 14px;}
+    .lockrow{padding:12px 14px;}
+  }
+  @media print{
+    .phones{grid-template-columns:repeat(3,1fr)!important;}
+    .duo{grid-template-columns:1fr 1fr!important;}
+    .cast{grid-template-columns:repeat(3,1fr)!important;}
+    .qc{grid-template-columns:150px 1fr!important;}
+    .qc .ck{grid-template-columns:1fr 1fr!important;}
+    .uph,.board,.qc,.phones>div{break-inside:avoid;}
+  }
+  .rates{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:40px;max-width:900px;}
+  .rates>div{background:var(--card);border-radius:20px;padding:24px 28px;}
+  .rates .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:8px;}
+  .rates .v{font-size:clamp(30px,4vw,42px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rates p{font-size:14px;color:var(--ink-soft);margin-top:8px;}
+  .rates .dk{background:var(--ink);color:var(--cream);}
+  .rates .dk .k{color:var(--yellow);}
+  .rates .dk p{color:rgba(232,229,222,.8);}
+  @media(max-width:900px){.rates{grid-template-columns:1fr;}}
+  @media print{.rates{grid-template-columns:1fr 1fr!important;}.rates>div{break-inside:avoid;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Available to start this week</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Proposal for Gerard Flaquer Riera · AI UGC videos for your TikTok Shop launch</span>
+    <h1>Fake-looking AI kills the sale.<br>Give your shop a <span class="serif blue">steady cast of creators</span>,<br>that <span class="serif coral">show up every month</span>.</h1>
+    <p class="subhead">AI UGC only sells when it looks real. This plan gives your TikTok Shop launch <strong>20 vertical videos a month</strong> for TikTok and Instagram, made with <strong>three recurring AI creators</strong> who look the same in video 1 and video 20, a <strong>garment-accuracy check on every video</strong> against your product photos, and <strong>one batch on a fixed date</strong> each month. You asked for both rates: <strong>US$28 per video</strong>, or <strong>US$480 for the 20-video month</strong>.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">See the videos and the batch plan</a>
+      <a class="pill ghost" href="#invest">See both rates</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">20</div><div class="l">AI UGC-style vertical videos a month, in TikTok and Reels formats</div></div>
+    <div class="stat"><div class="n">$24</div><div class="l">per video on the 20-video month, against $28 bought one at a time</div></div>
+    <div class="stat"><div class="n">3</div><div class="l">recurring AI creators, locked on a style sheet so faces and rooms stay consistent</div></div>
+    <div class="stat"><div class="n">10</div><div class="l">checks on every video before it ships: eyes, hands, garment, safe zones and more</div></div>
+  </div>
+
+  <div class="ask">
+    <div><div class="k">You asked · AI video and avatar tools</div><b>AI video is work I already make</b><p>AI video ads are part of my portfolio. Avatar, image-to-video, voice and caption tools are chosen per shot, so try-ons, unboxings and outfit checks each get the tool that renders them best.</p></div>
+    <div><div class="k">You asked · AI UGC-style examples</div><b>Portfolio on Behance</b><p>My AI video ads sit among the 47 projects on behance.net/emeraldjnr. The three phone mockups below show the exact format I would make for your shop.</p></div>
+    <div><div class="k">You asked · Monthly batches, on time</div><b>I run batch pipelines</b><p>I build and run batch content pipelines. Your month has a fixed batch date, a mid-month half delivery and a checklist on every video, so on time is the system, not a promise.</p></div>
+    <div class="straight"><div class="k">The honest part</div><b>No named fashion clients</b><p>I have no fashion-brand UGC results to show you and will not invent any. That is why the first 4 videos, made on your real garments, come to you in week one, before the rest of the batch.</p></div>
+  </div>
+
+  <div class="divider"><span>TRY-ON · UNBOXING · OUTFIT CHECK · BATCH</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Your problem</span>
+    <h2>AI UGC that looks AI <span class="serif coral">sells nothing</span>.</h2>
+    <div class="quote">
+      <p>"You will follow our art direction, deliver monthly batches consistently and on time, and share your approximate per-video and 20-video package rates when applying."</p>
+      <span>Your post, Behance, December 2026</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Pain 01</div>
+        <h3>Dead eyes and wrong hands give it away</h3>
+        <p>TikTok viewers decide in the first second. A stare that never blinks, a hand with six fingers or plastic skin tells them it is not a real person, and the "UGC-style" feel you asked for is gone.</p>
+        <div class="cost">Cost today: <b>scrolls and lost trust</b> on the exact video meant to sell the garment.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 02</div>
+        <h3>The garment warps on screen</h3>
+        <p>AI redraws the product. Prints drift, buttons multiply, a hem melts mid-step, the colour shifts. On TikTok Shop that is worse than looking fake: the buyer taps the product pin and expects the item they saw.</p>
+        <div class="cost">Cost today: <b>orders that end in returns and poor reviews</b> when the video does not match the item.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 03</div>
+        <h3>A new face and room in every video</h3>
+        <p>You want content "aligned with the brand's art direction". When every video has a different creator, room and light, nobody becomes a familiar face and the account does not read as one brand.</p>
+        <div class="cost">Cost today: <b>every video starts from zero</b>, with no recurring creator people recognise.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 04</div>
+        <h3>Batches that arrive late</h3>
+        <p>You asked for the "ability to work reliably in monthly batches". A TikTok Shop launch runs on a posting rhythm, and a batch that slips leaves days with nothing to post.</p>
+        <div class="cost">Cost today: <b>empty posting days during the launch</b>, when reach matters most.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · The fix</span>
+    <h2>One pain, <span class="serif blue">one answer</span>, no extras.</h2>
+    <div class="fix">
+      <div class="frow h"><div>What hurts</div><div></div><div>What removes it</div></div>
+      <div class="frow"><div class="p">Dead eyes and wrong hands<small>Pain 01</small></div><div class="ar">→</div><div class="s"><b>A 10-point realism check on every video.</b> Eyes blink and track, hands have five fingers and a real grip, lip sync matches the voice. Any shot that fails is regenerated before you ever see it.</div></div>
+      <div class="frow"><div class="p">The garment warps<small>Pain 02</small></div><div class="ar">→</div><div class="s"><b>A garment-accuracy check against your product photos.</b> Each product gets a reference pack. Colour, print, buttons, seams, logo and fabric movement are checked frame by frame, and the shop pin is matched to the right item.</div></div>
+      <div class="frow"><div class="p">A new face in every video<small>Pain 03</small></div><div class="ar">→</div><div class="s"><b>Three recurring AI creators on a locked style sheet.</b> Face, hair, voice, home setting and light are fixed from your art direction and reused every month, so the same creators keep showing up.</div></div>
+      <div class="frow"><div class="p">Late batches<small>Pain 04</small></div><div class="ar">→</div><div class="s"><b>A fixed batch date you choose, with half the batch mid-month.</b> Twelve videos by the 15th, all 20 on batch day, named by product and ready for TikTok and Reels.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>REAL · CONSISTENT · ON TIME</span></div>
+
+  <section id="result">
+    <span class="label">04 · The end result</span>
+    <h2>What lands in your folder, <span class="serif blue">built here</span> so you can judge it.</h2>
+    <p class="lede">Everything below is a <strong>concept made for this proposal</strong>, not past client work. The creators, garments, product names and prices are placeholders, and are replaced by your art direction and your real products in week one.</p>
+
+    <div class="phones">
+      <div>
+        <div class="uph"><div class="scr">
+          <svg class="scene" viewBox="0 0 180 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="180" height="320" fill="#E7DCCD"/>
+            <rect y="262" width="180" height="58" fill="#CDBBA4"/>
+            <path d="M28 320 L28 70 Q28 18 90 18 Q152 18 152 70 L152 320 Z" fill="#B9A58C"/>
+            <path d="M34 320 L34 72 Q34 24 90 24 Q146 24 146 72 L146 320 Z" fill="#F1EAE0"/>
+            <rect x="34" y="270" width="112" height="50" fill="#E3D7C6"/>
+            <ellipse cx="160" cy="250" rx="12" ry="30" fill="#7E8A64"/>
+            <rect x="153" y="270" width="14" height="22" rx="3" fill="#B9785A"/>
+            <path d="M70 96 Q68 62 90 60 Q112 62 110 96 L112 130 L68 130 Z" fill="#3A2A22"/>
+            <rect x="84" y="104" width="12" height="14" fill="#C8987A"/>
+            <circle cx="90" cy="90" r="16" fill="#C8987A"/>
+            <path d="M74 86 Q78 66 92 68 Q106 70 106 86 Q96 76 74 86 Z" fill="#3A2A22"/>
+            <path d="M56 128 Q60 116 82 113 L98 113 Q120 116 124 128 L130 205 L50 205 Z" fill="#D8C3A0"/>
+            <path d="M82 113 L90 128 L98 113 Z" fill="#C8987A"/>
+            <line x1="90" y1="128" x2="90" y2="205" stroke="#BFA883" stroke-width="1.2"/>
+            <path d="M56 128 L44 196 Q46 202 54 200 L64 146 Z" fill="#CDB792"/>
+            <circle cx="49" cy="203" r="5" fill="#C8987A"/>
+            <path d="M124 128 Q136 120 124 104 L116 108 Q124 120 116 136 Z" fill="#CDB792"/>
+            <rect x="102" y="78" width="22" height="36" rx="4" fill="#1C1C1C"/>
+            <circle cx="120" cy="106" r="5" fill="#C8987A"/>
+            <path d="M52 205 L128 205 L124 300 L100 300 L90 230 L80 300 L56 300 Z" fill="#6F7458"/>
+            <rect x="55" y="300" width="26" height="8" rx="3" fill="#2B2A28"/>
+            <rect x="99" y="300" width="26" height="8" rx="3" fill="#2B2A28"/>
+          </svg>
+          <div class="shade"></div>
+          <div class="tabs"><span>Following</span><b>For You</b></div>
+          <div class="aitag">AI UGC · CONCEPT</div>
+          <div class="hk">POV: the linen shirt <span>actually fits</span></div>
+          <div class="rail"><i class="av" style="background:#3A2A22"></i><i></i><i></i><i class="bag"></i></div>
+          <div class="meta">
+            <div class="pin"><span class="bg"><svg viewBox="0 0 16 16"><path d="M3 5h10l-1 9H4z" fill="#fff"/><path d="M5.5 5V4a2.5 2.5 0 015 0v1" stroke="#fff" stroke-width="1.4" fill="none"/></svg></span><div><b>Relaxed linen shirt · Sand</b><small>$48.00 · View product</small></div></div>
+            <b>@mara.wears</b>size M, I'm 5'6". Tucked or loose? #tiktokshop
+            <div class="mus">♫ original sound · mara.wears</div>
+          </div>
+          <div class="prog"><i style="width:34%"></i></div>
+        </div></div>
+        <div class="phcap"><b>Try-on</b>Creator 01 Mara · bedroom mirror · 0:21</div>
+      </div>
+
+      <div>
+        <div class="uph"><div class="scr">
+          <svg class="scene" viewBox="0 0 180 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="180" height="320" fill="#CFB9A0"/>
+            <path d="M0 60 H180 M0 140 H180 M0 230 H180" stroke="#C2AB90" stroke-width="2"/>
+            <polygon points="30,128 150,128 136,88 44,88" fill="#C9A276"/>
+            <rect x="30" y="128" width="120" height="112" rx="3" fill="#B98E62"/>
+            <path d="M38 134 Q60 124 80 136 Q100 126 120 136 Q134 128 142 136 L142 150 L38 150 Z" fill="#F4EFE7"/>
+            <rect x="46" y="140" width="88" height="64" rx="5" fill="#EDE3D2"/>
+            <path d="M78 140 L90 152 L102 140 Z" fill="#DCCFB9"/>
+            <path d="M58 158 H122 M58 172 H122 M58 186 H122" stroke="#E2D6C2" stroke-width="2"/>
+            <rect x="84" y="190" width="12" height="8" rx="1.5" fill="#2B2A28"/>
+            <circle cx="132" cy="222" r="10" fill="#F4EFE7"/>
+            <circle cx="132" cy="222" r="6" fill="none" stroke="#B98E62" stroke-width="1.2"/>
+            <path d="M0 300 L22 238 L36 244 L18 320 Z" fill="#B9785A"/>
+            <ellipse cx="34" cy="226" rx="15" ry="10" fill="#8D5A3F" transform="rotate(-30 34 226)"/>
+            <path d="M180 300 L158 238 L144 244 L162 320 Z" fill="#B9785A"/>
+            <ellipse cx="146" cy="226" rx="15" ry="10" fill="#8D5A3F" transform="rotate(30 146 226)"/>
+            <rect x="58" y="34" width="64" height="40" rx="6" fill="#F4EFE7" opacity=".55"/>
+          </svg>
+          <div class="shade"></div>
+          <div class="tabs"><span>Following</span><b>For You</b></div>
+          <div class="aitag">AI UGC · CONCEPT</div>
+          <div class="hk">Unboxing my <span>new favourite</span> set</div>
+          <div class="rail"><i class="av" style="background:#8D5A3F"></i><i></i><i></i><i class="bag"></i></div>
+          <div class="meta">
+            <div class="pin"><span class="bg"><svg viewBox="0 0 16 16"><path d="M3 5h10l-1 9H4z" fill="#fff"/><path d="M5.5 5V4a2.5 2.5 0 015 0v1" stroke="#fff" stroke-width="1.4" fill="none"/></svg></span><div><b>Knit lounge set · Oat</b><small>$62.00 · View product</small></div></div>
+            <b>@noa.unboxes</b>the packaging alone. Fabric check at the end #tiktokshop
+            <div class="mus">♫ original sound · noa.unboxes</div>
+          </div>
+          <div class="prog"><i style="width:58%"></i></div>
+        </div></div>
+        <div class="phcap"><b>Unboxing</b>Creator 02 Noa · hands on table · 0:18</div>
+      </div>
+
+      <div>
+        <div class="uph"><div class="scr">
+          <svg class="scene" viewBox="0 0 180 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="180" height="320" fill="#DCD6CC"/>
+            <rect x="118" y="40" width="50" height="230" fill="#CFC7BA"/>
+            <rect x="124" y="46" width="38" height="224" fill="#E6E0D6"/>
+            <circle cx="130" cy="160" r="2.5" fill="#9C9384"/>
+            <rect y="270" width="180" height="50" fill="#A9A097"/>
+            <rect x="14" y="70" width="34" height="44" fill="#C9B9A3"/>
+            <rect x="18" y="74" width="26" height="36" fill="#EDE6DA"/>
+            <rect x="80" y="76" width="12" height="12" fill="#E7C2A4"/>
+            <circle cx="86" cy="64" r="14" fill="#E7C2A4"/>
+            <path d="M71 70 Q70 48 86 48 Q102 48 101 70 L101 76 L96 76 L96 60 Q86 54 76 60 L76 76 L71 76 Z" fill="#D9B36A"/>
+            <path d="M60 96 Q64 86 80 86 L92 86 Q108 86 112 96 L116 176 L56 176 Z" fill="#2B2A28"/>
+            <path d="M80 86 L86 120 L92 86 Z" fill="#EFE6D6"/>
+            <path d="M80 86 L74 112 L86 120 Z M92 86 L98 112 L86 120 Z" fill="#3A3936"/>
+            <path d="M60 96 L50 168 L58 170 L66 112 Z" fill="#2B2A28"/>
+            <path d="M112 96 L124 150 L116 156 L106 112 Z" fill="#2B2A28"/>
+            <circle cx="54" cy="172" r="5" fill="#E7C2A4"/>
+            <circle cx="120" cy="156" r="5" fill="#E7C2A4"/>
+            <path d="M60 176 L112 176 L110 278 L92 278 L86 196 L80 278 L62 278 Z" fill="#EFE6D6"/>
+            <rect x="61" y="278" width="20" height="7" rx="3" fill="#B9785A"/>
+            <rect x="91" y="278" width="20" height="7" rx="3" fill="#B9785A"/>
+          </svg>
+          <div class="shade"></div>
+          <div class="tabs"><span>Following</span><b>For You</b></div>
+          <div class="aitag">AI UGC · CONCEPT</div>
+          <div class="hk">Outfit check: <span>1 blazer, 3 ways</span></div>
+          <div class="rail"><i class="av" style="background:#D9B36A"></i><i></i><i></i><i class="bag"></i></div>
+          <div class="meta">
+            <div class="pin"><span class="bg"><svg viewBox="0 0 16 16"><path d="M3 5h10l-1 9H4z" fill="#fff"/><path d="M5.5 5V4a2.5 2.5 0 015 0v1" stroke="#fff" stroke-width="1.4" fill="none"/></svg></span><div><b>Tailored blazer · Charcoal</b><small>$89.00 · View product</small></div></div>
+            <b>@jules.fits</b>office, dinner, weekend. Which one wins? #tiktokshop
+            <div class="mus">♫ original sound · jules.fits</div>
+          </div>
+          <div class="prog"><i style="width:76%"></i></div>
+        </div></div>
+        <div class="phcap"><b>Outfit check</b>Creator 03 Jules · hallway · 0:24</div>
+      </div>
+    </div>
+
+    <div class="duo">
+      <div>
+        <div class="mockcap">Monthly batch calendar · example month</div>
+        <div class="board">
+          <div class="bar"><b>January 2027 · 20-video batch</b><small>Batch day: the 25th</small></div>
+          <div class="cal">
+            <div class="dh">M</div><div class="dh">T</div><div class="dh">W</div><div class="dh">T</div><div class="dh">F</div><div class="dh">S</div><div class="dh">S</div>
+            <div class="d e"></div><div class="d e"></div><div class="d e"></div><div class="d e"></div>
+            <div class="d m1">1<i></i></div><div class="d">2</div><div class="d">3</div>
+            <div class="d">4</div><div class="d">5</div><div class="d">6</div><div class="d m2">7<i></i></div><div class="d">8</div><div class="d">9</div><div class="d">10</div>
+            <div class="d">11</div><div class="d">12</div><div class="d">13</div><div class="d">14</div><div class="d m2">15<i></i></div><div class="d">16</div><div class="d">17</div>
+            <div class="d">18</div><div class="d">19</div><div class="d">20</div><div class="d">21</div><div class="d">22</div><div class="d">23</div><div class="d">24</div>
+            <div class="d m3">25<i></i></div><div class="d">26</div><div class="d">27</div><div class="d m4">28<i></i></div><div class="d">29</div><div class="d">30</div><div class="d">31</div>
+          </div>
+          <div class="evs">
+            <div class="ev"><span class="chip ty">1</span><span><b>Brief in.</b> Products of the month, art direction notes, product photos.</span></div>
+            <div class="ev"><span class="chip wait">7</span><span><b>First 4 videos</b> to approve, one per format, on your real garments.</span></div>
+            <div class="ev"><span class="chip wait">15</span><span><b>Mid-month: 12 delivered</b>, with hook variants and captions.</span></div>
+            <div class="ev"><span class="chip dk">25</span><span><b>Batch day: all 20</b>, in TikTok and Reels formats, named by product.</span></div>
+            <div class="ev"><span class="chip ok">28</span><span><b>Next month's plan</b>: products, creators, hooks to test.</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="mockcap">Creator consistency card · locked from your art direction</div>
+        <div class="board">
+          <div class="bar"><b>Your 3 recurring AI creators</b><small>Same face in video 1 and video 20</small></div>
+          <div class="cast">
+            <div class="cr">
+              <span class="pt"><svg viewBox="0 0 64 64"><rect width="64" height="64" fill="#E9DFD3"/><path d="M19 30 Q18 12 32 12 Q46 12 45 30 L46 50 L18 50 Z" fill="#3A2A22"/><path d="M10 64 Q14 46 32 44 Q50 46 54 64 Z" fill="#D8C3A0"/><rect x="28" y="36" width="8" height="10" fill="#C8987A"/><circle cx="32" cy="28" r="11" fill="#C8987A"/><path d="M21 26 Q24 14 33 15 Q42 16 43 26 Q35 20 21 26 Z" fill="#3A2A22"/></svg></span>
+              <h5>Mara</h5><div class="role">Try-on</div>
+              <dl><dt>Look</dt><dd>Long dark hair, natural make-up</dd><dt>Settings</dt><dd>Bedroom mirror, window light</dd><dt>Voice</dt><dd>Warm, chatty, mid-pace</dd></dl>
+            </div>
+            <div class="cr">
+              <span class="pt"><svg viewBox="0 0 64 64"><rect width="64" height="64" fill="#DCE3D6"/><path d="M10 64 Q14 46 32 44 Q50 46 54 64 Z" fill="#EDE3D2"/><rect x="28" y="36" width="8" height="10" fill="#8D5A3F"/><circle cx="32" cy="28" r="11" fill="#8D5A3F"/><circle cx="24" cy="19" r="6" fill="#1E1714"/><circle cx="32" cy="15" r="7" fill="#1E1714"/><circle cx="40" cy="19" r="6" fill="#1E1714"/><circle cx="22" cy="26" r="4" fill="#1E1714"/><circle cx="42" cy="26" r="4" fill="#1E1714"/></svg></span>
+              <h5>Noa</h5><div class="role">Unboxing</div>
+              <dl><dt>Look</dt><dd>Short curls, gold rings on both hands</dd><dt>Settings</dt><dd>Oak table, soft top light</dd><dt>Voice</dt><dd>Calm, ASMR-close</dd></dl>
+            </div>
+            <div class="cr">
+              <span class="pt"><svg viewBox="0 0 64 64"><rect width="64" height="64" fill="#E6E6FF"/><path d="M10 64 Q14 46 32 44 Q50 46 54 64 Z" fill="#2B2A28"/><rect x="28" y="36" width="8" height="10" fill="#E7C2A4"/><circle cx="32" cy="28" r="11" fill="#E7C2A4"/><path d="M19 32 Q18 14 32 14 Q46 14 45 32 L45 37 L40 37 L40 24 Q32 20 24 24 L24 37 L19 37 Z" fill="#D9B36A"/></svg></span>
+              <h5>Jules</h5><div class="role">Outfit check</div>
+              <dl><dt>Look</dt><dd>Blonde bob, minimal jewellery</dd><dt>Settings</dt><dd>Hallway, full-length frame</dd><dt>Voice</dt><dd>Quick, confident, fun</dd></dl>
+            </div>
+          </div>
+          <div class="lockrow"><span>Face reference locked</span><span>Hair and skin locked</span><span>Voice locked</span><span>2 settings each</span><span>Reused every month</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="qc">
+      <div class="frame">
+        <svg viewBox="0 0 180 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="180" height="320" fill="#E7DCCD"/>
+          <path d="M34 320 L34 72 Q34 24 90 24 Q146 24 146 72 L146 320 Z" fill="#F1EAE0"/>
+          <path d="M70 96 Q68 62 90 60 Q112 62 110 96 L112 130 L68 130 Z" fill="#3A2A22"/>
+          <rect x="84" y="104" width="12" height="14" fill="#C8987A"/>
+          <circle cx="90" cy="90" r="16" fill="#C8987A"/>
+          <path d="M74 86 Q78 66 92 68 Q106 70 106 86 Q96 76 74 86 Z" fill="#3A2A22"/>
+          <path d="M56 128 Q60 116 82 113 L98 113 Q120 116 124 128 L130 205 L50 205 Z" fill="#D8C3A0"/>
+          <path d="M56 128 L44 196 Q46 202 54 200 L64 146 Z" fill="#CDB792"/>
+          <circle cx="49" cy="203" r="5" fill="#C8987A"/>
+          <path d="M124 128 Q136 120 124 104 L116 108 Q124 120 116 136 Z" fill="#CDB792"/>
+          <rect x="102" y="78" width="22" height="36" rx="4" fill="#1C1C1C"/>
+          <path d="M52 205 L128 205 L124 300 L100 300 L90 230 L80 300 L56 300 Z" fill="#6F7458"/>
+        </svg>
+        <span class="ts">0:07 / 0:21</span>
+        <div class="safe"></div>
+        <div class="ring" style="left:12%;top:57%;width:30%;height:14%;"></div>
+      </div>
+      <div>
+        <div class="k">Video 03 of 20 · Mara · Relaxed linen shirt</div>
+        <h4>10-point check: 9 pass, 1 shot regenerated</h4>
+        <div class="ck">
+          <div><span class="chip bad">FIX</span>Hands: left hand had six fingers at 0:07</div>
+          <div><span class="chip ok">OK</span>Eyes blink and follow the phone</div>
+          <div><span class="chip ok">OK</span>Garment colour matches product photo</div>
+          <div><span class="chip ok">OK</span>Print, buttons and seams intact</div>
+          <div><span class="chip ok">OK</span>Fabric moves, no warping at hems</div>
+          <div><span class="chip ok">OK</span>Same face as Mara's style sheet</div>
+          <div><span class="chip ok">OK</span>Lip sync matches the voice</div>
+          <div><span class="chip ok">OK</span>Hook on screen in the first second</div>
+          <div><span class="chip ok">OK</span>Text inside TikTok and Reels safe zones</div>
+          <div><span class="chip ok">OK</span>Shop pin matches this product</div>
+        </div>
+        <div class="fixnote"><b>Shot regenerated and checked again before delivery.</b> You only see videos that pass all ten.</div>
+      </div>
+    </div>
+
+    <div class="tbl"><div class="roi">
+      <div class="rrow h"><div>What changes</div><div>Bought one at a time</div><div>The 20-video month</div></div>
+      <div class="rrow"><div class="m">Cost per video<small>Same video, same checks on the content</small></div><div class="rv was">$28</div><div class="rv now">$24<span>$480 FOR 20 VIDEOS</span></div></div>
+      <div class="rrow"><div class="m">Faces across the month<small>Who your viewers see</small></div><div class="rv was">New each time</div><div class="rv now">3 creators<span>LOCKED ON A STYLE SHEET</span></div></div>
+      <div class="rrow"><div class="m">Garment against your photos<small>Colour, print, seams, logo</small></div><div class="rv was">Unchecked</div><div class="rv now">Every video<span>GARMENT-ACCURACY CHECK</span></div></div>
+      <div class="rrow"><div class="m">Hooks to test<small>The first second of each video</small></div><div class="rv was">1 per video</div><div class="rv now">+ variants<span>PLUS A 30-LINE HOOK BANK</span></div></div>
+      <div class="rrow"><div class="m">When the batch arrives<small>Your posting rhythm</small></div><div class="rv was">Whenever</div><div class="rv now">Fixed date<span>12 MID-MONTH, 20 ON BATCH DAY</span></div></div>
+      <div class="rrow"><div class="m">Formats<small>TikTok and Instagram</small></div><div class="rv was">One export</div><div class="rv now">Both<span>TIKTOK AND REELS, CAPTIONED</span></div></div>
+      <div class="rrow"><div class="m">Who owns the files<small>Videos, style sheets, hook bank</small></div><div class="rv was">You</div><div class="rv now">Still you<span>EVERYTHING HANDED OVER</span></div></div>
+    </div></div>
+    <div class="roinote">
+      <div class="k">The maths against your own budget</div>
+      <p>You posted <b>US$250 to US$500</b>. The recommended option is <b>$480 a month for 20 videos</b>, $24 each, inside your range. Bought one at a time at $28, the same 20 videos come to <b>$560</b>, so the package saves <b>$80 every month</b> and adds the three recurring creators, a garment check on every video, hook variants and a fixed batch date. If one video sells a couple of garments through its shop pin, it has very likely covered its own $24.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">You get 01</div><b>A month of videos, ready to post</b><p>20 vertical videos in TikTok and Reels formats, captioned, with hook variants, named by product, on the date you chose.</p></div>
+      <div><div class="k">You get 02</div><b>Creators people recognise</b><p>Three AI creators built from your art direction, the same face, room and voice every month, so the account reads as one brand.</p></div>
+      <div><div class="k">You get 03</div><b>The garment, as it really is</b><p>Every video checked against your product photos, so the item a buyer taps on the pin is the item they saw.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · How the work runs</span>
+    <h2>One month, <span class="serif blue">three deliveries</span>, one fixed date.</h2>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Days 1 to 7 · cast, lock and prove it</h3>
+        <p>Nothing is made in bulk until you have seen your creators on your real garments.</p>
+        <ul>
+          <li>Your art direction read and turned into a one-page visual brief</li>
+          <li><b>Product reference pack</b> for each garment: colour, print, buttons, logo, fit</li>
+          <li><b>Three AI creators</b> designed and locked on a style sheet, two settings each</li>
+          <li>The 30-line hook bank, sorted by hook type</li>
+          <li><b>First 4 videos</b> for your approval: one try-on, one unboxing, one outfit check, one of your choice</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Days 8 to 15 · the first half of the batch</h3>
+        <p>Your notes on the first 4 go into the style sheet, then the batch runs.</p>
+        <ul>
+          <li>8 more videos, 12 in total by the 15th</li>
+          <li>Every video through the 10-point check, failed shots regenerated</li>
+          <li>Hook variants and burned-in captions on each video</li>
+          <li>Exports for TikTok and Instagram Reels, named by product</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>Days 16 to 25 · batch day</h3>
+        <p>The final 8 land on your fixed date, then next month is planned.</p>
+        <ul>
+          <li>All 20 videos delivered in one folder on batch day</li>
+          <li>A short sheet listing each video, its product, creator and hook</li>
+          <li><b>Next month's plan</b> by the 28th: products, creators, hooks to test</li>
+          <li>From month two the same rhythm repeats, with the same three creators</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>CAST · CHECK · DELIVER · REPEAT</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Why this is an easy yes</span>
+    <h2>Low risk by <span class="serif blue">design</span>, not by promise.</h2>
+    <div class="yes">
+      <div><div class="k">The value maths</div><b>20 videos inside your range</b><p>$480 is $24 a video, within the US$250 to US$500 you posted, and $80 less than 20 single videos at $28. The creators, the garment checks and the fixed date come with it.</p></div>
+      <div><div class="k">What you keep</div><b>Everything, handed over</b><p>Every exported video, the creator style sheets, the product reference packs and the hook bank are yours to keep and reuse, whether or not we carry on.</p></div>
+      <div><div class="k">The milestone order</div><b>Proof before the batch</b><p>The first $240 covers week one: your creators, the reference packs, the hook bank and the first 4 videos on your real garments. You judge real videos before the second half is due.</p></div>
+      <div><div class="k">The stop rule</div><b>Stop after week one if it is not right</b><p>If the first 4 videos do not look like your brand, say so and we stop there. You keep the 4 videos, the style sheets and the hook bank, and the mid-month $240 is never due.</p></div>
+      <div class="wide"><div class="k">Bonus on the recommended option</div><b>A free hook bank of 30 opening lines for TikTok Shop</b><p>Pick the 20-video month and you also get 30 opening lines written for TikTok Shop, sorted by hook type: try-on reveal, fit problem, price, outfit count, unboxing moment. They are yours to test across this batch and every batch after.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Investment</span>
+    <h2>Both rates you asked for. <span class="serif coral">Most people pick the middle.</span></h2>
+    <div class="rates">
+      <div><div class="k">Per-video rate</div><div class="v">$28</div><p>One AI UGC-style vertical video, any time, no package needed.</p></div>
+      <div class="dk"><div class="k">20-video monthly rate</div><div class="v">$480</div><p>20 videos a month, $24 each, with everything in the recommended option below.</p></div>
+    </div>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Option 01</div>
+        <h3>The 10-video month</h3>
+        <div class="who">For trying the format on a few products before the full launch.</div>
+        <div class="amt">$240</div>
+        <div class="cur">USD · per month · 10 videos</div>
+        <ul>
+          <li>10 AI UGC-style vertical videos</li>
+          <li>Made to your art direction</li>
+          <li class="no">No recurring creators kept consistent</li>
+          <li class="no">No garment-accuracy check on every video</li>
+          <li class="no">No hook variants</li>
+          <li class="no">No fixed batch date</li>
+          <li class="no">No hook bank</li>
+        </ul>
+        <a class="btn" href="#next">Choose The 10-video month</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Option 02 · Recommended</div>
+        <h3>The 20-video month</h3>
+        <div class="who">Everything in your post, with the checks that keep AI UGC believable.</div>
+        <div class="amt">$480</div>
+        <div class="cur">USD · per month · 20 videos · $24 each</div>
+        <ul>
+          <li>20 AI UGC-style vertical videos a month</li>
+          <li>3 recurring AI creators kept consistent</li>
+          <li>Garment-accuracy check on every video</li>
+          <li>Hook variants</li>
+          <li>Captions on every video</li>
+          <li>TikTok and Reels formats</li>
+          <li>Monthly batch on a fixed date</li>
+          <li>Hook bank of 30 opening lines for TikTok Shop (free)</li>
+        </ul>
+        <a class="btn" href="#next">Choose The 20-video month</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Option 03</div>
+        <h3>The testing month</h3>
+        <div class="who">For when you want to find winning hooks fast and post more than once a day.</div>
+        <div class="amt">$900</div>
+        <div class="cur">USD · per month · 40 videos</div>
+        <ul>
+          <li>Everything in The 20-video month</li>
+          <li>40 videos a month instead of 20</li>
+          <li>2 hook variants per video, made for testing</li>
+          <li>The same 3 creators and garment checks on all 40</li>
+        </ul>
+        <a class="btn" href="#next">Choose The testing month</a>
+      </div>
+    </div>
+    <p class="note">The first month is covered in two halves, so you see real videos before the second half is due. <b>Shown for the recommended option.</b> Product photos and art direction come from you; everything else is made and checked on my side.</p>
+    <div class="ms">
+      <div><div class="k">AT START · $240</div><b>Cast, lock and prove it</b><p>Visual brief, product reference packs, 3 creators on a style sheet, the hook bank, the first 4 videos.</p></div>
+      <div><div class="k">MID-MONTH · $240</div><b>First half and batch day</b><p>12 videos by the 15th, all 20 on batch day in TikTok and Reels formats, next month's plan.</p></div>
+      <div><div class="k">FROM MONTH 2 · $480 A MONTH</div><b>Same rhythm, same creators</b><p>Covered the same way: half at the start of the month, half mid-month.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Next step</span>
+    <h2>Send your art direction and <span class="serif" style="color:var(--yellow)">three garments</span>.</h2>
+    <p>Reply on Behance with the option you want, your art direction and product photos of three garments. Within the first week you get <b>your three creators and the first 4 videos</b> to approve, before the rest of the batch is made.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/581867/AI-UGC-Video-Production-for-Fashion-Brand-TikTok-Shop-Launch" target="_blank" rel="noopener">Reply on Behance</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Valid 14 days · All amounts in USD · Updated 7 December 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>

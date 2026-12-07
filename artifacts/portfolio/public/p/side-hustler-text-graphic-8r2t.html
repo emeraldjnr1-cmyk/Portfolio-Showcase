@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Good Boy Originals · Side Hustle(r) lettering proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&family=Yellowtail&family=Leckerli+One&family=Great+Vibes&family=Playfair+Display:ital,wght@1,400;1,900&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask>div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+
+  /* END RESULT MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .samples .full{grid-column:1 / -1;}
+  .stack{display:flex;flex-direction:column;gap:26px;min-width:0;}
+  .stack>div{min-width:0;}
+  /* concept brand tokens: one markup, two kits */
+  .bA{--b-bg:#2B1B14;--b-paper:#F4EBDD;--b-acc:#E2672B;--b-soft:#7A5A44;--b-line:#E3D6C3;--b-font:'Inter',sans-serif;--b-w:900;--b-ls:-.045em;}
+  .bB{--b-bg:#23392F;--b-paper:#E7EBE2;--b-acc:#E9B9A5;--b-soft:#6F8A7B;--b-line:#CFD8CC;--b-font:'Instrument Serif',Georgia,serif;--b-w:400;--b-ls:-.01em;}
+  .bh{font-family:var(--b-font);font-weight:var(--b-w);letter-spacing:var(--b-ls);line-height:.98;}
+  .lg{font-family:var(--b-font);font-weight:var(--b-w);letter-spacing:var(--b-ls);display:inline-flex;align-items:baseline;gap:.08em;}
+  .lg i{display:inline-block;width:.32em;height:.32em;border-radius:50%;background:var(--b-acc);}
+  /* brand kit board */
+  .kit{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .kbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .kbar b{font-size:14px;font-weight:800;}
+  .kbar span{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .kgrid{display:grid;grid-template-columns:1fr 1fr;}
+  .kgrid>div{padding:18px;border-bottom:1px solid #ECEAE5;min-width:0;}
+  .kgrid>div:nth-child(odd){border-right:1px solid #ECEAE5;}
+  .kk{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:10px;display:block;}
+  .klogo .lockups{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+  .klogo .lockups div{border-radius:12px;height:74px;display:flex;align-items:center;justify-content:center;font-size:24px;}
+  .klogo .lockups .d{background:var(--b-bg);color:var(--b-paper);}
+  .klogo .lockups .l{background:var(--b-paper);color:var(--b-bg);}
+  .klogo small{display:block;font-size:11.5px;color:var(--muted);margin-top:8px;line-height:1.4;}
+  .ktype .aa{font-size:54px;color:var(--b-bg);}
+  .ktype .tl{font-size:12px;color:var(--ink-soft);margin-top:6px;line-height:1.35;}
+  .ktype .tl b{color:var(--ink);font-weight:700;}
+  .scale{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px;}
+  .scale span{font-family:'JetBrains Mono',monospace;font-size:9.5px;background:var(--card);border-radius:999px;padding:2px 8px;color:var(--ink-soft);}
+  .sws{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;}
+  .sws div{min-width:0;}
+  .sws i{display:block;height:44px;border-radius:9px;border:1px solid rgba(10,10,10,.08);}
+  .sws b{display:block;font-size:10.5px;font-weight:700;margin-top:5px;line-height:1.2;}
+  .sws small{display:block;font-family:'JetBrains Mono',monospace;font-size:8.5px;color:var(--muted);overflow-wrap:anywhere;}
+  .krules ul{list-style:none;}
+  .krules li{position:relative;padding-left:16px;font-size:12px;color:var(--ink-soft);line-height:1.4;margin-bottom:6px;}
+  .krules li:before{content:"";position:absolute;left:0;top:7px;width:7px;height:1.5px;background:var(--b-acc);}
+  .krules li b{color:var(--ink);}
+  /* email */
+  .mail{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .mhead{display:grid;grid-template-columns:30px 1fr auto;gap:10px;align-items:center;padding:11px 14px;border-bottom:1px solid #ECEAE5;}
+  .mhead .av{width:30px;height:30px;border-radius:50%;background:var(--b-bg);color:var(--b-paper);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:13px;}
+  .mhead b{display:block;font-size:13px;font-weight:800;line-height:1.2;}
+  .mhead small{display:block;font-size:11.5px;color:var(--muted);line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .mhead div{min-width:0;}
+  .mhead em{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted);}
+  .em{container-type:inline-size;}
+  .em .in{aspect-ratio:600/260;background:var(--b-paper);display:grid;grid-template-columns:1.35fr 1fr;align-items:center;padding:0 6cqw;gap:3cqw;position:relative;overflow:hidden;}
+  .em small{font-family:'JetBrains Mono',monospace;font-size:2cqw;letter-spacing:.12em;color:var(--b-soft);display:block;margin-bottom:2cqw;}
+  .em .bh{font-size:6.6cqw;color:var(--b-bg);}
+  .em .c{display:inline-block;margin-top:3.2cqw;background:var(--b-acc);color:var(--b-bg);font-weight:800;font-size:2.3cqw;border-radius:99px;padding:1.4cqw 3.4cqw;}
+  .em .vis{position:relative;height:100%;display:flex;align-items:center;justify-content:center;}
+  .em .vis .disc{position:absolute;width:34cqw;height:34cqw;border-radius:50%;background:var(--b-acc);opacity:.9;right:-9cqw;top:50%;transform:translateY(-50%);}
+  .bag{position:relative;width:15cqw;height:21cqw;background:var(--b-bg);border-radius:1.6cqw 1.6cqw 2.2cqw 2.2cqw;display:flex;align-items:center;justify-content:center;box-shadow:0 2cqw 4cqw rgba(0,0,0,.18);}
+  .bag:before{content:"";position:absolute;top:2cqw;left:2cqw;right:2cqw;height:1px;background:rgba(255,255,255,.25);}
+  .bag span{background:var(--b-paper);color:var(--b-bg);font-family:'JetBrains Mono',monospace;font-size:1.6cqw;font-weight:700;letter-spacing:.1em;padding:.8cqw 1.4cqw;border-radius:.6cqw;}
+  /* square post + story */
+  .duo{display:grid;grid-template-columns:1.78fr 1fr;gap:12px;align-items:start;}
+  .post{container-type:inline-size;min-width:0;}
+  .post .in{aspect-ratio:1;background:var(--b-acc);color:var(--b-bg);border-radius:16px;padding:8cqw;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative;}
+  .post small{font-family:'JetBrains Mono',monospace;font-size:4cqw;letter-spacing:.1em;}
+  .post .bh{font-size:12.5cqw;position:relative;z-index:1;}
+  .post .ft{display:flex;justify-content:space-between;align-items:center;}
+  .post .ft .lg{font-size:7cqw;}
+  .post .ft .lg i{background:var(--b-paper);}
+  .post .dots{display:flex;gap:1.6cqw;}
+  .post .dots i{width:2.4cqw;height:2.4cqw;border-radius:50%;background:var(--b-bg);opacity:.3;}
+  .post .dots i.on{opacity:1;}
+  .post .ring{position:absolute;width:62cqw;height:62cqw;border-radius:50%;border:5cqw solid var(--b-paper);opacity:.35;right:-24cqw;top:-22cqw;}
+  .story{container-type:inline-size;min-width:0;}
+  .story .in{aspect-ratio:9/16;background:var(--b-bg);color:var(--b-paper);border-radius:16px;padding:7cqw;display:flex;flex-direction:column;overflow:hidden;position:relative;}
+  .story .pr{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;}
+  .story .pr i{height:1.4cqw;border-radius:9px;background:rgba(255,255,255,.3);}
+  .story .pr i.on{background:var(--b-paper);}
+  .story .who{display:flex;align-items:center;gap:3cqw;margin-top:5cqw;font-size:7.5cqw;}
+  .story .who small{font-family:'Inter',sans-serif;font-weight:400;font-size:5.4cqw;opacity:.65;letter-spacing:0;}
+  .story .cup{margin:auto auto 0;width:44cqw;height:36cqw;background:var(--b-paper);border-radius:0 0 18cqw 18cqw;position:relative;}
+  .story .cup:after{content:"";position:absolute;right:-12cqw;top:6cqw;width:12cqw;height:16cqw;border:3.4cqw solid var(--b-paper);border-left:0;border-radius:0 9cqw 9cqw 0;}
+  .story .cup:before{content:"";position:absolute;left:8cqw;right:8cqw;top:-10cqw;height:6cqw;border-radius:99px;background:var(--b-acc);opacity:.55;}
+  .story .cap{margin-top:9cqw;font-size:11cqw;text-align:center;}
+  .story .cap mark{-webkit-box-decoration-break:clone;box-decoration-break:clone;background:var(--b-acc);color:var(--b-bg);padding:0 1.6cqw;border-radius:2cqw;}
+  .story .sc{margin:6cqw auto 2cqw;background:var(--b-paper);color:var(--b-bg);font-weight:800;font-size:5.6cqw;border-radius:99px;padding:2.6cqw 7cqw;white-space:nowrap;}
+  .cut{margin-top:12px;background:#151312;border-radius:14px;padding:10px 12px 12px;font-family:'JetBrains Mono',monospace;font-size:10px;color:#A39D95;}
+  .cut .row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;}
+  .cut .trk{display:flex;gap:3px;margin-top:8px;height:22px;}
+  .cut .trk i{border-radius:4px;}
+  .cut .trk.t2{height:12px;margin-top:4px;}
+  /* website section */
+  .web{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .wbar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;}
+  .wbar i{width:9px;height:9px;border-radius:50%;background:#DAD7D0;flex:none;}
+  .wbar span{margin-left:10px;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);background:#fff;border:1px solid #ECEAE5;border-radius:99px;padding:2px 12px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-width:0;}
+  .wpage{container-type:inline-size;background:var(--b-paper);}
+  .wp{padding:0 5cqw 5cqw;}
+  .wnav{display:flex;align-items:center;justify-content:space-between;padding:3.6cqw 0;gap:3cqw;}
+  .wnav .lg{font-size:4cqw;color:var(--b-bg);}
+  .wnav .lk{display:flex;gap:3.4cqw;font-size:1.9cqw;color:var(--b-bg);font-weight:600;}
+  .wnav .ob{background:var(--b-bg);color:var(--b-paper);font-size:1.9cqw;font-weight:700;border-radius:99px;padding:1.2cqw 3cqw;}
+  .whero{display:grid;grid-template-columns:1.2fr 1fr;gap:4cqw;align-items:center;padding:3cqw 0 4cqw;}
+  .whero small{font-family:'JetBrains Mono',monospace;font-size:1.7cqw;letter-spacing:.14em;color:var(--b-soft);}
+  .whero .bh{font-size:6.8cqw;color:var(--b-bg);margin-top:1.6cqw;}
+  .whero p{font-size:2.1cqw;color:var(--b-soft);margin-top:2.2cqw;line-height:1.5;max-width:40ch;}
+  .whero .bt{display:flex;gap:1.6cqw;margin-top:3cqw;flex-wrap:wrap;}
+  .whero .bt span{font-size:1.9cqw;font-weight:700;border-radius:99px;padding:1.3cqw 3cqw;border:1.5px solid var(--b-bg);color:var(--b-bg);white-space:nowrap;}
+  .whero .bt span.p{background:var(--b-acc);border-color:var(--b-acc);}
+  .whero .vis{position:relative;height:34cqw;border-radius:2.4cqw;background:var(--b-bg);overflow:hidden;display:flex;align-items:center;justify-content:center;}
+  .whero .vis .disc{position:absolute;width:30cqw;height:30cqw;border-radius:50%;background:var(--b-acc);left:50%;top:50%;transform:translate(-50%,-50%);opacity:.95;}
+  .whero .vis .bag{z-index:1;width:14cqw;height:20cqw;background:var(--b-paper);}
+  .whero .vis .bag span{background:var(--b-bg);color:var(--b-paper);}
+  .wfeat{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;}
+  .wfeat div{background:#fff;border:1px solid var(--b-line);border-radius:1.8cqw;padding:2.2cqw 2.4cqw;}
+  .wfeat b{display:block;font-size:2.1cqw;font-weight:800;color:var(--b-bg);}
+  .wfeat span{display:block;font-size:1.7cqw;color:var(--b-soft);margin-top:.6cqw;line-height:1.35;}
+  .spec{display:flex;flex-wrap:wrap;gap:6px;padding:10px 14px;border-top:1px solid #ECEAE5;}
+  .spec span{font-family:'JetBrains Mono',monospace;font-size:9.5px;padding:2px 8px;border-radius:999px;background:#E6E6FF;color:var(--blue);}
+  .spec span.g{background:#E3F2E7;color:#2C7540;}
+  @container (max-width:520px){
+    .whero{grid-template-columns:1fr;}
+    .whero .bh{font-size:10cqw;}
+    .whero small{font-size:2.8cqw;}
+    .whero p{font-size:3.6cqw;}
+    .whero .bt span,.wnav .ob{font-size:3.2cqw;padding:2cqw 4.4cqw;}
+    .whero .vis{height:46cqw;}
+    .wnav .lk{display:none;}
+    .wnav .lg{font-size:6.4cqw;}
+    .wfeat{grid-template-columns:1fr;}
+    .wfeat b{font-size:3.6cqw;}
+    .wfeat span{font-size:3cqw;}
+    .wfeat div{padding:3cqw 3.6cqw;border-radius:2.6cqw;}
+  }
+  /* second brand row */
+  .trio{display:grid;grid-template-columns:2.31fr 1fr .5625fr;gap:14px;align-items:start;}
+  .trio>div{min-width:0;}
+  .trio .em .in{border-radius:16px;}
+  .kitnote{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;}
+  .kitnote span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 10px;border-radius:999px;background:#fff;border:1px solid rgba(10,10,10,.1);color:var(--ink-soft);}
+  .kitnote span b{color:var(--ink);font-weight:700;}
+  /* ClickUp board */
+  .cu{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .cubar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .cubar b{font-size:14px;font-weight:800;}
+  .cubar .vw{display:flex;gap:6px;}
+  .cubar .vw span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 9px;border-radius:7px;color:var(--muted);border:1px solid #ECEAE5;}
+  .cubar .vw span.on{background:#7B68EE;color:#fff;border-color:#7B68EE;}
+  .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:14px;background:#F6F5F2;}
+  .col{min-width:0;}
+  .col .ch{display:flex;align-items:center;gap:7px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:9px;}
+  .col .ch i{width:9px;height:9px;border-radius:3px;flex:none;}
+  .col .ch em{font-style:normal;margin-left:auto;color:var(--muted);}
+  .tk{background:#fff;border:1px solid #E6E3DC;border-radius:10px;padding:10px 11px;margin-bottom:8px;}
+  .tk .bt{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:700;letter-spacing:.05em;padding:1px 7px;border-radius:999px;}
+  .bt.a{background:#FBE3D6;color:#9A3F10;}
+  .bt.b{background:#DDE6DA;color:#23392F;}
+  .bt.c{background:#E6E6FF;color:var(--blue);}
+  .tk b{display:block;font-size:12.5px;font-weight:700;line-height:1.3;margin-top:6px;}
+  .tk .mt{display:flex;justify-content:space-between;align-items:center;gap:6px;margin-top:8px;font-family:'JetBrains Mono',monospace;font-size:9.5px;color:var(--muted);}
+  .tk .mt .u{width:18px;height:18px;border-radius:50%;background:var(--ink);color:var(--cream);font-family:'Inter',sans-serif;font-weight:900;font-size:9px;display:flex;align-items:center;justify-content:center;flex:none;}
+  .tk .mt .u span{color:var(--yellow);}
+  .tk .cm{margin-top:7px;font-size:11px;color:var(--ink-soft);background:#FAF9F6;border-radius:6px;padding:5px 7px;line-height:1.35;}
+
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;line-height:1.15;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide b{color:var(--cream);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .note{margin-top:28px;font-size:15px;color:var(--muted);max-width:820px;}
+  .note b{color:var(--ink);font-weight:600;}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .close .cta{margin-top:40px;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .ask{grid-template-columns:1fr 1fr;}
+    .pains,.get,.yes,.tiers,.ms{grid-template-columns:1fr;}
+    .yes .wide{grid-column:auto;}
+    .tier.feat{transform:none;}
+    .tier .who{min-height:0;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+    .cols{grid-template-columns:1fr 1fr;}
+  }
+  @media(max-width:700px){
+    .trio{grid-template-columns:1.78fr 1fr;}
+    .trio>div:first-child{grid-column:1 / -1;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.ask>div{padding:26px;}
+    .tier{padding:28px 26px;}
+    .roinote{padding:28px;}
+    .topbar .pill.client{white-space:normal;text-align:center;}
+    .ask{grid-template-columns:1fr;}
+    .kgrid{grid-template-columns:1fr;}
+    .kgrid>div:nth-child(odd){border-right:0;}
+    .cols{gap:8px;padding:10px;}
+    .tk{padding:9px;}
+    .duo{gap:10px;}
+    .f2{display:none;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .tiers{grid-template-columns:repeat(3,1fr)!important;}
+    .pains,.yes{grid-template-columns:repeat(2,1fr)!important;}
+    .ms,.get{grid-template-columns:repeat(3,1fr)!important;}
+    .ask,.cols{grid-template-columns:repeat(4,1fr)!important;}
+    .samples{grid-template-columns:1.1fr 1fr!important;}
+    .trio{grid-template-columns:2.31fr 1fr .5625fr!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .tier.feat{transform:none;}
+    section{padding:34px 0;break-inside:avoid;}
+    .tier,.find,.roinote,.kit,.mail,.web,.cu,.get>div,.yes>div,.ask>div,.ms>div{break-inside:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+  /* SIDE HUSTLE(R) MOCKUPS */
+  .apparel{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .apparel>div{min-width:0;}
+  .apparel .full{grid-column:1 / -1;}
+  .board{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .board .kbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .board .kbar b{font-size:14px;font-weight:800;}
+  .board .kbar span{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .stage{background:#EFEBE3;padding:22px;display:flex;justify-content:center;align-items:center;aspect-ratio:420/330;}
+  .stage svg{width:100%;height:100%;display:block;}
+  .stage.cap{aspect-ratio:420/330;background:#E4E8E2;}
+  .board .spec{display:flex;flex-wrap:wrap;gap:6px;padding:10px 14px;border-top:1px solid #ECEAE5;}
+  .board .spec span{font-family:'JetBrains Mono',monospace;font-size:9.5px;padding:2px 8px;border-radius:999px;background:#E6E6FF;color:var(--blue);}
+  .board .spec span.g{background:#E3F2E7;color:#2C7540;}
+  .board .spec span.r{background:#FBE3E0;color:#A2342A;}
+  .dirs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+  .dir{background:#fff;border-radius:20px;border:1px solid rgba(10,10,10,.1);overflow:hidden;min-width:0;}
+  .dir .art{aspect-ratio:3/2;display:block;}
+  .dir .art svg{width:100%;height:100%;display:block;}
+  .dir .txt{padding:16px 18px 18px;}
+  .dir .k{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:6px;}
+  .dir b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:6px;}
+  .dir p{font-size:13.5px;color:var(--ink-soft);line-height:1.45;}
+  .sizet{display:grid;grid-template-columns:1fr 200px;gap:0;}
+  .sizet>div{min-width:0;}
+  .srow{display:grid;grid-template-columns:120px 1fr 1fr;gap:14px;align-items:center;padding:14px 18px;border-bottom:1px solid #ECEAE5;}
+  .srow.h{padding:10px 18px;}
+  .srow.h div{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);}
+  .srow .sz{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--ink-soft);line-height:1.35;}
+  .srow .sz b{display:block;font-family:'Inter',sans-serif;font-size:13px;color:var(--ink);font-weight:800;}
+  .srow .cell{background:#1F2A44;border-radius:10px;padding:10px 12px;color:#F4EBDD;white-space:nowrap;overflow:hidden;line-height:1.05;}
+  .thin{font-family:'Great Vibes',cursive;}
+  .thick{font-family:'Leckerli One',cursive;}
+  .cell .rr{display:inline-flex;align-items:center;justify-content:center;font-family:'Inter',sans-serif;font-weight:900;font-size:.4em;width:1.35em;height:1.35em;border-radius:50%;border:.14em solid #E85445;color:#E85445;line-height:1;vertical-align:1.2em;margin-left:.12em;}
+  .cell small{font-size:.42em;}
+  .cell.s1{font-size:44px;} .cell.s2{font-size:22px;} .cell.s3{font-size:12px;}
+  .cell.thin.s3{color:rgba(244,235,221,.75);}
+  .verdict{display:block;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;margin-top:5px;}
+  .verdict.no{color:var(--coral);} .verdict.ok{color:var(--green);}
+  .badge{border-left:1px solid #ECEAE5;padding:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:#FAF9F6;}
+  .badge svg{width:100%;max-width:160px;height:auto;display:block;}
+  .badge small{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:center;line-height:1.4;}
+  .standin{margin-top:14px;font-size:13px;color:var(--muted);max-width:860px;}
+  .tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+  .close .cta .pill{white-space:normal;text-align:center;max-width:100%;}
+  @media(max-width:980px){
+    .apparel{grid-template-columns:1fr;}
+  }
+  @media(max-width:900px){
+    .dirs{grid-template-columns:1fr;}
+    .sizet{grid-template-columns:1fr;}
+    .badge{border-left:0;border-top:1px solid #ECEAE5;}
+  }
+  @media(max-width:600px){
+    .srow{grid-template-columns:1fr 1fr;gap:10px;padding:12px 14px;}
+    .srow .sz{grid-column:1 / -1;}
+    .srow.h{display:none;}
+    .cell.s1{font-size:24px;} .cell.s2{font-size:16px;}
+    .srow .cell{padding:8px 10px;}
+    .stage{padding:12px;}
+  }
+  @media print{
+    .apparel{grid-template-columns:1.1fr 1fr!important;}
+    .dirs{grid-template-columns:repeat(3,1fr)!important;}
+    .sizet{grid-template-columns:1fr 200px!important;}
+    .dir,.board{break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Available to start this week</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Proposal for Good Boy Originals · Side Hustle(r) text graphic</span>
+    <h1>One funny line.<br>Draw it as <span class="serif blue">lettering you own</span>,<br>that <span class="serif coral">reads on a hat</span>.</h1>
+    <p class="subhead">Hi AJ. You want "Support Your Local Side Hustle(r)" to have <strong>the feel of a famous shopping-bag script</strong> without copying it, and to stay <strong>fun, semi-elegant and easy to read</strong> on a T-shirt and a hat. My plan: draw <strong>three custom lettering directions as vector</strong>, not typed in any font, show each one on a tee and a cap, then finish the one you pick with a <strong>hat version built for embroidery</strong> and print-ready files.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">See the tee and hat mockups</a>
+      <a class="pill ghost" href="#invest">See the three options</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">3</div><div class="l">custom lettering directions, drawn as vector, not typed in a font</div></div>
+    <div class="stat"><div class="n">2</div><div class="l">apparel versions: the full tee print and a hat version simplified for embroidery</div></div>
+    <div class="stat"><div class="n">4</div><div class="l">file types for the printer: AI, SVG, PDF and PNG, in 1-colour and 2-colour</div></div>
+    <div class="stat"><div class="n">7 days</div><div class="l">from the first directions to final files on the recommended option</div></div>
+  </div>
+
+  <div class="divider"><span>SUPPORT · YOUR · LOCAL · SIDE · HUSTLE(R)</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Your problem</span>
+    <h2>A famous feel, <span class="serif coral">your own</span> letters.</h2>
+    <div class="quote">
+      <p>"I want to create a text graphic inspired by a popular shopping bag font style while making it feel more distinctive and ownable. The design should be fun, semi-elegant, and easy to read when printed on a T-shirt or hat."</p>
+      <span>Your post on Behance, Good Boy Originals</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Pain 01</div>
+        <h3>A borrowed bag font is not yours</h3>
+        <p>You asked for lettering that is "distinctive and ownable". Typing the line in a lookalike of a store's bag font, or tracing it, ties your design to someone else's identity, and you cannot call it your own.</p>
+        <div class="cost">Cost today: <b>a takedown risk on the shops you sell through</b>, and a design you cannot protect.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 02</div>
+        <h3>Thin script disappears on a hat</h3>
+        <p>Bag scripts are drawn for a large paper bag. Shrink one to a hat front a few inches wide, or stitch it, and the thin joins close up or break, so "Side Hustle" turns into a squiggle.</p>
+        <div class="cost">Cost today: <b>a hat nobody can read</b>, and an embroiderer asking for the art to be redrawn.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 03</div>
+        <h3>The (r) joke has to land at a glance</h3>
+        <p>The line works because "Hustle(r)" reads two ways. If the (r) is too small, too light or lost inside the script, people read "Side Hustle" and walk past the joke.</p>
+        <div class="cost">Cost today: <b>the one detail that makes people smile</b>, missed in the first second.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 04</div>
+        <h3>Artwork the printer sends back</h3>
+        <p>You need "print-ready artwork suitable for T-shirt and hat applications". A low-resolution PNG, or art with more colours than the print allows, goes back and forth before a single shirt is made.</p>
+        <div class="cost">Cost today: <b>setup delays and extra screen charges</b> before the first run.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · The fix</span>
+    <h2>One pain, <span class="serif blue">one answer</span>, no extras.</h2>
+    <div class="fix">
+      <div class="frow h"><div>What hurts</div><div></div><div>What removes it</div></div>
+      <div class="frow"><div class="p">A borrowed bag font<small>Pain 01</small></div><div class="ar">→</div><div class="s"><b>Custom letters, drawn as vector.</b> I keep the feel you like: an upright, connected script with rounded ends and a confident baseline. Every letter shape is drawn new, so nothing is copied from a font, and you get short ownership notes that record what was drawn and how it differs.</div></div>
+      <div class="frow"><div class="p">Thin script on a hat<small>Pain 02</small></div><div class="ar">→</div><div class="s"><b>A separate hat version.</b> Thicker strokes, open joins, the small line dropped and fewer points, so it stitches cleanly. Every direction is tested at tee, left-chest and hat size before you choose.</div></div>
+      <div class="frow"><div class="p">The (r) joke<small>Pain 03</small></div><div class="ar">→</div><div class="s"><b>The (r) designed as its own mark.</b> It sits at a set size and colour beside "Hustle", like a registered mark that also completes "Hustler". Each direction tries a different treatment, so you pick the one that reads fastest.</div></div>
+      <div class="frow"><div class="p">Art the printer sends back<small>Pain 04</small></div><div class="ar">→</div><div class="s"><b>Print-ready files from day one.</b> AI, SVG and PDF vectors plus PNG, in a 1-colour and a 2-colour build, with text outlined and colours named, ready for screen print, DTF or an embroidery digitiser.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>TEE · CAP · STICKER · REPRINT</span></div>
+
+  <section id="result">
+    <span class="label">04 · The end result</span>
+    <h2>Side Hustle(r), <span class="serif blue">on the shirt</span>.</h2>
+    <p class="lede">Everything below is a <strong>concept made for this proposal</strong>. The mockups use stand-in web fonts to show the feel of each direction. The final is <strong>drawn letter by letter as vector</strong>, so it belongs to Good Boy Originals and copies no font.</p>
+
+    <div class="apparel">
+      <div>
+        <div class="mockcap">Tee front · Direction A · 2-colour screen print</div>
+        <div class="board">
+          <div class="kbar"><b>Tee front · navy tee, cream and tomato ink</b><span>Chest print · 11 in wide</span></div>
+          <div class="stage">
+            <svg viewBox="0 0 420 330" aria-label="Navy T-shirt with Support Your Local Side Hustle(r) lettering">
+              <path d="M110,40 L160,22 Q210,48 260,22 L310,40 L360,100 L312,128 L300,112 L300,300 L120,300 L120,112 L108,128 L60,100 Z" fill="#1F2A44" stroke="#111A2E" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M160,22 Q210,60 260,22" fill="none" stroke="#111A2E" stroke-width="4"/>
+              <path d="M120,112 L120,300" stroke="#18223A" stroke-width="2"/>
+              <path d="M300,112 L300,300" stroke="#18223A" stroke-width="2"/>
+              <text x="210" y="128" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="10.5" letter-spacing="3" fill="#F4EBDD">SUPPORT YOUR LOCAL</text>
+              <text x="202" y="180" text-anchor="middle" font-family="Yellowtail, cursive" font-size="46" fill="#F4EBDD" textLength="150" lengthAdjust="spacingAndGlyphs">Side Hustle</text>
+              <circle cx="287" cy="152" r="9" fill="none" stroke="#E85445" stroke-width="2.4"/>
+              <text x="287" y="156.5" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="12" fill="#E85445">r</text>
+              <path d="M138,194 Q210,208 284,190" fill="none" stroke="#E85445" stroke-width="3.2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="spec"><span>2 colours: cream + tomato</span><span>11 in chest print</span><span class="g">Vector: AI · SVG · PDF</span></div>
+        </div>
+      </div>
+
+      <div>
+        <div class="mockcap">Cap front · hat version · embroidery</div>
+        <div class="board">
+          <div class="kbar"><b>Cap front · forest green, cream thread</b><span>About 3.5 in wide</span></div>
+          <div class="stage cap">
+            <svg viewBox="0 0 420 330" aria-label="Green cap with embroidered Side Hustle(r) lettering">
+              <path d="M80,232 C80,112 140,62 210,60 C280,62 340,112 340,232 Z" fill="#2F4A3A" stroke="#1E3226" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M150,84 Q128,150 126,232" fill="none" stroke="rgba(0,0,0,.22)" stroke-width="2"/>
+              <path d="M270,84 Q292,150 294,232" fill="none" stroke="rgba(0,0,0,.22)" stroke-width="2"/>
+              <circle cx="210" cy="62" r="7" fill="#2F4A3A" stroke="#1E3226" stroke-width="2.5"/>
+              <path d="M58,238 Q210,204 362,238 Q372,264 342,270 Q210,244 78,270 Q48,264 58,238 Z" fill="#24392D" stroke="#1E3226" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M84,256 Q210,232 336,256" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="1.5" stroke-dasharray="3 3"/>
+              <text x="204" y="178" text-anchor="middle" font-family="'Leckerli One', cursive" font-size="40" fill="#F4EBDD" textLength="170" lengthAdjust="spacingAndGlyphs">Side Hustle</text>
+              <text x="204" y="178" text-anchor="middle" font-family="'Leckerli One', cursive" font-size="40" fill="none" stroke="rgba(10,10,10,.22)" stroke-width=".8" stroke-dasharray="1.6 1.6" textLength="170" lengthAdjust="spacingAndGlyphs">Side Hustle</text>
+              <circle cx="300" cy="146" r="10.5" fill="none" stroke="#F4EBDD" stroke-width="3.2"/>
+              <text x="300" y="151" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="13" fill="#F4EBDD">r</text>
+            </svg>
+          </div>
+          <div class="spec"><span>1 thread colour</span><span>Small line dropped</span><span class="g">Thicker strokes, open joins</span></div>
+        </div>
+      </div>
+
+      <div class="full">
+        <div class="mockcap">Three lettering directions · first milestone · each also shown on a tee and a cap</div>
+        <div class="dirs">
+          <div class="dir">
+            <div class="art"><svg viewBox="0 0 300 200" aria-label="Direction A, retro bag script">
+              <rect width="300" height="200" fill="#F4EBDD"/>
+              <text x="150" y="68" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="9.5" letter-spacing="2.6" fill="#1F2A44">SUPPORT YOUR LOCAL</text>
+              <text x="142" y="124" text-anchor="middle" font-family="Yellowtail, cursive" font-size="50" fill="#1F2A44" textLength="196" lengthAdjust="spacingAndGlyphs">Side Hustle</text>
+              <circle cx="254" cy="90" r="9" fill="none" stroke="#E85445" stroke-width="2.4"/>
+              <text x="254" y="94.5" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="12" fill="#E85445">r</text>
+              <path d="M56,140 Q150,156 246,136" fill="none" stroke="#E85445" stroke-width="3.2" stroke-linecap="round"/>
+            </svg></div>
+            <div class="txt"><div class="k">Direction A</div><b>Retro bag script</b><p>Closest to the shopping-bag feel: upright connected script, rounded ends, a swash under the line. The (r) is a registered-style mark in tomato.</p></div>
+          </div>
+          <div class="dir">
+            <div class="art"><svg viewBox="0 0 300 200" aria-label="Direction B, bold brush">
+              <rect width="300" height="200" fill="#E85445"/>
+              <text x="150" y="62" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="9.5" letter-spacing="2.6" fill="#FFF6E9">SUPPORT YOUR LOCAL</text>
+              <text x="145" y="121" text-anchor="middle" font-family="'Leckerli One', cursive" font-size="40" fill="#1F2A44" textLength="206" lengthAdjust="spacingAndGlyphs">Side Hustle</text>
+              <text x="142" y="118" text-anchor="middle" font-family="'Leckerli One', cursive" font-size="40" fill="#FFF6E9" textLength="206" lengthAdjust="spacingAndGlyphs">Side Hustle</text>
+              <circle cx="262" cy="86" r="10" fill="#1F2A44"/>
+              <text x="262" y="91" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="13" fill="#FFF6E9">r</text>
+              <text x="150" y="156" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="8" letter-spacing="2" fill="#FFF6E9" opacity=".85">HAT-SAFE STROKE WEIGHT</text>
+            </svg></div>
+            <div class="txt"><div class="k">Direction B</div><b>Bold and playful</b><p>The fun end of the brief: heavy strokes and a drop shadow, built to survive embroidery at full detail. The (r) sits in a solid navy dot.</p></div>
+          </div>
+          <div class="dir">
+            <div class="art"><svg viewBox="0 0 300 200" aria-label="Direction C, semi-elegant italic">
+              <rect width="300" height="200" fill="#23392F"/>
+              <text x="150" y="70" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-style="italic" font-weight="400" font-size="17" fill="#E7D9B8">Support your local</text>
+              <text x="150" y="122" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-style="italic" font-weight="900" font-size="36" fill="#F4EBDD" textLength="232" lengthAdjust="spacingAndGlyphs">Side Hustle<tspan fill="#E9B9A5">(r)</tspan></text>
+              <path d="M96,142 L204,142" stroke="#E7D9B8" stroke-width="1.4"/>
+              <path d="M150,136 L156,142 L150,148 L144,142 Z" fill="#E9B9A5"/>
+            </svg></div>
+            <div class="txt"><div class="k">Direction C</div><b>Semi-elegant italic</b><p>The elegant end: a high-contrast italic with the (r) written out in blush, so the "Hustler" read is spelled out. Works best large on a tee.</p></div>
+          </div>
+        </div>
+        <p class="standin">Mockup fonts are stand-ins for the feel of each direction. The delivered lettering is drawn as custom vector shapes, so no font licence is involved.</p>
+      </div>
+
+      <div class="full">
+        <div class="mockcap">Small-size test · every direction is checked at three sizes before you choose</div>
+        <div class="board">
+          <div class="kbar"><b>Small-size test · thin bag script vs. hat-safe lettering</b><span>Same line, same sizes</span></div>
+          <div class="sizet">
+            <div class="tablewrap">
+              <div class="srow h"><div>Placement</div><div>Thin script</div><div>Drawn for apparel</div></div>
+              <div class="srow"><div class="sz"><b>Tee front</b>About 11 in wide</div><div><div class="cell thin s1">Side Hustle<small>(r)</small></div><span class="verdict ok">Reads</span></div><div><div class="cell thick s1">Side Hustle<span class="rr">r</span></div><span class="verdict ok">Reads</span></div></div>
+              <div class="srow"><div class="sz"><b>Left chest</b>About 4 in wide</div><div><div class="cell thin s2">Side Hustle<small>(r)</small></div><span class="verdict no">(r) gets lost</span></div><div><div class="cell thick s2">Side Hustle<span class="rr">r</span></div><span class="verdict ok">Reads, joke lands</span></div></div>
+              <div class="srow"><div class="sz"><b>Hat front</b>About 3 in, stitched</div><div><div class="cell thin s3">Side Hustle<small>(r)</small></div><span class="verdict no">Joins close up</span></div><div><div class="cell thick s3">Side Hustle<span class="rr">r</span></div><span class="verdict ok">Stitches cleanly</span></div></div>
+            </div>
+            <div class="badge">
+              <svg viewBox="0 0 200 200" aria-label="Stacked circular badge version for stickers">
+                <defs>
+                  <path id="sh8top" d="M32,100 A68,68 0 0 1 168,100"/>
+                  <path id="sh8bot" d="M22,100 A78,78 0 0 0 178,100"/>
+                </defs>
+                <circle cx="100" cy="100" r="96" fill="#1F2A44"/>
+                <circle cx="100" cy="100" r="88" fill="none" stroke="#F4EBDD" stroke-width="1.5" stroke-dasharray="3 4"/>
+                <text font-family="Inter, sans-serif" font-weight="800" font-size="12.5" letter-spacing="2.2" fill="#F4EBDD"><textPath href="#sh8top" startOffset="50%" text-anchor="middle">SUPPORT YOUR LOCAL</textPath></text>
+                <text font-family="Inter, sans-serif" font-weight="700" font-size="8.5" letter-spacing="2.4" fill="#E9B9A5"><textPath href="#sh8bot" startOffset="50%" text-anchor="middle">GOOD BOY ORIGINALS</textPath></text>
+                <text x="98" y="104" text-anchor="middle" font-family="Yellowtail, cursive" font-size="36" fill="#F4EBDD">Side</text>
+                <text x="96" y="138" text-anchor="middle" font-family="Yellowtail, cursive" font-size="36" fill="#F4EBDD" textLength="92" lengthAdjust="spacingAndGlyphs">Hustle</text>
+                <circle cx="152" cy="112" r="7.5" fill="none" stroke="#E85445" stroke-width="2"/>
+                <text x="152" y="116" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="10" fill="#E85445">r</text>
+              </svg>
+              <small>Bonus on the recommended option<br>Stacked badge for stickers</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tablewrap">
+    <div class="roi">
+      <div class="rrow h"><div>What changes</div><div>Typed in a lookalike font</div><div>Custom lettering</div></div>
+      <div class="rrow"><div class="m">Who owns the letters<small>The core of "ownable"</small></div><div class="rv was">Borrowed</div><div class="rv now">Yours<span>DRAWN NEW, NO FONT LICENCE</span></div></div>
+      <div class="rrow"><div class="m">On a hat<small>About 3 in, stitched</small></div><div class="rv was">Fills in</div><div class="rv now">Reads<span>SEPARATE HAT VERSION</span></div></div>
+      <div class="rrow"><div class="m">The (r) joke<small>Read in the first second</small></div><div class="rv was">Missed</div><div class="rv now">Lands<span>(R) DESIGNED AS ITS OWN MARK</span></div></div>
+      <div class="rrow"><div class="m">Files for the printer<small>Screen print, DTF, embroidery</small></div><div class="rv was">A PNG</div><div class="rv now">AI · SVG · PDF<span>PLUS PNG, TEXT OUTLINED</span></div></div>
+      <div class="rrow"><div class="m">Colour builds<small>What the printer can quote</small></div><div class="rv was">One</div><div class="rv now">1 and 2 colour<span>CHEAPER RUNS ON DARK OR LIGHT GOODS</span></div></div>
+    </div>
+    </div>
+    <div class="roinote">
+      <div class="k">The maths against your own budget</div>
+      <p>You posted <b>US$100 to 250</b>. The recommended option is <b>$240</b>, inside that range. Spread over a first run of 50 tees, that is <b>under $5 a shirt</b>, and the same lettering carries on to hats, stickers and every reprint <b>without another design fee</b>, because the vector files and the rights stay with you.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">You get 01</div><b>Lettering that is yours</b><p>Drawn as vector shapes, letter by letter, with short ownership notes that record what was drawn and how it differs from the bag style it nods to.</p></div>
+      <div><div class="k">You get 02</div><b>A tee and a hat that both read</b><p>The full chest print plus a hat version simplified for embroidery, each in 1-colour and 2-colour builds.</p></div>
+      <div><div class="k">You get 03</div><b>Files a printer can use today</b><p>Print-ready AI, SVG and PDF plus PNG, text outlined and colours named, ready for a screen printer or an embroidery digitiser.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · How the work runs</span>
+    <h2>Three steps, <span class="serif blue">seven days</span>.</h2>
+    <p class="lede">You see real lettering on a tee and a cap on <strong>day three</strong>, before the bigger part of the budget is released.</p>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Days 1 to 3 · three lettering directions</h3>
+        <p>You send any bag styles you like and your tee and hat colours. I draw three directions in vector, from retro script to bold to semi-elegant.</p>
+        <ul>
+          <li><b>Three direction cards</b>, each with its own treatment of the (r)</li>
+          <li><b>Each shown on a tee and a cap</b>, so you judge them where they will live</li>
+          <li><b>Small-size test</b> at tee, left-chest and hat size</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Days 4 to 6 · the final, refined</h3>
+        <p>You pick one direction, or mix parts of two. I refine the letter shapes, spacing and the (r) mark until it reads at a glance.</p>
+        <ul>
+          <li><b>One round of changes</b> on the chosen direction</li>
+          <li><b>Hat version</b>: thicker strokes, open joins, small line dropped for embroidery</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>Day 7 · versions and files</h3>
+        <p>Everything the printer and the embroiderer need, in one folder.</p>
+        <ul>
+          <li><b>1-colour and 2-colour builds</b> of the tee and hat versions</li>
+          <li><b>Print-ready AI, SVG and PDF</b>, plus PNG for mockups and listings</li>
+          <li><b>Ownership notes</b> and the <b>stacked badge</b> for stickers</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>DRAW · TEST · REFINE · PRINT</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Why this is an easy yes</span>
+    <h2>Low risk by <span class="serif blue">design</span>, not by promise.</h2>
+    <div class="yes">
+      <div><div class="k">The value maths</div><b>Inside your range, reused forever</b><p>$240 sits inside your posted US$100 to 250. One set of files covers the tee, the hat, stickers and every reprint, so there is no second design fee when the line sells well.</p></div>
+      <div><div class="k">What you keep</div><b>Every file and the rights to the art</b><p>Vector files, PNGs and the ownership notes are yours on final delivery. The letters are drawn, not typed, so there is no font licence to buy or renew. The notes are a record of the work, not legal advice; for a trademark filing, a lawyer has the final word.</p></div>
+      <div><div class="k">Milestone order</div><b>$100 first, then you decide</b><p>The first milestone is the three directions, shown on a tee and a cap with the small-size test. The other $140 is only released once you have picked the one you want.</p></div>
+      <div><div class="k">The stop rule</div><b>Walk away after day three</b><p>If none of the three directions is right for Good Boy Originals, you stop after the first milestone. Real proof of apparel work: my <a href="https://www.denvernocode.com/p/fariha-kids-apparel.html" target="_blank" rel="noopener">kids apparel character system</a> and <a href="https://www.denvernocode.com/p/the-long-afternoon.html" target="_blank" rel="noopener">linen collection</a> samples.</p></div>
+      <div class="wide"><div class="k">Free on the recommended option</div><b>A stacked badge version for stickers</b><p>Pick the recommended option and the final lettering also comes as a round, stacked badge, sized for stickers, packaging and social avatars. Same files, same rights, no extra cost.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Investment</span>
+    <h2>Three ways to get it. <span class="serif coral">Most people pick the middle.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Option 01</div>
+        <h3>Quick lettering</h3>
+        <div class="who">Two directions and one finished vector for the tee.</div>
+        <div class="amt">$120</div>
+        <div class="cur">USD · fixed · one line</div>
+        <ul>
+          <li>2 lettering directions</li>
+          <li>1 final, refined</li>
+          <li>Vector file of the final</li>
+          <li class="no">Third direction</li>
+          <li class="no">Hat version for embroidery</li>
+          <li class="no">1-colour and 2-colour builds</li>
+          <li class="no">Ownership notes</li>
+          <li class="no">Stacked badge for stickers</li>
+        </ul>
+        <a class="btn" href="#next">Choose Quick lettering</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Option 02 · Recommended</div>
+        <h3>Side Hustle(r) complete</h3>
+        <div class="who">Everything in your post, for the tee and the hat, plus the sticker badge.</div>
+        <div class="amt">$240</div>
+        <div class="cur">USD · fixed · two milestones</div>
+        <ul>
+          <li>3 custom lettering directions, drawn as vector (not a font)</li>
+          <li>Final with tee and hat versions</li>
+          <li>Hat version simplified for embroidery</li>
+          <li>1-colour and 2-colour builds</li>
+          <li>Print-ready AI, SVG and PDF, plus PNG</li>
+          <li>Ownership notes</li>
+          <li>Stacked badge version for stickers (free)</li>
+        </ul>
+        <a class="btn" href="#next">Choose the complete set</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Option 03</div>
+        <h3>Lettering family</h3>
+        <div class="who">The complete set, plus three more lines drawn in the same hand.</div>
+        <div class="amt">$460</div>
+        <div class="cur">USD · fixed · four lines</div>
+        <ul>
+          <li>Everything in Side Hustle(r) complete</li>
+          <li>3 more lines of your choice in the same lettering family</li>
+          <li>A set that reads as one collection across tees and hats</li>
+        </ul>
+        <a class="btn" href="#next">Choose Lettering family</a>
+      </div>
+    </div>
+    <p class="note"><b>The recommended option is released in two parts</b>, each one after you have seen the work:</p>
+    <div class="ms">
+      <div><div class="k">MILESTONE 1 · $100</div><b>Days 1 to 3: three directions</b><p>Three custom lettering directions, each on a tee and a cap, with the small-size test.</p></div>
+      <div><div class="k">MILESTONE 2 · $140</div><b>Days 4 to 7: final and versions</b><p>The refined final, the hat version, 1-colour and 2-colour builds, print-ready files, ownership notes and the sticker badge.</p></div>
+      <div><div class="k">TOTAL · $240</div><b>Fixed, inside your range</b><p>No hourly billing. One round of changes on the chosen direction is included.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Next step</span>
+    <h2>Three directions on a tee by <span class="serif" style="color:var(--yellow)">day three</span>.</h2>
+    <p>Reply on Behance with the option you want. If you have them, add <b>the bag styles you like and your tee and hat colours</b>. The three lettering directions come back within three days, shown on a tee and a cap.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/582715/Ownable-Shopping-Bag-Inspired-Text-Graphic-for-Apparel" target="_blank" rel="noopener">Reply on Behance</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to join my client base</a>
+    </div>
+    <div class="valid">Valid 14 days · All amounts in USD · Updated 7 December 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>

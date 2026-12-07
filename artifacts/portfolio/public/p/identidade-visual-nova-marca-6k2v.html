@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Desiree Barros · Proposta de identidade visual</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+
+  /* END RESULT MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .samples .full{grid-column:1 / -1;}
+
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  .yes .wide b{color:var(--cream);}
+  .wrow .s{font-size:15px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+    .rq{grid-template-columns:1fr;}
+    .rq .doc{max-width:320px;}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .pains,.get,.yes,.proof,.report{grid-template-columns:1fr;}
+    .yes .wide,.pf.main{grid-column:auto;}
+    .pf .cols{grid-template-columns:1fr;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h,.prow.h,.mrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+    .prow{grid-template-columns:1fr;gap:6px;}
+    .mrow{grid-template-columns:1fr;gap:6px;}
+    .wrow{grid-template-columns:44px 1fr;gap:6px 16px;}
+    .wrow .s{grid-column:2;}
+    .rq .sig{grid-template-columns:1fr;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.pf{padding:26px;}
+    .roinote,.report{padding:28px;}
+    .erow{grid-template-columns:28px 1fr 60px;gap:12px;}
+    .erow .usd{display:none;}
+    .erow.h .usd-h{display:none;}
+    .rq{padding:18px;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .pains,.yes,.proof{grid-template-columns:repeat(2,1fr)!important;}
+    .get{grid-template-columns:repeat(3,1fr)!important;}
+    .samples{grid-template-columns:1.1fr 1fr!important;}
+    .rq{grid-template-columns:230px 1fr!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h,.prow.h,.mrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .report{grid-template-columns:1fr 1.3fr!important;}
+    section{padding:34px 0;}
+    .find,.roinote,.sl,.wd,.rq,.get>div,.yes>div,.pf,.sys,.frow,.rrow,.prow,.erow,.mrow,.wrow,.report,.close,.quote{break-inside:avoid;}
+    h2,.sub h3,.label{break-after:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  @media(max-width:900px){.tiers,.ms{grid-template-columns:1fr;}.tier.feat{transform:none;}.tier .who{min-height:0;}}
+  @media(max-width:600px){.tier{padding:28px 26px;}}
+  @media print{.tiers,.ms{grid-template-columns:repeat(3,1fr)!important;}.tier.feat{transform:none;}.tier,.ms>div{break-inside:avoid;}}
+  .ms div div{border-top:0;padding-top:0;}
+  .ask .straight div{color:var(--yellow);}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+  @media(max-width:900px){.ask{grid-template-columns:1fr 1fr;}}
+  @media(max-width:600px){.ask{grid-template-columns:1fr;}.ask div{padding:22px;}}
+  @media print{.ask{grid-template-columns:repeat(4,1fr)!important;}.ask div{break-inside:avoid;}}
+  .ask div div{background:none;padding:0;border-radius:0;}
+
+  /* ===== byVMB mockups ===== */
+  :root{--v1:#1F1D1A;--v2:#D9CFC1;--v3:#B5553C;--v4:#F4EFE7;--v5:#6E7B6B;}
+  .samples{grid-template-columns:340px 1fr;}
+  .right{display:flex;flex-direction:column;gap:26px;min-width:0;}
+  /* Phone + Instagram profile */
+  .ph{background:var(--ink);border-radius:42px;padding:12px;max-width:340px;margin:0 auto;box-shadow:0 30px 60px -30px rgba(10,10,10,.45);}
+  .ph .scr{background:#fff;border-radius:32px;overflow:hidden;}
+  .ph .sb{display:flex;justify-content:space-between;align-items:center;padding:10px 22px 4px;font-size:11px;font-weight:700;}
+  .ph .sb i{width:70px;height:18px;background:var(--ink);border-radius:99px;display:block;}
+  .ig{padding:6px 14px 0;}
+  .ig .hdl{display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:14px;padding-bottom:10px;}
+  .ig .hdl small{font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--muted);font-weight:400;}
+  .ig .top{display:flex;gap:14px;align-items:center;}
+  .ig .av{width:62px;height:62px;border-radius:50%;background:var(--v1);color:var(--v4);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:15px;letter-spacing:-.03em;flex:none;outline:2px solid var(--v3);outline-offset:2px;}
+  .ig .av span{color:var(--v3);}
+  .ig .nm b{display:block;font-size:13px;}
+  .ig .nm p{font-size:11.5px;color:var(--ink-soft);line-height:1.4;}
+  .ig .hl{display:flex;gap:10px;padding:12px 0 10px;overflow:hidden;}
+  .ig .hl div{text-align:center;font-size:9.5px;color:var(--ink-soft);flex:none;width:46px;}
+  .ig .hl i{display:block;width:42px;height:42px;border-radius:50%;margin:0 auto 4px;border:1.5px solid #DAD7D0;position:relative;}
+  .ig .hl i:after{content:"";position:absolute;inset:6px;border-radius:50%;}
+  .ig .hl .h1 i:after{background:var(--v1);} .ig .hl .h2 i:after{background:var(--v3);} .ig .hl .h3 i:after{background:var(--v2);} .ig .hl .h4 i:after{background:var(--v5);} .ig .hl .h5 i:after{background:var(--v4);border:1px solid #DAD7D0;}
+  .ig .tabs{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #ECEAE5;}
+  .ig .tabs span{height:28px;display:flex;align-items:center;justify-content:center;}
+  .ig .tabs span i{width:12px;height:12px;border:1.5px solid #9A968F;border-radius:2px;display:block;}
+  .ig .tabs span.on{border-bottom:1.5px solid var(--ink);}
+  .ig .tabs span.on i{border-color:var(--ink);}
+  .grid9{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;}
+  .grid9 .t{aspect-ratio:4/5;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:7px;font-size:8.5px;line-height:1.2;}
+  .grid9 .t b{font-weight:900;letter-spacing:-.03em;font-size:13px;line-height:1;display:block;}
+  .grid9 .t .s{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:15px;line-height:1;}
+  .grid9 .t em{position:absolute;top:6px;right:6px;font-style:normal;font-family:'JetBrains Mono',monospace;font-size:7.5px;letter-spacing:.04em;padding:1px 4px;border-radius:3px;background:rgba(255,255,255,.85);color:var(--ink);}
+  .grid9 .t.d{background:var(--v1);color:var(--v4);}
+  .grid9 .t.s1{background:var(--v2);color:var(--v1);}
+  .grid9 .t.tc{background:var(--v3);color:var(--v4);}
+  .grid9 .t.l{background:var(--v4);color:var(--v1);}
+  .grid9 .t.sg{background:var(--v5);color:var(--v4);}
+  .grid9 .t .mk{position:absolute;left:50%;top:42%;transform:translate(-50%,-50%);}
+  .grid9 .t .play{width:0;height:0;border-left:11px solid currentColor;border-top:7px solid transparent;border-bottom:7px solid transparent;opacity:.85;}
+  .grid9 .t .ring{width:34px;height:34px;border-radius:50%;border:2px solid currentColor;}
+  .grid9 .t .sq{width:30px;height:30px;border:2px solid currentColor;transform:translate(-50%,-50%) rotate(45deg);}
+  .grid9 .t .bars{display:grid;gap:3px;width:46px;}
+  .grid9 .t .bars i{display:block;height:4px;border-radius:2px;background:currentColor;opacity:.75;}
+  .phcap{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);text-align:center;margin-top:14px;letter-spacing:.04em;line-height:1.5;}
+  /* Weekly approval board */
+  .wk{background:#fff;border-radius:20px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .wk .bar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .wk .bar b{font-size:14.5px;font-weight:800;}
+  .wk .bar small{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .wk .row{display:grid;grid-template-columns:46px 62px 1fr auto;gap:12px;align-items:center;padding:11px 18px;border-bottom:1px solid #F0EEE9;}
+  .wk .row:last-of-type{border-bottom:0;}
+  .wk .day{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);line-height:1.25;}
+  .wk .day b{display:block;font-family:'Inter',sans-serif;font-size:13px;color:var(--ink);}
+  .wk .thumb{width:62px;height:46px;border-radius:7px;position:relative;overflow:hidden;}
+  .wk .thumb.v{width:30px;height:46px;margin-left:16px;}
+  .wk .what{min-width:0;}
+  .wk .what b{display:block;font-size:13.5px;font-weight:700;line-height:1.3;}
+  .wk .what>span{display:block;font-size:12px;color:var(--muted);line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .wk .what .chip{display:inline-block;margin-right:6px;vertical-align:1px;}
+  .chip{font-family:'JetBrains Mono',monospace;font-size:9.5px;font-weight:700;letter-spacing:.06em;padding:2px 7px;border-radius:999px;white-space:nowrap;flex:none;}
+  .chip.ok{background:#E3F2E7;color:#2C7540;}
+  .chip.bad{background:#FBE5E2;color:#B8382B;}
+  .chip.wait{background:#FCF1CF;color:#8A6A07;}
+  .chip.ty{background:#E6E6FF;color:var(--blue);}
+  .wk .ft{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px 18px;border-top:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .wk .ft small{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .wk .btns{display:flex;gap:8px;flex-wrap:wrap;}
+  .wk .btns span{border:1px solid #DAD7D0;border-radius:8px;padding:6px 12px;font-size:12.5px;font-weight:600;background:#fff;}
+  .wk .btns span.pr{background:var(--ink);color:var(--cream);border-color:var(--ink);}
+  /* Reel review */
+  .rv2{background:var(--ink);color:var(--cream);border-radius:20px;padding:20px;display:grid;grid-template-columns:120px 1fr;gap:20px;align-items:start;}
+  .rv2 .frame{aspect-ratio:9/16;border-radius:12px;background:linear-gradient(180deg,var(--v5),var(--v1));position:relative;overflow:hidden;}
+  .rv2 .frame .safe{position:absolute;left:8%;right:16%;top:13%;bottom:22%;border:1.5px dashed rgba(245,200,66,.8);border-radius:4px;}
+  .rv2 .frame .hook{position:absolute;left:12%;right:20%;top:30%;font-weight:900;font-size:12px;line-height:1.05;letter-spacing:-.02em;color:#fff;}
+  .rv2 .frame .hook span{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;color:var(--yellow);}
+  .rv2 .frame .ui{position:absolute;right:6%;bottom:24%;display:grid;gap:7px;}
+  .rv2 .frame .ui i{width:12px;height:12px;border-radius:50%;background:rgba(255,255,255,.55);display:block;}
+  .rv2 .frame .cap{position:absolute;left:8%;right:22%;bottom:8%;display:grid;gap:3px;}
+  .rv2 .frame .cap i{height:4px;border-radius:2px;background:rgba(255,255,255,.5);display:block;}
+  .rv2 .frame .ts{position:absolute;left:8px;top:8px;font-family:'JetBrains Mono',monospace;font-size:8px;color:rgba(255,255,255,.8);}
+  .rv2 .k{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--yellow);}
+  .rv2 h4{font-size:16.5px;font-weight:800;letter-spacing:-.02em;margin:4px 0 12px;line-height:1.25;}
+  .rv2 .ck{display:grid;gap:7px;}
+  .rv2 .ck div{display:flex;gap:9px;align-items:baseline;font-size:12.5px;color:rgba(232,229,222,.85);line-height:1.4;}
+  .rv2 .ck .chip{min-width:34px;text-align:center;}
+  .rv2 .ck .chip.ok{background:rgba(74,159,95,.22);color:#9FD8AE;}
+  .rv2 .ck .chip.bad{background:rgba(232,84,69,.22);color:#F3A79E;}
+  /* Report */
+  .rp{background:#fff;border-radius:20px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .rp .bar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 20px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .rp .bar b{font-size:14.5px;font-weight:800;}
+  .rp .bar small{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .rp .cols{display:grid;grid-template-columns:1.1fr 1fr 1.2fr;gap:0;}
+  .rp .col{padding:18px 20px;border-right:1px solid #F0EEE9;min-width:0;}
+  .rp .col:last-child{border-right:0;}
+  .rp .ch{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .rp .ch.c{color:var(--coral);}
+  .rp .it{margin-bottom:12px;}
+  .rp .it b{display:block;font-size:13px;font-weight:700;line-height:1.3;}
+  .rp .it small{display:block;font-size:11.5px;color:var(--muted);}
+  .rp .it .br{height:7px;border-radius:9px;background:#ECEAE5;margin-top:6px;overflow:hidden;}
+  .rp .it .br i{display:block;height:100%;border-radius:9px;background:var(--blue);}
+  .rp .it .br.lo i{background:#C9C5BC;}
+  .rp ol{list-style:none;counter-reset:n;display:grid;gap:10px;}
+  .rp ol li{counter-increment:n;display:grid;grid-template-columns:22px 1fr;gap:8px;font-size:13px;color:var(--ink-soft);line-height:1.45;}
+  .rp ol li:before{content:counter(n);width:20px;height:20px;border-radius:50%;background:var(--ink);color:var(--cream);font-size:10.5px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:1px;}
+  .rp ol li b{color:var(--ink);}
+  .rp .mets{display:flex;gap:6px;flex-wrap:wrap;padding:12px 20px;border-top:1px solid #ECEAE5;background:#FAF9F6;}
+  .rp .mets span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 8px;border-radius:999px;background:#ECEAE5;color:var(--ink-soft);}
+  /* AI engine (Option 03) */
+  .ai{background:var(--card);border-radius:20px;border:1.5px dashed rgba(27,27,255,.35);padding:20px;display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+  .ai .ch{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ai .idea{background:#fff;border-radius:10px;padding:9px 12px;margin-bottom:7px;font-size:12.5px;line-height:1.4;display:flex;gap:8px;align-items:baseline;}
+  .ai .idea b{font-weight:700;}
+  .ai .dr{background:#fff;border-radius:12px;padding:14px;font-size:13px;line-height:1.5;color:var(--ink-soft);}
+  .ai .dr .hk{font-weight:800;color:var(--ink);display:block;margin-bottom:6px;}
+  .ai .dr .tg{margin-top:10px;display:flex;gap:6px;flex-wrap:wrap;}
+  .optag{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.1em;background:var(--ink);color:var(--yellow);padding:3px 9px;border-radius:999px;margin-left:8px;vertical-align:1px;}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+    .rp .cols{grid-template-columns:1fr;}
+    .rp .col{border-right:0;border-bottom:1px solid #F0EEE9;}
+    .rp .col:last-child{border-bottom:0;}
+  }
+  @media(max-width:600px){
+    .wk .row{grid-template-columns:40px 1fr auto;padding:11px 14px;gap:10px;}
+    .wk .thumb{display:none;}
+    .wk .bar,.wk .ft{padding:12px 14px;}
+    .rv2{grid-template-columns:96px 1fr;gap:14px;padding:16px;}
+    .ai{grid-template-columns:1fr;padding:16px;}
+    .ph{max-width:310px;}
+  }
+  @media print{
+    .samples{grid-template-columns:340px 1fr!important;}
+    .rp .cols{grid-template-columns:1.1fr 1fr 1.2fr!important;}
+    .ai{grid-template-columns:1fr 1fr!important;}
+    .ph,.wk,.rv2,.rp,.ai{break-inside:avoid;}
+  }
+  .tiers + .note{margin-top:44px;}
+  h2 + .sys{margin-top:40px;}
+  .close .cta{margin-top:40px;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  @media(max-width:600px){.f2{display:none;}}
+
+  /* ===== Identidade visual mockups (Desiree Barros) ===== */
+  :root{--b1:#1F3B4D;--b2:#EFE6D6;--b3:#E07A5F;--b4:#8FB3A8;--b5:#2A2522;}
+  .mk{margin-top:50px;}
+  .mk + .mk{margin-top:44px;}
+  .mkcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .wm{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;color:var(--b1);line-height:1;letter-spacing:-.01em;white-space:nowrap;}
+  .ii{position:relative;display:inline-block;}
+  .ii:before{content:"";position:absolute;width:.17em;height:.17em;border-radius:50%;background:var(--b3);left:.1em;top:.1em;}
+  .badge{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:var(--b1);color:var(--b2);font-family:'Instrument Serif',Georgia,serif;font-style:italic;line-height:1;position:relative;flex:none;}
+  .badge:after{content:"";position:absolute;width:13%;height:13%;border-radius:50%;background:var(--b3);right:22%;top:24%;}
+  /* Three directions */
+  .dirs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+  .dir{background:#fff;border:1px solid rgba(10,10,10,.1);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;min-width:0;}
+  .dir .art{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;position:relative;padding:16px;}
+  .dir .art .td{position:absolute;top:12px;left:14px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;opacity:.75;}
+  .dir .info{padding:18px 20px 20px;border-top:1px solid #ECEAE5;flex:1;}
+  .dir .info .k{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);}
+  .dir .info b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin:5px 0 6px;line-height:1.25;}
+  .dir .info p{font-size:13.5px;color:var(--ink-soft);line-height:1.5;}
+  .dir .info .fn{margin-top:12px;display:flex;gap:6px;flex-wrap:wrap;}
+  .dir .info .fn span{font-family:'JetBrains Mono',monospace;font-size:9.5px;padding:3px 8px;border-radius:999px;background:var(--card);color:var(--ink-soft);}
+  .artA{background:var(--b2);color:var(--b1);}
+  .artA .wm{font-size:clamp(58px,6.6vw,86px);}
+  .artB{background:var(--b1);color:var(--b2);}
+  .lgB{font-weight:900;font-size:clamp(42px,4.8vw,62px);letter-spacing:-.045em;line-height:1;color:var(--b2);position:relative;display:inline-block;}
+  .lgB:after{content:"";position:absolute;left:-6%;right:-6%;top:50%;height:.075em;background:var(--b1);transform:translateY(-50%) rotate(-4deg);}
+  .lgB .wind{position:absolute;left:104%;top:50%;width:.9em;height:.075em;background:var(--b3);border-radius:9px;transform:translateY(-50%) rotate(-4deg);transform-origin:left center;}
+  .artC{background:#F7F3EC;color:var(--b5);}
+  .lgC{font-family:'JetBrains Mono',monospace;font-weight:500;font-size:clamp(32px,3.4vw,44px);letter-spacing:.3em;margin-right:-.3em;color:var(--b5);line-height:1;white-space:nowrap;}
+  .lgC .up{display:inline-block;transform:translateY(-.34em) rotate(-14deg);color:var(--b3);}
+  /* Variations sheet */
+  .vars{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;}
+  .var{background:#fff;border:1px solid rgba(10,10,10,.1);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;min-width:0;}
+  .var .art{aspect-ratio:5/4;display:flex;align-items:center;justify-content:center;padding:14px;background:var(--b2);}
+  .var .art.dk{background:var(--b1);}
+  .var .cap{padding:12px 16px;border-top:1px solid #ECEAE5;font-size:13px;line-height:1.4;color:var(--ink-soft);}
+  .var .cap b{display:block;font-size:14px;color:var(--ink);font-weight:700;}
+  .lock-h{display:flex;align-items:center;gap:10px;}
+  .lock-h .badge{width:44px;height:44px;font-size:30px;}
+  .lock-h .wm{font-size:40px;}
+  .lock-s{display:flex;flex-direction:column;align-items:center;gap:8px;}
+  .lock-s .badge{width:50px;height:50px;font-size:34px;}
+  .lock-s .wm{font-size:38px;}
+  .sym .badge{width:92px;height:92px;font-size:64px;}
+  .neg .wm{color:var(--b2);font-size:46px;}
+  .neg .badge{background:var(--b2);color:var(--b1);width:44px;height:44px;font-size:30px;}
+  .safe{border:1.5px dashed rgba(224,122,95,.9);padding:10px 14px;border-radius:4px;}
+  /* Palette and type */
+  .pt{display:grid;grid-template-columns:1.35fr 1fr;gap:16px;margin-top:16px;}
+  .pal{background:#fff;border:1px solid rgba(10,10,10,.1);border-radius:18px;padding:16px;display:grid;grid-template-columns:repeat(5,1fr);gap:8px;min-width:0;}
+  .sw i{display:block;aspect-ratio:1/1.15;border-radius:10px;}
+  .sw b{display:block;font-size:12.5px;font-weight:700;margin-top:8px;line-height:1.2;}
+  .sw small{display:block;font-family:'JetBrains Mono',monospace;font-size:9.5px;color:var(--muted);line-height:1.4;word-break:break-all;}
+  .typ{background:#fff;border:1px solid rgba(10,10,10,.1);border-radius:18px;padding:20px;min-width:0;}
+  .typ .k{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);}
+  .typ .t1{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:38px;line-height:1.05;color:var(--b1);margin:4px 0 14px;}
+  .typ .t2{font-weight:700;font-size:17px;color:var(--b5);margin:4px 0 4px;}
+  .typ .t3{font-size:13.5px;color:var(--ink-soft);line-height:1.5;}
+  /* Manual spread */
+  .spread{background:#D9D4C9;border-radius:22px;padding:clamp(14px,3vw,32px);}
+  .pages{display:grid;grid-template-columns:1fr 1fr;box-shadow:0 30px 60px -30px rgba(10,10,10,.45);border-radius:6px;overflow:hidden;}
+  .pg{background:#FBF8F2;aspect-ratio:4/5;padding:clamp(18px,2.6vw,32px);display:flex;flex-direction:column;min-width:0;}
+  .pg + .pg{border-left:1px solid #E4DED2;}
+  .pg .ph{display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--b1);opacity:.7;}
+  .pg h4{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;font-size:clamp(24px,2.6vw,32px);line-height:1.08;color:var(--b1);margin:14px 0 16px;}
+  .pg .row{display:grid;grid-template-columns:30px 1fr;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid #ECE6DA;}
+  .pg .row i{width:30px;height:30px;border-radius:7px;display:block;}
+  .pg .row b{display:block;font-size:13px;font-weight:700;color:var(--b5);line-height:1.2;}
+  .pg .row small{display:block;font-family:'JetBrains Mono',monospace;font-size:9.5px;color:var(--muted);line-height:1.4;}
+  .pg .rule{margin-top:auto;padding-top:14px;font-size:12.5px;color:var(--ink-soft);line-height:1.5;}
+  .pg .rule b{color:var(--b5);}
+  .donts{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+  .dn{background:#fff;border:1px solid #ECE6DA;border-radius:8px;aspect-ratio:4/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;position:relative;overflow:hidden;padding:8px;}
+  .dn .wm{font-size:28px;}
+  .dn .x{font-family:'JetBrains Mono',monospace;font-size:9.5px;font-weight:700;letter-spacing:.06em;color:#B8382B;background:#FBE5E2;padding:2px 7px;border-radius:999px;white-space:nowrap;}
+  .dn .str{transform:scaleX(1.55) scaleY(.8);}
+  .dn .clr{color:#7A4FD1;}
+  .dn .shd{text-shadow:3px 3px 0 rgba(10,10,10,.35);}
+  .dn .rot{transform:rotate(-18deg);}
+  .idx{display:grid;grid-template-columns:repeat(8,1fr);gap:8px;margin-top:18px;}
+  .idx div{background:#FBF8F2;border-radius:8px;padding:8px 9px;font-size:11px;line-height:1.3;color:var(--ink-soft);min-width:0;}
+  .idx div span{display:block;font-family:'JetBrains Mono',monospace;font-size:9.5px;color:var(--b3);margin-bottom:2px;}
+  .idx div.on{background:var(--b1);color:var(--b2);}
+  /* Applications */
+  .apps{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:18px;align-items:start;}
+  .app{min-width:0;}
+  .app .lab{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:10px;text-align:center;}
+  .igp{background:#fff;border:1px solid rgba(10,10,10,.1);border-radius:16px;overflow:hidden;}
+  .igp .hd{display:flex;align-items:center;gap:9px;padding:10px 12px;}
+  .igp .hd .badge{width:28px;height:28px;font-size:19px;}
+  .igp .hd b{font-size:12.5px;}
+  .igp .hd small{margin-left:auto;font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--muted);}
+  .igp .img{aspect-ratio:1/1;background:var(--b1);color:var(--b2);display:flex;flex-direction:column;justify-content:space-between;padding:22px;position:relative;}
+  .igp .img .s{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(28px,2.8vw,36px);line-height:1;}
+  .igp .img .t{font-weight:900;font-size:clamp(24px,2.5vw,32px);letter-spacing:-.04em;line-height:1;}
+  .igp .img .t span{color:var(--b3);}
+  .igp .img .wm{color:var(--b2);font-size:22px;}
+  .igp .img .ring{position:absolute;right:-30px;top:-30px;width:130px;height:130px;border-radius:50%;border:16px solid var(--b4);opacity:.55;}
+  .igp .ft{display:flex;gap:10px;padding:10px 12px;}
+  .igp .ft i{width:16px;height:16px;border:1.5px solid var(--ink);border-radius:50%;display:block;}
+  .igp .ft i:last-child{margin-left:auto;border-radius:2px;}
+  .cards{display:grid;gap:14px;background:#E2DCD0;border-radius:16px;padding:22px;}
+  .bc{aspect-ratio:85/55;border-radius:8px;box-shadow:0 14px 26px -14px rgba(10,10,10,.45);display:flex;padding:16px 18px;position:relative;overflow:hidden;}
+  .bc.fr{background:var(--b2);align-items:center;justify-content:center;}
+  .bc.fr .wm{font-size:clamp(36px,3.6vw,46px);}
+  .bc.bk{background:var(--b1);color:var(--b2);flex-direction:column;justify-content:space-between;}
+  .bc.bk b{font-size:14px;font-weight:700;display:block;line-height:1.2;}
+  .bc.bk small{display:block;font-size:11px;opacity:.75;}
+  .bc.bk .ct{font-family:'JetBrains Mono',monospace;font-size:10px;line-height:1.6;opacity:.9;}
+  .bc.bk .badge{position:absolute;right:16px;top:16px;width:30px;height:30px;font-size:21px;background:var(--b2);color:var(--b1);}
+  .pkg{background:#E2DCD0;border-radius:16px;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;}
+  .box{width:62%;aspect-ratio:1/.82;background:var(--b2);border-radius:6px;position:relative;box-shadow:0 22px 34px -18px rgba(10,10,10,.5);}
+  .box .lid{position:absolute;left:0;right:0;top:0;height:22%;background:var(--b1);border-radius:6px 6px 0 0;}
+  .box .stk{position:absolute;left:50%;top:58%;transform:translate(-50%,-50%);width:48%;aspect-ratio:1/1;border-radius:50%;background:var(--b3);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:var(--b2);}
+  .box .stk .wm{color:var(--b2);font-size:clamp(20px,2vw,26px);}
+  .box .stk small{font-family:'JetBrains Mono',monospace;font-size:7.5px;letter-spacing:.1em;text-transform:uppercase;}
+  .tagk{position:absolute;right:9%;bottom:10%;background:#C9A77C;color:var(--b5);font-family:'JetBrains Mono',monospace;font-size:9px;padding:6px 9px;border-radius:4px;transform:rotate(6deg);}
+  /* Highlights bonus */
+  .hls{display:flex;gap:18px;flex-wrap:wrap;background:#fff;border:1px dashed rgba(27,27,255,.35);border-radius:18px;padding:18px 20px;margin-top:18px;align-items:center;}
+  .hls .k{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);flex-basis:100%;}
+  .hl{text-align:center;font-size:11.5px;color:var(--ink-soft);width:64px;}
+  .hl i{width:58px;height:58px;border-radius:50%;background:var(--b1);display:flex;align-items:center;justify-content:center;margin:0 auto 6px;outline:1.5px solid #DAD7D0;outline-offset:3px;}
+  .hl svg{width:24px;height:24px;stroke:var(--b2);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;}
+  .note{margin-top:22px;font-size:15px;color:var(--ink-soft);max-width:820px;}
+  .note b{color:var(--ink);}
+  .ms.two{grid-template-columns:repeat(3,1fr);}
+  @media(max-width:900px){
+    .dirs,.apps,.pt{grid-template-columns:1fr;}
+    .vars{grid-template-columns:1fr 1fr;}
+    .idx{grid-template-columns:repeat(4,1fr);}
+    .app{max-width:440px;width:100%;margin:0 auto;}
+    .dir .art{aspect-ratio:16/9;}
+  }
+  @media(max-width:600px){
+    .vars{grid-template-columns:1fr;}
+    .pages{grid-template-columns:1fr;}
+    .pg{aspect-ratio:auto;}
+    .pg + .pg{border-left:0;border-top:1px solid #E4DED2;}
+    .pal{grid-template-columns:repeat(3,1fr);}
+    .topbar .pill.client{white-space:normal;text-align:center;}
+    .close .pill,.cta .pill{white-space:normal;text-align:center;}
+    .hls{gap:12px;}
+  }
+  @media print{
+    .dirs{grid-template-columns:repeat(3,1fr)!important;}
+    .vars{grid-template-columns:repeat(4,1fr)!important;}
+    .apps{grid-template-columns:1fr 1.15fr 1fr!important;}
+    .pt{grid-template-columns:1.35fr 1fr!important;}
+    .pages{grid-template-columns:1fr 1fr!important;}
+    .idx{grid-template-columns:repeat(8,1fr)!important;}
+    .dir,.var,.spread,.app,.hls,.pal,.typ{break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Disponível para começar esta semana</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Proposta para Desiree Barros · Identidade visual e logo para nova marca</span>
+    <h1>Sua marca está nascendo.<br>Dê a ela um <span class="serif blue">nome com ideia</span>,<br>que <span class="serif coral">todos usam igual</span>.</h1>
+    <p class="subhead">Um logo tipográfico vive ou morre no detalhe. Esta proposta entrega <strong>um logo com uma ideia desenhada nas próprias letras</strong>, <strong>uma identidade com regras simples</strong> e <strong>um manual de 16 páginas que qualquer pessoa consegue usar</strong>, além de três peças prontas desde o primeiro dia. Tudo o que você vê abaixo foi feito para esta proposta, com um nome de exemplo no lugar do nome da sua marca. Meu trabalho de marca está entre os 47 projetos em <strong>behance.net/emeraldjnr</strong>.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">Ver o logo e o manual</a>
+      <a class="pill ghost" href="#invest">Ver as três opções</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">3</div><div class="l">direções de logo tipográfico, cada uma com uma ideia diferente, para você escolher</div></div>
+    <div class="stat"><div class="n">3</div><div class="l">versões do logo: horizontal, empilhada e monograma, para cada espaço</div></div>
+    <div class="stat"><div class="n">16</div><div class="l">páginas de manual, uma regra por página, na opção recomendada</div></div>
+    <div class="stat"><div class="n">14</div><div class="l">dias do briefing à entrega final, em três etapas</div></div>
+  </div>
+
+  <div class="divider"><span>LOGO · CORES · TIPOGRAFIA · MANUAL</span></div>
+
+  <section id="problem">
+    <span class="label">02 · O seu problema</span>
+    <h2>Uma marca nova tem <span class="serif coral">uma chance</span> de parecer pensada.</h2>
+    <div class="quote">
+      <p>"Projeto para uma nova marca, em estágio de criação. Precisamos de:<br>- Logo (tipografia)<br>- Identidade visual<br>- Manual de marca"</p>
+      <span>O seu anúncio no Behance</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Dor 01</div>
+        <h3>Logo tipográfico sem ideia parece fonte padrão</h3>
+        <p>Você pediu um logo de tipografia. É a escolha mais elegante e também a mais arriscada: sem uma ideia desenhada nas letras, o nome parece digitado numa fonte qualquer, e qualquer concorrente pode ter o mesmo visual amanhã.</p>
+        <div class="cost">Custo hoje: <b>uma marca que ninguém consegue reconhecer</b> sem ler o nome.</div>
+      </div>
+      <div class="find">
+        <div class="k">Dor 02</div>
+        <h3>Marca nova sem regras, cada um usa de um jeito</h3>
+        <p>Em estágio de criação, a marca vai passar por muitas mãos: quem faz o Instagram, a gráfica, quem cuida da embalagem. Sem regras, cada um escolhe a cor, estica o logo e troca a fonte, e a marca vira três marcas diferentes.</p>
+        <div class="cost">Custo hoje: <b>peças refeitas e um começo que parece improvisado</b>.</div>
+      </div>
+      <div class="find">
+        <div class="k">Dor 03</div>
+        <h3>Um manual que ninguém abre não protege nada</h3>
+        <p>Você pediu um manual de marca. O erro comum é entregar um PDF de 60 páginas, bonito e inútil, que fica esquecido numa pasta. Quem vai fazer o post de amanhã precisa achar a cor certa em dez segundos.</p>
+        <div class="cost">Custo hoje: <b>regras que existem só no papel</b>, enquanto a marca vai se desfazendo.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · A solução</span>
+    <h2>Uma dor, <span class="serif blue">uma resposta</span>, nada sobrando.</h2>
+    <div class="fix">
+      <div class="frow h"><div>O que dói</div><div></div><div>O que resolve</div></div>
+      <div class="frow"><div class="p">Logo que parece fonte padrão<small>Dor 01</small></div><div class="ar">→</div><div class="s"><b>Três direções, cada uma com uma ideia.</b> Um detalhe desenhado nas letras, como um pingo, um corte ou uma letra fora do lugar, que torna o nome reconhecível de longe. Cada direção vem com a explicação da ideia, e você escolhe uma.</div></div>
+      <div class="frow"><div class="p">Cada um usa a marca de um jeito<small>Dor 02</small></div><div class="ar">→</div><div class="s"><b>Um sistema pronto para cada espaço.</b> Versão horizontal, empilhada e monograma, paleta com códigos HEX, RGB e CMYK, duas fontes com função definida e três aplicações reais (post de Instagram, cartão de visita e embalagem) para servir de modelo.</div></div>
+      <div class="frow"><div class="p">Manual que ninguém abre<small>Dor 03</small></div><div class="ar">→</div><div class="s"><b>Um manual de 16 páginas, uma regra por página.</b> Cores, tipografia, área de proteção, tamanho mínimo e o que não fazer, com exemplos visuais. Curto o bastante para ser lido em uma tarde e consultado em segundos.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>IDEIA · SISTEMA · REGRAS</span></div>
+
+  <section id="result">
+    <span class="label">04 · O resultado final</span>
+    <h2>O que você recebe, <span class="serif blue">desenhado aqui</span> para você avaliar.</h2>
+    <p class="lede">Tudo abaixo é um <strong>conceito feito para esta proposta</strong>, não um trabalho anterior. Como o nome da sua marca ainda não foi publicado, usei <strong>"brisa" como nome de exemplo</strong>, e a paleta também é provisória. No projeto real, tudo é desenhado a partir do seu nome, do seu público e do seu produto.</p>
+
+    <div class="mk">
+      <div class="mkcap">Etapa 1 · três direções de logo tipográfico</div>
+      <div class="dirs">
+        <div class="dir">
+          <div class="art artA"><span class="td">Direção A</span><div class="wm">br<span class="ii">ı</span>sa</div></div>
+          <div class="info"><div class="k">Direção A · Serifada</div><b>O pingo do i vira o símbolo</b><p>Uma serifa itálica, suave e humana. O pingo do i ganha a cor de destaque e vira o elemento que se repete em toda a identidade.</p><div class="fn"><span>Serifada itálica</span><span>Calorosa</span></div></div>
+        </div>
+        <div class="dir">
+          <div class="art artB"><span class="td">Direção B</span><div class="lgB">BRISA<span class="wind"></span></div></div>
+          <div class="info"><div class="k">Direção B · Geométrica</div><b>Um corte que atravessa o nome</b><p>Letras pesadas e firmes, cortadas por uma linha leve, como um vento passando. Forte em tamanhos pequenos e em fundo escuro.</p><div class="fn"><span>Sem serifa pesada</span><span>Moderna</span></div></div>
+        </div>
+        <div class="dir">
+          <div class="art artC"><span class="td">Direção C</span><div class="lgC">bris<span class="up">a</span></div></div>
+          <div class="info"><div class="k">Direção C · Espaçada</div><b>Uma letra levantada pelo vento</b><p>Letras abertas e espaçadas, com a última letra fora do lugar. Uma ideia simples que faz o nome parecer em movimento.</p><div class="fn"><span>Monoespaçada</span><span>Leve</span></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mk">
+      <div class="mkcap">Etapa 2 · folha de versões, exemplo com a direção A aprovada</div>
+      <div class="vars">
+        <div class="var"><div class="art"><div class="lock-h"><span class="badge">b</span><span class="wm">br<span class="ii">ı</span>sa</span></div></div><div class="cap"><b>Horizontal</b>Site, cabeçalho, assinatura</div></div>
+        <div class="var"><div class="art"><div class="lock-s"><span class="badge">b</span><span class="wm">br<span class="ii">ı</span>sa</span></div></div><div class="cap"><b>Empilhada</b>Embalagem, etiqueta, cartaz</div></div>
+        <div class="var"><div class="art sym"><span class="badge">b</span></div><div class="cap"><b>Monograma</b>Foto de perfil, adesivo, selo</div></div>
+        <div class="var"><div class="art dk neg"><div class="safe"><span class="wm">br<span class="ii">ı</span>sa</span></div></div><div class="cap"><b>Negativa com área de proteção</b>Fundos escuros, espaço mínimo marcado</div></div>
+      </div>
+      <div class="pt">
+        <div class="pal">
+          <div class="sw"><i style="background:var(--b1)"></i><b>Mar</b><small>#1F3B4D</small></div>
+          <div class="sw"><i style="background:var(--b2);outline:1px solid #E4DED2;outline-offset:-1px"></i><b>Areia</b><small>#EFE6D6</small></div>
+          <div class="sw"><i style="background:var(--b3)"></i><b>Pôr do sol</b><small>#E07A5F</small></div>
+          <div class="sw"><i style="background:var(--b4)"></i><b>Brisa</b><small>#8FB3A8</small></div>
+          <div class="sw"><i style="background:var(--b5)"></i><b>Carvão</b><small>#2A2522</small></div>
+        </div>
+        <div class="typ">
+          <div class="k">Títulos · Instrument Serif itálico</div>
+          <div class="t1">Um nome novo, com calma.</div>
+          <div class="k">Texto · Inter</div>
+          <div class="t2">Regular e negrito, nada além disso.</div>
+          <div class="t3">Duas fontes com licença livre para uso comercial, cada uma com uma função clara, para que ninguém precise escolher.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mk">
+      <div class="mkcap">Etapa 3 · manual de marca, páginas 06 e 09</div>
+      <div class="spread">
+        <div class="pages">
+          <div class="pg">
+            <div class="ph"><span>06 · Cores</span><span>brisa · manual</span></div>
+            <h4>Cinco cores, cada uma com um trabalho.</h4>
+            <div class="row"><i style="background:var(--b1)"></i><div><b>Mar · cor do logo</b><small>#1F3B4D · RGB 31 59 77 · CMYK 60 23 0 70</small></div></div>
+            <div class="row"><i style="background:var(--b2);outline:1px solid #E4DED2;outline-offset:-1px"></i><div><b>Areia · fundo principal</b><small>#EFE6D6 · RGB 239 230 214 · CMYK 0 4 10 6</small></div></div>
+            <div class="row"><i style="background:var(--b3)"></i><div><b>Pôr do sol · só detalhes</b><small>#E07A5F · RGB 224 122 95 · CMYK 0 46 58 12</small></div></div>
+            <div class="row"><i style="background:var(--b4)"></i><div><b>Brisa · apoio</b><small>#8FB3A8 · RGB 143 179 168 · CMYK 20 0 6 30</small></div></div>
+            <div class="row"><i style="background:var(--b5)"></i><div><b>Carvão · texto</b><small>#2A2522 · RGB 42 37 34 · CMYK 0 12 19 84</small></div></div>
+            <div class="rule"><b>A regra:</b> Pôr do sol nunca aparece em texto, só no pingo do i e em detalhes.</div>
+          </div>
+          <div class="pg">
+            <div class="ph"><span>09 · O que não fazer</span><span>brisa · manual</span></div>
+            <h4>Quatro erros que desfazem uma marca.</h4>
+            <div class="donts">
+              <div class="dn"><span class="wm str">brisa</span><span class="x">NÃO ESTIQUE</span></div>
+              <div class="dn"><span class="wm clr">brisa</span><span class="x">NÃO TROQUE A COR</span></div>
+              <div class="dn"><span class="wm shd">brisa</span><span class="x">NÃO USE SOMBRA</span></div>
+              <div class="dn"><span class="wm rot">brisa</span><span class="x">NÃO GIRE</span></div>
+            </div>
+            <div class="rule"><b>Na dúvida:</b> use a versão horizontal em Mar sobre Areia.</div>
+          </div>
+        </div>
+        <div class="idx">
+          <div><span>01</span>Capa</div><div><span>02</span>A ideia</div><div><span>03</span>Logo</div><div><span>04</span>Versões</div>
+          <div><span>05</span>Área de proteção</div><div class="on"><span>06</span>Cores</div><div><span>07</span>Tipografia</div><div><span>08</span>Tamanho mínimo</div>
+          <div class="on"><span>09</span>O que não fazer</div><div><span>10</span>Fundos e fotos</div><div><span>11</span>Instagram</div><div><span>12</span>Cartão</div>
+          <div><span>13</span>Embalagem</div><div><span>14</span>Destaques</div><div><span>15</span>Arquivos</div><div><span>16</span>Contato</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mk">
+      <div class="mkcap">Etapa 2 · três aplicações prontas para usar</div>
+      <div class="apps">
+        <div class="app">
+          <div class="igp">
+            <div class="hd"><span class="badge">b</span><b>brisa</b><small>nome de exemplo</small></div>
+            <div class="img"><span class="ring"></span><div><div class="s">Um nome novo</div><div class="t">chega em breve<span>.</span></div></div><div class="wm">br<span class="ii">ı</span>sa</div></div>
+            <div class="ft"><i></i><i></i><i></i><i></i></div>
+          </div>
+          <div class="lab">Post de Instagram · 1080 × 1080</div>
+        </div>
+        <div class="app">
+          <div class="cards">
+            <div class="bc fr"><span class="wm">br<span class="ii">ı</span>sa</span></div>
+            <div class="bc bk"><span class="badge">b</span><div><b>Nome Sobrenome</b><small>Fundadora</small></div><div class="ct">@brisa<br>contato@brisa.com.br<br>brisa.com.br</div></div>
+          </div>
+          <div class="lab">Cartão de visita · frente e verso · 85 × 55 mm</div>
+        </div>
+        <div class="app">
+          <div class="pkg">
+            <div class="box"><div class="lid"></div><div class="stk"><span class="wm">br<span class="ii">ı</span>sa</span><small>feito com calma</small></div></div>
+            <div class="tagk">lote 001</div>
+          </div>
+          <div class="lab">Embalagem ou etiqueta · conforme o produto</div>
+        </div>
+      </div>
+      <div class="hls">
+        <div class="k">Bônus da opção recomendada · capas de destaques do Instagram</div>
+        <div class="hl"><i><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg></i>Novidades</div>
+        <div class="hl"><i><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></i>Loja</div>
+        <div class="hl"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1.2-3.6 4-5 7-5s5.8 1.4 7 5"/></svg></i>Sobre</div>
+        <div class="hl"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M9.6 9.5a2.5 2.5 0 1 1 3.3 2.4c-.6.3-.9.8-.9 1.4v.7"/><path d="M12 17h.01"/></svg></i>Dúvidas</div>
+        <div class="hl"><i><svg viewBox="0 0 24 24"><rect x="3.5" y="6" width="17" height="12" rx="2"/><path d="M4 7l8 6 8-6"/></svg></i>Contato</div>
+      </div>
+    </div>
+
+    <div class="roi">
+      <div class="rrow h"><div>O que muda</div><div>Hoje</div><div>Com este projeto</div></div>
+      <div class="rrow"><div class="m">O logo<small>Como o nome aparece</small></div><div class="rv was">Só o nome</div><div class="rv now">1 ideia<span>ESCOLHIDA ENTRE 3 DIREÇÕES</span></div></div>
+      <div class="rrow"><div class="m">Versões para cada espaço<small>Perfil, cartão, embalagem</small></div><div class="rv was">Nenhuma</div><div class="rv now">3 versões<span>HORIZONTAL, EMPILHADA, MONOGRAMA</span></div></div>
+      <div class="rrow"><div class="m">Cores e fontes<small>O que cada pessoa usa</small></div><div class="rv was">A gosto</div><div class="rv now">5 + 2<span>CORES COM CÓDIGO, FONTES COM FUNÇÃO</span></div></div>
+      <div class="rrow"><div class="m">As regras da marca<small>Onde elas estão escritas</small></div><div class="rv was">Em lugar nenhum</div><div class="rv now">16 páginas<span>UMA REGRA POR PÁGINA</span></div></div>
+      <div class="rrow"><div class="m">Peças prontas no lançamento<small>Post, cartão, embalagem</small></div><div class="rv was">Zero</div><div class="rv now">3 peças<span>MAIS AS CAPAS DE DESTAQUES</span></div></div>
+      <div class="rrow"><div class="m">Quem fica com os arquivos<small>Logo, manual, aplicações</small></div><div class="rv was">Você</div><div class="rv now">Ainda você<span>TODOS OS ARQUIVOS EM SEU NOME</span></div></div>
+    </div>
+    <div class="roinote">
+      <div class="k">A conta, dentro do seu orçamento</div>
+      <p>Você publicou uma faixa de <b>US$250 a US$500</b>. A opção recomendada custa <b>US$450</b>, dentro dessa faixa, e cobre os três itens do seu pedido, <b>logo tipográfico, identidade visual e manual de marca</b>, mais três aplicações prontas e as capas de destaques. Ela é dividida em dois marcos: <b>US$150 para ver as três direções</b> e US$300 só depois que você aprovar uma delas.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">Você recebe 01</div><b>Um logo que se reconhece</b><p>Uma ideia desenhada nas letras, escolhida entre três direções, com versão horizontal, empilhada e monograma.</p></div>
+      <div><div class="k">Você recebe 02</div><b>Uma marca que todos usam igual</b><p>Paleta com códigos, duas fontes com função definida e três aplicações reais que servem de modelo para as próximas.</p></div>
+      <div><div class="k">Você recebe 03</div><b>Um manual que é usado</b><p>Dezesseis páginas, uma regra por página, em PDF, para mandar para a gráfica, para quem faz o Instagram ou para quem chegar depois.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · Como o trabalho acontece</span>
+    <h2>Três etapas, <span class="serif blue">14 dias</span>, nada sem a sua aprovação.</h2>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Dias 1 a 5 · briefing e três direções</h3>
+        <p>Começamos pelo que a marca precisa dizer, não pela fonte. Você recebe três direções de logo aplicadas no nome real.</p>
+        <ul>
+          <li>Briefing curto por escrito: nome, produto, público, três marcas que você admira</li>
+          <li><b>Três direções de logo tipográfico</b>, cada uma com a ideia explicada</li>
+          <li>Cada direção mostrada em fundo claro, fundo escuro e tamanho pequeno</li>
+          <li>Uma rodada de ajustes na direção escolhida</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Dias 6 a 10 · o sistema da marca</h3>
+        <p>A direção aprovada vira um sistema completo, testado em peças reais antes de ir para o manual.</p>
+        <ul>
+          <li>Versões horizontal, empilhada e monograma, mais a versão negativa</li>
+          <li>Paleta com códigos HEX, RGB e CMYK, e o sistema tipográfico</li>
+          <li><b>Três aplicações</b>: post de Instagram, cartão de visita e embalagem ou etiqueta</li>
+          <li>Capas de destaques do Instagram, o bônus da opção recomendada</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>Dias 11 a 14 · manual e entrega</h3>
+        <p>As regras são escritas a partir do que foi testado, e todos os arquivos são entregues organizados.</p>
+        <ul>
+          <li><b>Manual de marca de 16 páginas</b>, uma regra por página</li>
+          <li>Logo em SVG, PDF e PNG, em todas as versões e cores</li>
+          <li>Arquivos editáveis das três aplicações</li>
+          <li>Uma rodada de ajustes no manual antes da entrega final</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>CLARA · CONSISTENTE · SUA</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Por que é um sim fácil</span>
+    <h2>Pouco risco por <span class="serif blue">desenho</span>, não por promessa.</h2>
+    <div class="yes">
+      <div><div class="k">A conta</div><b>Os três itens do pedido, dentro da sua faixa</b><p>US$450 cobre logo, identidade e manual, que é tudo o que você pediu, mais três aplicações prontas para o lançamento. Nada do seu anúncio fica de fora.</p></div>
+      <div><div class="k">O que fica com você</div><b>Tudo, em seu nome</b><p>O logo em todas as versões, os arquivos editáveis, o manual e as aplicações. As fontes escolhidas têm licença livre para uso comercial, e se alguma fonte paga fizer mais sentido, eu aviso antes.</p></div>
+      <div><div class="k">A ordem dos marcos</div><b>Você vê antes de investir o resto</b><p>O primeiro marco é de US$150 e entrega as três direções no nome real da sua marca. Os US$300 restantes só entram depois que você aprova uma direção.</p></div>
+      <div><div class="k">A regra de parada</div><b>Você pode parar no primeiro marco</b><p>Se nenhuma das três direções parecer a sua marca depois da rodada de ajustes, você para ali, fica com as direções em PDF, e o investimento total é de US$150.</p></div>
+      <div class="wide"><div class="k">Bônus da opção recomendada</div><b>Capas de destaques do Instagram, sem custo</b><p>Escolhendo a opção recomendada, você também recebe um conjunto de capas de destaques do Instagram no estilo da marca, como Novidades, Loja, Sobre, Dúvidas e Contato, para o perfil já abrir com cara de marca pronta.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Investimento</span>
+    <h2>Três formas de começar. <span class="serif coral">A maioria escolhe a do meio.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Opção 01</div>
+        <h3>Logo essencial</h3>
+        <div class="who">Para quando você só precisa do logo agora e deixa o resto para depois.</div>
+        <div class="amt">$220</div>
+        <div class="cur">USD · valor único</div>
+        <ul>
+          <li>Logo tipográfico</li>
+          <li>Duas direções para escolher</li>
+          <li>Paleta de cores</li>
+          <li class="no">Sem versões horizontal, empilhada e monograma</li>
+          <li class="no">Sem sistema tipográfico</li>
+          <li class="no">Sem aplicações</li>
+          <li class="no">Sem manual de marca</li>
+        </ul>
+        <a class="btn" href="#next">Escolher Logo essencial</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Opção 02 · Recomendada</div>
+        <h3>Identidade completa</h3>
+        <div class="who">Os três itens do seu pedido, prontos para o lançamento da marca.</div>
+        <div class="amt">$450</div>
+        <div class="cur">USD · em dois marcos</div>
+        <ul>
+          <li>Logo tipográfico com três direções</li>
+          <li>Versões horizontal, empilhada e símbolo ou monograma</li>
+          <li>Paleta de cores com HEX, RGB e CMYK</li>
+          <li>Sistema tipográfico</li>
+          <li>Três aplicações: post de Instagram, cartão de visita e embalagem ou etiqueta</li>
+          <li>Manual de marca de 16 páginas</li>
+          <li>Capas de destaques do Instagram (bônus)</li>
+        </ul>
+        <a class="btn" href="#next">Escolher Identidade completa</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Opção 03</div>
+        <h3>Marca pronta para crescer</h3>
+        <div class="who">Para quando a marca já entra nas redes e no papel com tudo padronizado.</div>
+        <div class="amt">$850</div>
+        <div class="cur">USD · em dois marcos</div>
+        <ul>
+          <li>Tudo da Identidade completa</li>
+          <li>Pacote de templates editáveis para redes sociais</li>
+          <li>Papelaria da marca</li>
+          <li>Manual de marca de 32 páginas</li>
+        </ul>
+        <a class="btn" href="#next">Escolher Marca pronta para crescer</a>
+      </div>
+    </div>
+    <p class="note">Cada marco é liberado só depois que você vê o que ele entrega. <b>Divisão da opção recomendada:</b></p>
+    <div class="ms two">
+      <div><div class="k">MARCO 1 · US$150</div><b>As três direções</b><p>Briefing, três direções de logo no nome real, uma rodada de ajustes na direção escolhida.</p></div>
+      <div><div class="k">MARCO 2 · US$300</div><b>Identidade final e manual</b><p>Versões do logo, paleta, tipografia, três aplicações, manual de 16 páginas e todos os arquivos.</p></div>
+      <div><div class="k">BÔNUS · US$0</div><b>Capas de destaques</b><p>Conjunto de capas de destaques do Instagram no estilo da marca, entregue com o marco 2.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Próximo passo</span>
+    <h2>Escolha uma opção e me conte <span class="serif" style="color:var(--yellow)">o nome da marca</span>.</h2>
+    <p>Responda no Behance com a opção que você quer, o nome da marca e o que ela vende. Em até cinco dias você recebe <b>as três direções de logo no nome real</b>, antes de investir o restante.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/582843/Identidade-visual-e-logo-para-nova-marca-" target="_blank" rel="noopener">Responder no Behance</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Entrar na minha lista de clientes</a>
+    </div>
+    <div class="valid">Válida por 14 dias · Valores em USD · Atualizada em 7 de dezembro de 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>
