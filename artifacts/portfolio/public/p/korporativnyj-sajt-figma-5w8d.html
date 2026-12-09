@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Веб-студия Яворского · Дизайн корпоративного сайта в Figma</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=Playfair+Display:ital@1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask>div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+
+  /* END RESULT MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .samples .full{grid-column:1 / -1;}
+  .stack{display:flex;flex-direction:column;gap:26px;min-width:0;}
+  .stack>div{min-width:0;}
+  /* concept brand tokens: one markup, two kits */
+  .bA{--b-bg:#2B1B14;--b-paper:#F4EBDD;--b-acc:#E2672B;--b-soft:#7A5A44;--b-line:#E3D6C3;--b-font:'Inter',sans-serif;--b-w:900;--b-ls:-.045em;}
+  .bB{--b-bg:#23392F;--b-paper:#E7EBE2;--b-acc:#E9B9A5;--b-soft:#6F8A7B;--b-line:#CFD8CC;--b-font:'Instrument Serif',Georgia,serif;--b-w:400;--b-ls:-.01em;}
+  .bh{font-family:var(--b-font);font-weight:var(--b-w);letter-spacing:var(--b-ls);line-height:.98;}
+  .lg{font-family:var(--b-font);font-weight:var(--b-w);letter-spacing:var(--b-ls);display:inline-flex;align-items:baseline;gap:.08em;}
+  .lg i{display:inline-block;width:.32em;height:.32em;border-radius:50%;background:var(--b-acc);}
+  /* brand kit board */
+  .kit{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .kbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .kbar b{font-size:14px;font-weight:800;}
+  .kbar span{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .kgrid{display:grid;grid-template-columns:1fr 1fr;}
+  .kgrid>div{padding:18px;border-bottom:1px solid #ECEAE5;min-width:0;}
+  .kgrid>div:nth-child(odd){border-right:1px solid #ECEAE5;}
+  .kk{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:10px;display:block;}
+  .klogo .lockups{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+  .klogo .lockups div{border-radius:12px;height:74px;display:flex;align-items:center;justify-content:center;font-size:24px;}
+  .klogo .lockups .d{background:var(--b-bg);color:var(--b-paper);}
+  .klogo .lockups .l{background:var(--b-paper);color:var(--b-bg);}
+  .klogo small{display:block;font-size:11.5px;color:var(--muted);margin-top:8px;line-height:1.4;}
+  .ktype .aa{font-size:54px;color:var(--b-bg);}
+  .ktype .tl{font-size:12px;color:var(--ink-soft);margin-top:6px;line-height:1.35;}
+  .ktype .tl b{color:var(--ink);font-weight:700;}
+  .scale{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px;}
+  .scale span{font-family:'JetBrains Mono',monospace;font-size:9.5px;background:var(--card);border-radius:999px;padding:2px 8px;color:var(--ink-soft);}
+  .sws{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;}
+  .sws div{min-width:0;}
+  .sws i{display:block;height:44px;border-radius:9px;border:1px solid rgba(10,10,10,.08);}
+  .sws b{display:block;font-size:10.5px;font-weight:700;margin-top:5px;line-height:1.2;}
+  .sws small{display:block;font-family:'JetBrains Mono',monospace;font-size:8.5px;color:var(--muted);overflow-wrap:anywhere;}
+  .krules ul{list-style:none;}
+  .krules li{position:relative;padding-left:16px;font-size:12px;color:var(--ink-soft);line-height:1.4;margin-bottom:6px;}
+  .krules li:before{content:"";position:absolute;left:0;top:7px;width:7px;height:1.5px;background:var(--b-acc);}
+  .krules li b{color:var(--ink);}
+  /* email */
+  .mail{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .mhead{display:grid;grid-template-columns:30px 1fr auto;gap:10px;align-items:center;padding:11px 14px;border-bottom:1px solid #ECEAE5;}
+  .mhead .av{width:30px;height:30px;border-radius:50%;background:var(--b-bg);color:var(--b-paper);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:13px;}
+  .mhead b{display:block;font-size:13px;font-weight:800;line-height:1.2;}
+  .mhead small{display:block;font-size:11.5px;color:var(--muted);line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .mhead div{min-width:0;}
+  .mhead em{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted);}
+  .em{container-type:inline-size;}
+  .em .in{aspect-ratio:600/260;background:var(--b-paper);display:grid;grid-template-columns:1.35fr 1fr;align-items:center;padding:0 6cqw;gap:3cqw;position:relative;overflow:hidden;}
+  .em small{font-family:'JetBrains Mono',monospace;font-size:2cqw;letter-spacing:.12em;color:var(--b-soft);display:block;margin-bottom:2cqw;}
+  .em .bh{font-size:6.6cqw;color:var(--b-bg);}
+  .em .c{display:inline-block;margin-top:3.2cqw;background:var(--b-acc);color:var(--b-bg);font-weight:800;font-size:2.3cqw;border-radius:99px;padding:1.4cqw 3.4cqw;}
+  .em .vis{position:relative;height:100%;display:flex;align-items:center;justify-content:center;}
+  .em .vis .disc{position:absolute;width:34cqw;height:34cqw;border-radius:50%;background:var(--b-acc);opacity:.9;right:-9cqw;top:50%;transform:translateY(-50%);}
+  .bag{position:relative;width:15cqw;height:21cqw;background:var(--b-bg);border-radius:1.6cqw 1.6cqw 2.2cqw 2.2cqw;display:flex;align-items:center;justify-content:center;box-shadow:0 2cqw 4cqw rgba(0,0,0,.18);}
+  .bag:before{content:"";position:absolute;top:2cqw;left:2cqw;right:2cqw;height:1px;background:rgba(255,255,255,.25);}
+  .bag span{background:var(--b-paper);color:var(--b-bg);font-family:'JetBrains Mono',monospace;font-size:1.6cqw;font-weight:700;letter-spacing:.1em;padding:.8cqw 1.4cqw;border-radius:.6cqw;}
+  /* square post + story */
+  .duo{display:grid;grid-template-columns:1.78fr 1fr;gap:12px;align-items:start;}
+  .post{container-type:inline-size;min-width:0;}
+  .post .in{aspect-ratio:1;background:var(--b-acc);color:var(--b-bg);border-radius:16px;padding:8cqw;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative;}
+  .post small{font-family:'JetBrains Mono',monospace;font-size:4cqw;letter-spacing:.1em;}
+  .post .bh{font-size:12.5cqw;position:relative;z-index:1;}
+  .post .ft{display:flex;justify-content:space-between;align-items:center;}
+  .post .ft .lg{font-size:7cqw;}
+  .post .ft .lg i{background:var(--b-paper);}
+  .post .dots{display:flex;gap:1.6cqw;}
+  .post .dots i{width:2.4cqw;height:2.4cqw;border-radius:50%;background:var(--b-bg);opacity:.3;}
+  .post .dots i.on{opacity:1;}
+  .post .ring{position:absolute;width:62cqw;height:62cqw;border-radius:50%;border:5cqw solid var(--b-paper);opacity:.35;right:-24cqw;top:-22cqw;}
+  .story{container-type:inline-size;min-width:0;}
+  .story .in{aspect-ratio:9/16;background:var(--b-bg);color:var(--b-paper);border-radius:16px;padding:7cqw;display:flex;flex-direction:column;overflow:hidden;position:relative;}
+  .story .pr{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;}
+  .story .pr i{height:1.4cqw;border-radius:9px;background:rgba(255,255,255,.3);}
+  .story .pr i.on{background:var(--b-paper);}
+  .story .who{display:flex;align-items:center;gap:3cqw;margin-top:5cqw;font-size:7.5cqw;}
+  .story .who small{font-family:'Inter',sans-serif;font-weight:400;font-size:5.4cqw;opacity:.65;letter-spacing:0;}
+  .story .cup{margin:auto auto 0;width:44cqw;height:36cqw;background:var(--b-paper);border-radius:0 0 18cqw 18cqw;position:relative;}
+  .story .cup:after{content:"";position:absolute;right:-12cqw;top:6cqw;width:12cqw;height:16cqw;border:3.4cqw solid var(--b-paper);border-left:0;border-radius:0 9cqw 9cqw 0;}
+  .story .cup:before{content:"";position:absolute;left:8cqw;right:8cqw;top:-10cqw;height:6cqw;border-radius:99px;background:var(--b-acc);opacity:.55;}
+  .story .cap{margin-top:9cqw;font-size:11cqw;text-align:center;}
+  .story .cap mark{-webkit-box-decoration-break:clone;box-decoration-break:clone;background:var(--b-acc);color:var(--b-bg);padding:0 1.6cqw;border-radius:2cqw;}
+  .story .sc{margin:6cqw auto 2cqw;background:var(--b-paper);color:var(--b-bg);font-weight:800;font-size:5.6cqw;border-radius:99px;padding:2.6cqw 7cqw;white-space:nowrap;}
+  .cut{margin-top:12px;background:#151312;border-radius:14px;padding:10px 12px 12px;font-family:'JetBrains Mono',monospace;font-size:10px;color:#A39D95;}
+  .cut .row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;}
+  .cut .trk{display:flex;gap:3px;margin-top:8px;height:22px;}
+  .cut .trk i{border-radius:4px;}
+  .cut .trk.t2{height:12px;margin-top:4px;}
+  /* website section */
+  .web{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .wbar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;}
+  .wbar i{width:9px;height:9px;border-radius:50%;background:#DAD7D0;flex:none;}
+  .wbar span{margin-left:10px;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);background:#fff;border:1px solid #ECEAE5;border-radius:99px;padding:2px 12px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-width:0;}
+  .wpage{container-type:inline-size;background:var(--b-paper);}
+  .wp{padding:0 5cqw 5cqw;}
+  .wnav{display:flex;align-items:center;justify-content:space-between;padding:3.6cqw 0;gap:3cqw;}
+  .wnav .lg{font-size:4cqw;color:var(--b-bg);}
+  .wnav .lk{display:flex;gap:3.4cqw;font-size:1.9cqw;color:var(--b-bg);font-weight:600;}
+  .wnav .ob{background:var(--b-bg);color:var(--b-paper);font-size:1.9cqw;font-weight:700;border-radius:99px;padding:1.2cqw 3cqw;}
+  .whero{display:grid;grid-template-columns:1.2fr 1fr;gap:4cqw;align-items:center;padding:3cqw 0 4cqw;}
+  .whero small{font-family:'JetBrains Mono',monospace;font-size:1.7cqw;letter-spacing:.14em;color:var(--b-soft);}
+  .whero .bh{font-size:6.8cqw;color:var(--b-bg);margin-top:1.6cqw;}
+  .whero p{font-size:2.1cqw;color:var(--b-soft);margin-top:2.2cqw;line-height:1.5;max-width:40ch;}
+  .whero .bt{display:flex;gap:1.6cqw;margin-top:3cqw;flex-wrap:wrap;}
+  .whero .bt span{font-size:1.9cqw;font-weight:700;border-radius:99px;padding:1.3cqw 3cqw;border:1.5px solid var(--b-bg);color:var(--b-bg);white-space:nowrap;}
+  .whero .bt span.p{background:var(--b-acc);border-color:var(--b-acc);}
+  .whero .vis{position:relative;height:34cqw;border-radius:2.4cqw;background:var(--b-bg);overflow:hidden;display:flex;align-items:center;justify-content:center;}
+  .whero .vis .disc{position:absolute;width:30cqw;height:30cqw;border-radius:50%;background:var(--b-acc);left:50%;top:50%;transform:translate(-50%,-50%);opacity:.95;}
+  .whero .vis .bag{z-index:1;width:14cqw;height:20cqw;background:var(--b-paper);}
+  .whero .vis .bag span{background:var(--b-bg);color:var(--b-paper);}
+  .wfeat{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;}
+  .wfeat div{background:#fff;border:1px solid var(--b-line);border-radius:1.8cqw;padding:2.2cqw 2.4cqw;}
+  .wfeat b{display:block;font-size:2.1cqw;font-weight:800;color:var(--b-bg);}
+  .wfeat span{display:block;font-size:1.7cqw;color:var(--b-soft);margin-top:.6cqw;line-height:1.35;}
+  .spec{display:flex;flex-wrap:wrap;gap:6px;padding:10px 14px;border-top:1px solid #ECEAE5;}
+  .spec span{font-family:'JetBrains Mono',monospace;font-size:9.5px;padding:2px 8px;border-radius:999px;background:#E6E6FF;color:var(--blue);}
+  .spec span.g{background:#E3F2E7;color:#2C7540;}
+  @container (max-width:520px){
+    .whero{grid-template-columns:1fr;}
+    .whero .bh{font-size:10cqw;}
+    .whero small{font-size:2.8cqw;}
+    .whero p{font-size:3.6cqw;}
+    .whero .bt span,.wnav .ob{font-size:3.2cqw;padding:2cqw 4.4cqw;}
+    .whero .vis{height:46cqw;}
+    .wnav .lk{display:none;}
+    .wnav .lg{font-size:6.4cqw;}
+    .wfeat{grid-template-columns:1fr;}
+    .wfeat b{font-size:3.6cqw;}
+    .wfeat span{font-size:3cqw;}
+    .wfeat div{padding:3cqw 3.6cqw;border-radius:2.6cqw;}
+  }
+  /* second brand row */
+  .trio{display:grid;grid-template-columns:2.31fr 1fr .5625fr;gap:14px;align-items:start;}
+  .trio>div{min-width:0;}
+  .trio .em .in{border-radius:16px;}
+  .kitnote{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;}
+  .kitnote span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 10px;border-radius:999px;background:#fff;border:1px solid rgba(10,10,10,.1);color:var(--ink-soft);}
+  .kitnote span b{color:var(--ink);font-weight:700;}
+  /* ClickUp board */
+  .cu{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .cubar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .cubar b{font-size:14px;font-weight:800;}
+  .cubar .vw{display:flex;gap:6px;}
+  .cubar .vw span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 9px;border-radius:7px;color:var(--muted);border:1px solid #ECEAE5;}
+  .cubar .vw span.on{background:#7B68EE;color:#fff;border-color:#7B68EE;}
+  .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:14px;background:#F6F5F2;}
+  .col{min-width:0;}
+  .col .ch{display:flex;align-items:center;gap:7px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:9px;}
+  .col .ch i{width:9px;height:9px;border-radius:3px;flex:none;}
+  .col .ch em{font-style:normal;margin-left:auto;color:var(--muted);}
+  .tk{background:#fff;border:1px solid #E6E3DC;border-radius:10px;padding:10px 11px;margin-bottom:8px;}
+  .tk .bt{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:700;letter-spacing:.05em;padding:1px 7px;border-radius:999px;}
+  .bt.a{background:#FBE3D6;color:#9A3F10;}
+  .bt.b{background:#DDE6DA;color:#23392F;}
+  .bt.c{background:#E6E6FF;color:var(--blue);}
+  .tk b{display:block;font-size:12.5px;font-weight:700;line-height:1.3;margin-top:6px;}
+  .tk .mt{display:flex;justify-content:space-between;align-items:center;gap:6px;margin-top:8px;font-family:'JetBrains Mono',monospace;font-size:9.5px;color:var(--muted);}
+  .tk .mt .u{width:18px;height:18px;border-radius:50%;background:var(--ink);color:var(--cream);font-family:'Inter',sans-serif;font-weight:900;font-size:9px;display:flex;align-items:center;justify-content:center;flex:none;}
+  .tk .mt .u span{color:var(--yellow);}
+  .tk .cm{margin-top:7px;font-size:11px;color:var(--ink-soft);background:#FAF9F6;border-radius:6px;padding:5px 7px;line-height:1.35;}
+
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;line-height:1.15;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide b{color:var(--cream);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .note{margin-top:28px;font-size:15px;color:var(--muted);max-width:820px;}
+  .note b{color:var(--ink);font-weight:600;}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .close .cta{margin-top:40px;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .ask{grid-template-columns:1fr 1fr;}
+    .pains,.get,.yes,.tiers,.ms{grid-template-columns:1fr;}
+    .yes .wide{grid-column:auto;}
+    .tier.feat{transform:none;}
+    .tier .who{min-height:0;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+    .cols{grid-template-columns:1fr 1fr;}
+  }
+  @media(max-width:700px){
+    .trio{grid-template-columns:1.78fr 1fr;}
+    .trio>div:first-child{grid-column:1 / -1;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.ask>div{padding:26px;}
+    .tier{padding:28px 26px;}
+    .roinote{padding:28px;}
+    .topbar .pill.client{white-space:normal;text-align:center;}
+    .ask{grid-template-columns:1fr;}
+    .kgrid{grid-template-columns:1fr;}
+    .kgrid>div:nth-child(odd){border-right:0;}
+    .cols{gap:8px;padding:10px;}
+    .tk{padding:9px;}
+    .duo{gap:10px;}
+    .f2{display:none;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .tiers{grid-template-columns:repeat(3,1fr)!important;}
+    .pains,.yes{grid-template-columns:repeat(2,1fr)!important;}
+    .ms,.get{grid-template-columns:repeat(3,1fr)!important;}
+    .ask,.cols{grid-template-columns:repeat(4,1fr)!important;}
+    .samples{grid-template-columns:1.1fr 1fr!important;}
+    .trio{grid-template-columns:2.31fr 1fr .5625fr!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .tier.feat{transform:none;}
+    section{padding:34px 0;break-inside:avoid;}
+    .tier,.find,.roinote,.kit,.mail,.web,.cu,.get>div,.yes>div,.ask>div,.ms>div{break-inside:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+
+  /* ===== RU overrides and Figma mockups (korporativnyj-sajt-figma-5w8d) ===== */
+  .serif{font-family:'Instrument Serif','Playfair Display',Georgia,serif;}
+  .quote p{font-family:'Instrument Serif','Playfair Display',Georgia,serif;}
+  h1{font-size:clamp(34px,6.6vw,88px);line-height:.98;overflow-wrap:break-word;}
+  h2{font-size:clamp(30px,5vw,60px);max-width:19ch;line-height:1.04;overflow-wrap:break-word;}
+  .close h2{max-width:20ch;}
+  .tier h3,.find h3,.sys h3{overflow-wrap:break-word;}
+  .close .pill{white-space:normal;text-align:center;}
+  .cta .pill{white-space:normal;text-align:center;}
+  .samples>div{min-width:0;}
+  /* Figma canvas */
+  .fg{background:#2C2C2C;border-radius:18px;overflow:hidden;border:1px solid rgba(10,10,10,.1);}
+  .fgbar{display:flex;align-items:center;gap:10px;padding:10px 14px;color:#fff;flex-wrap:wrap;border-bottom:1px solid #444;}
+  .fgbar b{font-size:12.5px;font-weight:700;}
+  .fgbar span{font-family:'JetBrains Mono',monospace;font-size:10px;color:#B8B8B8;border:1px solid #555;border-radius:6px;padding:2px 8px;}
+  .fgbar span.on{background:#0D99FF;border-color:#0D99FF;color:#fff;}
+  .fgbar em{margin-left:auto;font-style:normal;font-family:'JetBrains Mono',monospace;font-size:10px;color:#B8B8B8;}
+  .fgbody{display:grid;grid-template-columns:168px minmax(0,1fr);}
+  .fgl{padding:14px 12px;border-right:1px solid #444;font-family:'JetBrains Mono',monospace;font-size:10px;color:#B8B8B8;line-height:2;}
+  .fgl b{display:block;color:#fff;font-weight:500;letter-spacing:.08em;text-transform:uppercase;font-size:9px;margin-bottom:4px;}
+  .fgl b + div,.fgl div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .fgl .sel{background:#0D99FF33;color:#fff;border-radius:4px;padding:0 6px;margin:0 -6px;}
+  .fgl .cmp{color:#C4A8FF;}
+  .fgcv{background:#E4E4E4;padding:18px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px 12px;align-items:start;}
+  .fr{min-width:0;}
+  .fr small{display:block;font-family:'JetBrains Mono',monospace;font-size:9px;color:#6B7280;margin-bottom:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .fr.pick small{color:#0D99FF;}
+  .w{background:#fff;border-radius:3px;padding:6%;display:flex;flex-direction:column;gap:5px;box-shadow:0 1px 2px rgba(0,0,0,.08);}
+  .fr.pick .w{outline:1.5px solid #0D99FF;}
+  .w i{display:block;border-radius:2px;background:#E7EAF0;flex:none;}
+  .w .n{aspect-ratio:16/1;background:#fff;border-bottom:1px solid #DDE2EA;border-radius:0;}
+  .w .h{aspect-ratio:10/4.4;background:#10213F;position:relative;}
+  .w .h:after{content:"";position:absolute;left:8%;bottom:16%;width:22%;height:12%;border-radius:99px;background:#F26B21;}
+  .w .hl{aspect-ratio:10/2.2;background:#EEF1F6;}
+  .w .t{aspect-ratio:30/1;width:62%;background:#C9CFDA;}
+  .w .t.s{width:40%;}
+  .w .im{aspect-ratio:10/4.6;background:#D5DBE6;}
+  .w .ac{aspect-ratio:10/1.8;background:#F26B21;}
+  .w .f{aspect-ratio:10/1.9;background:#10213F;}
+  .w .r3,.w .r2,.w .r4{display:grid;gap:4%;background:none;}
+  .w .r3{grid-template-columns:repeat(3,1fr);}
+  .w .r2{grid-template-columns:repeat(2,1fr);}
+  .w .r4{grid-template-columns:repeat(4,1fr);}
+  .w .r3 b,.w .r2 b,.w .r4 b{display:block;aspect-ratio:1;background:#EEF1F6;border:1px solid #DDE2EA;border-radius:2px;}
+  .w .r2 b{aspect-ratio:16/10;}
+  .w .big{aspect-ratio:10/5;background:#fff;display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:900;color:#10213F;font-size:13px;letter-spacing:-.03em;}
+  .fgnote{display:flex;gap:8px;flex-wrap:wrap;padding:10px 14px;border-top:1px solid #444;}
+  .fgnote span{font-family:'JetBrains Mono',monospace;font-size:9.5px;padding:2px 8px;border-radius:999px;background:#3A3A3A;color:#D6D6D6;}
+  /* one page markup, three breakpoints */
+  .pgm{container-type:inline-size;background:#F5F6F8;color:#10213F;overflow:hidden;}
+  .pgm.dk{--u:1cqw;--hh:4.4;--cols:3;}
+  .pgm.tb{--u:1.75cqw;--hh:4.2;--cols:2;}
+  .pgm.mb{--u:3.3cqw;--hh:3;--cols:1;}
+  .pgi{padding:0 calc(var(--u)*3.4) calc(var(--u)*3.4);}
+  .cn{display:flex;align-items:center;justify-content:space-between;gap:calc(var(--u)*2);padding:calc(var(--u)*2) 0;}
+  .cn .lo{font-weight:900;font-size:calc(var(--u)*1.9);letter-spacing:-.02em;display:flex;align-items:center;gap:calc(var(--u)*.7);}
+  .cn .lo i{width:calc(var(--u)*1.5);height:calc(var(--u)*1.5);background:#F26B21;border-radius:calc(var(--u)*.3);display:block;}
+  .cn .lk{display:flex;gap:calc(var(--u)*2.2);font-size:calc(var(--u)*1.25);font-weight:600;}
+  .cn .ob{background:#10213F;color:#fff;font-size:calc(var(--u)*1.25);font-weight:700;border-radius:calc(var(--u)*.6);padding:calc(var(--u)*.8) calc(var(--u)*1.8);white-space:nowrap;}
+  .cn .bg{display:none;width:calc(var(--u)*2.6);height:calc(var(--u)*1.7);border-top:calc(var(--u)*.3) solid #10213F;border-bottom:calc(var(--u)*.3) solid #10213F;}
+  .tb .cn .lk,.mb .cn .lk,.mb .cn .ob{display:none;}
+  .tb .cn .bg,.mb .cn .bg{display:block;}
+  .ch{display:grid;grid-template-columns:1.15fr 1fr;gap:calc(var(--u)*3);align-items:center;padding:calc(var(--u)*2) 0 calc(var(--u)*3);}
+  .tb .ch,.mb .ch{grid-template-columns:1fr;}
+  .ch small{font-family:'JetBrains Mono',monospace;font-size:calc(var(--u)*1.05);letter-spacing:.12em;color:#66728A;text-transform:uppercase;}
+  .ch .hd{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:calc(var(--u)*var(--hh));margin-top:calc(var(--u)*1.1);}
+  .ch .hd em{font-style:normal;color:#F26B21;}
+  .ch p{font-size:calc(var(--u)*1.35);line-height:1.5;color:#4C5A75;margin-top:calc(var(--u)*1.4);max-width:44ch;}
+  .ch .bt{display:flex;gap:calc(var(--u)*1);margin-top:calc(var(--u)*2);flex-wrap:wrap;}
+  .ch .bt span{font-size:calc(var(--u)*1.25);font-weight:700;border-radius:calc(var(--u)*.6);padding:calc(var(--u)*.9) calc(var(--u)*2);border:calc(var(--u)*.14) solid #10213F;white-space:nowrap;}
+  .ch .bt span.p{background:#F26B21;border-color:#F26B21;color:#fff;}
+  .ch .vs{position:relative;aspect-ratio:10/7;border-radius:calc(var(--u)*1.2);background:#10213F;overflow:hidden;}
+  .tb .ch .vs{aspect-ratio:10/4.6;}
+  .mb .ch .vs{aspect-ratio:10/6;}
+  .ch .vs:before{content:"";position:absolute;left:-10%;bottom:-40%;width:70%;aspect-ratio:1;border-radius:50%;border:calc(var(--u)*3) solid #F26B21;}
+  .ch .vs:after{content:"";position:absolute;right:8%;top:14%;width:34%;height:72%;border-radius:calc(var(--u)*.8);background:linear-gradient(180deg,#27406F,#1A2E55);}
+  .cs{display:grid;grid-template-columns:repeat(4,1fr);gap:calc(var(--u)*1.4);padding:calc(var(--u)*2) 0;border-top:calc(var(--u)*.12) solid #DDE2EA;border-bottom:calc(var(--u)*.12) solid #DDE2EA;}
+  .mb .cs{grid-template-columns:repeat(2,1fr);}
+  .cs b{display:block;font-weight:900;font-size:calc(var(--u)*2.6);letter-spacing:-.04em;line-height:1;}
+  .cs span{display:block;font-size:calc(var(--u)*1.05);color:#66728A;margin-top:calc(var(--u)*.5);line-height:1.3;}
+  .ct{font-weight:900;font-size:calc(var(--u)*2.2);letter-spacing:-.03em;margin:calc(var(--u)*2.6) 0 calc(var(--u)*1.4);}
+  .cc{display:grid;grid-template-columns:repeat(var(--cols),1fr);gap:calc(var(--u)*1.4);}
+  .cc div{background:#fff;border:calc(var(--u)*.12) solid #DDE2EA;border-radius:calc(var(--u)*1);padding:calc(var(--u)*1.6);}
+  .cc i{display:block;width:calc(var(--u)*3);height:calc(var(--u)*3);border-radius:calc(var(--u)*.7);background:#FDE6D8;margin-bottom:calc(var(--u)*1.1);}
+  .cc b{display:block;font-size:calc(var(--u)*1.45);font-weight:800;line-height:1.2;}
+  .cc span{display:block;font-size:calc(var(--u)*1.1);color:#66728A;margin-top:calc(var(--u)*.5);line-height:1.4;}
+  .cc em{display:block;font-style:normal;font-size:calc(var(--u)*1.1);font-weight:700;color:#F26B21;margin-top:calc(var(--u)*1);}
+  .devs{display:grid;grid-template-columns:1.62fr 1fr;gap:16px;align-items:start;}
+  .devs>div{min-width:0;}
+  .dev{border:6px solid #151312;border-radius:20px;overflow:hidden;background:#F5F6F8;}
+  .dev.t{aspect-ratio:3/4;}
+  .dev.m{aspect-ratio:9/18.5;border-radius:24px;}
+  .dvl{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted);margin-top:8px;text-align:center;}
+  /* UI kit cells */
+  .kit{--b-acc:#F26B21;--b-bg:#10213F;}
+  .bts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;}
+  .bts div{min-width:0;text-align:center;}
+  .bts span{display:block;font-size:11.5px;font-weight:700;border-radius:8px;padding:9px 4px;background:#F26B21;color:#fff;border:1.5px solid #F26B21;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .bts .hv span{background:#D95A14;border-color:#D95A14;}
+  .bts .fc span{box-shadow:0 0 0 3px #F26B2155;}
+  .bts .ds span{background:#E7EAF0;border-color:#E7EAF0;color:#9AA3B5;}
+  .bts .o span{background:#fff;color:#10213F;border-color:#10213F;}
+  .bts .o.hv span{background:#10213F;color:#fff;}
+  .bts .o.ds span{background:#fff;color:#B6BDCB;border-color:#DDE2EA;}
+  .bts small{display:block;font-family:'JetBrains Mono',monospace;font-size:8.5px;color:var(--muted);margin:5px 0 8px;}
+  .flds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
+  .fld label{display:block;font-size:10.5px;font-weight:700;margin-bottom:4px;}
+  .fld span{display:block;border:1.5px solid #DDE2EA;border-radius:8px;padding:8px 10px;font-size:12px;color:#9AA3B5;background:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .fld.er span{border-color:#D92D20;color:#10213F;}
+  .fld.er small{display:block;font-size:10.5px;color:#D92D20;margin-top:4px;}
+  .fld.ok span{border-color:#10213F;color:#10213F;box-shadow:0 0 0 3px #10213F1F;}
+  .fld small{display:block;font-size:10.5px;color:var(--muted);margin-top:4px;}
+  .spx{display:flex;align-items:flex-end;gap:8px;flex-wrap:wrap;}
+  .spx div{text-align:center;font-family:'JetBrains Mono',monospace;font-size:8.5px;color:var(--muted);}
+  .spx i{display:block;background:#FDE6D8;border:1px dashed #F26B21;margin:0 auto 4px;}
+  @media(max-width:900px){
+    .fgbody{grid-template-columns:1fr;}
+    .fgl{display:none;}
+  }
+  @media(max-width:600px){
+    .fgcv{padding:10px;gap:12px 6px;}
+    .fr small{font-size:7.5px;}
+    .w{gap:3px;}
+    .w .big{font-size:9px;}
+    .devs{gap:10px;}
+    .dev{border-width:4px;border-radius:14px;}
+    .dev.m{border-radius:16px;}
+    .bts{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .flds{grid-template-columns:1fr;}
+  }
+  @media print{
+    .fgbody{grid-template-columns:168px minmax(0,1fr)!important;}
+    .fgl{display:block!important;}
+    .fg,.dev,.devs{break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Могу начать на этой неделе</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Предложение для Веб-студии Яворского · Дизайн корпоративного сайта на 10 типовых страниц в Figma</span>
+    <h1>10 страниц.<br>30 макетов.<br>Одна <span class="serif blue">система</span>,<br>которая <span class="serif coral">не расползается</span>.</h1>
+    <p class="subhead">Здравствуйте. Вам нужен дизайн корпоративного сайта в Figma: <strong>10 типовых страниц в десктопе, планшете и мобильной версии</strong>, плюс элементы анимации. Это 30 макетов, которые потом уйдут вашим разработчикам. Мой подход: сначала <strong>UI-кит с компонентами, auto layout и токенами</strong>, затем все страницы собираются из него. Макеты остаются одинаковыми на всех экранах, а верстальщик получает <strong>готовую к разработке Figma</strong>, а не плоские картинки. Я сам проектирую и собираю сайты и продукты в коде, поэтому рисую то, что реально верстается.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">Посмотреть макеты</a>
+      <a class="pill ghost" href="#invest">Три варианта и цены</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">30</div><div class="l">макетов: 10 типов страниц в трёх брейкпоинтах, все из одного набора компонентов</div></div>
+    <div class="stat"><div class="n">3</div><div class="l">версии каждой страницы: десктоп 1440, планшет 768, мобильная 375</div></div>
+    <div class="stat"><div class="n">1</div><div class="l">UI-кит: компоненты, состояния, variables и токены для ваших разработчиков</div></div>
+    <div class="stat"><div class="n">100%</div><div class="l">редактируемый файл Figma, который остаётся у студии</div></div>
+  </div>
+
+  <div class="ask">
+    <div><div class="k">Вы просили · 10 типовых страниц</div><b>10 шаблонов из одного кита</b><p>Каждый тип страницы собран из общих компонентов, поэтому новые страницы потом собираются без дизайнера.</p></div>
+    <div><div class="k">Вы просили · Три версии</div><b>Десктоп, планшет, мобильная</b><p>Каждая страница в трёх брейкпоинтах на auto layout, с понятным поведением сетки между ними.</p></div>
+    <div><div class="k">Вы просили · Анимация</div><b>Анимация, описанная для вёрстки</b><p>Hover, появление блоков, меню и переходы: что движется, длительность и кривая, записано рядом с макетом.</p></div>
+    <div class="straight"><div class="k">Честно</div><b>Работаю удалённо, письменно</b><p>Я в Лагосе, Нигерия. Общение письменное, на английском или на русском через переводчик. Тексты в макетах на русском, ваши или согласованные с вами.</p></div>
+  </div>
+
+  <div class="divider"><span>КОМПОНЕНТЫ · AUTO LAYOUT · ТОКЕНЫ · СОСТОЯНИЯ</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Ваша задача</span>
+    <h2>30 макетов, которые должны <span class="serif coral">совпадать</span>.</h2>
+    <div class="quote">
+      <p>"Проект включает 10 типовых страниц сайта. Нужна десктопная, планшетная и мобильная версия, а также придумать элементы анимации"</p>
+      <span>Ваш пост на Behance</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Проблема 01</div>
+        <h3>30 макетов расходятся между собой</h3>
+        <p>10 страниц в трёх версиях дают 30 макетов. Если рисовать каждый отдельно, шапка, кнопки, отступы и размеры шрифта к десятой странице уже отличаются от первой, а в мобильной версии тем более.</p>
+        <div class="cost">Чего это стоит: <b>правка одной кнопки превращается в 30 правок вручную</b>, и часть макетов всё равно остаётся со старой версией.</div>
+      </div>
+      <div class="find">
+        <div class="k">Проблема 02</div>
+        <h3>Разработчикам нужна система, а не картинки</h3>
+        <p>Вам нужен "редактируемый файл Figma с макетами страниц". Студия передаёт дизайн своим разработчикам. Макет без auto layout, стилей и токенов верстальщик измеряет вручную и сам решает, как блок ведёт себя на промежуточной ширине.</p>
+        <div class="cost">Чего это стоит: <b>лишние часы вёрстки и вопросы к дизайнеру</b> по каждому блоку, плюс расхождения между макетом и сайтом.</div>
+      </div>
+      <div class="find">
+        <div class="k">Проблема 03</div>
+        <h3>Типовой сайт легко выглядит шаблонно</h3>
+        <p>"10 типовых страниц" значит, что сайт собирается из повторяющихся шаблонов. Без своей сетки, типографики и пары узнаваемых приёмов он выглядит как купленная тема, и клиенту студии сложнее объяснить, за что он платит.</p>
+        <div class="cost">Чего это стоит: <b>долгое согласование</b> и просьбы "сделать поинтереснее" уже после сдачи.</div>
+      </div>
+      <div class="find">
+        <div class="k">Проблема 04</div>
+        <h3>Анимация, придуманная на словах</h3>
+        <p>Вы просите "придумать элементы анимации". Если анимация описана одной фразой в чате, каждый разработчик делает её по-своему: разная скорость, разные кривые, где-то её нет вовсе.</p>
+        <div class="cost">Чего это стоит: <b>анимация, которую переделывают на вёрстке</b>, или сайт без неё.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · Решение</span>
+    <h2>Одна проблема, <span class="serif blue">один ответ</span>.</h2>
+    <div class="fix">
+      <div class="frow h"><div>Что мешает</div><div></div><div>Что это убирает</div></div>
+      <div class="frow"><div class="p">30 макетов расходятся<small>Проблема 01</small></div><div class="ar">→</div><div class="s"><b>UI-кит до страниц.</b> Шапка, подвал, кнопки, карточки, формы и секции собраны как компоненты с вариантами. Все 30 макетов состоят из них, поэтому правка в компоненте обновляет все страницы и все три версии сразу.</div></div>
+      <div class="frow"><div class="p">Разработчикам нужна система<small>Проблема 02</small></div><div class="ar">→</div><div class="s"><b>Figma, готовая к разработке.</b> Auto layout на каждом блоке, variables и токены для цвета, типографики, отступов и радиусов, состояния элементов, аннотации к поведению сетки. Слои и компоненты названы понятно, чтобы верстальщик переносил их в шаблон без догадок.</div></div>
+      <div class="frow"><div class="p">Сайт выглядит шаблонно<small>Проблема 03</small></div><div class="ar">→</div><div class="s"><b>Характер задаётся на главной.</b> Своя сетка, шрифтовая пара и два-три фирменных приёма утверждаются на главной странице в первом этапе. Остальные девять шаблонов наследуют их, поэтому сайт типовой по структуре, но не по виду.</div></div>
+      <div class="frow"><div class="p">Анимация на словах<small>Проблема 04</small></div><div class="ar">→</div><div class="s"><b>Спецификация анимации в файле.</b> Для каждого приёма записано, что движется, длительность и кривая: hover, появление блоков при прокрутке, меню, переходы. Основной путь пользователя можно прокликать в прототипе.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>ОДИН КИТ · ТРИ ЭКРАНА</span></div>
+
+  <section id="result">
+    <span class="label">04 · Результат</span>
+    <h2>Что получит студия <span class="serif blue">в файле Figma</span>.</h2>
+    <p class="lede">Ниже показана структура файла на условном контенте: производственная b2b-компания, как у многих клиентов студии. <strong>Бренд, тексты и состав страниц будут вашими.</strong></p>
+    <div class="samples">
+      <div class="full">
+        <div class="mockcap">Холст Figma · 10 типов страниц</div>
+        <div class="fg">
+          <div class="fgbar"><b>Корпоративный сайт</b><span class="on">Десктоп 1440</span><span>Планшет 768</span><span>Мобильная 375</span><span>UI-кит</span><em>Dev Mode</em></div>
+          <div class="fgbody">
+            <div class="fgl">
+              <b>Страницы</b>
+              <div class="sel">01 Главная</div><div>02 О компании</div><div>03 Услуги</div><div>04 Услуга</div><div>05 Проекты</div><div>06 Проект</div><div>07 Новости</div><div>08 Статья</div><div>09 Контакты</div><div>10 Страница 404</div>
+              <b style="margin-top:12px">Компоненты</b>
+              <div class="cmp">◆ Header</div><div class="cmp">◆ Button</div><div class="cmp">◆ Card / Service</div><div class="cmp">◆ Form / Field</div><div class="cmp">◆ Footer</div>
+            </div>
+            <div class="fgcv">
+              <div class="fr pick"><small>01 Главная</small><div class="w"><i class="n"></i><i class="h"></i><i class="r4"><b></b><b></b><b></b><b></b></i><i class="t"></i><i class="r3"><b></b><b></b><b></b></i><i class="im"></i><i class="ac"></i><i class="f"></i></div></div>
+              <div class="fr"><small>02 О компании</small><div class="w"><i class="n"></i><i class="hl"></i><i class="im"></i><i class="t"></i><i class="t s"></i><i class="r4"><b></b><b></b><b></b><b></b></i><i class="f"></i></div></div>
+              <div class="fr"><small>03 Услуги</small><div class="w"><i class="n"></i><i class="hl"></i><i class="r3"><b></b><b></b><b></b></i><i class="r3"><b></b><b></b><b></b></i><i class="ac"></i><i class="f"></i></div></div>
+              <div class="fr"><small>04 Услуга</small><div class="w"><i class="n"></i><i class="h"></i><i class="t"></i><i class="t s"></i><i class="r2"><b></b><b></b></i><i class="t"></i><i class="ac"></i><i class="f"></i></div></div>
+              <div class="fr"><small>05 Проекты</small><div class="w"><i class="n"></i><i class="hl"></i><i class="r2"><b></b><b></b></i><i class="r2"><b></b><b></b></i><i class="r2"><b></b><b></b></i><i class="f"></i></div></div>
+              <div class="fr"><small>06 Проект</small><div class="w"><i class="n"></i><i class="im"></i><i class="t"></i><i class="t s"></i><i class="r3"><b></b><b></b><b></b></i><i class="im"></i><i class="f"></i></div></div>
+              <div class="fr"><small>07 Новости</small><div class="w"><i class="n"></i><i class="hl"></i><i class="r3"><b></b><b></b><b></b></i><i class="r3"><b></b><b></b><b></b></i><i class="f"></i></div></div>
+              <div class="fr"><small>08 Статья</small><div class="w"><i class="n"></i><i class="t"></i><i class="im"></i><i class="t"></i><i class="t"></i><i class="t s"></i><i class="t"></i><i class="t s"></i><i class="f"></i></div></div>
+              <div class="fr"><small>09 Контакты</small><div class="w"><i class="n"></i><i class="hl"></i><i class="r2"><b></b><b></b></i><i class="im"></i><i class="f"></i></div></div>
+              <div class="fr"><small>10 Страница 404</small><div class="w"><i class="n"></i><i class="big">404</i><i class="t" style="margin:0 auto"></i><i class="ac" style="width:40%;margin:0 auto"></i><i class="f"></i></div></div>
+            </div>
+          </div>
+          <div class="fgnote"><span>10 типов страниц</span><span>× 3 брейкпоинта</span><span>= 30 макетов</span><span>Состав страниц примерный, финальный список ваш</span></div>
+        </div>
+      </div>
+
+      <div>
+        <div class="mockcap">Главная · десктоп 1440</div>
+        <div class="web">
+          <div class="wbar"><i></i><i></i><i></i><span>01 Главная / Desktop 1440</span></div>
+          <div class="pgm dk">
+          <div class="pgi">
+            <div class="cn"><div class="lo"><i></i>КОМПАНИЯ</div><div class="lk"><span>О компании</span><span>Услуги</span><span>Проекты</span><span>Новости</span><span>Контакты</span></div><span class="ob">Оставить заявку</span><span class="bg"></span></div>
+            <div class="ch">
+              <div>
+                <small>Производство · Поставка · Сервис</small>
+                <div class="hd">Инженерные решения для <em>производства</em></div>
+                <p>Проектируем, поставляем и обслуживаем оборудование для заводов и b2b-компаний по всей России.</p>
+                <div class="bt"><span class="p">Рассчитать проект</span><span>Каталог услуг</span></div>
+              </div>
+              <div class="vs"></div>
+            </div>
+            <div class="cs"><div><b>00</b><span>лет на рынке</span></div><div><b>000+</b><span>проектов сдано</span></div><div><b>00</b><span>регионов поставки</span></div><div><b>24/7</b><span>сервисная служба</span></div></div>
+            <div class="ct">Услуги</div>
+            <div class="cc">
+              <div><i></i><b>Проектирование</b><span>От техзадания до рабочей документации.</span><em>Подробнее →</em></div>
+              <div><i></i><b>Поставка и монтаж</b><span>Оборудование, логистика, запуск на объекте.</span><em>Подробнее →</em></div>
+              <div><i></i><b>Сервис</b><span>Плановое обслуживание и срочный ремонт.</span><em>Подробнее →</em></div>
+            </div>
+          </div>
+
+          </div>
+          <div class="spec"><span>Auto layout</span><span>Сетка 12 колонок</span><span>Шаг 8 px</span><span class="g">Variables: color, type, space, radius</span></div>
+        </div>
+      </div>
+
+      <div>
+        <div class="mockcap">Та же страница · планшет 768 и мобильная 375</div>
+        <div class="devs">
+          <div><div class="dev t"><div class="pgm tb">
+          <div class="pgi">
+            <div class="cn"><div class="lo"><i></i>КОМПАНИЯ</div><div class="lk"><span>О компании</span><span>Услуги</span><span>Проекты</span><span>Новости</span><span>Контакты</span></div><span class="ob">Оставить заявку</span><span class="bg"></span></div>
+            <div class="ch">
+              <div>
+                <small>Производство · Поставка · Сервис</small>
+                <div class="hd">Инженерные решения для <em>производства</em></div>
+                <p>Проектируем, поставляем и обслуживаем оборудование для заводов и b2b-компаний по всей России.</p>
+                <div class="bt"><span class="p">Рассчитать проект</span><span>Каталог услуг</span></div>
+              </div>
+              <div class="vs"></div>
+            </div>
+            <div class="cs"><div><b>00</b><span>лет на рынке</span></div><div><b>000+</b><span>проектов сдано</span></div><div><b>00</b><span>регионов поставки</span></div><div><b>24/7</b><span>сервисная служба</span></div></div>
+            <div class="ct">Услуги</div>
+            <div class="cc">
+              <div><i></i><b>Проектирование</b><span>От техзадания до рабочей документации.</span><em>Подробнее →</em></div>
+              <div><i></i><b>Поставка и монтаж</b><span>Оборудование, логистика, запуск на объекте.</span><em>Подробнее →</em></div>
+              <div><i></i><b>Сервис</b><span>Плановое обслуживание и срочный ремонт.</span><em>Подробнее →</em></div>
+            </div>
+          </div>
+
+          </div></div><div class="dvl">Планшет 768 · 2 колонки</div></div>
+          <div><div class="dev m"><div class="pgm mb">
+          <div class="pgi">
+            <div class="cn"><div class="lo"><i></i>КОМПАНИЯ</div><div class="lk"><span>О компании</span><span>Услуги</span><span>Проекты</span><span>Новости</span><span>Контакты</span></div><span class="ob">Оставить заявку</span><span class="bg"></span></div>
+            <div class="ch">
+              <div>
+                <small>Производство · Поставка · Сервис</small>
+                <div class="hd">Инженерные решения для <em>производства</em></div>
+                <p>Проектируем, поставляем и обслуживаем оборудование для заводов и b2b-компаний по всей России.</p>
+                <div class="bt"><span class="p">Рассчитать проект</span><span>Каталог услуг</span></div>
+              </div>
+              <div class="vs"></div>
+            </div>
+            <div class="cs"><div><b>00</b><span>лет на рынке</span></div><div><b>000+</b><span>проектов сдано</span></div><div><b>00</b><span>регионов поставки</span></div><div><b>24/7</b><span>сервисная служба</span></div></div>
+            <div class="ct">Услуги</div>
+            <div class="cc">
+              <div><i></i><b>Проектирование</b><span>От техзадания до рабочей документации.</span><em>Подробнее →</em></div>
+              <div><i></i><b>Поставка и монтаж</b><span>Оборудование, логистика, запуск на объекте.</span><em>Подробнее →</em></div>
+              <div><i></i><b>Сервис</b><span>Плановое обслуживание и срочный ремонт.</span><em>Подробнее →</em></div>
+            </div>
+          </div>
+
+          </div></div><div class="dvl">Мобильная 375 · 1 колонка</div></div>
+        </div>
+      </div>
+
+      <div class="full">
+        <div class="mockcap">UI-кит · то, с чем работают разработчики</div>
+        <div class="kit">
+          <div class="kbar"><b>UI-кит · Корпоративный сайт</b><span>компоненты · варианты · variables</span></div>
+          <div class="kgrid">
+            <div>
+              <span class="kk">Цвет · токены</span>
+              <div class="sws">
+                <div><i style="background:#10213F"></i><b>primary</b><small>#10213F</small></div>
+                <div><i style="background:#F26B21"></i><b>accent</b><small>#F26B21</small></div>
+                <div><i style="background:#F5F6F8"></i><b>surface</b><small>#F5F6F8</small></div>
+                <div><i style="background:#DDE2EA"></i><b>line</b><small>#DDE2EA</small></div>
+                <div><i style="background:#D92D20"></i><b>error</b><small>#D92D20</small></div>
+              </div>
+            </div>
+            <div class="ktype">
+              <span class="kk">Типографика · стили текста</span>
+              <div class="aa" style="font-weight:900;letter-spacing:-.04em;line-height:1">Аа</div>
+              <div class="tl"><b>Заголовки:</b> Inter Black · <b>Текст:</b> Inter Regular. Размеры меняются по брейкпоинтам через variables.</div>
+              <div class="scale"><span>H1 64 / 48 / 32</span><span>H2 40 / 32 / 24</span><span>Body 18 / 16 / 16</span><span>Caption 13</span></div>
+            </div>
+            <div>
+              <span class="kk">Кнопки · состояния</span>
+              <div class="bts">
+                <div><span>Заявка</span><small>default</small></div>
+                <div class="hv"><span>Заявка</span><small>hover</small></div>
+                <div class="fc"><span>Заявка</span><small>focus</small></div>
+                <div class="ds"><span>Заявка</span><small>disabled</small></div>
+                <div class="o"><span>Каталог</span><small>default</small></div>
+                <div class="o hv"><span>Каталог</span><small>hover</small></div>
+                <div class="o fc"><span>Каталог</span><small>focus</small></div>
+                <div class="o ds"><span>Каталог</span><small>disabled</small></div>
+              </div>
+            </div>
+            <div>
+              <span class="kk">Поля формы · состояния</span>
+              <div class="flds">
+                <div class="fld"><label>Телефон</label><span>+7 (___) ___-__-__</span><small>default</small></div>
+                <div class="fld ok"><label>Имя</label><span>Игорь</span><small>focus</small></div>
+                <div class="fld er"><label>Почта</label><span>igor@company</span><small>Проверьте адрес почты</small></div>
+                <div class="fld"><label>Компания</label><span>Название компании</span><small>необязательное</small></div>
+              </div>
+            </div>
+            <div>
+              <span class="kk">Отступы и сетка · variables</span>
+              <div class="spx">
+                <div><i style="width:8px;height:8px"></i>8</div>
+                <div><i style="width:16px;height:16px"></i>16</div>
+                <div><i style="width:24px;height:24px"></i>24</div>
+                <div><i style="width:32px;height:32px"></i>32</div>
+                <div><i style="width:48px;height:48px"></i>48</div>
+                <div><i style="width:64px;height:64px"></i>64</div>
+              </div>
+              <div class="scale"><span>1440: 12 колонок</span><span>768: 8 колонок</span><span>375: 4 колонки</span><span>radius 8 / 12</span></div>
+            </div>
+            <div class="krules">
+              <span class="kk">Анимация · спецификация</span>
+              <ul>
+                <li><b>Hover кнопок и карточек:</b> 160 ms, ease-out, смена цвета и подъём на 2 px</li>
+                <li><b>Появление блоков при прокрутке:</b> 400 ms, сдвиг 16 px и прозрачность, один раз</li>
+                <li><b>Мобильное меню:</b> 240 ms, выезжает справа, фон затемняется</li>
+                <li><b>Счётчики цифр:</b> 800 ms, запускаются при входе в экран</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="kitnote"><span><b>Значения условные:</b> цвета, шрифты и тайминги подбираются под бренд вашего клиента</span><span>Все компоненты на auto layout</span><span>Названия слоёв на английском, для вёрстки</span></div>
+      </div>
+    </div>
+
+    <div style="overflow-x:auto">
+    <div class="roi">
+      <div class="rrow h"><div>Что сравниваем</div><div>Макеты без системы</div><div>Макеты из UI-кита</div></div>
+      <div class="rrow"><div class="m">Правка шапки или кнопки<small>Сколько макетов надо менять руками</small></div><div class="rv was">30 правок</div><div class="rv now">1 правка<span>КОМПОНЕНТ ОБНОВЛЯЕТ ВСЕ МАКЕТЫ</span></div></div>
+      <div class="rrow"><div class="m">Передача разработчикам<small>Что открывает верстальщик</small></div><div class="rv was">Картинки</div><div class="rv now">Auto layout<span>ПЛЮС VARIABLES И ТОКЕНЫ</span></div></div>
+      <div class="rrow"><div class="m">Адаптив<small>Как блок ведёт себя между 1440, 768 и 375</small></div><div class="rv was">Догадки</div><div class="rv now">3 версии<span>КАЖДОЙ ИЗ 10 СТРАНИЦ, С АННОТАЦИЯМИ</span></div></div>
+      <div class="rrow"><div class="m">Анимация<small>Откуда разработчик берёт тайминги</small></div><div class="rv was">На словах</div><div class="rv now">В файле<span>ЧТО ДВИЖЕТСЯ, ДЛИТЕЛЬНОСТЬ, КРИВАЯ</span></div></div>
+    </div>
+    </div>
+    <div class="roinote">
+      <div class="k">Расчёт по вашему бюджету</div>
+      <p>В посте указано <b>US$500-1,000</b>. Рекомендованный вариант стоит <b>$950</b> и укладывается в эту вилку. За него вы получаете <b>30 макетов</b>, то есть около <b>$32 за макет</b>, а UI-кит, состояния, токены, аннотации и спецификация анимации уже внутри этой суммы. Кит остаётся у студии: следующие страницы этого сайта ваша команда собирает из готовых компонентов без нового заказа дизайна.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">Вы получаете 01</div><b>30 согласованных макетов</b><p>10 типов страниц в десктопе, планшете и мобильной версии, собранные из одного набора компонентов.</p></div>
+      <div><div class="k">Вы получаете 02</div><b>UI-кит для вёрстки</b><p>Компоненты с вариантами и состояниями, auto layout, variables и токены, аннотации для разработчиков.</p></div>
+      <div><div class="k">Вы получаете 03</div><b>Анимация и прототип</b><p>Спецификация анимации в файле и кликабельный прототип основного пути пользователя, который можно показать клиенту.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · Как идёт работа</span>
+    <h2>Три этапа, около <span class="serif blue">трёх недель</span>.</h2>
+    <p class="lede">Каждый этап заканчивается тем, что можно открыть в Figma и проверить. <strong>Следующий этап начинается после вашего согласования.</strong> Сроки считаются от получения брифа, логотипа и текстов или структуры страниц.</p>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Дни 1 до 5 · главная страница и UI-кит</h3>
+        <p>Сначала утверждаем характер сайта на одной странице, потом превращаем его в систему.</p>
+        <ul>
+          <li><b>Короткий бриф:</b> клиент, ниша, референсы, список 10 типов страниц</li>
+          <li><b>Главная страница</b> в десктопе: сетка, типографика, фирменные приёмы</li>
+          <li><b>UI-кит:</b> цвета, стили текста, кнопки, поля, карточки, шапка и подвал как компоненты</li>
+          <li><b>Variables и токены:</b> цвет, типографика, отступы, радиусы</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Дни 6 до 13 · следующие 6 страниц</h3>
+        <p>Шесть типов страниц собираются из утверждённого кита. Новые блоки сразу становятся компонентами.</p>
+        <ul>
+          <li><b>6 типов страниц</b> в десктопе на auto layout</li>
+          <li><b>Состояния:</b> hover, нажатие, focus, ошибка, disabled</li>
+          <li><b>Пополнение кита</b> новыми секциями и карточками</li>
+          <li><b>Один раунд правок</b> по этапу, все комментарии в Figma</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>Дни 14 до 20 · последние 3 страницы, планшет и мобильная</h3>
+        <p>Закрываем оставшиеся шаблоны и проходим все 10 страниц на двух меньших экранах.</p>
+        <ul>
+          <li><b>3 последних типа страниц</b> в десктопе</li>
+          <li><b>Планшет 768 и мобильная 375</b> для всех 10 страниц</li>
+          <li><b>Аннотации для разработчиков</b> и спецификация анимации</li>
+          <li><b>Кликабельный прототип</b> основного пути пользователя и передача файла</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>ГЛАВНАЯ · КИТ · СТРАНИЦЫ · АДАПТИВ</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Почему на это легко согласиться</span>
+    <h2>Риск снят <span class="serif blue">порядком этапов</span>, а не обещаниями.</h2>
+    <div class="yes">
+      <div><div class="k">Расчёт</div><b>Все 30 макетов внутри вашего бюджета</b><p>$950 при вилке US$500-1,000. Около $32 за макет, и UI-кит с токенами уже входит. Правка в компоненте делается один раз, а не тридцать.</p></div>
+      <div><div class="k">Что остаётся у вас</div><b>Файл и кит принадлежат студии</b><p>Редактируемый файл Figma, все компоненты, variables и прототип передаются в ваш аккаунт. Дальше вы работаете с ними без меня.</p></div>
+      <div><div class="k">Правило остановки</div><b>Первый этап показывает всё главное</b><p>После первого этапа ($300) у вас есть главная страница и UI-кит. Если стиль не подходит, вы останавливаетесь на этом этапе и оставляете себе всё, что сдано.</p></div>
+      <div><div class="k">Опыт</div><b>Я проектирую то, что сам собираю</b><p>Я спроектировал и запустил Cashout, AI-платформу недвижимости в Сингапуре, и сделал сайт клиники Center for Vocal Health в Беверли-Хиллз на WordPress. На behance.net/emeraldjnr 47 проектов: дашборды, CRM, приложения для бронирования, интерфейсы.</p></div>
+      <div class="wide"><div class="k">Бонус к рекомендованному варианту</div><b>Кликабельный прототип основного пути пользователя</b><p>Без доплаты: связанный прототип в Figma, от главной через услугу до заявки. Его можно показать клиенту студии до вёрстки, а разработчики видят в нём переходы и анимацию в движении.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Стоимость</span>
+    <h2>Три варианта. <span class="serif coral">Чаще выбирают средний.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Вариант 01</div>
+        <h3>Основа</h3>
+        <div class="who">5 типов страниц в десктопе и мобильной версии.</div>
+        <div class="amt">$480</div>
+        <div class="cur">USD · фиксированная цена</div>
+        <ul>
+          <li>5 типов страниц на ваш выбор</li>
+          <li>Десктопная и мобильная версии</li>
+          <li>Базовые стили цвета и текста</li>
+          <li>Редактируемый файл Figma</li>
+          <li class="no">Остальные 5 типов страниц</li>
+          <li class="no">Планшетная версия</li>
+          <li class="no">UI-кит с компонентами и состояниями</li>
+          <li class="no">Variables, токены и аннотации для разработчиков</li>
+          <li class="no">Кликабельный прототип</li>
+        </ul>
+        <a class="btn" href="#next">Выбрать "Основа"</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Вариант 02 · Рекомендую</div>
+        <h3>Полная система</h3>
+        <div class="who">Все 10 типов страниц в трёх версиях и UI-кит для ваших разработчиков.</div>
+        <div class="amt">$950</div>
+        <div class="cur">USD · фиксированная цена · 3 этапа</div>
+        <ul>
+          <li>Все 10 типов страниц: десктоп, планшет, мобильная (30 макетов)</li>
+          <li>UI-кит с компонентами и вариантами</li>
+          <li>Auto layout на всех макетах</li>
+          <li>Variables и токены: цвет, типографика, отступы, радиусы</li>
+          <li>Состояния: hover, нажатие, focus, ошибка, disabled</li>
+          <li>Figma, готовая к разработке, с аннотациями и спецификацией анимации</li>
+          <li>Кликабельный прототип основного пути пользователя (бонус)</li>
+          <li>Редактируемый файл в вашем аккаунте Figma</li>
+        </ul>
+        <a class="btn" href="#next">Выбрать "Полная система"</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Вариант 03</div>
+        <h3>Расширенная</h3>
+        <div class="who">Полная система, ещё 5 типов страниц, графика и тёмная тема.</div>
+        <div class="amt">$1,800</div>
+        <div class="cur">USD · фиксированная цена</div>
+        <ul>
+          <li>Всё из варианта "Полная система"</li>
+          <li>Ещё 5 типов страниц в трёх версиях (всего 15)</li>
+          <li>Набор иллюстраций и иконок в стиле сайта</li>
+          <li>Тёмная тема, собранная на тех же токенах</li>
+        </ul>
+        <a class="btn" href="#next">Выбрать "Расширенная"</a>
+      </div>
+    </div>
+    <p class="note">Все цены фиксированные. <b>Рекомендованный вариант разбит на три этапа</b>, каждый закрывается после того, как вы увидели работу в Figma:</p>
+    <div class="ms">
+      <div><div class="k">ЭТАП 1 · $300</div><b>Главная страница и UI-кит</b><p>Главная в десктопе, компоненты, стили, variables и токены. Дни 1 до 5.</p></div>
+      <div><div class="k">ЭТАП 2 · $400</div><b>Следующие 6 страниц</b><p>Шесть типов страниц из кита, состояния элементов, один раунд правок. Дни 6 до 13.</p></div>
+      <div><div class="k">ЭТАП 3 · $250</div><b>Последние 3 страницы, планшет и мобильная</b><p>Три оставшихся шаблона, адаптив всех 10 страниц, аннотации, анимация, прототип. Дни 14 до 20.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Следующий шаг</span>
+    <h2>Пришлите список <span class="serif" style="color:var(--yellow)">10 страниц</span>, и я начну с главной.</h2>
+    <p>Ответьте на Behance: какой вариант вам подходит, для какого клиента сайт и какие 10 типов страниц нужны. Если есть логотип, фирменные цвета и референсы, приложите их. <b>Главная страница и UI-кит</b> будут у вас в Figma в течение пяти рабочих дней после брифа.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/584353/dizajn-korporativnogo-sajta-na-10-tipovyh-stranic-v-Figma" target="_blank" rel="noopener" aria-label="Reply on Behance">Ответить на Behance</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Действует 14 дней · Все суммы в USD · Обновлено 9 декабря 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>

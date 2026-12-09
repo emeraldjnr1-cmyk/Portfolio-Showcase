@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Emerson Lima · Rock album cover proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask>div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+
+  /* END RESULT MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .samples .full{grid-column:1 / -1;}
+  .stack{display:flex;flex-direction:column;gap:26px;min-width:0;}
+  .stack>div{min-width:0;}
+  /* concept brand tokens: one markup, two kits */
+  .bA{--b-bg:#2B1B14;--b-paper:#F4EBDD;--b-acc:#E2672B;--b-soft:#7A5A44;--b-line:#E3D6C3;--b-font:'Inter',sans-serif;--b-w:900;--b-ls:-.045em;}
+  .bB{--b-bg:#23392F;--b-paper:#E7EBE2;--b-acc:#E9B9A5;--b-soft:#6F8A7B;--b-line:#CFD8CC;--b-font:'Instrument Serif',Georgia,serif;--b-w:400;--b-ls:-.01em;}
+  .bh{font-family:var(--b-font);font-weight:var(--b-w);letter-spacing:var(--b-ls);line-height:.98;}
+  .lg{font-family:var(--b-font);font-weight:var(--b-w);letter-spacing:var(--b-ls);display:inline-flex;align-items:baseline;gap:.08em;}
+  .lg i{display:inline-block;width:.32em;height:.32em;border-radius:50%;background:var(--b-acc);}
+  /* brand kit board */
+  .kit{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .kbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .kbar b{font-size:14px;font-weight:800;}
+  .kbar span{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .kgrid{display:grid;grid-template-columns:1fr 1fr;}
+  .kgrid>div{padding:18px;border-bottom:1px solid #ECEAE5;min-width:0;}
+  .kgrid>div:nth-child(odd){border-right:1px solid #ECEAE5;}
+  .kk{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:10px;display:block;}
+  .klogo .lockups{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+  .klogo .lockups div{border-radius:12px;height:74px;display:flex;align-items:center;justify-content:center;font-size:24px;}
+  .klogo .lockups .d{background:var(--b-bg);color:var(--b-paper);}
+  .klogo .lockups .l{background:var(--b-paper);color:var(--b-bg);}
+  .klogo small{display:block;font-size:11.5px;color:var(--muted);margin-top:8px;line-height:1.4;}
+  .ktype .aa{font-size:54px;color:var(--b-bg);}
+  .ktype .tl{font-size:12px;color:var(--ink-soft);margin-top:6px;line-height:1.35;}
+  .ktype .tl b{color:var(--ink);font-weight:700;}
+  .scale{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px;}
+  .scale span{font-family:'JetBrains Mono',monospace;font-size:9.5px;background:var(--card);border-radius:999px;padding:2px 8px;color:var(--ink-soft);}
+  .sws{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;}
+  .sws div{min-width:0;}
+  .sws i{display:block;height:44px;border-radius:9px;border:1px solid rgba(10,10,10,.08);}
+  .sws b{display:block;font-size:10.5px;font-weight:700;margin-top:5px;line-height:1.2;}
+  .sws small{display:block;font-family:'JetBrains Mono',monospace;font-size:8.5px;color:var(--muted);overflow-wrap:anywhere;}
+  .krules ul{list-style:none;}
+  .krules li{position:relative;padding-left:16px;font-size:12px;color:var(--ink-soft);line-height:1.4;margin-bottom:6px;}
+  .krules li:before{content:"";position:absolute;left:0;top:7px;width:7px;height:1.5px;background:var(--b-acc);}
+  .krules li b{color:var(--ink);}
+  /* email */
+  .mail{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .mhead{display:grid;grid-template-columns:30px 1fr auto;gap:10px;align-items:center;padding:11px 14px;border-bottom:1px solid #ECEAE5;}
+  .mhead .av{width:30px;height:30px;border-radius:50%;background:var(--b-bg);color:var(--b-paper);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:13px;}
+  .mhead b{display:block;font-size:13px;font-weight:800;line-height:1.2;}
+  .mhead small{display:block;font-size:11.5px;color:var(--muted);line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .mhead div{min-width:0;}
+  .mhead em{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted);}
+  .em{container-type:inline-size;}
+  .em .in{aspect-ratio:600/260;background:var(--b-paper);display:grid;grid-template-columns:1.35fr 1fr;align-items:center;padding:0 6cqw;gap:3cqw;position:relative;overflow:hidden;}
+  .em small{font-family:'JetBrains Mono',monospace;font-size:2cqw;letter-spacing:.12em;color:var(--b-soft);display:block;margin-bottom:2cqw;}
+  .em .bh{font-size:6.6cqw;color:var(--b-bg);}
+  .em .c{display:inline-block;margin-top:3.2cqw;background:var(--b-acc);color:var(--b-bg);font-weight:800;font-size:2.3cqw;border-radius:99px;padding:1.4cqw 3.4cqw;}
+  .em .vis{position:relative;height:100%;display:flex;align-items:center;justify-content:center;}
+  .em .vis .disc{position:absolute;width:34cqw;height:34cqw;border-radius:50%;background:var(--b-acc);opacity:.9;right:-9cqw;top:50%;transform:translateY(-50%);}
+  .bag{position:relative;width:15cqw;height:21cqw;background:var(--b-bg);border-radius:1.6cqw 1.6cqw 2.2cqw 2.2cqw;display:flex;align-items:center;justify-content:center;box-shadow:0 2cqw 4cqw rgba(0,0,0,.18);}
+  .bag:before{content:"";position:absolute;top:2cqw;left:2cqw;right:2cqw;height:1px;background:rgba(255,255,255,.25);}
+  .bag span{background:var(--b-paper);color:var(--b-bg);font-family:'JetBrains Mono',monospace;font-size:1.6cqw;font-weight:700;letter-spacing:.1em;padding:.8cqw 1.4cqw;border-radius:.6cqw;}
+  /* square post + story */
+  .duo{display:grid;grid-template-columns:1.78fr 1fr;gap:12px;align-items:start;}
+  .post{container-type:inline-size;min-width:0;}
+  .post .in{aspect-ratio:1;background:var(--b-acc);color:var(--b-bg);border-radius:16px;padding:8cqw;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative;}
+  .post small{font-family:'JetBrains Mono',monospace;font-size:4cqw;letter-spacing:.1em;}
+  .post .bh{font-size:12.5cqw;position:relative;z-index:1;}
+  .post .ft{display:flex;justify-content:space-between;align-items:center;}
+  .post .ft .lg{font-size:7cqw;}
+  .post .ft .lg i{background:var(--b-paper);}
+  .post .dots{display:flex;gap:1.6cqw;}
+  .post .dots i{width:2.4cqw;height:2.4cqw;border-radius:50%;background:var(--b-bg);opacity:.3;}
+  .post .dots i.on{opacity:1;}
+  .post .ring{position:absolute;width:62cqw;height:62cqw;border-radius:50%;border:5cqw solid var(--b-paper);opacity:.35;right:-24cqw;top:-22cqw;}
+  .story{container-type:inline-size;min-width:0;}
+  .story .in{aspect-ratio:9/16;background:var(--b-bg);color:var(--b-paper);border-radius:16px;padding:7cqw;display:flex;flex-direction:column;overflow:hidden;position:relative;}
+  .story .pr{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;}
+  .story .pr i{height:1.4cqw;border-radius:9px;background:rgba(255,255,255,.3);}
+  .story .pr i.on{background:var(--b-paper);}
+  .story .who{display:flex;align-items:center;gap:3cqw;margin-top:5cqw;font-size:7.5cqw;}
+  .story .who small{font-family:'Inter',sans-serif;font-weight:400;font-size:5.4cqw;opacity:.65;letter-spacing:0;}
+  .story .cup{margin:auto auto 0;width:44cqw;height:36cqw;background:var(--b-paper);border-radius:0 0 18cqw 18cqw;position:relative;}
+  .story .cup:after{content:"";position:absolute;right:-12cqw;top:6cqw;width:12cqw;height:16cqw;border:3.4cqw solid var(--b-paper);border-left:0;border-radius:0 9cqw 9cqw 0;}
+  .story .cup:before{content:"";position:absolute;left:8cqw;right:8cqw;top:-10cqw;height:6cqw;border-radius:99px;background:var(--b-acc);opacity:.55;}
+  .story .cap{margin-top:9cqw;font-size:11cqw;text-align:center;}
+  .story .cap mark{-webkit-box-decoration-break:clone;box-decoration-break:clone;background:var(--b-acc);color:var(--b-bg);padding:0 1.6cqw;border-radius:2cqw;}
+  .story .sc{margin:6cqw auto 2cqw;background:var(--b-paper);color:var(--b-bg);font-weight:800;font-size:5.6cqw;border-radius:99px;padding:2.6cqw 7cqw;white-space:nowrap;}
+  .cut{margin-top:12px;background:#151312;border-radius:14px;padding:10px 12px 12px;font-family:'JetBrains Mono',monospace;font-size:10px;color:#A39D95;}
+  .cut .row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;}
+  .cut .trk{display:flex;gap:3px;margin-top:8px;height:22px;}
+  .cut .trk i{border-radius:4px;}
+  .cut .trk.t2{height:12px;margin-top:4px;}
+  /* website section */
+  .web{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .wbar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;}
+  .wbar i{width:9px;height:9px;border-radius:50%;background:#DAD7D0;flex:none;}
+  .wbar span{margin-left:10px;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);background:#fff;border:1px solid #ECEAE5;border-radius:99px;padding:2px 12px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-width:0;}
+  .wpage{container-type:inline-size;background:var(--b-paper);}
+  .wp{padding:0 5cqw 5cqw;}
+  .wnav{display:flex;align-items:center;justify-content:space-between;padding:3.6cqw 0;gap:3cqw;}
+  .wnav .lg{font-size:4cqw;color:var(--b-bg);}
+  .wnav .lk{display:flex;gap:3.4cqw;font-size:1.9cqw;color:var(--b-bg);font-weight:600;}
+  .wnav .ob{background:var(--b-bg);color:var(--b-paper);font-size:1.9cqw;font-weight:700;border-radius:99px;padding:1.2cqw 3cqw;}
+  .whero{display:grid;grid-template-columns:1.2fr 1fr;gap:4cqw;align-items:center;padding:3cqw 0 4cqw;}
+  .whero small{font-family:'JetBrains Mono',monospace;font-size:1.7cqw;letter-spacing:.14em;color:var(--b-soft);}
+  .whero .bh{font-size:6.8cqw;color:var(--b-bg);margin-top:1.6cqw;}
+  .whero p{font-size:2.1cqw;color:var(--b-soft);margin-top:2.2cqw;line-height:1.5;max-width:40ch;}
+  .whero .bt{display:flex;gap:1.6cqw;margin-top:3cqw;flex-wrap:wrap;}
+  .whero .bt span{font-size:1.9cqw;font-weight:700;border-radius:99px;padding:1.3cqw 3cqw;border:1.5px solid var(--b-bg);color:var(--b-bg);white-space:nowrap;}
+  .whero .bt span.p{background:var(--b-acc);border-color:var(--b-acc);}
+  .whero .vis{position:relative;height:34cqw;border-radius:2.4cqw;background:var(--b-bg);overflow:hidden;display:flex;align-items:center;justify-content:center;}
+  .whero .vis .disc{position:absolute;width:30cqw;height:30cqw;border-radius:50%;background:var(--b-acc);left:50%;top:50%;transform:translate(-50%,-50%);opacity:.95;}
+  .whero .vis .bag{z-index:1;width:14cqw;height:20cqw;background:var(--b-paper);}
+  .whero .vis .bag span{background:var(--b-bg);color:var(--b-paper);}
+  .wfeat{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;}
+  .wfeat div{background:#fff;border:1px solid var(--b-line);border-radius:1.8cqw;padding:2.2cqw 2.4cqw;}
+  .wfeat b{display:block;font-size:2.1cqw;font-weight:800;color:var(--b-bg);}
+  .wfeat span{display:block;font-size:1.7cqw;color:var(--b-soft);margin-top:.6cqw;line-height:1.35;}
+  .spec{display:flex;flex-wrap:wrap;gap:6px;padding:10px 14px;border-top:1px solid #ECEAE5;}
+  .spec span{font-family:'JetBrains Mono',monospace;font-size:9.5px;padding:2px 8px;border-radius:999px;background:#E6E6FF;color:var(--blue);}
+  .spec span.g{background:#E3F2E7;color:#2C7540;}
+  @container (max-width:520px){
+    .whero{grid-template-columns:1fr;}
+    .whero .bh{font-size:10cqw;}
+    .whero small{font-size:2.8cqw;}
+    .whero p{font-size:3.6cqw;}
+    .whero .bt span,.wnav .ob{font-size:3.2cqw;padding:2cqw 4.4cqw;}
+    .whero .vis{height:46cqw;}
+    .wnav .lk{display:none;}
+    .wnav .lg{font-size:6.4cqw;}
+    .wfeat{grid-template-columns:1fr;}
+    .wfeat b{font-size:3.6cqw;}
+    .wfeat span{font-size:3cqw;}
+    .wfeat div{padding:3cqw 3.6cqw;border-radius:2.6cqw;}
+  }
+  /* second brand row */
+  .trio{display:grid;grid-template-columns:2.31fr 1fr .5625fr;gap:14px;align-items:start;}
+  .trio>div{min-width:0;}
+  .trio .em .in{border-radius:16px;}
+  .kitnote{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;}
+  .kitnote span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 10px;border-radius:999px;background:#fff;border:1px solid rgba(10,10,10,.1);color:var(--ink-soft);}
+  .kitnote span b{color:var(--ink);font-weight:700;}
+  /* ClickUp board */
+  .cu{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .cubar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .cubar b{font-size:14px;font-weight:800;}
+  .cubar .vw{display:flex;gap:6px;}
+  .cubar .vw span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 9px;border-radius:7px;color:var(--muted);border:1px solid #ECEAE5;}
+  .cubar .vw span.on{background:#7B68EE;color:#fff;border-color:#7B68EE;}
+  .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:14px;background:#F6F5F2;}
+  .col{min-width:0;}
+  .col .ch{display:flex;align-items:center;gap:7px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:9px;}
+  .col .ch i{width:9px;height:9px;border-radius:3px;flex:none;}
+  .col .ch em{font-style:normal;margin-left:auto;color:var(--muted);}
+  .tk{background:#fff;border:1px solid #E6E3DC;border-radius:10px;padding:10px 11px;margin-bottom:8px;}
+  .tk .bt{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:700;letter-spacing:.05em;padding:1px 7px;border-radius:999px;}
+  .bt.a{background:#FBE3D6;color:#9A3F10;}
+  .bt.b{background:#DDE6DA;color:#23392F;}
+  .bt.c{background:#E6E6FF;color:var(--blue);}
+  .tk b{display:block;font-size:12.5px;font-weight:700;line-height:1.3;margin-top:6px;}
+  .tk .mt{display:flex;justify-content:space-between;align-items:center;gap:6px;margin-top:8px;font-family:'JetBrains Mono',monospace;font-size:9.5px;color:var(--muted);}
+  .tk .mt .u{width:18px;height:18px;border-radius:50%;background:var(--ink);color:var(--cream);font-family:'Inter',sans-serif;font-weight:900;font-size:9px;display:flex;align-items:center;justify-content:center;flex:none;}
+  .tk .mt .u span{color:var(--yellow);}
+  .tk .cm{margin-top:7px;font-size:11px;color:var(--ink-soft);background:#FAF9F6;border-radius:6px;padding:5px 7px;line-height:1.35;}
+
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;line-height:1.15;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide b{color:var(--cream);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .note{margin-top:28px;font-size:15px;color:var(--muted);max-width:820px;}
+  .note b{color:var(--ink);font-weight:600;}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .close .cta{margin-top:40px;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .ask{grid-template-columns:1fr 1fr;}
+    .pains,.get,.yes,.tiers,.ms{grid-template-columns:1fr;}
+    .yes .wide{grid-column:auto;}
+    .tier.feat{transform:none;}
+    .tier .who{min-height:0;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+    .cols{grid-template-columns:1fr 1fr;}
+  }
+  @media(max-width:700px){
+    .trio{grid-template-columns:1.78fr 1fr;}
+    .trio>div:first-child{grid-column:1 / -1;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.ask>div{padding:26px;}
+    .tier{padding:28px 26px;}
+    .roinote{padding:28px;}
+    .topbar .pill.client{white-space:normal;text-align:center;}
+    .ask{grid-template-columns:1fr;}
+    .kgrid{grid-template-columns:1fr;}
+    .kgrid>div:nth-child(odd){border-right:0;}
+    .cols{gap:8px;padding:10px;}
+    .tk{padding:9px;}
+    .duo{gap:10px;}
+    .f2{display:none;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .tiers{grid-template-columns:repeat(3,1fr)!important;}
+    .pains,.yes{grid-template-columns:repeat(2,1fr)!important;}
+    .ms,.get{grid-template-columns:repeat(3,1fr)!important;}
+    .ask,.cols{grid-template-columns:repeat(4,1fr)!important;}
+    .samples{grid-template-columns:1.1fr 1fr!important;}
+    .trio{grid-template-columns:2.31fr 1fr .5625fr!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .tier.feat{transform:none;}
+    section{padding:34px 0;break-inside:avoid;}
+    .tier,.find,.roinote,.kit,.mail,.web,.cu,.get>div,.yes>div,.ask>div,.ms>div{break-inside:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+
+  /* ROCK ALBUM COVER MOCKUPS (rock-album-cover-8d4q) */
+  .close .pill{white-space:normal;text-align:center;max-width:100%;}
+  .defs{position:absolute;width:0;height:0;overflow:hidden;}
+  .covers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;}
+  .cv{min-width:0;}
+  .cv .art{aspect-ratio:1;border-radius:12px;overflow:hidden;box-shadow:0 18px 40px rgba(10,10,10,.22);background:#141110;}
+  .cv .art svg,.art svg{display:block;width:100%;height:100%;}
+  .cv b{display:block;font-size:18px;font-weight:800;letter-spacing:-.02em;margin-top:18px;}
+  .cv p{font-size:14.5px;color:var(--ink-soft);margin-top:6px;}
+  .cv .src{display:inline-block;margin-top:10px;font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 10px;border-radius:999px;background:#E6E6FF;color:var(--blue);}
+  .duo2{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:54px;align-items:start;}
+  .duo2>div{min-width:0;}
+  .sp{background:#121212;color:#fff;border-radius:22px;padding:18px 18px 14px;}
+  .sp .sh{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap;}
+  .sp .sh b{font-size:15px;font-weight:800;}
+  .sp .sh span{font-family:'JetBrains Mono',monospace;font-size:10px;color:#9A9A9A;}
+  .sp .tr{display:grid;grid-template-columns:64px 1fr auto;gap:14px;align-items:center;padding:8px 6px;border-radius:10px;}
+  .sp .tr.on{background:#232323;}
+  .sp .tr .art{width:64px;height:64px;border-radius:4px;overflow:hidden;}
+  .sp .tr div{min-width:0;}
+  .sp .tr b{display:block;font-size:14px;font-weight:600;line-height:1.3;}
+  .sp .tr small{display:block;font-size:12px;color:#A7A7A7;line-height:1.35;}
+  .sp .tr em{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:9.5px;padding:2px 8px;border-radius:999px;white-space:nowrap;}
+  .sp .tr em.g{background:#1DB954;color:#0A0A0A;font-weight:700;}
+  .sp .tr em.r{background:#3A2422;color:#F0A199;}
+  .sp .np{display:grid;grid-template-columns:40px 1fr auto;gap:12px;align-items:center;margin-top:12px;background:#3B1512;border-radius:10px;padding:8px 10px;}
+  .sp .np .art{width:40px;height:40px;border-radius:4px;overflow:hidden;}
+  .sp .np b{display:block;font-size:12.5px;font-weight:700;line-height:1.3;}
+  .sp .np small{display:block;font-size:11px;color:#D9B8B3;}
+  .sp .np i{width:0;height:0;border-left:11px solid #fff;border-top:7px solid transparent;border-bottom:7px solid transparent;display:block;margin-right:6px;}
+  .sp .bar{height:3px;border-radius:9px;background:#4A2A27;margin-top:8px;overflow:hidden;}
+  .sp .bar i{display:block;width:38%;height:100%;background:#fff;}
+  .back .art{aspect-ratio:1;border-radius:12px;overflow:hidden;box-shadow:0 18px 40px rgba(10,10,10,.22);background:#141110;max-width:460px;}
+  .fmts{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:54px;}
+  .fm{background:#fff;border:1px solid rgba(10,10,10,.1);border-radius:16px;padding:14px;min-width:0;}
+  .fm .stage{height:150px;display:flex;align-items:center;justify-content:center;background:#F6F5F2;border-radius:10px;}
+  .fm .shape{background:#141110;border-radius:5px;overflow:hidden;display:flex;align-items:center;justify-content:center;position:relative;}
+  .fm .shape .art{width:100%;aspect-ratio:1;}
+  .fm .shape.sq{height:118px;aspect-ratio:1;}
+  .fm .shape.v{height:132px;aspect-ratio:9/16;}
+  .fm .shape.p{height:126px;aspect-ratio:4/5;}
+  .fm .shape.w{width:100%;max-width:150px;aspect-ratio:16/9;}
+  .fm .shape.w .art{width:auto;height:100%;}
+  .fm .shape u{position:absolute;left:0;right:0;bottom:5px;text-align:center;text-decoration:none;font-family:'JetBrains Mono',monospace;font-size:6.5px;letter-spacing:.1em;color:#E9E4D8;}
+  .fm b{display:block;font-size:13.5px;font-weight:800;letter-spacing:-.01em;margin-top:12px;line-height:1.25;}
+  .fm small{display:block;font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted);margin-top:4px;line-height:1.4;}
+  .chk{margin-top:26px;background:#fff;border:1px solid rgba(10,10,10,.1);border-radius:18px;overflow:hidden;}
+  .chk .chd{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .chk .chd b{font-size:14px;font-weight:800;}
+  .chk .chd span{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#2C7540;background:#E3F2E7;border-radius:999px;padding:2px 10px;}
+  .chk ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;}
+  .chk li{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:start;padding:12px 18px;border-bottom:1px solid #ECEAE5;font-size:13.5px;color:var(--ink-soft);line-height:1.4;}
+  .chk li b{color:var(--ink);font-weight:700;}
+  .chk li i{width:18px;height:18px;border-radius:50%;background:#E3F2E7;position:relative;display:block;margin-top:1px;}
+  .chk li i:after{content:"";position:absolute;left:6px;top:3.5px;width:4px;height:8px;border:solid #2C7540;border-width:0 2px 2px 0;transform:rotate(45deg);}
+  @media(max-width:900px){
+    .covers{grid-template-columns:1fr;max-width:460px;}
+    .duo2{grid-template-columns:1fr;}
+    .fmts{grid-template-columns:repeat(3,1fr);}
+    .chk ul{grid-template-columns:1fr;}
+  }
+  @media(max-width:600px){
+    .fmts{grid-template-columns:repeat(2,1fr);}
+    .sp .tr{grid-template-columns:64px 1fr;}
+    .sp .tr em{grid-column:2;justify-self:start;}
+    .close .pill{display:block;width:100%;}
+  }
+  @media print{
+    .covers{grid-template-columns:repeat(3,1fr)!important;max-width:none!important;}
+    .duo2{grid-template-columns:1fr 1fr!important;}
+    .fmts{grid-template-columns:repeat(6,1fr)!important;}
+    .chk ul{grid-template-columns:1fr 1fr!important;}
+    .cv,.sp,.back,.fm,.chk{break-inside:avoid;}
+    .cv .art,.back .art{box-shadow:none;}
+  }
+</style>
+</head>
+<body>
+<svg class="defs" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="ht" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.1" fill="#E9E4D8"/></pattern>
+    <linearGradient id="skyB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15103A"/><stop offset=".55" stop-color="#5A2A6B"/><stop offset="1" stop-color="#E8673F"/></linearGradient>
+    <linearGradient id="beamB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5C842" stop-opacity=".75"/><stop offset="1" stop-color="#F5C842" stop-opacity="0"/></linearGradient>
+    <linearGradient id="stk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8E8E8E"/><stop offset="1" stop-color="#5E5E5E"/></linearGradient>
+  </defs>
+  <symbol id="cvA" viewBox="0 0 300 300">
+    <rect width="300" height="300" fill="#141110"/>
+    <circle cx="150" cy="118" r="82" fill="#D93A2B"/>
+    <g fill="#141110">
+      <rect x="40" y="74" width="230" height="9" transform="rotate(-7 150 78)"/>
+      <rect x="30" y="102" width="250" height="13" transform="rotate(-7 150 108)"/>
+      <rect x="40" y="136" width="230" height="6" transform="rotate(-7 150 139)"/>
+      <rect x="50" y="160" width="220" height="15" transform="rotate(-7 150 167)"/>
+    </g>
+    <rect width="300" height="300" fill="url(#ht)" opacity=".1"/>
+    <path d="M0,214 L22,196 L40,210 L66,182 L88,206 L112,190 L136,212 L160,186 L186,208 L210,192 L236,210 L262,184 L282,204 L300,194 L300,300 L0,300 Z" fill="#0A0908"/>
+    <g stroke="#E9E4D8" stroke-width=".8" opacity=".35"><path d="M18,20 L60,58"/><path d="M250,30 L282,12"/><path d="M230,250 L288,236"/><path d="M12,150 L34,144"/></g>
+    <text x="16" y="262" font-family="Inter,Arial,sans-serif" font-weight="900" font-size="46" letter-spacing="-2.5" fill="#E9E4D8">YOUR BAND</text>
+    <rect x="16" y="272" width="118" height="14" fill="#D93A2B" transform="rotate(-2 16 272)"/>
+    <text x="21" y="282.5" font-family="JetBrains Mono,monospace" font-weight="700" font-size="8.5" letter-spacing="1.6" fill="#141110" transform="rotate(-2 16 272)">ALBUM TITLE HERE</text>
+  </symbol>
+  <symbol id="cvB" viewBox="0 0 300 300">
+    <rect width="300" height="210" fill="url(#skyB)"/>
+    <rect y="208" width="300" height="92" fill="#110C1E"/>
+    <circle cx="206" cy="92" r="62" fill="#F4E3C1"/>
+    <circle cx="186" cy="76" r="9" fill="#E2CFA8"/><circle cx="226" cy="112" r="14" fill="#E2CFA8"/><circle cx="216" cy="62" r="5" fill="#E2CFA8"/>
+    <g fill="#110C1E">
+      <rect x="64" y="176" width="26" height="6"/><rect x="92" y="160" width="24" height="6"/><rect x="118" y="142" width="22" height="6"/><rect x="142" y="122" width="20" height="6"/><rect x="162" y="102" width="16" height="5"/>
+    </g>
+    <g stroke="#3A2A55" stroke-width="1" opacity=".8"><path d="M150,208 L-40,300"/><path d="M150,208 L60,300"/><path d="M150,208 L150,300"/><path d="M150,208 L240,300"/><path d="M150,208 L340,300"/><path d="M0,232 L300,232"/><path d="M0,262 L300,262"/></g>
+    <polygon points="34,208 62,208 96,300 0,300" fill="url(#beamB)"/>
+    <rect x="30" y="140" width="36" height="70" fill="#110C1E"/>
+    <rect x="34" y="144" width="28" height="64" fill="#F5C842"/>
+    <circle cx="48" cy="176" r="4.5" fill="#110C1E"/><path d="M43,208 L45,184 L51,184 L53,208 Z" fill="#110C1E"/>
+    <text x="18" y="46" font-family="Instrument Serif,Georgia,serif" font-style="italic" font-size="40" fill="#F4E3C1">your band</text>
+    <text x="20" y="62" font-family="JetBrains Mono,monospace" font-size="8" letter-spacing="2.4" fill="#F4E3C1" opacity=".85">ALBUM TITLE HERE</text>
+  </symbol>
+  <symbol id="cvC" viewBox="0 0 300 300">
+    <rect width="300" height="300" fill="#E9E4D8"/>
+    <circle cx="150" cy="128" r="72" fill="none" stroke="#111" stroke-width="30"/>
+    <circle cx="150" cy="128" r="7" fill="#111"/>
+    <polyline points="52,44 128,104 112,128 190,154 172,180 252,224" fill="none" stroke="#D93A2B" stroke-width="7" stroke-linejoin="miter"/>
+    <text x="150" y="258" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="900" font-size="27" letter-spacing="5" fill="#111">YOUR BAND</text>
+    <text x="150" y="276" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" letter-spacing="3" fill="#111">ALBUM TITLE HERE</text>
+  </symbol>
+  <symbol id="cvS" viewBox="0 0 300 300">
+    <rect width="300" height="300" fill="url(#stk)"/>
+    <ellipse cx="150" cy="120" rx="34" ry="38" fill="#4A4A4A"/>
+    <path d="M90,300 Q96,176 150,170 Q204,176 210,300 Z" fill="#434343"/>
+    <path d="M70,250 L226,150" stroke="#3A3A3A" stroke-width="12" stroke-linecap="round"/>
+    <rect width="300" height="300" fill="#000" opacity=".18"/>
+    <text x="150" y="268" text-anchor="middle" font-family="Georgia,serif" font-size="13" letter-spacing="1" fill="#D0D0D0">your band  ·  album title here</text>
+    <text x="150" y="284" text-anchor="middle" font-family="Georgia,serif" font-size="7" letter-spacing="2" fill="#B5B5B5">THE NEW ALBUM OUT NOW</text>
+  </symbol>
+  <symbol id="cvBack" viewBox="0 0 300 300">
+    <rect width="300" height="300" fill="#141110"/>
+    <circle cx="278" cy="22" r="58" fill="#D93A2B"/>
+    <rect x="200" y="18" width="110" height="7" fill="#141110" transform="rotate(-7 250 22)"/>
+    <rect x="196" y="40" width="120" height="10" fill="#141110" transform="rotate(-7 250 45)"/>
+    <rect width="300" height="300" fill="url(#ht)" opacity=".08"/>
+    <text x="20" y="40" font-family="Inter,Arial,sans-serif" font-weight="900" font-size="22" letter-spacing="-1" fill="#E9E4D8">YOUR BAND</text>
+    <text x="20" y="54" font-family="JetBrains Mono,monospace" font-size="7" letter-spacing="2" fill="#D93A2B">ALBUM TITLE HERE</text>
+    <g font-family="JetBrains Mono,monospace" font-size="6.5" letter-spacing="1.6" fill="#8C857B"><text x="20" y="84">SIDE A</text><text x="158" y="84">SIDE B</text></g>
+    <g font-family="Inter,Arial,sans-serif" font-weight="700" font-size="10.5" fill="#E9E4D8">
+      <text x="20" y="103">01  Wire and Rust</text><text x="20" y="121">02  Low Tide</text><text x="20" y="139">03  Engine Hymn</text><text x="20" y="157">04  Cold Hands</text><text x="20" y="175">05  Paper Kings</text>
+      <text x="158" y="103">06  Nightshift</text><text x="158" y="121">07  Ash Road</text><text x="158" y="139">08  Glass Teeth</text><text x="158" y="157">09  Run the Fuse</text><text x="158" y="175">10  Last Light</text>
+    </g>
+    <g font-family="JetBrains Mono,monospace" font-size="7" fill="#8C857B" text-anchor="end">
+      <text x="142" y="103">3:42</text><text x="142" y="121">4:05</text><text x="142" y="139">2:58</text><text x="142" y="157">3:31</text><text x="142" y="175">5:12</text>
+      <text x="280" y="103">3:17</text><text x="280" y="121">4:44</text><text x="280" y="139">3:03</text><text x="280" y="157">2:49</text><text x="280" y="175">6:20</text>
+    </g>
+    <rect x="20" y="196" width="260" height="1" fill="#3A342E"/>
+    <g font-family="Inter,Arial,sans-serif" font-size="6.6" fill="#A39D95">
+      <text x="20" y="214">Produced by [name]. Recorded and mixed at [studio].</text>
+      <text x="20" y="225">Mastered by [name]. All songs written by [band].</text>
+      <text x="20" y="236">Cover artwork and design: Denver No Code.</text>
+      <text x="20" y="258">[Label name] · [year] · All rights reserved.</text>
+      <text x="20" y="269">yourband.example</text>
+    </g>
+    <rect x="206" y="234" width="74" height="46" fill="#E9E4D8"/>
+    <g fill="#141110"><rect x="212" y="239" width="2" height="30"/><rect x="216" y="239" width="1" height="30"/><rect x="219" y="239" width="3" height="30"/><rect x="224" y="239" width="1" height="30"/><rect x="227" y="239" width="2" height="30"/><rect x="231" y="239" width="1" height="30"/><rect x="234" y="239" width="3" height="30"/><rect x="239" y="239" width="2" height="30"/><rect x="243" y="239" width="1" height="30"/><rect x="246" y="239" width="3" height="30"/><rect x="251" y="239" width="1" height="30"/><rect x="254" y="239" width="2" height="30"/><rect x="258" y="239" width="3" height="30"/><rect x="263" y="239" width="1" height="30"/><rect x="266" y="239" width="2" height="30"/><rect x="270" y="239" width="1" height="30"/><rect x="273" y="239" width="2" height="30"/></g>
+    <text x="243" y="277" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="5" fill="#141110">0 00000 00000 0</text>
+  </symbol>
+</svg>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Available to start this week</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Proposal for Emerson Lima · Rock Band Album Cover Design</span>
+    <h1>Judged at 64 pixels.<br>Heard after that.<br>Give the album a <span class="serif blue">cover</span>,<br>that <span class="serif coral">stops the scroll</span>.</h1>
+    <p class="subhead">Olá Emerson. Most listeners meet a new album as a thumbnail about <strong>64 pixels wide</strong> in a Spotify list, long before they see it full size. So I design the cover for that size first, then scale it up to the <strong>3000 x 3000 master</strong>. You get <strong>three concepts built from the album's own songs and lyrics</strong>, one final cover with the title lettering set, the back cover, the promo formats, and a file checked against distributor rules so it uploads first time.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">See the three cover concepts</a>
+      <a class="pill ghost" href="#invest">See the three options</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">64px</div><div class="l">the size the cover is tested at first, because that is where listeners first see it</div></div>
+    <div class="stat"><div class="n">3</div><div class="l">concepts drawn from the album's songs and lyrics, on the recommended option</div></div>
+    <div class="stat"><div class="n">3000</div><div class="l">pixels square for the final master, the size distributors ask for</div></div>
+    <div class="stat"><div class="n">8 s</div><div class="l">Spotify Canvas loop of the final cover, free with the recommended option</div></div>
+  </div>
+
+  <div class="ask">
+    <div><div class="k">You asked · Digital distribution</div><b>A file that passes upload</b><p>Square, 3000 x 3000, RGB, with the band name and title matching the release details. Checked before you get it.</p></div>
+    <div><div class="k">You asked · High-resolution file</div><b>Master plus promo sizes</b><p>The full-size master for the release, and the same artwork recomposed for Canvas, social posts and stories.</p></div>
+    <div><div class="k">You asked · Rock genre-appropriate</div><b>Three takes on rock</b><p>Gritty, surreal and minimal. Each one reads as rock at a glance, and each comes from this album, not a template.</p></div>
+    <div class="straight"><div class="k">The honest part</div><b>AI-assisted, refined by me</b><p>Your post is tagged AI-assisted, and that is how I work. The imagery is generated and composited with AI tools, then I retouch it and set the lettering and layout myself. It is not hand-drawn, and I have no shelf of released album covers to show you. The concepts below are how you judge me.</p></div>
+  </div>
+
+  <div class="divider"><span>COVER · LETTERING · BACK · CANVAS · FORMATS</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Your problem</span>
+    <h2>One square has to <span class="serif coral">carry the release</span>.</h2>
+    <div class="quote">
+      <p>"I’m hiring a professional to create an album cover for a rock band. The design should provide a strong, genre-appropriate visual identity for the release."</p>
+      <span>Your post, Behance</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Pain 01</div>
+        <h3>The cover is judged at thumbnail size first</h3>
+        <p>In a Spotify search result or playlist the artwork sits at about 64 pixels. Fine detail turns to mud and a thin title disappears. A cover that only works at poster size loses the listener before the first riff.</p>
+        <div class="cost">Cost today: <b>people scroll past the release</b> because nothing in the thumbnail tells them it is theirs.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 02</div>
+        <h3>Stock-photo rock covers all look the same</h3>
+        <p>A moody guitarist photo with a thin serif title could belong to any band. You asked for a "strong, genre-appropriate visual identity". A generic image gives you the genre and none of the identity.</p>
+        <div class="cost">Cost today: <b>the album looks like playlist filler</b>, and the band has nothing to build merch or singles on.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 03</div>
+        <h3>Distributors reject files that break the rules</h3>
+        <p>You need artwork "suitable for digital music distribution". Uploads get sent back for the wrong size, blurry images, tiny text, or cover text that does not match the release details.</p>
+        <div class="cost">Cost today: <b>a release date that slips</b> while the file is fixed and uploaded again.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 04</div>
+        <h3>One file does not cover a release</h3>
+        <p>You asked for a file "for release and promotional use". Promotion needs the same artwork as a vertical Canvas, a post, a story and a wide banner. Cropping a square by hand cuts off the band name.</p>
+        <div class="cost">Cost today: <b>launch-week posts that look improvised</b>, or extra design hours you did not plan for.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · The fix</span>
+    <h2>One pain, <span class="serif blue">one answer</span>, no extras.</h2>
+    <div class="fix">
+      <div class="frow h"><div>What hurts</div><div></div><div>What removes it</div></div>
+      <div class="frow"><div class="p">Judged at thumbnail size<small>Pain 01</small></div><div class="ar">→</div><div class="s"><b>Designed at 64 pixels first.</b> Every concept is checked as a small thumbnail on a dark player screen before it is shown to you. One bold shape, high contrast, and a band name you can still read.</div></div>
+      <div class="frow"><div class="p">Generic stock-photo look<small>Pain 02</small></div><div class="ar">→</div><div class="s"><b>Concepts from the album itself.</b> You send the tracklist, lyrics and two or three covers the band admires. Each concept starts from a line or an image in the songs. No stock photos.</div></div>
+      <div class="frow"><div class="p">Distributor rejections<small>Pain 03</small></div><div class="ar">→</div><div class="s"><b>A spec check before handover.</b> 3000 x 3000, square, RGB, sharp at full size, text matching the release details, no web addresses, prices or store logos. The checklist comes with the file.</div></div>
+      <div class="frow"><div class="p">One file for every placement<small>Pain 04</small></div><div class="ar">→</div><div class="s"><b>A format pack from the same artwork.</b> Back cover with tracklist, Spotify Canvas still, post, story and wide banner, each recomposed so the band name stays whole.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>GRITTY · SURREAL · MINIMAL</span></div>
+
+  <section id="result">
+    <span class="label">04 · The end result</span>
+    <h2>Three directions, <span class="serif blue">shown small</span> and large.</h2>
+    <p class="lede">Everything below is a <strong>layout sketch made for this proposal</strong>, drawn in code to show composition, type and the small-size test. It is not the final art. "Your band", the album title and the song titles are <strong>placeholders</strong>, replaced by the real names and by imagery from your songs once you send them.</p>
+
+    <div class="covers">
+      <div class="cv">
+        <div class="art"><svg viewBox="0 0 300 300" role="img" aria-label="Gritty concept cover: a red sun cut by black bars over a jagged skyline"><use href="#cvA"/></svg></div>
+        <b>Concept A · Gritty</b>
+        <p>One torn red shape, heavy block lettering, print grain. Loud, direct, made for garage, punk and hard rock.</p>
+        <span class="src">Starts from: the loudest track</span>
+      </div>
+      <div class="cv">
+        <div class="art"><svg viewBox="0 0 300 300" role="img" aria-label="Surreal concept cover: a lit doorway in a desert with steps rising to a huge moon"><use href="#cvB"/></svg></div>
+        <b>Concept B · Surreal</b>
+        <p>A scene taken from a lyric: a lit door in an empty desert, steps climbing to the moon. For alternative, psych and prog.</p>
+        <span class="src">Starts from: one line of lyrics</span>
+      </div>
+      <div class="cv">
+        <div class="art"><svg viewBox="0 0 300 300" role="img" aria-label="Minimal concept cover: a black ring cracked by a red line on a cream background"><use href="#cvC"/></svg></div>
+        <b>Concept C · Minimal</b>
+        <p>One black ring, one red crack, wide-set type. A mark simple enough to go on a tee, a drum skin or a sticker.</p>
+        <span class="src">Starts from: the album title</span>
+      </div>
+    </div>
+
+    <div class="duo2">
+      <div>
+        <div class="mockcap">The 64px test · how the cover looks in a player list</div>
+        <div class="sp">
+          <div class="sh"><b>New rock releases</b><span>Artwork shown at 64 x 64</span></div>
+          <div class="tr"><div class="art"><svg viewBox="0 0 300 300" aria-hidden="true"><use href="#cvS"/></svg></div><div><b>Album title here</b><small>Typical stock-photo cover</small></div><em class="r">Title unreadable</em></div>
+          <div class="tr on"><div class="art"><svg viewBox="0 0 300 300" aria-hidden="true"><use href="#cvA"/></svg></div><div><b>Album title here</b><small>Your band · Concept A</small></div><em class="g">Reads at 64px</em></div>
+          <div class="tr"><div class="art"><svg viewBox="0 0 300 300" aria-hidden="true"><use href="#cvB"/></svg></div><div><b>Album title here</b><small>Your band · Concept B</small></div><em class="g">Reads at 64px</em></div>
+          <div class="tr"><div class="art"><svg viewBox="0 0 300 300" aria-hidden="true"><use href="#cvC"/></svg></div><div><b>Album title here</b><small>Your band · Concept C</small></div><em class="g">Reads at 64px</em></div>
+          <div class="np"><div class="art"><svg viewBox="0 0 300 300" aria-hidden="true"><use href="#cvA"/></svg></div><div><b>Wire and Rust</b><small>Your band</small></div><i></i></div>
+          <div class="bar"><i></i></div>
+        </div>
+      </div>
+      <div class="back">
+        <div class="mockcap">Back cover · tracklist, credits, barcode area</div>
+        <div class="art"><svg viewBox="0 0 300 300" role="img" aria-label="Back cover in the gritty style with a ten-song tracklist in two sides, credits and a barcode area"><use href="#cvBack"/></svg></div>
+      </div>
+    </div>
+
+    <div class="fmts">
+      <div class="fm"><div class="stage"><div class="shape sq"><div class="art"><svg viewBox="0 0 300 300" aria-hidden="true"><use href="#cvA"/></svg></div></div></div><b>Front cover master</b><small>3000 x 3000 · 1:1<br>JPG and PNG</small></div>
+      <div class="fm"><div class="stage"><div class="shape sq"><div class="art"><svg viewBox="0 0 300 300" aria-hidden="true"><use href="#cvBack"/></svg></div></div></div><b>Back cover</b><small>3000 x 3000 · 1:1<br>Tracklist and credits</small></div>
+      <div class="fm"><div class="stage"><div class="shape v"><div class="art"><svg viewBox="0 0 300 300" aria-hidden="true"><use href="#cvA"/></svg></div><u>CANVAS</u></div></div><b>Spotify Canvas still</b><small>1080 x 1920 · 9:16<br>Loop on Option 02</small></div>
+      <div class="fm"><div class="stage"><div class="shape p"><div class="art"><svg viewBox="0 0 300 300" aria-hidden="true"><use href="#cvA"/></svg></div><u>OUT NOW</u></div></div><b>Instagram post</b><small>1080 x 1350 · 4:5<br>Release announcement</small></div>
+      <div class="fm"><div class="stage"><div class="shape v"><div class="art"><svg viewBox="0 0 300 300" aria-hidden="true"><use href="#cvA"/></svg></div><u>LISTEN NOW</u></div></div><b>Story and Reel cover</b><small>1080 x 1920 · 9:16<br>Safe zones kept clear</small></div>
+      <div class="fm"><div class="stage"><div class="shape w"><div class="art"><svg viewBox="0 0 300 300" aria-hidden="true"><use href="#cvA"/></svg></div></div></div><b>Wide banner</b><small>1920 x 1080 · 16:9<br>YouTube and headers</small></div>
+    </div>
+
+    <div class="chk">
+      <div class="chd"><b>Distributor spec check · sent with the final file</b><span>8 of 8 passed</span></div>
+      <ul>
+        <li><i></i><span><b>3000 x 3000 pixels</b>, perfectly square</span></li>
+        <li><i></i><span><b>RGB colour</b>, saved as JPG and PNG</span></li>
+        <li><i></i><span><b>Sharp at full size</b>, no blur or pixelation</span></li>
+        <li><i></i><span><b>Band name and title match</b> the release details exactly</span></li>
+        <li><i></i><span><b>No web addresses</b>, social handles or contact details</span></li>
+        <li><i></i><span><b>No prices</b>, store logos or "out now" claims on the cover</span></li>
+        <li><i></i><span><b>Title readable at 64 pixels</b> on a dark screen</span></li>
+        <li><i></i><span><b>No borrowed logos, photos</b> or other artists' names</span></li>
+      </ul>
+    </div>
+
+    <div class="roi">
+      <div class="rrow h"><div>What changes</div><div>Typical cover job</div><div>With this plan</div></div>
+      <div class="rrow"><div class="m">Where the idea comes from<small>The starting point of the artwork</small></div><div class="rv was">Stock photo</div><div class="rv now">Your songs<span>LYRICS, TITLES AND THE BAND'S REFERENCES</span></div></div>
+      <div class="rrow"><div class="m">Directions to choose from<small>Before anything is finished</small></div><div class="rv was">1</div><div class="rv now">3<span>GRITTY, SURREAL, MINIMAL</span></div></div>
+      <div class="rrow"><div class="m">Small-size check<small>Player lists and search results</small></div><div class="rv was">Skipped</div><div class="rv now">64px first<span>TESTED BEFORE YOU SEE A CONCEPT</span></div></div>
+      <div class="rrow"><div class="m">Files at handover<small>What lands in your folder</small></div><div class="rv was">1 square</div><div class="rv now">6 formats<span>FRONT, BACK, CANVAS, POST, STORY, BANNER</span></div></div>
+      <div class="rrow"><div class="m">Distributor upload<small>Size, colour and text rules</small></div><div class="rv was">Hope</div><div class="rv now">Checked<span>8-POINT LIST SENT WITH THE FILE</span></div></div>
+    </div>
+    <div class="roinote">
+      <div class="k">The maths against your own budget</div>
+      <p>You posted <b>US$100 to 250</b>. The recommended option is <b>$240</b>, inside that range. For it you get <b>three concepts, the final 3000 x 3000 cover, the title lettering, the back cover with tracklist, a Spotify Canvas still and the social formats</b>, plus the spec check. That is one fixed price for the whole release kit, not only the front square, and the first <b>$100</b> only covers the concepts, so you see the directions before the rest is released.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">You get 01</div><b>A cover that reads small</b><p>One bold idea and a band name you can read in a playlist row, in search and on a phone lock screen.</p></div>
+      <div><div class="k">You get 02</div><b>An identity, not one image</b><p>Lettering, colour and a visual world taken from the songs, ready to carry singles, posts and merch later.</p></div>
+      <div><div class="k">You get 03</div><b>Files that upload first time</b><p>The master, the back cover and the promo formats, each named, sized and checked against distributor rules.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · How the work runs</span>
+    <h2>Brief, concepts, final. <span class="serif blue">About a week.</span></h2>
+    <p class="lede">Three steps on the recommended option. You approve the direction <strong>before</strong> the final artwork is made, so nothing is finished on a guess.</p>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Day 1 · The brief</h3>
+        <p>You send what you have and I ask only for what is missing. No long form to fill in.</p>
+        <ul>
+          <li><b>Band name and album title</b>, exactly as they will appear on the release</li>
+          <li><b>Tracklist and lyrics</b>, or rough mixes if the lyrics are not written down</li>
+          <li><b>Two or three covers</b> the band admires, and anything they never want to see</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Days 2 to 4 · Three concepts</h3>
+        <p>Three different directions, each built from the songs, each shown full size and as a 64px thumbnail on a dark player screen.</p>
+        <ul>
+          <li><b>Three concept covers</b> with a one-line note on the song or lyric behind each</li>
+          <li><b>The band picks one</b>, or asks to combine parts of two</li>
+          <li><b>Milestone 1</b> is released here: $100</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>Days 5 to 8 · Final cover and formats</h3>
+        <p>The chosen concept is taken to finished artwork. The imagery is refined and retouched, and the title lettering is set by me.</p>
+        <ul>
+          <li><b>Final cover</b> at 3000 x 3000 with title lettering</li>
+          <li><b>Back cover with tracklist</b>, Spotify Canvas still and social formats</li>
+          <li><b>Distributor spec check</b> and the free 8-second Canvas loop</li>
+          <li><b>Milestone 2</b> is released here: $140</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>BRIEF · CONCEPTS · FINAL · UPLOAD</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Why this is an easy yes</span>
+    <h2>Low risk by <span class="serif blue">design</span>, not by promise.</h2>
+    <div class="yes">
+      <div><div class="k">The value maths</div><b>The whole release kit, inside your range</b><p>$240 sits inside your US$100 to 250 budget and covers the front cover, lettering, back cover, Canvas still, social formats and the spec check. Nothing else to commission for launch week.</p></div>
+      <div><div class="k">What you keep</div><b>Every file, for the band to use</b><p>The final masters, the format pack and the layered working file go to you. The artwork is yours to use for the release, promotion and press.</p></div>
+      <div><div class="k">The stop rule</div><b>Stop after the concepts if none fit</b><p>Milestone 1 is $100 for three concepts. If none of the three is right for the band, you stop there. Nothing further is owed and the concept sketches stay with you.</p></div>
+      <div><div class="k">Real proof</div><b>Brand and visual work you can check</b><p>47 projects on behance.net/emeraldjnr, including brand work, game GFX and AI video ads, plus denvernocode.com. This page is built from my own brand system. I have no released album covers to point to, so the three concepts carry the proof.</p></div>
+      <div class="wide"><div class="k">Free with the recommended option</div><b>An 8-second Spotify Canvas loop</b><p>Choose Option 02 and the final cover also comes as a short vertical loop for Spotify Canvas: slow movement on the artwork, 9:16, eight seconds, ready to upload in Spotify for Artists. Yours at no extra cost.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Investment</span>
+    <h2>Three ways to do it. <span class="serif coral">Most people pick the middle.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Option 01</div>
+        <h3>Basic cover</h3>
+        <div class="who">The front cover only, for a release that needs one square file.</div>
+        <div class="amt">$120</div>
+        <div class="cur">USD · fixed price</div>
+        <ul>
+          <li>2 concepts</li>
+          <li>1 final cover at 3000 x 3000</li>
+          <li class="no">Third concept from the songs and lyrics</li>
+          <li class="no">Title lettering</li>
+          <li class="no">Back cover with tracklist</li>
+          <li class="no">Spotify Canvas still and social formats</li>
+          <li class="no">Distributor spec checks</li>
+          <li class="no">Free 8-second Canvas loop</li>
+        </ul>
+        <a class="btn" href="#next">Choose Basic cover</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Option 02 · Recommended</div>
+        <h3>The release kit</h3>
+        <div class="who">The cover, the lettering and every format the release needs, inside your budget.</div>
+        <div class="amt">$240</div>
+        <div class="cur">USD · fixed price · two milestones</div>
+        <ul>
+          <li>3 concepts from the album's songs and lyrics</li>
+          <li>Final cover at 3000 x 3000</li>
+          <li>Title lettering</li>
+          <li>Back cover with tracklist</li>
+          <li>Spotify Canvas still and social formats</li>
+          <li>Distributor spec checks</li>
+          <li>Free 8-second Spotify Canvas loop (bonus)</li>
+        </ul>
+        <a class="btn" href="#next">Choose the release kit</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Option 03</div>
+        <h3>Album world</h3>
+        <div class="who">The release kit, plus singles and merch in the same visual world.</div>
+        <div class="amt">$460</div>
+        <div class="cur">USD · fixed price</div>
+        <ul>
+          <li>Everything in the release kit</li>
+          <li>3 single covers in the same world</li>
+          <li>Merch tee graphic</li>
+        </ul>
+        <a class="btn" href="#next">Choose Album world</a>
+      </div>
+    </div>
+    <p class="note">All three are fixed prices. <b>The recommended option is released in two milestones</b>, each one after you have seen the work, and the Canvas loop is added at no charge:</p>
+    <div class="ms">
+      <div><div class="k">MILESTONE 1 · $100</div><b>Days 2 to 4: three concepts</b><p>Three cover directions from the songs and lyrics, shown full size and at 64px. The band picks one.</p></div>
+      <div><div class="k">MILESTONE 2 · $140</div><b>Days 5 to 8: final and formats</b><p>Final 3000 x 3000 cover, title lettering, back cover with tracklist, Canvas still, social formats and spec checks.</p></div>
+      <div><div class="k">BONUS · $0</div><b>With the final files: Canvas loop</b><p>The 8-second Spotify Canvas loop of the final cover, free with the recommended option.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Next step</span>
+    <h2>Send the tracklist, get <span class="serif" style="color:var(--yellow)">three covers</span>.</h2>
+    <p>Reply on Behance with the option you want, the band name, the album title and the tracklist or lyrics. <b>Three concepts come back within three days of the brief</b>, each shown full size and at 64 pixels, and the band chooses the one to finish.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/586147/Rock-Band-Album-Cover-Design" target="_blank" rel="noopener">Reply on Behance</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Valid 14 days · All amounts in USD · Updated 9 December 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>
