@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Carrera 14 de febrero · Propuesta de concepto ilustrado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask>div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+
+  /* END RESULT MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .samples .full{grid-column:1 / -1;}
+  .stack{display:flex;flex-direction:column;gap:26px;min-width:0;}
+  .stack>div{min-width:0;}
+  /* concept brand tokens: one markup, two kits */
+  .bA{--b-bg:#2B1B14;--b-paper:#F4EBDD;--b-acc:#E2672B;--b-soft:#7A5A44;--b-line:#E3D6C3;--b-font:'Inter',sans-serif;--b-w:900;--b-ls:-.045em;}
+  .bB{--b-bg:#23392F;--b-paper:#E7EBE2;--b-acc:#E9B9A5;--b-soft:#6F8A7B;--b-line:#CFD8CC;--b-font:'Instrument Serif',Georgia,serif;--b-w:400;--b-ls:-.01em;}
+  .bh{font-family:var(--b-font);font-weight:var(--b-w);letter-spacing:var(--b-ls);line-height:.98;}
+  .lg{font-family:var(--b-font);font-weight:var(--b-w);letter-spacing:var(--b-ls);display:inline-flex;align-items:baseline;gap:.08em;}
+  .lg i{display:inline-block;width:.32em;height:.32em;border-radius:50%;background:var(--b-acc);}
+  /* brand kit board */
+  .kit{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .kbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .kbar b{font-size:14px;font-weight:800;}
+  .kbar span{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .kgrid{display:grid;grid-template-columns:1fr 1fr;}
+  .kgrid>div{padding:18px;border-bottom:1px solid #ECEAE5;min-width:0;}
+  .kgrid>div:nth-child(odd){border-right:1px solid #ECEAE5;}
+  .kk{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:10px;display:block;}
+  .klogo .lockups{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+  .klogo .lockups div{border-radius:12px;height:74px;display:flex;align-items:center;justify-content:center;font-size:24px;}
+  .klogo .lockups .d{background:var(--b-bg);color:var(--b-paper);}
+  .klogo .lockups .l{background:var(--b-paper);color:var(--b-bg);}
+  .klogo small{display:block;font-size:11.5px;color:var(--muted);margin-top:8px;line-height:1.4;}
+  .ktype .aa{font-size:54px;color:var(--b-bg);}
+  .ktype .tl{font-size:12px;color:var(--ink-soft);margin-top:6px;line-height:1.35;}
+  .ktype .tl b{color:var(--ink);font-weight:700;}
+  .scale{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px;}
+  .scale span{font-family:'JetBrains Mono',monospace;font-size:9.5px;background:var(--card);border-radius:999px;padding:2px 8px;color:var(--ink-soft);}
+  .sws{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;}
+  .sws div{min-width:0;}
+  .sws i{display:block;height:44px;border-radius:9px;border:1px solid rgba(10,10,10,.08);}
+  .sws b{display:block;font-size:10.5px;font-weight:700;margin-top:5px;line-height:1.2;}
+  .sws small{display:block;font-family:'JetBrains Mono',monospace;font-size:8.5px;color:var(--muted);overflow-wrap:anywhere;}
+  .krules ul{list-style:none;}
+  .krules li{position:relative;padding-left:16px;font-size:12px;color:var(--ink-soft);line-height:1.4;margin-bottom:6px;}
+  .krules li:before{content:"";position:absolute;left:0;top:7px;width:7px;height:1.5px;background:var(--b-acc);}
+  .krules li b{color:var(--ink);}
+  /* email */
+  .mail{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .mhead{display:grid;grid-template-columns:30px 1fr auto;gap:10px;align-items:center;padding:11px 14px;border-bottom:1px solid #ECEAE5;}
+  .mhead .av{width:30px;height:30px;border-radius:50%;background:var(--b-bg);color:var(--b-paper);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:13px;}
+  .mhead b{display:block;font-size:13px;font-weight:800;line-height:1.2;}
+  .mhead small{display:block;font-size:11.5px;color:var(--muted);line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .mhead div{min-width:0;}
+  .mhead em{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted);}
+  .em{container-type:inline-size;}
+  .em .in{aspect-ratio:600/260;background:var(--b-paper);display:grid;grid-template-columns:1.35fr 1fr;align-items:center;padding:0 6cqw;gap:3cqw;position:relative;overflow:hidden;}
+  .em small{font-family:'JetBrains Mono',monospace;font-size:2cqw;letter-spacing:.12em;color:var(--b-soft);display:block;margin-bottom:2cqw;}
+  .em .bh{font-size:6.6cqw;color:var(--b-bg);}
+  .em .c{display:inline-block;margin-top:3.2cqw;background:var(--b-acc);color:var(--b-bg);font-weight:800;font-size:2.3cqw;border-radius:99px;padding:1.4cqw 3.4cqw;}
+  .em .vis{position:relative;height:100%;display:flex;align-items:center;justify-content:center;}
+  .em .vis .disc{position:absolute;width:34cqw;height:34cqw;border-radius:50%;background:var(--b-acc);opacity:.9;right:-9cqw;top:50%;transform:translateY(-50%);}
+  .bag{position:relative;width:15cqw;height:21cqw;background:var(--b-bg);border-radius:1.6cqw 1.6cqw 2.2cqw 2.2cqw;display:flex;align-items:center;justify-content:center;box-shadow:0 2cqw 4cqw rgba(0,0,0,.18);}
+  .bag:before{content:"";position:absolute;top:2cqw;left:2cqw;right:2cqw;height:1px;background:rgba(255,255,255,.25);}
+  .bag span{background:var(--b-paper);color:var(--b-bg);font-family:'JetBrains Mono',monospace;font-size:1.6cqw;font-weight:700;letter-spacing:.1em;padding:.8cqw 1.4cqw;border-radius:.6cqw;}
+  /* square post + story */
+  .duo{display:grid;grid-template-columns:1.78fr 1fr;gap:12px;align-items:start;}
+  .post{container-type:inline-size;min-width:0;}
+  .post .in{aspect-ratio:1;background:var(--b-acc);color:var(--b-bg);border-radius:16px;padding:8cqw;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative;}
+  .post small{font-family:'JetBrains Mono',monospace;font-size:4cqw;letter-spacing:.1em;}
+  .post .bh{font-size:12.5cqw;position:relative;z-index:1;}
+  .post .ft{display:flex;justify-content:space-between;align-items:center;}
+  .post .ft .lg{font-size:7cqw;}
+  .post .ft .lg i{background:var(--b-paper);}
+  .post .dots{display:flex;gap:1.6cqw;}
+  .post .dots i{width:2.4cqw;height:2.4cqw;border-radius:50%;background:var(--b-bg);opacity:.3;}
+  .post .dots i.on{opacity:1;}
+  .post .ring{position:absolute;width:62cqw;height:62cqw;border-radius:50%;border:5cqw solid var(--b-paper);opacity:.35;right:-24cqw;top:-22cqw;}
+  .story{container-type:inline-size;min-width:0;}
+  .story .in{aspect-ratio:9/16;background:var(--b-bg);color:var(--b-paper);border-radius:16px;padding:7cqw;display:flex;flex-direction:column;overflow:hidden;position:relative;}
+  .story .pr{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;}
+  .story .pr i{height:1.4cqw;border-radius:9px;background:rgba(255,255,255,.3);}
+  .story .pr i.on{background:var(--b-paper);}
+  .story .who{display:flex;align-items:center;gap:3cqw;margin-top:5cqw;font-size:7.5cqw;}
+  .story .who small{font-family:'Inter',sans-serif;font-weight:400;font-size:5.4cqw;opacity:.65;letter-spacing:0;}
+  .story .cup{margin:auto auto 0;width:44cqw;height:36cqw;background:var(--b-paper);border-radius:0 0 18cqw 18cqw;position:relative;}
+  .story .cup:after{content:"";position:absolute;right:-12cqw;top:6cqw;width:12cqw;height:16cqw;border:3.4cqw solid var(--b-paper);border-left:0;border-radius:0 9cqw 9cqw 0;}
+  .story .cup:before{content:"";position:absolute;left:8cqw;right:8cqw;top:-10cqw;height:6cqw;border-radius:99px;background:var(--b-acc);opacity:.55;}
+  .story .cap{margin-top:9cqw;font-size:11cqw;text-align:center;}
+  .story .cap mark{-webkit-box-decoration-break:clone;box-decoration-break:clone;background:var(--b-acc);color:var(--b-bg);padding:0 1.6cqw;border-radius:2cqw;}
+  .story .sc{margin:6cqw auto 2cqw;background:var(--b-paper);color:var(--b-bg);font-weight:800;font-size:5.6cqw;border-radius:99px;padding:2.6cqw 7cqw;white-space:nowrap;}
+  .cut{margin-top:12px;background:#151312;border-radius:14px;padding:10px 12px 12px;font-family:'JetBrains Mono',monospace;font-size:10px;color:#A39D95;}
+  .cut .row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;}
+  .cut .trk{display:flex;gap:3px;margin-top:8px;height:22px;}
+  .cut .trk i{border-radius:4px;}
+  .cut .trk.t2{height:12px;margin-top:4px;}
+  /* website section */
+  .web{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .wbar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;}
+  .wbar i{width:9px;height:9px;border-radius:50%;background:#DAD7D0;flex:none;}
+  .wbar span{margin-left:10px;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);background:#fff;border:1px solid #ECEAE5;border-radius:99px;padding:2px 12px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-width:0;}
+  .wpage{container-type:inline-size;background:var(--b-paper);}
+  .wp{padding:0 5cqw 5cqw;}
+  .wnav{display:flex;align-items:center;justify-content:space-between;padding:3.6cqw 0;gap:3cqw;}
+  .wnav .lg{font-size:4cqw;color:var(--b-bg);}
+  .wnav .lk{display:flex;gap:3.4cqw;font-size:1.9cqw;color:var(--b-bg);font-weight:600;}
+  .wnav .ob{background:var(--b-bg);color:var(--b-paper);font-size:1.9cqw;font-weight:700;border-radius:99px;padding:1.2cqw 3cqw;}
+  .whero{display:grid;grid-template-columns:1.2fr 1fr;gap:4cqw;align-items:center;padding:3cqw 0 4cqw;}
+  .whero small{font-family:'JetBrains Mono',monospace;font-size:1.7cqw;letter-spacing:.14em;color:var(--b-soft);}
+  .whero .bh{font-size:6.8cqw;color:var(--b-bg);margin-top:1.6cqw;}
+  .whero p{font-size:2.1cqw;color:var(--b-soft);margin-top:2.2cqw;line-height:1.5;max-width:40ch;}
+  .whero .bt{display:flex;gap:1.6cqw;margin-top:3cqw;flex-wrap:wrap;}
+  .whero .bt span{font-size:1.9cqw;font-weight:700;border-radius:99px;padding:1.3cqw 3cqw;border:1.5px solid var(--b-bg);color:var(--b-bg);white-space:nowrap;}
+  .whero .bt span.p{background:var(--b-acc);border-color:var(--b-acc);}
+  .whero .vis{position:relative;height:34cqw;border-radius:2.4cqw;background:var(--b-bg);overflow:hidden;display:flex;align-items:center;justify-content:center;}
+  .whero .vis .disc{position:absolute;width:30cqw;height:30cqw;border-radius:50%;background:var(--b-acc);left:50%;top:50%;transform:translate(-50%,-50%);opacity:.95;}
+  .whero .vis .bag{z-index:1;width:14cqw;height:20cqw;background:var(--b-paper);}
+  .whero .vis .bag span{background:var(--b-bg);color:var(--b-paper);}
+  .wfeat{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;}
+  .wfeat div{background:#fff;border:1px solid var(--b-line);border-radius:1.8cqw;padding:2.2cqw 2.4cqw;}
+  .wfeat b{display:block;font-size:2.1cqw;font-weight:800;color:var(--b-bg);}
+  .wfeat span{display:block;font-size:1.7cqw;color:var(--b-soft);margin-top:.6cqw;line-height:1.35;}
+  .spec{display:flex;flex-wrap:wrap;gap:6px;padding:10px 14px;border-top:1px solid #ECEAE5;}
+  .spec span{font-family:'JetBrains Mono',monospace;font-size:9.5px;padding:2px 8px;border-radius:999px;background:#E6E6FF;color:var(--blue);}
+  .spec span.g{background:#E3F2E7;color:#2C7540;}
+  @container (max-width:520px){
+    .whero{grid-template-columns:1fr;}
+    .whero .bh{font-size:10cqw;}
+    .whero small{font-size:2.8cqw;}
+    .whero p{font-size:3.6cqw;}
+    .whero .bt span,.wnav .ob{font-size:3.2cqw;padding:2cqw 4.4cqw;}
+    .whero .vis{height:46cqw;}
+    .wnav .lk{display:none;}
+    .wnav .lg{font-size:6.4cqw;}
+    .wfeat{grid-template-columns:1fr;}
+    .wfeat b{font-size:3.6cqw;}
+    .wfeat span{font-size:3cqw;}
+    .wfeat div{padding:3cqw 3.6cqw;border-radius:2.6cqw;}
+  }
+  /* second brand row */
+  .trio{display:grid;grid-template-columns:2.31fr 1fr .5625fr;gap:14px;align-items:start;}
+  .trio>div{min-width:0;}
+  .trio .em .in{border-radius:16px;}
+  .kitnote{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;}
+  .kitnote span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 10px;border-radius:999px;background:#fff;border:1px solid rgba(10,10,10,.1);color:var(--ink-soft);}
+  .kitnote span b{color:var(--ink);font-weight:700;}
+  /* ClickUp board */
+  .cu{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .cubar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .cubar b{font-size:14px;font-weight:800;}
+  .cubar .vw{display:flex;gap:6px;}
+  .cubar .vw span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 9px;border-radius:7px;color:var(--muted);border:1px solid #ECEAE5;}
+  .cubar .vw span.on{background:#7B68EE;color:#fff;border-color:#7B68EE;}
+  .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:14px;background:#F6F5F2;}
+  .col{min-width:0;}
+  .col .ch{display:flex;align-items:center;gap:7px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:9px;}
+  .col .ch i{width:9px;height:9px;border-radius:3px;flex:none;}
+  .col .ch em{font-style:normal;margin-left:auto;color:var(--muted);}
+  .tk{background:#fff;border:1px solid #E6E3DC;border-radius:10px;padding:10px 11px;margin-bottom:8px;}
+  .tk .bt{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:700;letter-spacing:.05em;padding:1px 7px;border-radius:999px;}
+  .bt.a{background:#FBE3D6;color:#9A3F10;}
+  .bt.b{background:#DDE6DA;color:#23392F;}
+  .bt.c{background:#E6E6FF;color:var(--blue);}
+  .tk b{display:block;font-size:12.5px;font-weight:700;line-height:1.3;margin-top:6px;}
+  .tk .mt{display:flex;justify-content:space-between;align-items:center;gap:6px;margin-top:8px;font-family:'JetBrains Mono',monospace;font-size:9.5px;color:var(--muted);}
+  .tk .mt .u{width:18px;height:18px;border-radius:50%;background:var(--ink);color:var(--cream);font-family:'Inter',sans-serif;font-weight:900;font-size:9px;display:flex;align-items:center;justify-content:center;flex:none;}
+  .tk .mt .u span{color:var(--yellow);}
+  .tk .cm{margin-top:7px;font-size:11px;color:var(--ink-soft);background:#FAF9F6;border-radius:6px;padding:5px 7px;line-height:1.35;}
+
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;line-height:1.15;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide b{color:var(--cream);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .note{margin-top:28px;font-size:15px;color:var(--muted);max-width:820px;}
+  .note b{color:var(--ink);font-weight:600;}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .close .cta{margin-top:40px;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .ask{grid-template-columns:1fr 1fr;}
+    .pains,.get,.yes,.tiers,.ms{grid-template-columns:1fr;}
+    .yes .wide{grid-column:auto;}
+    .tier.feat{transform:none;}
+    .tier .who{min-height:0;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+    .cols{grid-template-columns:1fr 1fr;}
+  }
+  @media(max-width:700px){
+    .trio{grid-template-columns:1.78fr 1fr;}
+    .trio>div:first-child{grid-column:1 / -1;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.ask>div{padding:26px;}
+    .tier{padding:28px 26px;}
+    .roinote{padding:28px;}
+    .topbar .pill.client{white-space:normal;text-align:center;}
+    .ask{grid-template-columns:1fr;}
+    .kgrid{grid-template-columns:1fr;}
+    .kgrid>div:nth-child(odd){border-right:0;}
+    .cols{gap:8px;padding:10px;}
+    .tk{padding:9px;}
+    .duo{gap:10px;}
+    .f2{display:none;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .tiers{grid-template-columns:repeat(3,1fr)!important;}
+    .pains,.yes{grid-template-columns:repeat(2,1fr)!important;}
+    .ms,.get{grid-template-columns:repeat(3,1fr)!important;}
+    .ask,.cols{grid-template-columns:repeat(4,1fr)!important;}
+    .samples{grid-template-columns:1.1fr 1fr!important;}
+    .trio{grid-template-columns:2.31fr 1fr .5625fr!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .tier.feat{transform:none;}
+    section{padding:34px 0;break-inside:avoid;}
+    .tier,.find,.roinote,.kit,.mail,.web,.cu,.get>div,.yes>div,.ask>div,.ms>div{break-inside:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+
+  /* CARRERA 14F MOCKUPS (all classes prefixed cr-) */
+  .cr-k{--cr-bg:#3A0F1E;--cr-road:#F0433A;--cr-line:#FFF4EA;--cr-r1:#FFF4EA;--cr-r2:#FFB3BF;--cr-acc:#FFC93C;--cr-paper:#FFF4EA;--cr-ink:#3A0F1E;}
+  .cr-kB{--cr-bg:#FFE1E4;--cr-road:#E0264F;--cr-line:#FFFFFF;--cr-r1:#2A1640;--cr-r2:#E0264F;--cr-acc:#2A1640;--cr-paper:#2A1640;--cr-ink:#FFE1E4;}
+  .cr-defs{position:absolute;width:0;height:0;overflow:hidden;}
+  .cr-t{font-family:'Inter',system-ui,sans-serif;font-weight:900;font-style:italic;letter-spacing:-.05em;line-height:.88;text-transform:uppercase;}
+  .cr-t em{font-style:inherit;color:var(--cr-road);}
+  .cr-in svg{display:block;}
+  /* poster */
+  .cr-poster{container-type:inline-size;max-width:470px;margin:0 auto;}
+  .cr-poster .cr-in{aspect-ratio:5/7;background:var(--cr-bg);color:var(--cr-paper);border-radius:14px;padding:7cqw;display:flex;flex-direction:column;overflow:hidden;position:relative;box-shadow:0 30px 60px -34px rgba(10,10,10,.5);}
+  .cr-top{display:flex;justify-content:space-between;gap:3cqw;font-family:'JetBrains Mono',monospace;font-size:2.5cqw;letter-spacing:.14em;text-transform:uppercase;color:var(--cr-r2);}
+  .cr-poster svg{width:72cqw;margin:3cqw auto 0;flex:none;}
+  .cr-poster .cr-t{font-size:11.5cqw;margin-top:auto;}
+  .cr-tag{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:6.4cqw;line-height:1;color:var(--cr-r2);margin-top:2cqw;}
+  .cr-foot{display:flex;justify-content:space-between;align-items:center;gap:3cqw;margin-top:4cqw;padding-top:3cqw;border-top:1px solid rgba(255,244,234,.25);font-size:2.6cqw;font-weight:700;}
+  .cr-foot .cr-btn{background:var(--cr-acc);color:var(--cr-ink);border-radius:99px;padding:1.4cqw 3.6cqw;font-weight:800;white-space:nowrap;}
+  /* runner bib */
+  .cr-bib{container-type:inline-size;min-width:0;}
+  .cr-bib .cr-in{aspect-ratio:6/5;background:#fff;color:var(--cr-bg);border-radius:10px;border:1px solid rgba(10,10,10,.12);position:relative;overflow:hidden;display:flex;flex-direction:column;}
+  .cr-bt{background:var(--cr-bg);color:var(--cr-paper);display:flex;align-items:center;gap:3cqw;padding:3cqw 9cqw;}
+  .cr-bt svg{width:11cqw;flex:none;}
+  .cr-bt .cr-t{font-size:5.4cqw;}
+  .cr-bt small{margin-left:auto;font-family:'JetBrains Mono',monospace;font-size:2.2cqw;letter-spacing:.12em;text-transform:uppercase;color:var(--cr-r2);text-align:right;}
+  .cr-num{flex:1;display:flex;align-items:center;justify-content:center;font-weight:900;font-style:italic;font-size:34cqw;letter-spacing:-.06em;line-height:1;}
+  .cr-bb{display:flex;justify-content:space-between;gap:3cqw;padding:2.6cqw 9cqw;background:var(--cr-road);color:#fff;font-weight:800;font-size:2.8cqw;text-transform:uppercase;letter-spacing:.06em;}
+  .cr-hole{position:absolute;width:3cqw;height:3cqw;border-radius:50%;background:var(--cream);border:1px solid rgba(10,10,10,.25);}
+  .cr-hole.cr-h1{top:2.6cqw;left:2.6cqw;} .cr-hole.cr-h2{top:2.6cqw;right:2.6cqw;}
+  .cr-hole.cr-h3{bottom:2.6cqw;left:2.6cqw;} .cr-hole.cr-h4{bottom:2.6cqw;right:2.6cqw;}
+  /* instagram post + story on a phone */
+  .cr-duo{display:grid;grid-template-columns:1.6fr 1fr;gap:14px;align-items:start;}
+  .cr-post{container-type:inline-size;min-width:0;}
+  .cr-post .cr-in{aspect-ratio:1;background:#F0433A;color:#FFF4EA;border-radius:14px;padding:7cqw;display:flex;flex-direction:column;overflow:hidden;position:relative;}
+  .cr-post small{font-family:'JetBrains Mono',monospace;font-size:3cqw;letter-spacing:.12em;text-transform:uppercase;position:relative;z-index:1;}
+  .cr-post .cr-t{font-size:11cqw;margin-top:4cqw;position:relative;z-index:1;}
+  .cr-post .cr-t em{color:#3A0F1E;}
+  .cr-post svg{position:absolute;width:64cqw;right:-9cqw;bottom:-7cqw;--cr-road:#3A0F1E;--cr-r2:#FFC93C;--cr-r1:#FFF4EA;--cr-acc:#FFC93C;}
+  .cr-post .cr-lk{margin-top:auto;font-size:5cqw;position:relative;z-index:1;}
+  .cr-phone{background:var(--ink);border-radius:24px;padding:6px;min-width:0;box-shadow:0 24px 44px -28px rgba(10,10,10,.5);}
+  .cr-story{container-type:inline-size;}
+  .cr-story .cr-in{aspect-ratio:9/16;background:var(--cr-bg);color:var(--cr-paper);border-radius:19px;padding:8cqw 7cqw;display:flex;flex-direction:column;align-items:center;text-align:center;overflow:hidden;position:relative;}
+  .cr-pr{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;width:100%;}
+  .cr-pr i{height:1.4cqw;border-radius:9px;background:rgba(255,255,255,.3);}
+  .cr-pr i.cr-on{background:var(--cr-paper);}
+  .cr-story small{font-family:'JetBrains Mono',monospace;font-size:4.2cqw;letter-spacing:.12em;text-transform:uppercase;color:var(--cr-r2);margin-top:7cqw;}
+  .cr-cd{font-weight:900;font-style:italic;font-size:44cqw;line-height:.9;letter-spacing:-.06em;color:var(--cr-road);margin-top:2cqw;}
+  .cr-story .cr-t{font-size:9cqw;}
+  .cr-story svg{width:50cqw;margin:auto;flex:none;}
+  .cr-sc{background:var(--cr-acc);color:var(--cr-ink);font-weight:800;font-size:5.6cqw;border-radius:99px;padding:2.6cqw 7cqw;white-space:nowrap;}
+  /* two concept thumbnails */
+  .cr-concepts{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start;}
+  .cr-th{container-type:inline-size;min-width:0;}
+  .cr-th .cr-in{aspect-ratio:4/3;background:var(--cr-bg);color:var(--cr-paper);border-radius:14px;padding:5cqw;display:flex;flex-direction:column;overflow:hidden;position:relative;}
+  .cr-th svg{margin:auto;flex:none;}
+  .cr-th .cr-sA{width:50cqw;}
+  .cr-th .cr-sB{width:62cqw;}
+  .cr-th .cr-t{font-size:6cqw;}
+  .cr-thc{margin-top:10px;font-size:13.5px;color:var(--ink-soft);line-height:1.45;}
+  .cr-thc b{color:var(--ink);font-weight:700;}
+  .close .pill{white-space:normal;text-align:center;max-width:100%;}
+  @media(max-width:600px){
+    .cr-duo,.cr-concepts{gap:10px;}
+    .cr-phone{border-radius:18px;padding:4px;}
+    .cr-story .cr-in{border-radius:14px;}
+    .cr-thc{font-size:12.5px;}
+  }
+  @media print{
+    .cr-poster,.cr-bib,.cr-duo,.cr-concepts,.cr-th{break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+<svg class="cr-defs" aria-hidden="true" focusable="false">
+  <defs>
+    <g id="cr-run" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="25" cy="6" r="5" fill="currentColor" stroke="none"/>
+      <path d="M23,14 L17,28" stroke-width="7"/>
+      <path d="M22,16 L30,22 L35,17"/>
+      <path d="M21,16 L12,18 L8,25"/>
+      <path d="M17,28 L27,34 L24,46"/>
+      <path d="M17,28 L9,35 L1,32"/>
+    </g>
+    <symbol id="cr-artA" viewBox="6 10 188 178">
+      <path d="M100,170 C40,125 20,95 20,65 C20,40 40,25 60,25 C78,25 92,35 100,52 C108,35 122,25 140,25 C160,25 180,40 180,65 C180,95 160,125 100,170 Z" fill="none" stroke-width="15" stroke-linejoin="round" style="stroke:var(--cr-road)"/>
+      <path d="M100,170 C40,125 20,95 20,65 C20,40 40,25 60,25 C78,25 92,35 100,52 C108,35 122,25 140,25 C160,25 180,40 180,65 C180,95 160,125 100,170 Z" fill="none" stroke-width="1.6" stroke-dasharray="6 7" style="stroke:var(--cr-line)"/>
+      <g stroke-width="3" stroke-linecap="round" style="stroke:var(--cr-r2)" opacity=".7">
+        <path d="M40,84 L54,84"/><path d="M36,96 L56,96"/><path d="M44,108 L56,108"/>
+      </g>
+      <use href="#cr-run" transform="translate(60,70) scale(1.05)" style="color:var(--cr-r2)"/>
+      <use href="#cr-run" transform="translate(97,70) scale(1.05)" style="color:var(--cr-r1)"/>
+      <circle cx="20" cy="65" r="4.5" style="fill:var(--cr-acc)"/>
+      <circle cx="180" cy="65" r="4.5" style="fill:var(--cr-acc)"/>
+      <circle cx="100" cy="52" r="4.5" style="fill:var(--cr-acc)"/>
+      <rect x="61" y="162" width="78" height="15" rx="7.5" style="fill:var(--cr-acc)"/>
+      <text x="100" y="172.6" text-anchor="middle" font-family="Inter,sans-serif" font-weight="900" font-size="7" textLength="66" lengthAdjust="spacingAndGlyphs" style="fill:var(--cr-ink)">SALIDA · META</text>
+    </symbol>
+    <symbol id="cr-artB" viewBox="0 0 200 150">
+      <path d="M12,143 L188,143" stroke-width="3" stroke-linecap="round" style="stroke:var(--cr-r1)" opacity=".35"/>
+      <path d="M25,18 L25,143 M175,18 L175,143" stroke-width="6" stroke-linecap="round" style="stroke:var(--cr-r1)"/>
+      <g transform="translate(0,-18)" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--cr-road)">
+        <path d="M25,75 C50,75 62,60 68,52 C74,36 92,36 100,52 C108,36 126,36 132,52 C138,60 150,75 175,75"/>
+        <path d="M68,52 C70,75 88,92 100,104 C112,92 130,75 132,52"/>
+      </g>
+      <use href="#cr-run" transform="translate(62,93)" style="color:var(--cr-r2)"/>
+      <use href="#cr-run" transform="translate(100,93)" style="color:var(--cr-r1)"/>
+    </symbol>
+  </defs>
+</svg>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Disponible para empezar esta semana</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Propuesta para Roberto Echavarri · Diseño conceptual para carrera atlética del 14 de febrero</span>
+    <h1>Romántica, sí.<br>Cursi, no.<br>Dale a tu carrera un <span class="serif blue">arte clave</span>,<br>que <span class="serif coral">se reconozca en todo</span>.</h1>
+    <p class="subhead">Hola Roberto. Buscas un ilustrador para <strong>el diseño y concepto visual</strong> de una carrera atlética con temática del 14 de febrero, con un <strong>diseño final listo para la comunicación del evento</strong>. Mi propuesta: dos conceptos ilustrados para que elijas, un arte clave que se siente romántico y deportivo a la vez, y ese mismo arte <strong>ya adaptado a póster, Instagram y número de corredor</strong>, a tiempo para las semanas en que la gente se inscribe.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">Ver los bocetos del arte</a>
+      <a class="pill ghost" href="#invest">Ver las tres opciones</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">2</div><div class="l">conceptos ilustrados para elegir, antes de terminar ninguno</div></div>
+    <div class="stat"><div class="n">1</div><div class="l">arte clave para todo el evento, con su logotipo de carrera</div></div>
+    <div class="stat"><div class="n">4</div><div class="l">adaptaciones listas: póster, post, historia y número de corredor</div></div>
+    <div class="stat"><div class="n">10 días</div><div class="l">hábiles de inicio a entrega en la opción recomendada</div></div>
+  </div>
+
+  <div class="ask">
+    <div><div class="k">Pediste · Concepto visual ilustrado</div><b>Dos conceptos para elegir</b><p>Dos direcciones ilustradas distintas, cada una con su idea, su paleta y su tipografía. Eliges una y esa se termina.</p></div>
+    <div><div class="k">Pediste · Diseño final</div><b>Un arte clave en vector</b><p>La ilustración final, limpia y escalable, con el logotipo de la carrera integrado. Sirve igual en un cartel grande que en una foto de perfil.</p></div>
+    <div><div class="k">Pediste · Listo para la comunicación</div><b>Ya adaptado a cada formato</b><p>Póster, post de Instagram, historia y número de corredor, con archivos para imprenta y para web. Sin ajustes pendientes de tu lado.</p></div>
+    <div class="straight"><div class="k">Lo digo claro</div><b>Ilustración digital, asistida por IA</b><p>Tu publicación incluye el campo AI-assisted. Así trabajo: exploro las primeras ideas con IA y después redibujo y afino a mano en vector. No he producido materiales impresos de carrera, así que ajusto medidas y sangrado a la ficha de tu imprenta.</p></div>
+  </div>
+
+  <div class="divider"><span>CONCEPTO · ARTE CLAVE · PÓSTER · REDES · NÚMERO</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Tu problema</span>
+    <h2>Un tema que todos conocen y <span class="serif coral">pocos resuelven bien</span>.</h2>
+    <div class="quote">
+      <p>"Busco un ilustrador para crear el diseño y concepto visual de una carrera atlética con temática del 14 de febrero."</p>
+      <span>Tu publicación en Behance</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Problema 01</div>
+        <h3>El 14 de febrero se vuelve cursi muy rápido</h3>
+        <p>Pides una propuesta ilustrada "adecuada para comunicar el evento y su temática romántica". El riesgo es conocido: corazones genéricos, rosa por todas partes, y el deporte desaparece. Parece una tarjeta, no una carrera.</p>
+        <div class="cost">Lo que cuesta hoy: <b>un arte que no se distingue</b> de cualquier promoción de San Valentín, y corredores que no lo sienten suyo.</div>
+      </div>
+      <div class="find">
+        <div class="k">Problema 02</div>
+        <h3>La carrera necesita una sola imagen en todas partes</h3>
+        <p>Quieres un "diseño final listo para aplicarse a la comunicación del evento". Esa comunicación vive en muchos sitios: cartel, redes, número de corredor. Si cada pieza se ve distinta, el evento no se reconoce.</p>
+        <div class="cost">Lo que cuesta hoy: <b>piezas que no parecen del mismo evento</b>, y menos recuerdo cada vez que alguien las ve.</div>
+      </div>
+      <div class="find">
+        <div class="k">Problema 03</div>
+        <h3>El calendario no se mueve</h3>
+        <p>"La temática central del evento es el 14 de febrero." La fecha está fija y la gente se inscribe en las semanas previas. Un arte que llega tarde ya no ayuda a llenar la carrera.</p>
+        <div class="cost">Lo que cuesta hoy: <b>semanas de inscripción sin imagen</b> con la que anunciar el evento.</div>
+      </div>
+      <div class="find">
+        <div class="k">Problema 04</div>
+        <h3>Un arte sin adaptaciones es trabajo a medias</h3>
+        <p>Tu lista de entregables termina en "listo para aplicarse". Una ilustración en un solo tamaño no lo está: alguien tiene que recortarla para la historia, el post y el número, y casi siempre ese alguien eres tú.</p>
+        <div class="cost">Lo que cuesta hoy: <b>tus horas ajustando tamaños</b>, y recortes que cortan la ilustración donde no deben.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · La solución</span>
+    <h2>Un problema, <span class="serif blue">una respuesta</span>, sin extras.</h2>
+    <div class="fix">
+      <div class="frow h"><div>Lo que duele</div><div></div><div>Lo que lo resuelve</div></div>
+      <div class="frow"><div class="p">Se vuelve cursi y pierde el deporte<small>Problema 01</small></div><div class="ar">→</div><div class="s"><b>El romance sale de la carrera misma.</b> La idea nace de cosas de corredor: una ruta que dibuja un corazón, una cinta de meta que se anuda, dos personas que corren al mismo paso. Tipografía deportiva, color con fuerza, cero corazones de relleno.</div></div>
+      <div class="frow"><div class="p">Cada pieza se ve distinta<small>Problema 02</small></div><div class="ar">→</div><div class="s"><b>Un arte clave y un logotipo de carrera.</b> Una ilustración principal, una paleta y una tipografía. Todo lo demás se arma con esas tres cosas, así el póster, el post y el número se reconocen como el mismo evento.</div></div>
+      <div class="frow"><div class="p">La fecha no espera<small>Problema 03</small></div><div class="ar">→</div><div class="s"><b>Diez días hábiles, en tres pasos.</b> Conceptos en tres días, arte final en una semana, adaptaciones al cierre. Además, tres plantillas de cuenta regresiva para las semanas previas.</div></div>
+      <div class="frow"><div class="p">Te toca adaptar todo a ti<small>Problema 04</small></div><div class="ar">→</div><div class="s"><b>Las adaptaciones vienen incluidas.</b> Póster, post de Instagram, historia y número de corredor, cada uno compuesto para su formato, con archivos para imprenta y para web.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>UN ARTE · TODAS LAS PIEZAS</span></div>
+
+  <section id="result">
+    <span class="label">04 · El resultado final</span>
+    <h2>Así se ve un arte clave, <span class="serif blue">ya aplicado</span>.</h2>
+    <p class="lede">Lo de abajo son <strong>bocetos hechos para esta propuesta</strong>, no el arte final. "Tu carrera 14F" es un <strong>nombre provisional</strong>: tu publicación no da el nombre, la ciudad ni la distancia, así que no los inventé. Los datos entre corchetes se llenan con los tuyos.</p>
+
+    <div class="samples cr-k">
+      <div>
+        <div class="mockcap">Póster · concepto A · la ruta dibuja el corazón</div>
+        <div class="cr-poster"><div class="cr-in">
+          <div class="cr-top"><span>[Ciudad]</span><span>[Distancia] · [Fecha]</span></div>
+          <svg viewBox="6 10 188 178" role="img" aria-label="Dos corredores dentro de una ruta con forma de corazón"><use href="#cr-artA"/></svg>
+          <div class="cr-t">Tu carrera <em>14F</em></div>
+          <div class="cr-tag">Corre con quien quieres.</div>
+          <div class="cr-foot"><span>Inscripciones: [tu enlace]</span><span class="cr-btn">Inscríbete</span></div>
+        </div></div>
+      </div>
+
+      <div class="stack">
+        <div>
+          <div class="mockcap">Número de corredor · mismo arte</div>
+          <div class="cr-bib"><div class="cr-in">
+            <i class="cr-hole cr-h1"></i><i class="cr-hole cr-h2"></i><i class="cr-hole cr-h3"></i><i class="cr-hole cr-h4"></i>
+            <div class="cr-bt"><svg viewBox="6 10 188 178" aria-hidden="true"><use href="#cr-artA"/></svg><span class="cr-t">Tu carrera <em>14F</em></span><small>[Ciudad]<br>[Fecha]</small></div>
+            <div class="cr-num">1402</div>
+            <div class="cr-bb"><span>[Nombre]</span><span>[Distancia]</span></div>
+          </div></div>
+        </div>
+        <div>
+          <div class="mockcap">Post de Instagram 1:1 e historia 9:16</div>
+          <div class="cr-duo">
+            <div class="cr-post"><div class="cr-in">
+              <small>Inscripciones abiertas</small>
+              <div class="cr-t">Corre con<br>quien<br><em>quieres.</em></div>
+              <svg viewBox="6 10 188 178" aria-hidden="true"><use href="#cr-artA"/></svg>
+              <div class="cr-t cr-lk">Tu carrera 14F</div>
+            </div></div>
+            <div class="cr-phone"><div class="cr-story"><div class="cr-in">
+              <div class="cr-pr"><i class="cr-on"></i><i></i><i></i></div>
+              <small>Cuenta regresiva</small>
+              <div class="cr-cd">21</div>
+              <div class="cr-t">días para<br>la salida</div>
+              <svg viewBox="6 10 188 178" aria-hidden="true"><use href="#cr-artA"/></svg>
+              <span class="cr-sc">Inscríbete</span>
+            </div></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="full">
+        <div class="mockcap">Paso 1 · dos conceptos, uno al lado del otro</div>
+        <div class="cr-concepts">
+          <div class="cr-th">
+            <div class="cr-in"><svg class="cr-sA" viewBox="6 10 188 178" role="img" aria-label="Concepto A: ruta con forma de corazón"><use href="#cr-artA"/></svg><div class="cr-t">Tu carrera <em>14F</em></div></div>
+            <p class="cr-thc"><b>Concepto A · La ruta.</b> El recorrido dibuja un corazón y dos corredores lo cruzan juntos. Vino, coral y amarillo.</p>
+          </div>
+          <div class="cr-th cr-kB">
+            <div class="cr-in"><svg class="cr-sB" viewBox="0 0 200 150" role="img" aria-label="Concepto B: cinta de meta anudada en forma de corazón"><use href="#cr-artB"/></svg><div class="cr-t">Tu carrera <em>14F</em></div></div>
+            <p class="cr-thc"><b>Concepto B · La meta.</b> La cinta de llegada se anuda en un corazón y se cruza en pareja. Rosa claro, carmín y azul noche.</p>
+          </div>
+        </div>
+        <div class="kitnote"><span><b>Mismo arte:</b> póster, post, historia y número</span><span><b>Logotipo:</b> nombre de la carrera + símbolo</span><span><b>Provisional:</b> nombre, ciudad, distancia y fecha</span></div>
+      </div>
+    </div>
+
+    <div class="roi">
+      <div class="rrow h"><div>Qué cambia</div><div>Sin arte clave</div><div>Con esta propuesta</div></div>
+      <div class="rrow"><div class="m">El tono del arte<small>Romántico y deportivo a la vez</small></div><div class="rv was">Corazones</div><div class="rv now">Carrera<span>EL ROMANCE SALE DE LA RUTA Y LA META</span></div></div>
+      <div class="rrow"><div class="m">Póster, redes y número<small>Lo que ve el corredor</small></div><div class="rv was">Cada uno distinto</div><div class="rv now">Un solo arte<span>MISMA ILUSTRACIÓN, PALETA Y LETRA</span></div></div>
+      <div class="rrow"><div class="m">Elegir la dirección<small>Antes de terminar nada</small></div><div class="rv was">1 opción</div><div class="rv now">2 conceptos<span>ELIGES Y ESE SE TERMINA</span></div></div>
+      <div class="rrow"><div class="m">Adaptar a cada formato<small>Póster, post, historia, número</small></div><div class="rv was">Lo haces tú</div><div class="rv now">Ya entregado<span>CADA PIEZA COMPUESTA PARA SU TAMAÑO</span></div></div>
+      <div class="rrow"><div class="m">Archivos<small>Lo que recibes al cierre</small></div><div class="rv was">Una imagen</div><div class="rv now">Imprenta + web<span>VECTOR EDITABLE, PDF Y PNG</span></div></div>
+      <div class="rrow"><div class="m">Semanas previas<small>Mientras la gente se inscribe</small></div><div class="rv was">Sin material</div><div class="rv now">3 historias<span>CUENTA REGRESIVA, INCLUIDA</span></div></div>
+    </div>
+    <div class="roinote">
+      <div class="k">Las cuentas contra tu propio presupuesto</div>
+      <p>Publicaste <b>US$250 a 500</b>. La opción recomendada es de <b>$450</b>, dentro de ese rango, y cubre tus dos entregables completos: <b>el concepto visual ilustrado y el diseño final listo para la comunicación</b>, con logotipo, póster, post, historia y número de corredor. Haz la cuenta con tu cuota de inscripción: divide 450 entre lo que cobra la carrera por corredor y sabrás cuántas inscripciones cubren todo el arte.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">Recibes 01</div><b>Un concepto con idea propia</b><p>Una ilustración que solo puede ser de una carrera del 14 de febrero, no una tarjeta con un corredor pegado encima.</p></div>
+      <div><div class="k">Recibes 02</div><b>Un arte que se reconoce</b><p>La misma imagen en el cartel, en Instagram y en el pecho de cada corredor el día de la carrera.</p></div>
+      <div><div class="k">Recibes 03</div><b>Archivos listos para usar</b><p>Vector editable, PDF para imprenta y PNG para web, ordenados por pieza y con nombres claros.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · Cómo se trabaja</span>
+    <h2>Tres pasos, <span class="serif blue">diez días</span> hábiles.</h2>
+    <p class="lede">Para empezar necesito cuatro datos: <strong>nombre de la carrera, ciudad, distancia y fecha</strong>. Si arrancamos esta semana, el arte queda entregado <strong>antes de que termine diciembre</strong>.</p>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Días 1 a 3 · dos conceptos ilustrados</h3>
+        <p>Leo tus datos y cualquier referencia que tengas, y te presento dos direcciones distintas para elegir.</p>
+        <ul>
+          <li><b>Dos conceptos ilustrados</b>, cada uno con su idea, paleta y tipografía</li>
+          <li><b>Vista rápida en póster</b> de cada uno, para juzgarlos en uso real</li>
+          <li><b>Tú eliges uno</b>, o pides mezclar lo mejor de los dos</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Días 4 a 7 · arte clave final y logotipo</h3>
+        <p>El concepto elegido se redibuja en vector y se termina con todo el detalle.</p>
+        <ul>
+          <li><b>Arte clave final</b>, limpio y escalable</li>
+          <li><b>Logotipo de la carrera</b>: nombre más símbolo, en versión horizontal y compacta</li>
+          <li><b>Primera ronda de revisión</b> sobre el arte terminado</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>Días 8 a 10 · adaptaciones y archivos</h3>
+        <p>El arte se compone para cada formato y se exporta para imprenta y para web.</p>
+        <ul>
+          <li><b>Póster, post de Instagram, historia y número de corredor</b></li>
+          <li><b>Segunda ronda de revisión</b> sobre las piezas adaptadas</li>
+          <li><b>Archivos finales</b>: vector editable, PDF para imprenta y PNG para web</li>
+          <li><b>Tres plantillas de cuenta regresiva</b> para historias, incluidas</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>CONCEPTOS · ARTE FINAL · ADAPTACIONES</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Por qué es un sí fácil</span>
+    <h2>Poco riesgo por <span class="serif blue">diseño</span>, no por promesa.</h2>
+    <div class="yes">
+      <div><div class="k">Las cuentas</div><b>Todo el encargo, dentro de tu rango</b><p>Por $450 recibes el concepto, el arte final, el logotipo y cuatro adaptaciones. No hace falta contratar a otra persona para ajustar tamaños después.</p></div>
+      <div><div class="k">Lo que te quedas</div><b>Los archivos fuente son tuyos</b><p>El vector editable y todas las piezas finales se entregan completos. Puedes usarlos en toda la comunicación del evento y ajustarlos tú o tu imprenta.</p></div>
+      <div><div class="k">La regla de salida</div><b>El primer paso es la prueba</b><p>La primera mitad cubre solo los dos conceptos. Si ninguno funciona para tu carrera, paramos ahí: te quedas con los conceptos entregados y la segunda mitad no se libera.</p></div>
+      <div><div class="k">Prueba real</div><b>47 proyectos en Behance</b><p>Trabajo de marca y piezas visuales en behance.net/emeraldjnr. También construí y opero Cashout, una plataforma inmobiliaria con IA en Singapur. Esta página usa mi propio sistema de marca.</p></div>
+      <div class="wide"><div class="k">Incluido en la opción recomendada</div><b>Tres plantillas de cuenta regresiva para historias</b><p>Tres historias de Instagram con el arte de tu carrera, pensadas para las semanas previas: cambias el número de días y publicas. Sin costo adicional, y son tuyas aunque no hagamos nada más después.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Inversión</span>
+    <h2>Tres formas de hacerlo. <span class="serif coral">La mayoría elige la del medio.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Opción 01</div>
+        <h3>Básico</h3>
+        <div class="who">Un concepto, el arte final y el póster. Lo mínimo para anunciar la carrera.</div>
+        <div class="amt">$225</div>
+        <div class="cur">USD · precio fijo</div>
+        <ul>
+          <li>1 concepto ilustrado</li>
+          <li>Arte clave final</li>
+          <li>1 adaptación a póster</li>
+          <li class="no">Segundo concepto para elegir</li>
+          <li class="no">Logotipo de la carrera</li>
+          <li class="no">Post e historia de Instagram</li>
+          <li class="no">Número de corredor</li>
+          <li class="no">Plantillas de cuenta regresiva</li>
+        </ul>
+        <a class="btn" href="#next">Elegir Básico</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Opción 02 · Recomendado</div>
+        <h3>Recomendado</h3>
+        <div class="who">Tus dos entregables completos: concepto y diseño final listo para la comunicación.</div>
+        <div class="amt">$450</div>
+        <div class="cur">USD · precio fijo · en dos partes</div>
+        <ul>
+          <li>2 conceptos ilustrados para elegir</li>
+          <li>Arte clave final</li>
+          <li>Logotipo de la carrera</li>
+          <li>Póster</li>
+          <li>Post e historia de Instagram</li>
+          <li>Diseño del número de corredor</li>
+          <li>Archivos para imprenta y para web</li>
+          <li>2 rondas de revisión</li>
+          <li>3 plantillas de cuenta regresiva para historias, sin costo</li>
+        </ul>
+        <a class="btn" href="#next">Elegir Recomendado</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Opción 03</div>
+        <h3>Premium</h3>
+        <div class="who">El evento completo, de la salida a la meta, con el mismo arte.</div>
+        <div class="amt">$850</div>
+        <div class="cur">USD · precio fijo</div>
+        <ul>
+          <li>Todo lo de Recomendado</li>
+          <li>Diseño de la cara de la medalla</li>
+          <li>Camiseta de finalista</li>
+          <li>Lona para el arco de salida y meta</li>
+          <li>Certificado de finalista</li>
+          <li>6 plantillas adicionales para redes</li>
+        </ul>
+        <a class="btn" href="#next">Elegir Premium</a>
+      </div>
+    </div>
+    <p class="note">Todos los diseños se entregan como archivos digitales listos para tu imprenta o proveedor. <b>La opción recomendada se libera en dos partes</b>, cada una ligada a una entrega:</p>
+    <div class="ms">
+      <div><div class="k">PARTE 1 · $225 · AL INICIO</div><b>Dos conceptos ilustrados</b><p>Días 1 a 3. Dos direcciones para elegir, cada una vista en un póster.</p></div>
+      <div><div class="k">PARTE 2 · $225 · A LA ENTREGA</div><b>Arte final y adaptaciones</b><p>Días 4 a 10. Arte clave, logotipo, póster, post, historia, número de corredor y archivos.</p></div>
+      <div><div class="k">INCLUIDO · $0</div><b>Tres historias de cuenta regresiva</b><p>Se entregan con los archivos finales, listas para las semanas previas a la carrera.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Siguiente paso</span>
+    <h2>Dime el nombre de <span class="serif" style="color:var(--yellow)">tu carrera</span>.</h2>
+    <p>Responde en Behance con la opción que eliges y cuatro datos: <b>nombre, ciudad, distancia y fecha</b>. Con eso empiezo, y en tres días hábiles tienes los dos conceptos ilustrados para elegir.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/586283/Diseno-Conceptual-Para-Carrera-Atltica-Tematica-Del-14-De-Febrero" target="_blank" rel="noopener" title="Reply on Behance">Responder en Behance</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Válida 14 días · Todos los importes en USD · Actualizado el 9 de diciembre de 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>
