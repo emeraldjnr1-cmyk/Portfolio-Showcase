@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Studio E · Editorial Reels proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+
+  /* END RESULT MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .samples .full{grid-column:1 / -1;}
+
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  .yes .wide b{color:var(--cream);}
+  .wrow .s{font-size:15px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+    .rq{grid-template-columns:1fr;}
+    .rq .doc{max-width:320px;}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .pains,.get,.yes,.proof,.report{grid-template-columns:1fr;}
+    .yes .wide,.pf.main{grid-column:auto;}
+    .pf .cols{grid-template-columns:1fr;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h,.prow.h,.mrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+    .prow{grid-template-columns:1fr;gap:6px;}
+    .mrow{grid-template-columns:1fr;gap:6px;}
+    .wrow{grid-template-columns:44px 1fr;gap:6px 16px;}
+    .wrow .s{grid-column:2;}
+    .rq .sig{grid-template-columns:1fr;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.pf{padding:26px;}
+    .roinote,.report{padding:28px;}
+    .erow{grid-template-columns:28px 1fr 60px;gap:12px;}
+    .erow .usd{display:none;}
+    .erow.h .usd-h{display:none;}
+    .rq{padding:18px;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .pains,.yes,.proof{grid-template-columns:repeat(2,1fr)!important;}
+    .get{grid-template-columns:repeat(3,1fr)!important;}
+    .samples{grid-template-columns:1.1fr 1fr!important;}
+    .rq{grid-template-columns:230px 1fr!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h,.prow.h,.mrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .report{grid-template-columns:1fr 1.3fr!important;}
+    section{padding:34px 0;}
+    .find,.roinote,.sl,.wd,.rq,.get>div,.yes>div,.pf,.sys,.frow,.rrow,.prow,.erow,.mrow,.wrow,.report,.close,.quote{break-inside:avoid;}
+    h2,.sub h3,.label{break-after:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  @media(max-width:900px){.tiers,.ms{grid-template-columns:1fr;}.tier.feat{transform:none;}.tier .who{min-height:0;}}
+  @media(max-width:600px){.tier{padding:28px 26px;}}
+  @media print{.tiers,.ms{grid-template-columns:repeat(3,1fr)!important;}.tier.feat{transform:none;}.tier,.ms>div{break-inside:avoid;}}
+  .ms div div{border-top:0;padding-top:0;}
+  .ask .straight div{color:var(--yellow);}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+  @media(max-width:900px){.ask{grid-template-columns:1fr 1fr;}}
+  @media(max-width:600px){.ask{grid-template-columns:1fr;}.ask div{padding:22px;}}
+  @media print{.ask{grid-template-columns:repeat(4,1fr)!important;}.ask div{break-inside:avoid;}}
+  .ask div div{background:none;padding:0;border-radius:0;}
+
+
+  /* ===== Studio E mockups ===== */
+  :root{--s1:#0B0705;--s2:#E9B25A;--s3:#7A2E22;--s4:#EFE3CC;--s5:#2C3A30;}
+  .note{max-width:820px;margin-top:44px;font-size:15.5px;color:var(--ink-soft);}
+  .note b{color:var(--ink);font-weight:700;}
+  .samples{grid-template-columns:1fr;}
+  .reels{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:860px;}
+  .rl{min-width:0;}
+  .fr{position:relative;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:var(--s1);container-type:inline-size;box-shadow:0 30px 60px -30px rgba(10,10,10,.55);border:5px solid var(--ink);}
+  .fr svg{position:absolute;inset:0;width:100%;height:100%;display:block;}
+  .fr .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,7,5,.5) 0%,rgba(11,7,5,0) 30%,rgba(11,7,5,0) 55%,rgba(11,7,5,.82) 100%);}
+  .fr .ts{position:absolute;left:6cqw;top:5cqw;font-family:'JetBrains Mono',monospace;font-size:3.6cqw;color:rgba(239,227,204,.8);letter-spacing:.06em;}
+  .fr .tc{position:absolute;left:8cqw;right:8cqw;top:30%;text-align:center;color:var(--s4);}
+  .fr .tc small{display:block;font-family:'JetBrains Mono',monospace;font-size:3.3cqw;letter-spacing:.32em;text-transform:uppercase;color:var(--s2);}
+  .fr .tc i{display:block;height:1px;background:rgba(233,178,90,.75);margin:3.4cqw auto;width:46%;box-shadow:0 3px 0 -1px rgba(233,178,90,.4);}
+  .fr .tc b{display:block;font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:15cqw;line-height:.95;letter-spacing:-.01em;}
+  .fr .tc b em{font-style:italic;color:var(--s2);}
+  .fr .tc span{display:block;font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:5.6cqw;margin-top:1cqw;color:rgba(239,227,204,.85);}
+  .fr .ui{position:absolute;right:5cqw;bottom:22%;display:grid;gap:4cqw;}
+  .fr .ui i{width:6.5cqw;height:6.5cqw;border-radius:50%;background:rgba(239,227,204,.5);display:block;}
+  .fr .cap{position:absolute;left:7cqw;right:20cqw;bottom:6cqw;font-size:4.1cqw;line-height:1.35;color:rgba(239,227,204,.92);font-weight:600;}
+  .fr .cap u{display:block;text-decoration:none;font-family:'JetBrains Mono',monospace;font-weight:400;font-size:3.1cqw;color:rgba(239,227,204,.6);margin-top:1.4cqw;letter-spacing:.04em;}
+  .phcap{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);text-align:center;margin-top:14px;letter-spacing:.04em;line-height:1.5;}
+  /* Grade before and after */
+  .two{display:grid;grid-template-columns:1.05fr 1fr;gap:28px;align-items:start;}
+  .two>div{min-width:0;}
+  .gr{background:var(--ink);color:var(--cream);border-radius:22px;padding:22px;}
+  .gr .pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+  .gr .fr{border-radius:14px;border:0;box-shadow:none;}
+  .gr .raw svg{filter:saturate(.3) brightness(1.9) contrast(.5);}
+  .gr .raw .veil{position:absolute;inset:0;background:rgba(96,112,88,.34);}
+  .gr .tagl{position:absolute;left:5cqw;top:5cqw;font-family:'JetBrains Mono',monospace;font-size:4.4cqw;font-weight:700;letter-spacing:.08em;padding:1.2cqw 3cqw;border-radius:99px;background:rgba(239,227,204,.9);color:var(--ink);}
+  .gr .graded .tagl{background:var(--s2);}
+  .gr .rows{margin-top:18px;display:grid;gap:8px;}
+  .gr .rows div{display:grid;grid-template-columns:92px 1fr 1fr;gap:10px;font-size:12.5px;line-height:1.4;color:rgba(232,229,222,.6);padding-top:8px;border-top:1px solid rgba(232,229,222,.14);}
+  .gr .rows div b{font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--yellow);padding-top:2px;}
+  .gr .rows div span:last-child{color:var(--cream);}
+  .gr .lut{margin-top:16px;display:flex;gap:8px;flex-wrap:wrap;}
+  .gr .lut span{font-family:'JetBrains Mono',monospace;font-size:10.5px;padding:4px 10px;border-radius:999px;background:rgba(232,229,222,.12);color:rgba(232,229,222,.85);}
+  .gr .lut span.y{background:var(--yellow);color:var(--ink);font-weight:700;}
+  /* Monthly calendar */
+  .cal{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .cal .bar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .cal .bar b{font-size:14.5px;font-weight:800;}
+  .cal .bar small{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .cal .row{display:grid;grid-template-columns:58px 1fr auto;gap:14px;align-items:center;padding:13px 18px;border-bottom:1px solid #F0EEE9;}
+  .cal .wkn{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;line-height:1.3;}
+  .cal .wkn b{display:block;font-family:'Inter',sans-serif;font-size:22px;font-weight:900;letter-spacing:-.04em;color:var(--ink);}
+  .cal .what{min-width:0;}
+  .cal .what b{display:block;font-size:13.5px;font-weight:700;line-height:1.3;}
+  .cal .what span{display:block;font-size:12px;color:var(--muted);line-height:1.4;}
+  .cal .th{display:flex;gap:5px;}
+  .cal .th i{display:block;width:20px;height:34px;border-radius:4px;background:linear-gradient(180deg,#3A2416,var(--s1));border-bottom:3px solid var(--s2);}
+  .cal .mid{padding:9px 18px;background:#FCF1CF;font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.06em;color:#6E5405;border-bottom:1px solid #F0EEE9;}
+  .cal .ft{padding:13px 18px;background:#FAF9F6;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);line-height:1.5;}
+  .tiers + .note{margin-top:44px;}
+  h2 + .sys{margin-top:40px;}
+  .close .cta{margin-top:40px;}
+  .close .pill{white-space:normal;text-align:center;max-width:100%;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+    .two{grid-template-columns:1fr;}
+  }
+  @media(max-width:600px){
+    .f2{display:none;}
+    .reels{gap:8px;}
+    .fr{border-width:3px;border-radius:12px;}
+    .gr{padding:16px;}
+    .gr .rows div{grid-template-columns:1fr 1fr;}
+    .gr .rows div b{grid-column:1 / -1;}
+    .cal .row{grid-template-columns:44px 1fr;padding:12px 14px;gap:10px;}
+    .cal .th{display:none;}
+    .cal .bar,.cal .ft,.cal .mid{padding-left:14px;padding-right:14px;}
+    .topbar .pill.client{white-space:normal;text-align:left;}
+  }
+  @media print{
+    .samples{grid-template-columns:1fr!important;}
+    .reels{grid-template-columns:repeat(3,1fr)!important;max-width:700px;}
+    .two{grid-template-columns:1.05fr 1fr!important;}
+    .fr,.gr,.cal,.rl,.note{break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFD48A" stop-opacity=".95"/><stop offset=".35" stop-color="#E9963A" stop-opacity=".45"/><stop offset="1" stop-color="#E9963A" stop-opacity="0"/></radialGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5A3218"/><stop offset="1" stop-color="#1A0D07"/></linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F0B25A"/><stop offset="1" stop-color="#B7601F"/></linearGradient>
+    <pattern id="brick" width="18" height="10" patternUnits="userSpaceOnUse"><rect width="18" height="10" fill="#2A120C"/><rect x=".6" y=".6" width="16.8" height="3.9" fill="#4A2015"/><rect x="-8.4" y="5.6" width="16.8" height="3.9" fill="#431C12"/><rect x="9.6" y="5.6" width="16.8" height="3.9" fill="#522418"/></pattern>
+    <linearGradient id="fall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B0705" stop-opacity=".15"/><stop offset="1" stop-color="#0B0705" stop-opacity=".8"/></linearGradient>
+  </defs>
+  <symbol id="sc-bar" viewBox="0 0 90 160">
+    <rect width="90" height="160" fill="#0B0705"/>
+    <rect width="90" height="96" fill="url(#brick)" opacity=".55"/>
+    <rect x="6" y="34" width="78" height="1.6" fill="#5A3218"/><rect x="6" y="58" width="78" height="1.6" fill="#5A3218"/>
+    <g fill="#7A4A1E" opacity=".9"><rect x="10" y="20" width="5" height="14" rx="1"/><rect x="11.5" y="15" width="2" height="6"/><rect x="19" y="23" width="6" height="11" rx="1"/><rect x="21" y="18" width="2" height="6"/><rect x="30" y="19" width="4.5" height="15" rx="1"/><rect x="31.2" y="14" width="2" height="6"/><rect x="40" y="24" width="6" height="10" rx="2"/><rect x="42" y="19" width="2" height="6"/><rect x="52" y="20" width="5" height="14" rx="1"/><rect x="53.5" y="15" width="2" height="6"/><rect x="62" y="22" width="6" height="12" rx="1"/><rect x="64" y="17" width="2" height="6"/><rect x="73" y="19" width="5" height="15" rx="1"/><rect x="74.5" y="14" width="2" height="6"/></g>
+    <g fill="#4E6B4A" opacity=".75"><rect x="12" y="45" width="5" height="13" rx="1"/><rect x="13.5" y="40" width="2" height="6"/><rect x="36" y="46" width="5" height="12" rx="1"/><rect x="37.5" y="41" width="2" height="6"/><rect x="68" y="44" width="5" height="14" rx="1"/><rect x="69.5" y="39" width="2" height="6"/></g>
+    <g fill="#8A5524" opacity=".8"><rect x="24" y="47" width="6" height="11" rx="2"/><rect x="26" y="42" width="2" height="6"/><rect x="50" y="45" width="5" height="13" rx="1"/><rect x="51.5" y="40" width="2" height="6"/></g>
+    <path d="M0 104 L90 96 L90 160 L0 160 Z" fill="url(#wood)"/>
+    <path d="M0 104 L90 96 L90 99 L0 107 Z" fill="#8A5A2A" opacity=".8"/>
+    <circle cx="22" cy="92" r="26" fill="url(#glow)"/><circle cx="58" cy="88" r="22" fill="url(#glow)"/><circle cx="80" cy="86" r="14" fill="url(#glow)" opacity=".8"/>
+    <rect x="20.4" y="93" width="3.2" height="10" fill="#EFE3CC"/><ellipse cx="22" cy="90.5" rx="1.5" ry="3" fill="#FFE2A6"/>
+    <rect x="56.6" y="90" width="2.8" height="8.6" fill="#EFE3CC"/><ellipse cx="58" cy="87.8" rx="1.3" ry="2.6" fill="#FFE2A6"/>
+    <rect x="79.1" y="88" width="2" height="7" fill="#EFE3CC"/><ellipse cx="80.1" cy="86.2" rx="1" ry="2" fill="#FFE2A6"/>
+    <path d="M36 100 h10 l-3.4 6.4 v6.6 h3 v1.2 h-9.2 v-1.2 h3 v-6.6 Z" fill="#E9B25A" opacity=".55"/>
+    <rect width="90" height="160" fill="url(#fall)"/>
+  </symbol>
+  <symbol id="sc-door" viewBox="0 0 90 160">
+    <rect width="90" height="160" fill="url(#brick)"/>
+    <rect width="90" height="160" fill="#0B0705" opacity=".38"/>
+    <circle cx="45" cy="26" r="34" fill="url(#glow)" opacity=".9"/>
+    <rect x="42.6" y="14" width="4.8" height="9" rx="1" fill="#C98B3A"/><ellipse cx="45" cy="26" rx="4.4" ry="5.2" fill="#FFE2A6"/>
+    <path d="M22 150 V64 a23 23 0 0 1 46 0 V150 Z" fill="#14100C"/>
+    <path d="M25 150 V65 a20 20 0 0 1 40 0 V150 Z" fill="#233228"/>
+    <path d="M29 62 a16 16 0 0 1 32 0 V72 H29 Z" fill="#1A251E"/>
+    <rect x="29" y="78" width="13.5" height="28" fill="#1A251E"/><rect x="47.5" y="78" width="13.5" height="28" fill="#1A251E"/>
+    <rect x="29" y="112" width="13.5" height="32" fill="#1A251E"/><rect x="47.5" y="112" width="13.5" height="32" fill="#1A251E"/>
+    <rect x="38" y="64" width="14" height="5" rx="1" fill="#0B0705"/><rect x="39" y="65" width="12" height="3" rx=".6" fill="#F0B25A"/>
+    <circle cx="59.5" cy="109" r="2.2" fill="#E9B25A"/><circle cx="59" cy="108.5" r=".8" fill="#FFE9B8"/>
+    <rect x="0" y="150" width="90" height="10" fill="#0E0906"/>
+    <rect width="90" height="160" fill="url(#fall)"/>
+  </symbol>
+  <symbol id="sc-pour" viewBox="0 0 90 160">
+    <rect width="90" height="160" fill="#0B0705"/>
+    <circle cx="45" cy="88" r="50" fill="url(#glow)" opacity=".55"/>
+    <circle cx="12" cy="52" r="9" fill="url(#glow)" opacity=".7"/><circle cx="78" cy="44" r="7" fill="url(#glow)" opacity=".6"/><circle cx="70" cy="66" r="5" fill="url(#glow)" opacity=".5"/><circle cx="20" cy="74" r="4" fill="url(#glow)" opacity=".5"/>
+    <path d="M52 0 h20 l-4 26 h-12 Z" fill="#9AA0A2" opacity=".55" transform="rotate(24 62 13)"/>
+    <path d="M49.5 28 C47 50 45.6 66 45.2 86" stroke="url(#amber)" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M24 84 H66 C66 100 57 108 46.5 109 V132 H56 V135 H34 V132 H43.5 V109 C33 108 24 100 24 84 Z" fill="#EFE3CC" opacity=".2"/>
+    <path d="M26.5 90 H63.5 C62 101 55 106.5 45 106.5 C35 106.5 28 101 26.5 90 Z" fill="url(#amber)"/>
+    <path d="M24 84 H66" stroke="#FFE9B8" stroke-width=".9" opacity=".9"/>
+    <path d="M27 88 C28 99 34 105 43 106.4" stroke="#FFE9B8" stroke-width=".7" fill="none" opacity=".6"/>
+    <path d="M0 135 H90 V160 H0 Z" fill="url(#wood)"/>
+    <path d="M0 135 H90 V137 H0 Z" fill="#8A5A2A" opacity=".7"/>
+    <rect width="90" height="160" fill="url(#fall)" opacity=".7"/>
+  </symbol>
+</svg>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Available to start this week</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Proposal for Studio E · Editorial Reels and TikTok content</span>
+    <h1>Phone footage turns moody rooms muddy.<br>Give Studio E a <span class="serif blue">signature grade</span>,<br>that <span class="serif coral">no template can copy</span>.</h1>
+    <p class="subhead">You upload raw clips to Google Drive. I colour-grade and cut them into <strong>8 editorial Reels and TikToks a month</strong>, all in one moody Studio E look, with period-style title cards, licensed music, captions and covers. <strong>Every edit is cut from your own raw footage. No AI templates, no trend templates, no generated footage.</strong> Two finished videos land in your Drive every week.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">See the Reels and the grade</a>
+      <a class="pill ghost" href="#invest">See the three options</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">8</div><div class="l">editorial Reels and TikToks a month on the recommended option, inside your $300 budget</div></div>
+    <div class="stat"><div class="n">2</div><div class="l">finished videos delivered every week, so the feed never waits for a big batch</div></div>
+    <div class="stat"><div class="n">1</div><div class="l">signature moody grade, shared across every video so the venue is recognisable in a second</div></div>
+    <div class="stat"><div class="n">0</div><div class="l">AI templates. Each edit starts from an empty timeline and your own clips</div></div>
+  </div>
+
+  <div class="ask">
+    <div><div class="k">You asked · Colour grading</div><b>One look, built on your clips</b><p>I build the grade on your own footage first: deep blacks, warm candle highlights, true skin. It is saved as one shared LUT so all 8 videos match.</p></div>
+    <div><div class="k">You asked · Editorial editing</div><b>Reels cut in batches</b><p>I edit short vertical video in monthly batches and make video ads. Pacing, covers, captions and safe zones for Reels and TikTok are regular work.</p></div>
+    <div><div class="k">You asked · No AI templates</div><b>Original edits only</b><p>Nothing is dropped into a preset. Each video is cut clip by clip from what you filmed, with title cards designed for Studio E alone.</p></div>
+    <div class="straight"><div class="k">The honest part</div><b>No venue names to drop</b><p>I have not edited for a named bar or event venue before, and I will not invent one. What I can show is the look on your footage in week one, before the second half of the month is due.</p></div>
+  </div>
+
+  <div class="divider"><span>GRADE · CUT · TITLE · DELIVER</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Your problem</span>
+    <h2>A moody room is <span class="serif coral">hard to film</span> and easy to flatten.</h2>
+    <div class="quote">
+      <p>"I will upload raw clips to Google Drive, and I need you to color-grade and edit them into artsy social videos without using AI templates."</p>
+      <span>Your post, Behance · Studio E</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Pain 01</div>
+        <h3>Phone footage of a dark venue looks muddy, not moody</h3>
+        <p>A phone lifts the shadows to see in low light. Blacks turn grey, candlelight goes orange or green, and noise crawls over the walls. The room people walk into and the room on the screen stop matching, which is why you asked for someone to "color-grade" before anything else.</p>
+        <div class="cost">Cost today: <b>people choosing a venue see a flatter room than the one you actually have</b>.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 02</div>
+        <h3>Templates make a historic venue look like every bar</h3>
+        <p>You wrote it twice: "without using AI templates" and "AI-generated templates are not permitted". A template brings the same fonts, cuts and transitions that thousands of accounts used this week. "Moody, historic, artsy, editorial" cannot come out of a preset.</p>
+        <div class="cost">Cost today: <b>the one thing nobody can copy, the building and its mood, is the first thing a template removes</b>.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 03</div>
+        <h3>Content stalls without a steady monthly batch</h3>
+        <p>You film, the clips go to Drive, and then they wait. You set "a monthly budget of $300" because this needs a rhythm, not a one-off edit. Without one, a strong event night turns into a folder of raw clips nobody has seen.</p>
+        <div class="cost">Cost today: <b>quiet weeks on Instagram and TikTok while good footage sits unused</b>.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · The fix</span>
+    <h2>One pain, <span class="serif blue">one answer</span>, no extras.</h2>
+    <div class="fix">
+      <div class="frow h"><div>What hurts</div><div></div><div>What removes it</div></div>
+      <div class="frow"><div class="p">Muddy, not moody<small>Pain 01</small></div><div class="ar">→</div><div class="s"><b>One signature Studio E grade.</b> Built on your own clips in week one, with The Ostreum and BRIK, the two references you named, open beside it. Deep blacks, warm candle highlights, noise cleaned up. Saved as a shared LUT so every video matches.</div></div>
+      <div class="frow"><div class="p">Looks like every bar<small>Pain 02</small></div><div class="ar">→</div><div class="s"><b>Original edits from an empty timeline.</b> Every video is cut from your raw footage. Period-style title cards are designed once for Studio E and used only by you. No AI templates, no trend templates, no generated footage.</div></div>
+      <div class="frow"><div class="p">Content stalls<small>Pain 03</small></div><div class="ar">→</div><div class="s"><b>A monthly batch, delivered in twos.</b> Clips in Drive by Monday, two finished videos back in Drive every Friday, 8 a month. Each one arrives with licensed music, captions and a cover, ready to post on Reels and TikTok.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>CANDLELIGHT · BRICK · BRASS · AFTER DARK</span></div>
+
+  <section id="result">
+    <span class="label">04 · The end result</span>
+    <h2>What lands in your Drive, <span class="serif blue">drawn here</span> so you can judge it.</h2>
+    <p class="lede">Everything below is a <strong>concept drawn for this proposal</strong>, not your footage and not past client work. The scenes are illustrations of the kind of shots a speakeasy venue films: a candlelit bar, the door, a pour. Titles are placeholders. In week one the same look is built on <strong>your real clips</strong>.</p>
+
+    <div class="samples">
+      <div>
+        <div class="mockcap">Three of the month's eight · period-style title cards</div>
+        <div class="reels">
+          <div class="rl">
+            <div class="fr"><svg viewBox="0 0 90 160" preserveAspectRatio="xMidYMid slice"><use href="#sc-bar"/></svg><div class="shade"></div><span class="ts">0:02 / 0:21</span>
+              <div class="tc"><small>Studio E presents</small><i></i><b>Candle<em>light</em><br>Hours</b><i></i><span>Reel No. 01</span></div>
+              <div class="ui"><i></i><i></i><i></i></div>
+              <div class="cap">The room, after dark.<u>licensed track · captions on</u></div>
+            </div>
+            <div class="phcap">The bar by candlelight</div>
+          </div>
+          <div class="rl">
+            <div class="fr"><svg viewBox="0 0 90 160" preserveAspectRatio="xMidYMid slice"><use href="#sc-door"/></svg><div class="shade"></div><span class="ts">0:01 / 0:17</span>
+              <div class="tc" style="top:8%"><small>Chapter two</small><i></i><b>Behind<br>the <em>Door</em></b><i></i><span>Reel No. 02</span></div>
+              <div class="ui"><i></i><i></i><i></i></div>
+              <div class="cap">Knock twice.<u>licensed track · captions on</u></div>
+            </div>
+            <div class="phcap">The vintage door</div>
+          </div>
+          <div class="rl">
+            <div class="fr"><svg viewBox="0 0 90 160" preserveAspectRatio="xMidYMid slice"><use href="#sc-pour"/></svg><div class="shade"></div><span class="ts">0:03 / 0:19</span>
+              <div class="tc" style="top:12%"><small>Chapter three</small><i></i><b>The <em>Pour</em></b><i></i><span>Reel No. 03</span></div>
+              <div class="ui"><i></i><i></i><i></i></div>
+              <div class="cap">Poured slow, on purpose.<u>licensed track · captions on</u></div>
+            </div>
+            <div class="phcap">The cocktail pour</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="two">
+        <div>
+          <div class="mockcap">The grade · same shot, before and after</div>
+          <div class="gr">
+            <div class="pair">
+              <div class="fr raw"><svg viewBox="0 0 90 160" preserveAspectRatio="xMidYMid slice"><use href="#sc-bar"/></svg><div class="veil"></div><span class="tagl">RAW</span></div>
+              <div class="fr graded"><svg viewBox="0 0 90 160" preserveAspectRatio="xMidYMid slice"><use href="#sc-bar"/></svg><span class="tagl">GRADED</span></div>
+            </div>
+            <div class="rows">
+              <div><b>Blacks</b><span>Lifted to grey</span><span>Deep, with detail kept</span></div>
+              <div><b>Candlelight</b><span>Flat orange or green</span><span>Warm amber, soft roll-off</span></div>
+              <div><b>Noise</b><span>Crawls in the shadows</span><span>Cleaned, light film grain</span></div>
+              <div><b>Skin</b><span>Sallow under mixed light</span><span>Natural, never orange</span></div>
+            </div>
+            <div class="lut"><span class="y">StudioE_Signature.cube</span><span>one LUT, every video</span><span>yours to keep</span></div>
+          </div>
+        </div>
+        <div>
+          <div class="mockcap">The month · two every Friday</div>
+          <div class="cal">
+            <div class="bar"><b>Month one · Studio E</b><small>8 videos · 4 deliveries</small></div>
+            <div class="row"><div class="wkn"><b>01</b>Week</div><div class="what"><b>Grade built, Reels 01 and 02</b><span>Look agreed on your clips, title card style set</span></div><div class="th"><i></i><i></i></div></div>
+            <div class="row"><div class="wkn"><b>02</b>Week</div><div class="what"><b>Reels 03 and 04</b><span>Clips in Drive by Monday, videos back Friday</span></div><div class="th"><i></i><i></i></div></div>
+            <div class="mid">MID-MONTH · 4 OF 8 DELIVERED · SECOND HALF STARTS HERE</div>
+            <div class="row"><div class="wkn"><b>03</b>Week</div><div class="what"><b>Reels 05 and 06</b><span>Same grade, new title cards in the same set</span></div><div class="th"><i></i><i></i></div></div>
+            <div class="row"><div class="wkn"><b>04</b>Week</div><div class="what"><b>Reels 07 and 08, LUT file</b><span>Signature LUT handed over with a short how-to</span></div><div class="th"><i></i><i></i></div></div>
+            <div class="ft">Each video arrives as a 9:16 file for Reels and TikTok, with captions, a cover image and the track name.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="overflow-x:auto">
+    <div class="roi">
+      <div class="rrow h"><div>What changes</div><div>Today</div><div>With this plan</div></div>
+      <div class="rrow"><div class="m">How the room looks on screen<small>Blacks, candlelight, skin</small></div><div class="rv was">Muddy</div><div class="rv now">Moody<span>ONE SIGNATURE GRADE</span></div></div>
+      <div class="rrow"><div class="m">How the edits are made<small>Cuts, titles, pacing</small></div><div class="rv was">Template risk</div><div class="rv now">Original<span>CUT BY HAND FROM YOUR FOOTAGE</span></div></div>
+      <div class="rrow"><div class="m">Finished videos a month<small>Reels and TikTok</small></div><div class="rv was">Not steady</div><div class="rv now">8<span>TWO EVERY FRIDAY</span></div></div>
+      <div class="rrow"><div class="m">Your time per video<small>After you film</small></div><div class="rv was">Hours</div><div class="rv now">One upload<span>DROP CLIPS IN DRIVE, POST THE RESULT</span></div></div>
+      <div class="rrow"><div class="m">Who owns the look<small>Grade, title cards, files</small></div><div class="rv was">Nobody</div><div class="rv now">Studio E<span>LUT AND TITLE SET IN YOUR DRIVE</span></div></div>
+    </div>
+    </div>
+    <div class="roinote">
+      <div class="k">The maths against your own budget</div>
+      <p>You posted <b>a monthly budget of $300</b>. The recommended option is <b>$300 a month</b>, exactly that figure. It covers <b>8 finished videos</b>, which is <b>$37.50 each</b> with the grade, title card, licensed music, captions and cover included. That is two new videos every week of the month. If one private event enquiry in a month starts with someone seeing the room on a Reel, the month has very likely covered itself.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">You get 01</div><b>A look that is only yours</b><p>One Studio E grade and one set of period title cards, built for your room and used on every video, so people know the venue before they read the name.</p></div>
+      <div><div class="k">You get 02</div><b>Two videos every week</b><p>8 editorial Reels and TikToks a month, cut from your own raw clips and delivered to your Drive in pairs, ready to post.</p></div>
+      <div><div class="k">You get 03</div><b>The grade as a file</b><p>The signature LUT is yours at no extra charge on the recommended option. Use it on your own phone clips and stories so they match the edited videos.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · How the work runs</span>
+    <h2>Three steps, <span class="serif blue">one month</span>, repeated.</h2>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Days 1 to 7 · the look and the first two</h3>
+        <p>You share the Drive folder. I build the grade on your clips and send Reels 01 and 02 at the end of the week, so you judge the look on real videos, not on a mood board.</p>
+        <ul>
+          <li>Frames from <b>The Ostreum and BRIK</b> studied beside your footage</li>
+          <li><b>Signature grade</b> built and saved as a shared LUT</li>
+          <li>Period-style title card set designed for Studio E</li>
+          <li>Reels 01 and 02 delivered, with one round of changes on each</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Weeks 2 to 4 · two every Friday</h3>
+        <p>The rhythm is simple. New clips in Drive by Monday, two finished videos back by Friday.</p>
+        <ul>
+          <li>Every video cut from your raw footage, <b>no AI templates</b></li>
+          <li>Licensed music, captions and a cover on each one</li>
+          <li>One 9:16 file that suits both Reels and TikTok</li>
+          <li>Mid-month check after Reel 04, before the second half begins</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>End of month · hand over and plan the next</h3>
+        <p>You finish the month with 8 videos and the look as a file you own.</p>
+        <ul>
+          <li><b>Signature LUT file</b> in your Drive, with a short how-to for phone clips</li>
+          <li>Title card set saved beside it</li>
+          <li>A short note on which shots graded best, so the next filming night is easier</li>
+          <li>Your decision on the next month, with no commitment beyond it</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>ORIGINAL · EDITORIAL · YOURS</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Why this is an easy yes</span>
+    <h2>Low risk by <span class="serif blue">design</span>, not by promise.</h2>
+    <div class="yes">
+      <div><div class="k">The value maths</div><b>Your budget, to the dollar</b><p>$300 a month is the figure you posted. It covers 8 finished videos at $37.50 each, with grade, title cards, music, captions and covers included. Nothing is added on top.</p></div>
+      <div><div class="k">What you keep</div><b>Everything, in your Drive</b><p>Every finished video, the title card set and your raw footage stay with you. The footage never leaves your Drive folder for any other use, and nothing of yours appears in my portfolio unless you say yes.</p></div>
+      <div><div class="k">The order removes the risk</div><b>You see the look in week one</b><p>The first half of month one covers the grade and Reels 01 to 04. You see real, finished Studio E videos before the second half is due.</p></div>
+      <div><div class="k">The stop rule</div><b>Stop at the halfway mark</b><p>If the first four videos are not the Studio E you had in mind, say so at mid-month. The work stops there, the second half is never due, and you keep the four finished videos. After that it runs month by month.</p></div>
+      <div class="wide"><div class="k">Included on the recommended option</div><b>The signature LUT file, free</b><p>The grade I build for Studio E is exported as a LUT file and handed to you at no charge. Load it in any editor that accepts LUT files and your own quick clips and stories take on the same look as the edited Reels. It stays yours whether we work together for one month or twelve.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Investment</span>
+    <h2>Three monthly options. <span class="serif coral">Most people pick the middle.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Option 01 · Basic</div>
+        <h3>Four a month</h3>
+        <div class="who">For a quieter month, when one new video a week is enough.</div>
+        <div class="amt">$150</div>
+        <div class="cur">USD · per month</div>
+        <ul>
+          <li>4 Reels a month</li>
+          <li>Cut from your Drive footage</li>
+          <li>Colour grade, captions and licensed music</li>
+          <li>Delivered one a week</li>
+          <li class="no">No period-style title card set</li>
+          <li class="no">No signature LUT file to keep</li>
+          <li class="no">One video a week, not two</li>
+        </ul>
+        <a class="btn" href="#next">Choose Four a month</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Option 02 · Recommended</div>
+        <h3>The editorial month</h3>
+        <div class="who">Your posted budget: 8 editorial videos in one signature Studio E look.</div>
+        <div class="amt">$300</div>
+        <div class="cur">USD · per month</div>
+        <ul>
+          <li>8 editorial Reels and TikToks a month</li>
+          <li>Cut from your Drive footage, no AI templates</li>
+          <li>One signature moody grade, shared LUT</li>
+          <li>Period-style title cards</li>
+          <li>Licensed music on every video</li>
+          <li>Captions and covers</li>
+          <li>Delivered weekly, two at a time</li>
+          <li>Signature LUT file for your own phone clips (free)</li>
+        </ul>
+        <a class="btn" href="#next">Choose The editorial month</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Option 03 · Premium</div>
+        <h3>The full calendar</h3>
+        <div class="who">For a busy events calendar, when the venue should post most days.</div>
+        <div class="amt">$570</div>
+        <div class="cur">USD · per month</div>
+        <ul>
+          <li>Everything in The editorial month</li>
+          <li>16 Reels a month</li>
+          <li>Delivered weekly, four at a time</li>
+          <li>Monthly event recap film, 60 seconds</li>
+          <li>Recap cut from one event night you choose</li>
+        </ul>
+        <a class="btn" href="#next">Choose The full calendar</a>
+      </div>
+    </div>
+    <p class="note"><b>Shown for month one of the recommended option.</b> The month is split in two, so the second half is only due once you have four finished videos in your Drive. Filming stays with you; I grade, cut, title and finish every clip you upload.</p>
+    <div class="ms">
+      <div><div class="k">START · $150</div><b>The look and Reels 01 to 04</b><p>Signature grade built on your clips, title card set, first four videos delivered in two Friday pairs.</p></div>
+      <div><div class="k">MID-MONTH · $150</div><b>Reels 05 to 08</b><p>Second four videos in the same look, delivered in two Friday pairs.</p></div>
+      <div><div class="k">MONTH END · INCLUDED</div><b>LUT file handover</b><p>Signature LUT and title card set in your Drive, with a short how-to. Total for the month: $300.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Next step</span>
+    <h2>Pick an option and share <span class="serif" style="color:var(--yellow)">one Drive folder</span>.</h2>
+    <p>Reply on Behance with the option you want and a link to a few raw clips. Within the first week you get <b>the Studio E grade and Reels 01 and 02</b>, cut from your own footage, with no AI templates anywhere in the edit.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/586345/Editorial-Reels-and-TikTok-Content-for-a-Moody-Historic-Speakeasy-Venue" target="_blank" rel="noopener">Reply on Behance</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Valid 14 days · All amounts in USD · Updated 11 December 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>

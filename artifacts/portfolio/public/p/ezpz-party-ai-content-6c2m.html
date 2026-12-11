@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>EZPZ Party Planning · AI video and social content proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+
+  /* END RESULT MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .samples .full{grid-column:1 / -1;}
+
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  .yes .wide b{color:var(--cream);}
+  .wrow .s{font-size:15px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+    .rq{grid-template-columns:1fr;}
+    .rq .doc{max-width:320px;}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .pains,.get,.yes,.proof,.report{grid-template-columns:1fr;}
+    .yes .wide,.pf.main{grid-column:auto;}
+    .pf .cols{grid-template-columns:1fr;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h,.prow.h,.mrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+    .prow{grid-template-columns:1fr;gap:6px;}
+    .mrow{grid-template-columns:1fr;gap:6px;}
+    .wrow{grid-template-columns:44px 1fr;gap:6px 16px;}
+    .wrow .s{grid-column:2;}
+    .rq .sig{grid-template-columns:1fr;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.pf{padding:26px;}
+    .roinote,.report{padding:28px;}
+    .erow{grid-template-columns:28px 1fr 60px;gap:12px;}
+    .erow .usd{display:none;}
+    .erow.h .usd-h{display:none;}
+    .rq{padding:18px;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .pains,.yes,.proof{grid-template-columns:repeat(2,1fr)!important;}
+    .get{grid-template-columns:repeat(3,1fr)!important;}
+    .samples{grid-template-columns:1.1fr 1fr!important;}
+    .rq{grid-template-columns:230px 1fr!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h,.prow.h,.mrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .report{grid-template-columns:1fr 1.3fr!important;}
+    section{padding:34px 0;}
+    .find,.roinote,.sl,.wd,.rq,.get>div,.yes>div,.pf,.sys,.frow,.rrow,.prow,.erow,.mrow,.wrow,.report,.close,.quote{break-inside:avoid;}
+    h2,.sub h3,.label{break-after:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  @media(max-width:900px){.tiers,.ms{grid-template-columns:1fr;}.tier.feat{transform:none;}.tier .who{min-height:0;}}
+  @media(max-width:600px){.tier{padding:28px 26px;}}
+  @media print{.tiers,.ms{grid-template-columns:repeat(3,1fr)!important;}.tier.feat{transform:none;}.tier,.ms>div{break-inside:avoid;}}
+  .ms div div{border-top:0;padding-top:0;}
+  .ask .straight div{color:var(--yellow);}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+  @media(max-width:900px){.ask{grid-template-columns:1fr 1fr;}}
+  @media(max-width:600px){.ask{grid-template-columns:1fr;}.ask div{padding:22px;}}
+  @media print{.ask{grid-template-columns:repeat(4,1fr)!important;}.ask div{break-inside:avoid;}}
+  .ask div div{background:none;padding:0;border-radius:0;}
+
+  /* ===== reference mockups ===== */
+  :root{--v1:#1F1D1A;--v2:#D9CFC1;--v3:#B5553C;--v4:#F4EFE7;--v5:#6E7B6B;}
+  .samples{grid-template-columns:340px 1fr;}
+  .right{display:flex;flex-direction:column;gap:26px;min-width:0;}
+  /* Phone + Instagram profile */
+  .ph{background:var(--ink);border-radius:42px;padding:12px;max-width:340px;margin:0 auto;box-shadow:0 30px 60px -30px rgba(10,10,10,.45);}
+  .ph .scr{background:#fff;border-radius:32px;overflow:hidden;}
+  .ph .sb{display:flex;justify-content:space-between;align-items:center;padding:10px 22px 4px;font-size:11px;font-weight:700;}
+  .ph .sb i{width:70px;height:18px;background:var(--ink);border-radius:99px;display:block;}
+  .ig{padding:6px 14px 0;}
+  .ig .hdl{display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:14px;padding-bottom:10px;}
+  .ig .hdl small{font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--muted);font-weight:400;}
+  .ig .top{display:flex;gap:14px;align-items:center;}
+  .ig .av{width:62px;height:62px;border-radius:50%;background:var(--v1);color:var(--v4);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:15px;letter-spacing:-.03em;flex:none;outline:2px solid var(--v3);outline-offset:2px;}
+  .ig .av span{color:var(--v3);}
+  .ig .nm b{display:block;font-size:13px;}
+  .ig .nm p{font-size:11.5px;color:var(--ink-soft);line-height:1.4;}
+  .ig .hl{display:flex;gap:10px;padding:12px 0 10px;overflow:hidden;}
+  .ig .hl div{text-align:center;font-size:9.5px;color:var(--ink-soft);flex:none;width:46px;}
+  .ig .hl i{display:block;width:42px;height:42px;border-radius:50%;margin:0 auto 4px;border:1.5px solid #DAD7D0;position:relative;}
+  .ig .hl i:after{content:"";position:absolute;inset:6px;border-radius:50%;}
+  .ig .hl .h1 i:after{background:var(--v1);} .ig .hl .h2 i:after{background:var(--v3);} .ig .hl .h3 i:after{background:var(--v2);} .ig .hl .h4 i:after{background:var(--v5);} .ig .hl .h5 i:after{background:var(--v4);border:1px solid #DAD7D0;}
+  .ig .tabs{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #ECEAE5;}
+  .ig .tabs span{height:28px;display:flex;align-items:center;justify-content:center;}
+  .ig .tabs span i{width:12px;height:12px;border:1.5px solid #9A968F;border-radius:2px;display:block;}
+  .ig .tabs span.on{border-bottom:1.5px solid var(--ink);}
+  .ig .tabs span.on i{border-color:var(--ink);}
+  .grid9{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;}
+  .grid9 .t{aspect-ratio:4/5;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:7px;font-size:8.5px;line-height:1.2;}
+  .grid9 .t b{font-weight:900;letter-spacing:-.03em;font-size:13px;line-height:1;display:block;}
+  .grid9 .t .s{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:15px;line-height:1;}
+  .grid9 .t em{position:absolute;top:6px;right:6px;font-style:normal;font-family:'JetBrains Mono',monospace;font-size:7.5px;letter-spacing:.04em;padding:1px 4px;border-radius:3px;background:rgba(255,255,255,.85);color:var(--ink);}
+  .grid9 .t.d{background:var(--v1);color:var(--v4);}
+  .grid9 .t.s1{background:var(--v2);color:var(--v1);}
+  .grid9 .t.tc{background:var(--v3);color:var(--v4);}
+  .grid9 .t.l{background:var(--v4);color:var(--v1);}
+  .grid9 .t.sg{background:var(--v5);color:var(--v4);}
+  .grid9 .t .mk{position:absolute;left:50%;top:42%;transform:translate(-50%,-50%);}
+  .grid9 .t .play{width:0;height:0;border-left:11px solid currentColor;border-top:7px solid transparent;border-bottom:7px solid transparent;opacity:.85;}
+  .grid9 .t .ring{width:34px;height:34px;border-radius:50%;border:2px solid currentColor;}
+  .grid9 .t .sq{width:30px;height:30px;border:2px solid currentColor;transform:translate(-50%,-50%) rotate(45deg);}
+  .grid9 .t .bars{display:grid;gap:3px;width:46px;}
+  .grid9 .t .bars i{display:block;height:4px;border-radius:2px;background:currentColor;opacity:.75;}
+  .phcap{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);text-align:center;margin-top:14px;letter-spacing:.04em;line-height:1.5;}
+  /* Weekly approval board */
+  .wk{background:#fff;border-radius:20px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .wk .bar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .wk .bar b{font-size:14.5px;font-weight:800;}
+  .wk .bar small{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .wk .row{display:grid;grid-template-columns:46px 62px 1fr auto;gap:12px;align-items:center;padding:11px 18px;border-bottom:1px solid #F0EEE9;}
+  .wk .row:last-of-type{border-bottom:0;}
+  .wk .day{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);line-height:1.25;}
+  .wk .day b{display:block;font-family:'Inter',sans-serif;font-size:13px;color:var(--ink);}
+  .wk .thumb{width:62px;height:46px;border-radius:7px;position:relative;overflow:hidden;}
+  .wk .thumb.v{width:30px;height:46px;margin-left:16px;}
+  .wk .what{min-width:0;}
+  .wk .what b{display:block;font-size:13.5px;font-weight:700;line-height:1.3;}
+  .wk .what>span{display:block;font-size:12px;color:var(--muted);line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .wk .what .chip{display:inline-block;margin-right:6px;vertical-align:1px;}
+  .chip{font-family:'JetBrains Mono',monospace;font-size:9.5px;font-weight:700;letter-spacing:.06em;padding:2px 7px;border-radius:999px;white-space:nowrap;flex:none;}
+  .chip.ok{background:#E3F2E7;color:#2C7540;}
+  .chip.bad{background:#FBE5E2;color:#B8382B;}
+  .chip.wait{background:#FCF1CF;color:#8A6A07;}
+  .chip.ty{background:#E6E6FF;color:var(--blue);}
+  .wk .ft{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px 18px;border-top:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .wk .ft small{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .wk .btns{display:flex;gap:8px;flex-wrap:wrap;}
+  .wk .btns span{border:1px solid #DAD7D0;border-radius:8px;padding:6px 12px;font-size:12.5px;font-weight:600;background:#fff;}
+  .wk .btns span.pr{background:var(--ink);color:var(--cream);border-color:var(--ink);}
+  /* Reel review */
+  .rv2{background:var(--ink);color:var(--cream);border-radius:20px;padding:20px;display:grid;grid-template-columns:120px 1fr;gap:20px;align-items:start;}
+  .rv2 .frame{aspect-ratio:9/16;border-radius:12px;background:linear-gradient(180deg,var(--v5),var(--v1));position:relative;overflow:hidden;}
+  .rv2 .frame .safe{position:absolute;left:8%;right:16%;top:13%;bottom:22%;border:1.5px dashed rgba(245,200,66,.8);border-radius:4px;}
+  .rv2 .frame .hook{position:absolute;left:12%;right:20%;top:30%;font-weight:900;font-size:12px;line-height:1.05;letter-spacing:-.02em;color:#fff;}
+  .rv2 .frame .hook span{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;color:var(--yellow);}
+  .rv2 .frame .ui{position:absolute;right:6%;bottom:24%;display:grid;gap:7px;}
+  .rv2 .frame .ui i{width:12px;height:12px;border-radius:50%;background:rgba(255,255,255,.55);display:block;}
+  .rv2 .frame .cap{position:absolute;left:8%;right:22%;bottom:8%;display:grid;gap:3px;}
+  .rv2 .frame .cap i{height:4px;border-radius:2px;background:rgba(255,255,255,.5);display:block;}
+  .rv2 .frame .ts{position:absolute;left:8px;top:8px;font-family:'JetBrains Mono',monospace;font-size:8px;color:rgba(255,255,255,.8);}
+  .rv2 .k{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--yellow);}
+  .rv2 h4{font-size:16.5px;font-weight:800;letter-spacing:-.02em;margin:4px 0 12px;line-height:1.25;}
+  .rv2 .ck{display:grid;gap:7px;}
+  .rv2 .ck div{display:flex;gap:9px;align-items:baseline;font-size:12.5px;color:rgba(232,229,222,.85);line-height:1.4;}
+  .rv2 .ck .chip{min-width:34px;text-align:center;}
+  .rv2 .ck .chip.ok{background:rgba(74,159,95,.22);color:#9FD8AE;}
+  .rv2 .ck .chip.bad{background:rgba(232,84,69,.22);color:#F3A79E;}
+  /* Report */
+  .rp{background:#fff;border-radius:20px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .rp .bar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 20px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .rp .bar b{font-size:14.5px;font-weight:800;}
+  .rp .bar small{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .rp .cols{display:grid;grid-template-columns:1.1fr 1fr 1.2fr;gap:0;}
+  .rp .col{padding:18px 20px;border-right:1px solid #F0EEE9;min-width:0;}
+  .rp .col:last-child{border-right:0;}
+  .rp .ch{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .rp .ch.c{color:var(--coral);}
+  .rp .it{margin-bottom:12px;}
+  .rp .it b{display:block;font-size:13px;font-weight:700;line-height:1.3;}
+  .rp .it small{display:block;font-size:11.5px;color:var(--muted);}
+  .rp .it .br{height:7px;border-radius:9px;background:#ECEAE5;margin-top:6px;overflow:hidden;}
+  .rp .it .br i{display:block;height:100%;border-radius:9px;background:var(--blue);}
+  .rp .it .br.lo i{background:#C9C5BC;}
+  .rp ol{list-style:none;counter-reset:n;display:grid;gap:10px;}
+  .rp ol li{counter-increment:n;display:grid;grid-template-columns:22px 1fr;gap:8px;font-size:13px;color:var(--ink-soft);line-height:1.45;}
+  .rp ol li:before{content:counter(n);width:20px;height:20px;border-radius:50%;background:var(--ink);color:var(--cream);font-size:10.5px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:1px;}
+  .rp ol li b{color:var(--ink);}
+  .rp .mets{display:flex;gap:6px;flex-wrap:wrap;padding:12px 20px;border-top:1px solid #ECEAE5;background:#FAF9F6;}
+  .rp .mets span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 8px;border-radius:999px;background:#ECEAE5;color:var(--ink-soft);}
+  /* AI engine (Option 03) */
+  .ai{background:var(--card);border-radius:20px;border:1.5px dashed rgba(27,27,255,.35);padding:20px;display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+  .ai .ch{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ai .idea{background:#fff;border-radius:10px;padding:9px 12px;margin-bottom:7px;font-size:12.5px;line-height:1.4;display:flex;gap:8px;align-items:baseline;}
+  .ai .idea b{font-weight:700;}
+  .ai .dr{background:#fff;border-radius:12px;padding:14px;font-size:13px;line-height:1.5;color:var(--ink-soft);}
+  .ai .dr .hk{font-weight:800;color:var(--ink);display:block;margin-bottom:6px;}
+  .ai .dr .tg{margin-top:10px;display:flex;gap:6px;flex-wrap:wrap;}
+  .optag{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.1em;background:var(--ink);color:var(--yellow);padding:3px 9px;border-radius:999px;margin-left:8px;vertical-align:1px;}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+    .rp .cols{grid-template-columns:1fr;}
+    .rp .col{border-right:0;border-bottom:1px solid #F0EEE9;}
+    .rp .col:last-child{border-bottom:0;}
+  }
+  @media(max-width:600px){
+    .wk .row{grid-template-columns:40px 1fr auto;padding:11px 14px;gap:10px;}
+    .wk .thumb{display:none;}
+    .wk .bar,.wk .ft{padding:12px 14px;}
+    .rv2{grid-template-columns:96px 1fr;gap:14px;padding:16px;}
+    .ai{grid-template-columns:1fr;padding:16px;}
+    .ph{max-width:310px;}
+  }
+  @media print{
+    .samples{grid-template-columns:340px 1fr!important;}
+    .rp .cols{grid-template-columns:1.1fr 1fr 1.2fr!important;}
+    .ai{grid-template-columns:1fr 1fr!important;}
+    .ph,.wk,.rv2,.rp,.ai{break-inside:avoid;}
+  }
+  .tiers + .note{margin-top:44px;}
+  h2 + .sys{margin-top:40px;}
+  .close .cta{margin-top:40px;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  @media(max-width:600px){.f2{display:none;}}
+
+  /* ===== EZPZ mockups ===== */
+  :root{--p1:#FF5C8A;--p2:#FFC94A;--p3:#2EC4B6;--p4:#3A1E5C;--p5:#FFF6EC;}
+  .note{max-width:820px;font-size:15px;color:var(--ink-soft);}
+  .note b{color:var(--ink);}
+  .vids{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:50px;max-width:860px;}
+  .vp{min-width:0;}
+  .vp .bz{background:var(--ink);border-radius:30px;padding:8px;box-shadow:0 30px 60px -30px rgba(10,10,10,.45);}
+  .vp .fr{aspect-ratio:9/16;border-radius:23px;position:relative;overflow:hidden;background:var(--p5);}
+  .vp .fr svg{position:absolute;inset:0;width:100%;height:100%;display:block;}
+  .vp .ts{position:absolute;left:10px;top:10px;font-family:'JetBrains Mono',monospace;font-size:9px;padding:2px 7px;border-radius:99px;background:rgba(10,10,10,.55);color:#fff;}
+  .vp .th{position:absolute;right:10px;top:10px;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.06em;text-transform:uppercase;padding:2px 7px;border-radius:99px;background:rgba(255,255,255,.88);color:var(--ink);}
+  .vp .hook{position:absolute;left:9%;right:9%;bottom:15%;font-weight:900;font-size:clamp(15px,2vw,20px);line-height:1.05;letter-spacing:-.03em;color:#fff;text-shadow:0 2px 10px rgba(10,10,10,.35);}
+  .vp .hook span{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;color:var(--p2);}
+  .vp .hook.dk{color:var(--p4);text-shadow:none;}
+  .vp .hook.dk span{color:var(--p1);}
+  .vp .bar{position:absolute;left:9%;right:9%;bottom:6%;height:4px;border-radius:9px;background:rgba(255,255,255,.4);overflow:hidden;}
+  .vp .bar i{display:block;height:100%;background:#fff;border-radius:9px;}
+  .vp .book{position:absolute;left:50%;bottom:17%;transform:translateX(-50%);background:var(--p2);color:var(--p4);font-weight:800;font-size:12px;padding:8px 16px;border-radius:99px;white-space:nowrap;}
+  .vp .mid{position:absolute;left:8%;right:8%;top:34%;text-align:center;font-weight:900;font-size:clamp(20px,2.6vw,27px);line-height:1;letter-spacing:-.04em;color:#fff;}
+  .vp .mid span{display:block;font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;color:var(--p2);margin-top:4px;}
+  .set2{display:grid;grid-template-columns:1.25fr 1fr;gap:28px;margin-top:44px;align-items:start;}
+  .set2>div{min-width:0;}
+  .sg{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;background:#fff;border:1px solid rgba(10,10,10,.1);border-radius:20px;padding:14px;}
+  .sg .t{aspect-ratio:4/5;border-radius:10px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:10px;font-size:10px;line-height:1.25;min-width:0;}
+  .sg .t b{display:block;font-weight:900;font-size:clamp(13px,1.5vw,17px);letter-spacing:-.03em;line-height:1.02;}
+  .sg .t .s{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(15px,1.7vw,20px);line-height:1;display:block;}
+  .sg .t em{position:absolute;top:8px;left:8px;font-style:normal;font-family:'JetBrains Mono',monospace;font-size:7.5px;letter-spacing:.06em;padding:2px 5px;border-radius:4px;background:rgba(255,255,255,.88);color:var(--ink);}
+  .sg .t i{position:absolute;border-radius:50%;display:block;}
+  .sg .a{background:var(--p1);color:#fff;} .sg .b{background:var(--p2);color:var(--p4);} .sg .c{background:var(--p3);color:#fff;} .sg .d{background:var(--p4);color:var(--p5);} .sg .e{background:var(--p5);color:var(--p4);border:1px solid #EADFD2;}
+  .bk{background:var(--ink);color:var(--cream);border-radius:20px;padding:24px;}
+  .bk .k{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--yellow);margin-bottom:10px;}
+  .bk .wm{font-weight:900;font-size:34px;letter-spacing:-.04em;line-height:1;color:var(--p5);}
+  .bk .wm span{color:var(--p1);}
+  .bk .wm small{display:block;font-family:'JetBrains Mono',monospace;font-weight:400;font-size:9.5px;letter-spacing:.04em;color:rgba(232,229,222,.55);margin-top:8px;}
+  .bk .sw{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:18px 0;}
+  .bk .sw div{aspect-ratio:1/1;border-radius:10px;}
+  .bk .ty{display:grid;gap:8px;border-top:1px solid rgba(232,229,222,.16);padding-top:14px;}
+  .bk .ty div{display:flex;justify-content:space-between;gap:12px;align-items:baseline;font-size:12px;color:rgba(232,229,222,.6);}
+  .bk .ty b{font-size:19px;font-weight:900;letter-spacing:-.03em;color:var(--cream);}
+  .bk .ty .sf{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;font-size:22px;}
+  .bk .tp{display:flex;gap:6px;flex-wrap:wrap;margin-top:16px;}
+  .bk .tp span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:4px 9px;border-radius:999px;background:rgba(232,229,222,.12);color:var(--cream);}
+  .ms2 .inc{border-top-color:var(--blue);}
+  .close .pill{white-space:normal;text-align:center;max-width:100%;}
+  .roi,.fix{min-width:0;}
+  @media(max-width:980px){.set2{grid-template-columns:1fr;}}
+  @media(max-width:600px){
+    .vids{grid-template-columns:1fr;max-width:250px;margin-left:auto;margin-right:auto;}
+    .vp .hook{font-size:19px;} .vp .mid{font-size:26px;}
+    .sg{grid-template-columns:repeat(2,1fr);}
+    .sg .t b{font-size:17px;} .sg .t .s{font-size:20px;}
+    .topbar .pill.client{white-space:normal;text-align:left;}
+  }
+  @media print{
+    .vids{grid-template-columns:repeat(3,1fr)!important;}
+    .set2{grid-template-columns:1.25fr 1fr!important;}
+    .sg{grid-template-columns:repeat(4,1fr)!important;}
+    .vp,.sg,.bk{break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Available to start this week</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Proposal for Janna Enriquez, EZPZ Party Planning · Graphic Design and Video Editing</span>
+    <h1>Parties sell on video.<br>Give EZPZ a <span class="serif blue">content kit</span>,<br>that <span class="serif coral">looks like your real events</span>.</h1>
+    <p class="subhead">You asked for AI-generated promotional videos, social media graphics and branding assets. This plan delivers <strong>4 AI promo videos of 15 to 30 seconds</strong>, <strong>8 social graphics</strong>, a <strong>brand kit</strong> with colours, fonts and templates, and captions for every piece, all cut for Reels and TikTok. Every video is checked so nothing in it looks fake or shows a setup you do not offer.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">See the videos and graphics</a>
+      <a class="pill ghost" href="#invest">See the three options</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">4</div><div class="l">AI promo videos, 15 to 30 seconds each, on the recommended option</div></div>
+    <div class="stat"><div class="n">8</div><div class="l">social graphics built on one brand kit, each with a caption</div></div>
+    <div class="stat"><div class="n">4</div><div class="l">themes covered: birthdays, baby showers, corporate and seasonal</div></div>
+    <div class="stat"><div class="n">$240</div><div class="l">inside the US$100-250 budget you posted, in two milestones</div></div>
+  </div>
+
+  <div class="ask">
+    <div><div class="k">You asked · Résumé</div><b>Denver Emerald Peter</b><p>Designer and systems builder trading as Denver No Code, Lagos, Nigeria. I make AI video ads, social and brand design, websites and apps. I built and run Cashout, an AI property platform in Singapore, and built the Center for Vocal Health clinic website in Beverly Hills.</p></div>
+    <div><div class="k">You asked · Portfolio</div><b>47 projects on Behance</b><p><a href="https://www.behance.net/emeraldjnr" target="_blank" rel="noopener" style="color:var(--blue)">behance.net/emeraldjnr</a> holds dashboards, booking apps, game GFX, brand work and AI video ads. More work and case pages are at <a href="https://www.denvernocode.com" target="_blank" rel="noopener" style="color:var(--blue)">denvernocode.com</a>.</p></div>
+    <div><div class="k">You asked · AI video samples</div><b>AI video ads, on my profile</b><p>The AI-generated video ads are on the same Behance profile. Open any of them to judge motion, pacing, captions and finish before you reply.</p></div>
+    <div class="straight"><div class="k">Availability, rates, and the honest part</div><b>Start this week, fixed rates</b><p>I can start this week and my rates are the three fixed options in section 07. I work remotely. I have not made content for a party planning brand before, so the first video is your proof.</p></div>
+  </div>
+
+  <div class="divider"><span>VIDEOS · GRAPHICS · BRAND KIT · CAPTIONS</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Your problem</span>
+    <h2>Party content is easy to make and <span class="serif coral">hard to make yours</span>.</h2>
+    <div class="quote">
+      <p>"EZPZ Party Planning is looking for a creative Graphic Designer and Video Editor to produce AI-generated videos, social media graphics, branding assets, and engaging digital content."</p>
+      <span>Your post, Behance freelance job 586751</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Pain 01</div>
+        <h3>Party businesses post in bursts, then go quiet</h3>
+        <p>Content usually gets made the week after a big event and stops when bookings get busy. You listed "engaging social media graphics" and "branded marketing and digital content" because a feed needs a steady supply, not one good week.</p>
+        <div class="cost">Cost today: <b>a quiet feed on the day a parent or office manager is comparing planners</b>.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 02</div>
+        <h3>Stock party images look like everyone else</h3>
+        <p>The same balloon photos and free templates appear on every planner's page. You asked for "branding assets" because without your own colours, fonts and layouts, a post could belong to any business in town.</p>
+        <div class="cost">Cost today: <b>posts people scroll past because nothing says EZPZ</b>.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 03</div>
+        <h3>AI video that looks fake costs bookings</h3>
+        <p>You require "samples of AI-generated videos" for a reason. Melted hands, garbled banner text and setups no planner could build make a viewer doubt the real service behind the video.</p>
+        <div class="cost">Cost today: <b>a promo video that lowers trust instead of raising it</b>.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 04</div>
+        <h3>One video, cut for one platform only</h3>
+        <p>You listed "video editing and creative visual assets". A promo exported once, with text under the Reels or TikTok buttons and no captions, loses the people watching with sound off.</p>
+        <div class="cost">Cost today: <b>views lost in the first seconds</b>, on the platforms where parties get found.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · The fix</span>
+    <h2>One pain, <span class="serif blue">one answer</span>, no extras.</h2>
+    <div class="fix">
+      <div class="frow h"><div>What hurts</div><div></div><div>What removes it</div></div>
+      <div class="frow"><div class="p">Posting in bursts<small>Pain 01</small></div><div class="ar">→</div><div class="s"><b>A stock of 12 ready pieces.</b> 4 videos and 8 graphics across birthdays, baby showers, corporate and seasonal, each with its caption written, so there is always something ready to post in a busy week.</div></div>
+      <div class="frow"><div class="p">Stock images that look like everyone<small>Pain 02</small></div><div class="ar">→</div><div class="s"><b>An EZPZ brand kit.</b> Your colours, fonts and post, story and reel-cover templates, made first, so every video and graphic after it reads as one brand.</div></div>
+      <div class="frow"><div class="p">AI video that looks fake<small>Pain 03</small></div><div class="ar">→</div><div class="s"><b>A realism check on every clip.</b> Videos start from your own event photos where you have them. All on-screen text is added in the edit, never AI-generated. Any clip with odd hands, faces or physics is regenerated, and no setup is shown that you do not offer.</div></div>
+      <div class="frow"><div class="p">One cut for one platform<small>Pain 04</small></div><div class="ar">→</div><div class="s"><b>Reels and TikTok formats.</b> Each video is exported vertical for both, with the hook in the first two seconds, burned-in captions and text kept clear of the app buttons.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>BIRTHDAYS · BABY SHOWERS · CORPORATE · SEASONAL</span></div>
+
+  <section id="result">
+    <span class="label">04 · The end result</span>
+    <h2>What lands in your folder, <span class="serif blue">drawn here</span> so you can judge it.</h2>
+    <p class="lede">Everything below is a <strong>concept made for this proposal</strong>, not past client work and not your account. The colours and wordmark are placeholders, replaced by your real brand in milestone one. The final videos are AI-generated footage; these frames only show the layout, hook and end card.</p>
+
+    <div class="vids">
+      <div class="vp">
+        <div class="mockcap">Video 01 · Balloon arch reveal</div>
+        <div class="bz"><div class="fr"><svg viewBox="0 0 180 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD9E4"/><stop offset="1" stop-color="#FF8FAE"/></linearGradient></defs><rect width="180" height="320" fill="url(#g1)"/><rect y="232" width="180" height="88" fill="#E8557F"/><circle cx="152.0" cy="232.0" r="17" fill="#FF5C8A"/><circle cx="150.6" cy="207.5" r="15" fill="#FFC94A"/><circle cx="146.6" cy="184.0" r="18" fill="#2EC4B6"/><circle cx="140.2" cy="162.6" r="13" fill="#FF9DB8"/><circle cx="131.5" cy="144.3" r="13" fill="#FFFFFF"/><circle cx="121.0" cy="129.8" r="13" fill="#FF5C8A"/><circle cx="109.2" cy="119.8" r="17" fill="#2EC4B6"/><circle cx="96.5" cy="114.6" r="13" fill="#FFC94A"/><circle cx="83.5" cy="114.6" r="15" fill="#FF5C8A"/><circle cx="70.8" cy="119.8" r="13" fill="#FFC94A"/><circle cx="59.0" cy="129.8" r="13" fill="#2EC4B6"/><circle cx="48.5" cy="144.3" r="18" fill="#FF9DB8"/><circle cx="39.8" cy="162.6" r="18" fill="#FFFFFF"/><circle cx="33.4" cy="184.0" r="13" fill="#FF5C8A"/><circle cx="29.4" cy="207.5" r="15" fill="#2EC4B6"/><circle cx="28.0" cy="232.0" r="13" fill="#FFC94A"/><circle cx="140.0" cy="232.0" r="14" fill="#FF9DB8"/><circle cx="138.3" cy="206.1" r="9" fill="#FFFFFF"/><circle cx="133.3" cy="182.0" r="9" fill="#FF5C8A"/><circle cx="125.4" cy="161.3" r="11" fill="#2EC4B6"/><circle cx="115.0" cy="145.4" r="9" fill="#FFC94A"/><circle cx="102.9" cy="135.4" r="14" fill="#FF5C8A"/><circle cx="90.0" cy="132.0" r="9" fill="#FFC94A"/><circle cx="77.1" cy="135.4" r="11" fill="#2EC4B6"/><circle cx="65.0" cy="145.4" r="9" fill="#FF9DB8"/><circle cx="54.6" cy="161.3" r="11" fill="#FFFFFF"/><circle cx="46.7" cy="182.0" r="13" fill="#FF5C8A"/><circle cx="41.7" cy="206.1" r="14" fill="#2EC4B6"/><circle cx="40.0" cy="232.0" r="11" fill="#FFC94A"/><rect x="62" y="150" width="56" height="34" rx="6" fill="#fff"/><rect x="70" y="160" width="40" height="5" rx="2.5" fill="#3A1E5C"/><rect x="76" y="170" width="28" height="4" rx="2" fill="#FF5C8A"/></svg><span class="ts">0:02 / 0:20</span><span class="th">Birthdays</span><div class="hook">The arch they walk in to, <span>built before they arrive</span>.</div><div class="bar"><i style="width:12%"></i></div></div></div>
+        <div class="phcap">Hook on screen in the first 2 seconds</div>
+      </div>
+      <div class="vp">
+        <div class="mockcap">Video 02 · Table setup</div>
+        <div class="bz"><div class="fr"><svg viewBox="0 0 180 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="180" height="320" fill="#2EC4B6"/><rect x="30" y="50" width="120" height="196" rx="14" fill="#FFF6EC"/><rect x="78" y="50" width="24" height="196" fill="#FFE3EC"/><circle cx="52" cy="78" r="11" fill="#fff"/><circle cx="52" cy="78" r="6.5" fill="#BFEDE8"/><circle cx="128" cy="78" r="11" fill="#fff"/><circle cx="128" cy="78" r="6.5" fill="#BFEDE8"/><circle cx="90" cy="78" r="7" fill="#FF5C8A"/><circle cx="84" cy="87" r="4" fill="#FFC94A"/><circle cx="97" cy="86" r="4" fill="#fff"/><circle cx="52" cy="114" r="11" fill="#fff"/><circle cx="52" cy="114" r="6.5" fill="#FFC94A"/><circle cx="128" cy="114" r="11" fill="#fff"/><circle cx="128" cy="114" r="6.5" fill="#FFC94A"/><circle cx="90" cy="114" r="7" fill="#FF5C8A"/><circle cx="84" cy="123" r="4" fill="#FFC94A"/><circle cx="97" cy="122" r="4" fill="#fff"/><circle cx="52" cy="150" r="11" fill="#fff"/><circle cx="52" cy="150" r="6.5" fill="#BFEDE8"/><circle cx="128" cy="150" r="11" fill="#fff"/><circle cx="128" cy="150" r="6.5" fill="#BFEDE8"/><circle cx="90" cy="150" r="7" fill="#FF5C8A"/><circle cx="84" cy="159" r="4" fill="#FFC94A"/><circle cx="97" cy="158" r="4" fill="#fff"/><circle cx="52" cy="186" r="11" fill="#fff"/><circle cx="52" cy="186" r="6.5" fill="#FFC94A"/><circle cx="128" cy="186" r="11" fill="#fff"/><circle cx="128" cy="186" r="6.5" fill="#FFC94A"/><circle cx="90" cy="186" r="7" fill="#FF5C8A"/><circle cx="84" cy="195" r="4" fill="#FFC94A"/><circle cx="97" cy="194" r="4" fill="#fff"/><circle cx="52" cy="222" r="11" fill="#fff"/><circle cx="52" cy="222" r="6.5" fill="#BFEDE8"/><circle cx="128" cy="222" r="11" fill="#fff"/><circle cx="128" cy="222" r="6.5" fill="#BFEDE8"/><circle cx="90" cy="222" r="7" fill="#FF5C8A"/><circle cx="84" cy="231" r="4" fill="#FFC94A"/><circle cx="97" cy="230" r="4" fill="#fff"/><circle cx="22" cy="40" r="13" fill="#FFC94A"/><circle cx="160" cy="36" r="11" fill="#FF5C8A"/><circle cx="14" cy="62" r="9" fill="#fff"/></svg><span class="ts">0:09 / 0:25</span><span class="th">Baby showers</span><div class="hook">Every place set. <span>You just show up.</span></div><div class="bar"><i style="width:36%"></i></div></div></div>
+        <div class="phcap">Captions burned in for sound-off viewing</div>
+      </div>
+      <div class="vp">
+        <div class="mockcap">End card · Confetti</div>
+        <div class="bz"><div class="fr"><svg viewBox="0 0 180 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="180" height="320" fill="#3A1E5C"/><rect x="45" y="174" width="7" height="3" rx="1" fill="#2EC4B6" transform="rotate(121 45 174)"/><rect x="112" y="24" width="7" height="3" rx="1" fill="#FF5C8A" transform="rotate(120 112 24)"/><rect x="49" y="77" width="7" height="3" rx="1" fill="#fff" transform="rotate(140 49 77)"/><circle cx="86" cy="203" r="1.8" fill="#FFC94A"/><rect x="163" y="126" width="7" height="3" rx="1" fill="#FF5C8A" transform="rotate(16 163 126)"/><rect x="31" y="303" width="7" height="3" rx="1" fill="#FF5C8A" transform="rotate(7 31 303)"/><rect x="146" y="88" width="7" height="3" rx="1" fill="#FF9DB8" transform="rotate(99 146 88)"/><rect x="127" y="291" width="7" height="3" rx="1" fill="#fff" transform="rotate(147 127 291)"/><circle cx="80" cy="296" r="1.7" fill="#2EC4B6"/><rect x="41" y="305" width="7" height="3" rx="1" fill="#fff" transform="rotate(77 41 305)"/><rect x="76" y="264" width="7" height="3" rx="1" fill="#FF9DB8" transform="rotate(149 76 264)"/><rect x="74" y="77" width="7" height="3" rx="1" fill="#2EC4B6" transform="rotate(7 74 77)"/><rect x="151" y="313" width="7" height="3" rx="1" fill="#FFC94A" transform="rotate(83 151 313)"/><circle cx="170" cy="286" r="2.6" fill="#FF9DB8"/><circle cx="113" cy="312" r="1.6" fill="#2EC4B6"/><rect x="151" y="313" width="7" height="3" rx="1" fill="#FF5C8A" transform="rotate(17 151 313)"/><rect x="75" y="51" width="7" height="3" rx="1" fill="#2EC4B6" transform="rotate(106 75 51)"/><rect x="154" y="18" width="7" height="3" rx="1" fill="#FF9DB8" transform="rotate(96 154 18)"/><rect x="128" y="107" width="7" height="3" rx="1" fill="#2EC4B6" transform="rotate(9 128 107)"/><rect x="57" y="28" width="7" height="3" rx="1" fill="#FF9DB8" transform="rotate(50 57 28)"/><circle cx="171" cy="95" r="1.6" fill="#2EC4B6"/><rect x="153" y="102" width="7" height="3" rx="1" fill="#FFC94A" transform="rotate(96 153 102)"/><rect x="69" y="275" width="7" height="3" rx="1" fill="#fff" transform="rotate(152 69 275)"/><circle cx="121" cy="36" r="2.6" fill="#FF9DB8"/><rect x="127" y="296" width="7" height="3" rx="1" fill="#fff" transform="rotate(133 127 296)"/><rect x="56" y="110" width="7" height="3" rx="1" fill="#fff" transform="rotate(80 56 110)"/><circle cx="7" cy="196" r="2.6" fill="#FFC94A"/><rect x="84" y="216" width="7" height="3" rx="1" fill="#2EC4B6" transform="rotate(71 84 216)"/><rect x="131" y="11" width="7" height="3" rx="1" fill="#FF5C8A" transform="rotate(5 131 11)"/><circle cx="170" cy="82" r="2.5" fill="#fff"/><rect x="35" y="62" width="7" height="3" rx="1" fill="#2EC4B6" transform="rotate(67 35 62)"/><rect x="56" y="122" width="7" height="3" rx="1" fill="#FF5C8A" transform="rotate(175 56 122)"/><rect x="130" y="101" width="7" height="3" rx="1" fill="#FFC94A" transform="rotate(68 130 101)"/><rect x="45" y="62" width="7" height="3" rx="1" fill="#fff" transform="rotate(24 45 62)"/><rect x="22" y="104" width="7" height="3" rx="1" fill="#2EC4B6" transform="rotate(57 22 104)"/><circle cx="79" cy="271" r="2.8" fill="#FFC94A"/><circle cx="41" cy="181" r="1.7" fill="#2EC4B6"/><circle cx="95" cy="64" r="2.0" fill="#FF9DB8"/><rect x="143" y="204" width="7" height="3" rx="1" fill="#FF9DB8" transform="rotate(33 143 204)"/><rect x="76" y="166" width="7" height="3" rx="1" fill="#2EC4B6" transform="rotate(162 76 166)"/><circle cx="76" cy="135" r="2.2" fill="#fff"/><rect x="38" y="153" width="7" height="3" rx="1" fill="#FF9DB8" transform="rotate(111 38 153)"/><circle cx="100" cy="312" r="2.3" fill="#FFC94A"/><rect x="134" y="237" width="7" height="3" rx="1" fill="#2EC4B6" transform="rotate(58 134 237)"/><circle cx="152" cy="272" r="1.9" fill="#2EC4B6"/><rect x="10" y="255" width="7" height="3" rx="1" fill="#FF9DB8" transform="rotate(110 10 255)"/><circle cx="103" cy="8" r="2.0" fill="#FF5C8A"/><circle cx="118" cy="168" r="3.1" fill="#fff"/><rect x="24" y="43" width="7" height="3" rx="1" fill="#FF9DB8" transform="rotate(15 24 43)"/><rect x="65" y="66" width="7" height="3" rx="1" fill="#FF9DB8" transform="rotate(30 65 66)"/><rect x="33" y="251" width="7" height="3" rx="1" fill="#FFC94A" transform="rotate(1 33 251)"/><circle cx="88" cy="182" r="2.0" fill="#fff"/><circle cx="50" cy="169" r="2.0" fill="#fff"/><circle cx="145" cy="271" r="1.6" fill="#FFC94A"/><rect x="87" y="14" width="7" height="3" rx="1" fill="#FF5C8A" transform="rotate(125 87 14)"/><rect x="58" y="102" width="7" height="3" rx="1" fill="#2EC4B6" transform="rotate(99 58 102)"/><rect x="105" y="117" width="7" height="3" rx="1" fill="#FFC94A" transform="rotate(109 105 117)"/><rect x="25" y="177" width="7" height="3" rx="1" fill="#fff" transform="rotate(145 25 177)"/><rect x="35" y="120" width="7" height="3" rx="1" fill="#FF9DB8" transform="rotate(138 35 120)"/><rect x="69" y="254" width="7" height="3" rx="1" fill="#FF9DB8" transform="rotate(13 69 254)"/><rect x="68" y="159" width="7" height="3" rx="1" fill="#2EC4B6" transform="rotate(177 68 159)"/><rect x="76" y="10" width="7" height="3" rx="1" fill="#FFC94A" transform="rotate(177 76 10)"/><rect x="105" y="255" width="7" height="3" rx="1" fill="#FFC94A" transform="rotate(7 105 255)"/><rect x="165" y="121" width="7" height="3" rx="1" fill="#FF9DB8" transform="rotate(67 165 121)"/><rect x="25" y="219" width="7" height="3" rx="1" fill="#FF9DB8" transform="rotate(170 25 219)"/><circle cx="23" cy="103" r="2.5" fill="#FF9DB8"/><circle cx="5" cy="49" r="1.7" fill="#fff"/><rect x="21" y="279" width="7" height="3" rx="1" fill="#FFC94A" transform="rotate(87 21 279)"/><rect x="149" y="42" width="7" height="3" rx="1" fill="#FF5C8A" transform="rotate(178 149 42)"/><circle cx="168" cy="185" r="2.8" fill="#FF5C8A"/></svg><span class="ts">0:18 / 0:20</span><span class="th">Every video</span><div class="mid">EZPZ Party Planning<span>Your date, planned.</span></div><div class="book">Book your date</div><div class="bar"><i style="width:90%"></i></div></div></div>
+        <div class="phcap">Same end card on all 4, in your brand</div>
+      </div>
+    </div>
+
+    <div class="set2">
+      <div>
+        <div class="mockcap">8 social graphics · one grid, four themes</div>
+        <div class="sg">
+          <div class="t a"><em>BIRTHDAYS</em><i style="width:46px;height:46px;background:var(--p2);right:-10px;top:26px"></i><i style="width:22px;height:22px;background:#fff;right:30px;top:52px"></i><b>Birthday packages</b>What is included</div>
+          <div class="t e"><em>REVIEW</em><span class="s">"Your client's words go here."</span>A real review from you</div>
+          <div class="t c"><em>BABY SHOWERS</em><i style="width:40px;height:40px;background:var(--p5);right:8px;top:30px"></i><b>Baby shower setups</b>Three looks</div>
+          <div class="t d"><em>TIP</em><b>3 things to book first</b><span class="s">Carousel</span></div>
+          <div class="t b"><em>CORPORATE</em><i style="width:34px;height:34px;background:var(--p4);right:10px;top:30px"></i><b>Office events</b>Your guest numbers here</div>
+          <div class="t d"><em>SEASONAL</em><i style="width:30px;height:30px;background:var(--p1);right:12px;top:30px"></i><i style="width:16px;height:16px;background:var(--p3);right:44px;top:44px"></i><b>Holiday parties</b>Now booking</div>
+          <div class="t e"><em>BEHIND THE SCENES</em><b>Before and after</b><span class="s">the room</span></div>
+          <div class="t a"><em>BOOKING</em><b>Book your date</b><span class="s">Link in bio</span></div>
+        </div>
+        <div class="phcap">Package details, guest numbers and reviews come from you. I do not invent them.</div>
+      </div>
+      <div>
+        <div class="mockcap">Brand kit · one page</div>
+        <div class="bk">
+          <div class="k">EZPZ brand kit</div>
+          <div class="wm">EZPZ<span>.</span><small>PLACEHOLDER WORDMARK · YOUR LOGO GOES HERE</small></div>
+          <div class="sw"><div style="background:var(--p1)"></div><div style="background:var(--p2)"></div><div style="background:var(--p3)"></div><div style="background:var(--p4);border:1px solid rgba(232,229,222,.25)"></div><div style="background:var(--p5)"></div></div>
+          <div class="ty">
+            <div><b>Headline</b><span>Bold sans, for hooks</span></div>
+            <div><b class="sf">Accent</b><span>Italic serif, one phrase</span></div>
+            <div><b style="font-weight:400;font-size:16px;letter-spacing:0">Body text</b><span>Clean sans, for captions</span></div>
+          </div>
+          <div class="tp"><span>POST 4:5</span><span>STORY 9:16</span><span>REEL COVER</span><span>VIDEO END CARD</span><span>CANVA, EDITABLE</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div style="overflow-x:auto">
+    <div class="roi">
+      <div class="rrow h"><div>What changes</div><div>Without a kit</div><div>With this plan</div></div>
+      <div class="rrow"><div class="m">Content ready to post<small>Videos and graphics on hand</small></div><div class="rv was">Made in bursts</div><div class="rv now">12 pieces<span>4 VIDEOS, 8 GRAPHICS, CAPTIONS WRITTEN</span></div></div>
+      <div class="rrow"><div class="m">How a post looks<small>Colours, fonts, layout</small></div><div class="rv was">Stock look</div><div class="rv now">One brand<span>KIT MADE FIRST, USED ON EVERYTHING</span></div></div>
+      <div class="rrow"><div class="m">AI video quality<small>Hands, faces, text, physics</small></div><div class="rv was">Unchecked</div><div class="rv now">Checked<span>EVERY CLIP, BEFORE YOU SEE IT</span></div></div>
+      <div class="rrow"><div class="m">Platforms covered<small>Vertical short video</small></div><div class="rv was">One export</div><div class="rv now">2 formats<span>REELS AND TIKTOK</span></div></div>
+      <div class="rrow"><div class="m">Making the next post yourself<small>After this job ends</small></div><div class="rv was">From scratch</div><div class="rv now">Templates<span>EDITABLE IN CANVA, FREE</span></div></div>
+    </div>
+    </div>
+    <div class="roinote">
+      <div class="k">The maths against your own budget</div>
+      <p>You posted <b>US$100-250</b>. The recommended option is <b>$240</b>, inside that range. It covers <b>4 videos and 8 graphics, 12 pieces in all, which works out at $20 a piece</b>, with the brand kit, the captions and both video formats included. I do not know your package prices, so I will not promise a return. The plain test: if these 12 pieces bring one extra booking, check that against $240.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">You get 01</div><b>Videos that look like your parties</b><p>Four AI promo videos, one per theme, each checked for realism and cut for Reels and TikTok.</p></div>
+      <div><div class="k">You get 02</div><b>A brand people recognise</b><p>A one-page brand kit and eight graphics built on it, so every post reads as EZPZ at a glance.</p></div>
+      <div><div class="k">You get 03</div><b>Templates you can keep using</b><p>Editable Canva templates for your own posts, free on the recommended option, so the look carries on after I finish.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · How the work runs</span>
+    <h2>Three steps, <span class="serif blue">about 10 working days</span>.</h2>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Days 1 to 4 · brand kit and first video</h3>
+        <p>You send your logo, any event photos and your package details. Nothing else is made until you have seen this step.</p>
+        <ul>
+          <li><b>Brand kit</b>: colours, fonts and templates on one page</li>
+          <li><b>First AI promo video</b> in the theme you choose, with captions</li>
+          <li>One round of changes, then your approval</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Days 5 to 9 · the other 3 videos and 8 graphics</h3>
+        <p>Built on the approved kit, so there are no surprises in the look.</p>
+        <ul>
+          <li>Three more videos covering the remaining themes</li>
+          <li>Eight social graphics with a caption for each</li>
+          <li>Every clip passed through the realism check before you see it</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>Day 10 · changes, exports and handover</h3>
+        <p>One round of changes across the set, then everything goes into one shared folder.</p>
+        <ul>
+          <li>Final videos in Reels and TikTok formats</li>
+          <li>Graphics as PNG, plus the <b>editable Canva templates</b></li>
+          <li>A caption sheet you can copy from</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>REAL · BRANDED · READY TO POST</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Why this is an easy yes</span>
+    <h2>Low risk by <span class="serif blue">design</span>, not by promise.</h2>
+    <div class="yes">
+      <div><div class="k">The value maths</div><b>$20 a piece, inside your budget</b><p>$240 for 12 finished pieces, with the brand kit, captions and both video formats included. It sits inside the US$100-250 you posted.</p></div>
+      <div><div class="k">What you keep</div><b>Every file, in your name</b><p>The videos, the graphics, the brand kit, the caption sheet and the Canva templates are yours to use and edit, with no licence back to me.</p></div>
+      <div><div class="k">Milestone order</div><b>The first video proves it</b><p>Milestone one is $100 for the brand kit and one finished video. You judge the AI video quality on your own brand before the other $140 is committed.</p></div>
+      <div><div class="k">The stop rule</div><b>Stop after milestone one</b><p>If the first video is not what you want after its round of changes, you stop there. You keep the brand kit and that video, and milestone two is never released.</p></div>
+      <div class="wide"><div class="k">Bonus on the recommended option</div><b>Free editable Canva templates for your own posts</b><p>Pick the recommended option and the post, story and reel-cover templates from your brand kit are handed over as editable Canva files at no extra cost, so you can make your own posts in the same look whenever you need one.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Investment</span>
+    <h2>Three ways to do it. <span class="serif coral">Most people pick the middle.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Option 01 · Basic</div>
+        <h3>Starter set</h3>
+        <div class="who">For when you want to test the look with a small batch first.</div>
+        <div class="amt">$120</div>
+        <div class="cur">USD · fixed</div>
+        <ul>
+          <li>2 AI promo videos</li>
+          <li>4 social graphics</li>
+          <li class="no">No brand kit</li>
+          <li class="no">No captions</li>
+          <li class="no">No Canva templates</li>
+        </ul>
+        <a class="btn" href="#next">Choose Starter set</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Option 02 · Recommended</div>
+        <h3>The content kit</h3>
+        <div class="who">Everything in your post, built on one brand kit and ready for Reels and TikTok.</div>
+        <div class="amt">$240</div>
+        <div class="cur">USD · fixed · 2 milestones</div>
+        <ul>
+          <li>4 AI promo videos, 15 to 30 seconds each</li>
+          <li>Themes: birthdays, baby showers, corporate, seasonal</li>
+          <li>8 social graphics</li>
+          <li>Brand kit: colours, fonts, templates</li>
+          <li>Captions for every piece</li>
+          <li>Reels and TikTok formats</li>
+          <li>Editable Canva templates for your own posts (free)</li>
+        </ul>
+        <a class="btn" href="#next">Choose The content kit</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Option 03 · Premium</div>
+        <h3>Full launch pack</h3>
+        <div class="who">For when you want twice the stock of content and a flyer to hand out.</div>
+        <div class="amt">$460</div>
+        <div class="cur">USD · fixed</div>
+        <ul>
+          <li>Everything in The content kit</li>
+          <li>8 AI promo videos in total</li>
+          <li>16 social graphics in total</li>
+          <li>Booking flyer</li>
+        </ul>
+        <a class="btn" href="#next">Choose Full launch pack</a>
+      </div>
+    </div>
+    <p class="note">Each milestone is released only after you have seen and approved its work. <b>Shown for the recommended option.</b> One round of changes is included per milestone. Your logo, event photos and package details come from you.</p>
+    <div class="ms ms2">
+      <div><div class="k">MILESTONE 1 · $100</div><b>Brand kit and first video</b><p>Colours, fonts and templates on one page, plus one finished AI promo video. Days 1 to 4.</p></div>
+      <div><div class="k">MILESTONE 2 · $140</div><b>The rest of the kit</b><p>Three more videos, eight graphics, captions, Reels and TikTok exports. Days 5 to 10.</p></div>
+      <div class="inc"><div class="k">INCLUDED · $0</div><b>Canva templates</b><p>Editable post, story and reel-cover templates, handed over with milestone 2.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Next step</span>
+    <h2>Pick an option and send your <span class="serif" style="color:var(--yellow)">logo and event photos</span>.</h2>
+    <p>Reply on Behance with the option you want, the theme for the first video, and your logo plus any event photos you have. Within four days you get the <b>brand kit and the first finished video</b> to approve, before anything else is made.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/586751/Graphic-Design-and-Video-Editing-for-EZPZ-Party-Planning" target="_blank" rel="noopener">Reply on Behance</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Valid 14 days · All amounts in USD · Updated 11 December 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>
