@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>yun sunmi · 패브릭 원단 3D 영상 제안서</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&family=Noto+Sans+KR:wght@400;600;700;800;900&family=Noto+Serif+KR:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+
+  /* END RESULT MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .samples .full{grid-column:1 / -1;}
+
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  .yes .wide b{color:var(--cream);}
+  .wrow .s{font-size:15px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+    .rq{grid-template-columns:1fr;}
+    .rq .doc{max-width:320px;}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .pains,.get,.yes,.proof,.report{grid-template-columns:1fr;}
+    .yes .wide,.pf.main{grid-column:auto;}
+    .pf .cols{grid-template-columns:1fr;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h,.prow.h,.mrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+    .prow{grid-template-columns:1fr;gap:6px;}
+    .mrow{grid-template-columns:1fr;gap:6px;}
+    .wrow{grid-template-columns:44px 1fr;gap:6px 16px;}
+    .wrow .s{grid-column:2;}
+    .rq .sig{grid-template-columns:1fr;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.pf{padding:26px;}
+    .roinote,.report{padding:28px;}
+    .erow{grid-template-columns:28px 1fr 60px;gap:12px;}
+    .erow .usd{display:none;}
+    .erow.h .usd-h{display:none;}
+    .rq{padding:18px;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .pains,.yes,.proof{grid-template-columns:repeat(2,1fr)!important;}
+    .get{grid-template-columns:repeat(3,1fr)!important;}
+    .samples{grid-template-columns:1.1fr 1fr!important;}
+    .rq{grid-template-columns:230px 1fr!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h,.prow.h,.mrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .report{grid-template-columns:1fr 1.3fr!important;}
+    section{padding:34px 0;}
+    .find,.roinote,.sl,.wd,.rq,.get>div,.yes>div,.pf,.sys,.frow,.rrow,.prow,.erow,.mrow,.wrow,.report,.close,.quote{break-inside:avoid;}
+    h2,.sub h3,.label{break-after:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  @media(max-width:900px){.tiers,.ms{grid-template-columns:1fr;}.tier.feat{transform:none;}.tier .who{min-height:0;}}
+  @media(max-width:600px){.tier{padding:28px 26px;}}
+  @media print{.tiers,.ms{grid-template-columns:repeat(3,1fr)!important;}.tier.feat{transform:none;}.tier,.ms>div{break-inside:avoid;}}
+  .ms div div{border-top:0;padding-top:0;}
+  .ask .straight div{color:var(--yellow);}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+  @media(max-width:900px){.ask{grid-template-columns:1fr 1fr;}}
+  @media(max-width:600px){.ask{grid-template-columns:1fr;}.ask div{padding:22px;}}
+  @media print{.ask{grid-template-columns:repeat(4,1fr)!important;}.ask div{break-inside:avoid;}}
+  .ask div div{background:none;padding:0;border-radius:0;}
+
+  .tiers + .note{margin-top:44px;}
+  h2 + .sys{margin-top:40px;}
+  .close .cta{margin-top:40px;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  @media(max-width:600px){.f2{display:none;}}
+
+  /* ===== Korean type + fabric film mockups ===== */
+  body{font-family:'Inter','Noto Sans KR',system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word;}
+  .serif{font-family:'Instrument Serif','Noto Serif KR',Georgia,serif;font-weight:500;}
+  h1{font-size:clamp(36px,5.8vw,78px);line-height:1.12;letter-spacing:-.035em;}
+  h1 .serif,h2 .serif{font-weight:500;}
+  h2{max-width:13em;line-height:1.16;letter-spacing:-.03em;font-size:clamp(32px,4.8vw,58px);}
+  .close h2{max-width:13em;}
+  .quote p{line-height:1.4;font-weight:500;}
+  .pains{grid-template-columns:repeat(3,1fr);}
+  .find{padding:30px;}
+  .find h3{font-size:20px;line-height:1.3;}
+  .tier .amt{font-size:clamp(30px,3.4vw,44px);white-space:nowrap;letter-spacing:-.04em;}
+  .tier h3{font-size:24px;}
+  .rv.was{font-size:clamp(20px,2.4vw,26px);letter-spacing:-.02em;}
+  .rv.now{font-size:clamp(22px,2.9vw,34px);letter-spacing:-.02em;}
+  .note{margin-top:44px;max-width:860px;font-size:15.5px;color:var(--ink-soft);}
+  .note b{color:var(--ink);}
+  .samples{grid-template-columns:1fr 1fr;}
+  .samples>div{min-width:0;}
+  .frame{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#17140F;box-shadow:0 30px 60px -34px rgba(10,10,10,.5);}
+  .frame svg{position:absolute;inset:0;width:100%;height:100%;display:block;}
+  .hud{position:absolute;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.1em;color:rgba(255,255,255,.88);text-transform:uppercase;display:flex;align-items:center;gap:6px;}
+  .hud.tl{left:14px;top:12px;} .hud.tr{right:14px;top:12px;} .hud.bl{left:14px;bottom:12px;} .hud.br{right:14px;bottom:12px;}
+  .hud i{width:7px;height:7px;border-radius:50%;background:var(--coral);display:inline-block;}
+  .frame .focus{position:absolute;left:50%;top:50%;width:70px;height:70px;transform:translate(-50%,-50%);border:1.5px solid rgba(245,200,66,.85);border-radius:6px;}
+  .fcap{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);margin-top:12px;letter-spacing:.03em;line-height:1.6;}
+  /* Lookdev card */
+  .ld{background:#fff;border-radius:20px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .ld .bar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 20px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .ld .bar b{font-size:14.5px;font-weight:800;}
+  .ld .tabs{display:flex;gap:6px;flex-wrap:wrap;}
+  .ld .tabs span{display:inline-flex;align-items:center;gap:6px;font-family:'JetBrains Mono',monospace;font-size:10.5px;padding:4px 10px;border-radius:999px;border:1px solid #DAD7D0;color:var(--ink-soft);}
+  .ld .tabs span.on{background:var(--ink);color:var(--cream);border-color:var(--ink);}
+  .ld .tabs i{width:9px;height:9px;border-radius:50%;display:inline-block;}
+  .ld .body{display:grid;grid-template-columns:190px 26px 1fr 26px 210px;gap:16px;padding:22px 20px;align-items:center;}
+  .ld .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .ld .ch{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ld .sq{position:relative;aspect-ratio:1/1;border-radius:10px;overflow:hidden;background:#C9B79A;}
+  .ld .sq svg{position:absolute;inset:0;width:100%;height:100%;display:block;}
+  .ld .sw .sq{border-radius:4px;box-shadow:0 10px 20px -12px rgba(10,10,10,.5);transform:rotate(-2deg);}
+  .ld .sw .tape{position:absolute;left:8px;bottom:8px;background:#fff;font-family:'JetBrains Mono',monospace;font-size:9px;padding:2px 6px;border-radius:3px;color:var(--ink);}
+  .ld .maps{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;}
+  .ld .maps small,.ld .cap{display:block;font-family:'JetBrains Mono',monospace;font-size:9.5px;color:var(--muted);margin-top:6px;line-height:1.4;}
+  .ld .rend .sq{background:#17140F;border-radius:14px;}
+  .ld .ft{display:flex;gap:8px 16px;flex-wrap:wrap;padding:14px 20px;border-top:1px solid #ECEAE5;background:#FAF9F6;}
+  .ld .ft div{display:flex;gap:8px;align-items:baseline;font-size:12.5px;color:var(--ink-soft);}
+  .chip{font-family:'JetBrains Mono',monospace;font-size:9.5px;font-weight:700;letter-spacing:.06em;padding:2px 7px;border-radius:999px;white-space:nowrap;flex:none;}
+  .chip.ok{background:#E3F2E7;color:#2C7540;}
+  .chip.bad{background:#FBE5E2;color:#B8382B;}
+  /* Timeline */
+  .tlw{background:var(--ink);color:var(--cream);border-radius:20px;padding:22px;overflow-x:auto;}
+  .tln{min-width:640px;}
+  .tln .hd{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px;}
+  .tln .hd b{font-size:14.5px;font-weight:800;}
+  .tln .hd small{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:rgba(232,229,222,.6);}
+  .tln .trk{display:grid;grid-template-columns:118px 1fr;gap:14px;align-items:center;margin-top:10px;}
+  .tln .nm{font-size:12.5px;font-weight:700;line-height:1.3;}
+  .tln .nm small{display:block;font-family:'JetBrains Mono',monospace;font-size:9.5px;font-weight:400;color:rgba(232,229,222,.55);}
+  .tln .ruler{display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:9.5px;color:rgba(232,229,222,.55);border-bottom:1px solid rgba(232,229,222,.18);padding-bottom:6px;}
+  .tln .lane{display:flex;gap:3px;height:40px;}
+  .tln .lane span{border-radius:7px;padding:0 9px;font-size:11px;font-weight:700;display:flex;align-items:center;overflow:hidden;white-space:nowrap;min-width:0;color:var(--ink);}
+  .tln .c1{background:#D8C9B0;} .tln .c2{background:var(--yellow);} .tln .c3{background:#8FA6FF;} .tln .c4{background:#F0A096;} .tln .c5{background:var(--cream);}
+  .tln .gap{background:transparent!important;border:1px dashed rgba(232,229,222,.22);}
+  .tln .fm{display:flex;gap:14px;align-items:flex-end;flex-wrap:wrap;}
+  .tln .fm div{font-family:'JetBrains Mono',monospace;font-size:9.5px;color:rgba(232,229,222,.75);text-align:center;line-height:1.5;}
+  .tln .fm i{display:block;border:1.5px solid rgba(232,229,222,.7);border-radius:4px;margin:0 auto 6px;background:rgba(232,229,222,.08);}
+  .tln .fm .w i{width:80px;height:45px;} .tln .fm .v i{width:27px;height:48px;} .tln .fm .s i{width:64px;height:36px;border-style:dashed;}
+  .close .pill{white-space:normal;text-align:center;}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+    .ld .body{grid-template-columns:1fr;}
+    .ld .ar{transform:rotate(90deg);}
+    .ld .sw,.ld .rend{max-width:220px;}
+  }
+  @media(max-width:900px){
+    .pains{grid-template-columns:1fr;}
+    .tier .amt{font-size:42px;}
+  }
+  @media(max-width:600px){
+    .pill{white-space:normal;text-align:center;}
+    .topbar .pill.client{padding:11px 18px;font-size:13px;}
+    .ld .maps{grid-template-columns:repeat(2,1fr);}
+    .tlw{padding:16px;}
+    .hud{font-size:8.5px;}
+  }
+  @media print{
+    .pains{grid-template-columns:repeat(3,1fr)!important;}
+    .samples{grid-template-columns:1fr 1fr!important;}
+    .ld .body{grid-template-columns:190px 26px 1fr 26px 210px!important;}
+    .frame,.ld,.tlw{break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="wvMh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9C8765"/><stop offset=".5" stop-color="#EADCC2"/><stop offset="1" stop-color="#9C8765"/></linearGradient><linearGradient id="wvMv" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8A7656"/><stop offset=".5" stop-color="#DCCBAA"/><stop offset="1" stop-color="#8A7656"/></linearGradient><pattern id="wvM" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(-20) scale(2.7)"><rect width="40" height="40" fill="#5E4F3A"/><rect x="0" y="2" width="40" height="16" fill="url(#wvMh)"/><rect x="0" y="22" width="40" height="16" fill="url(#wvMh)"/><rect x="2" y="0" width="16" height="40" fill="url(#wvMv)"/><rect x="22" y="0" width="16" height="40" fill="url(#wvMv)"/><rect x="21" y="2" width="18" height="16" fill="url(#wvMh)"/><rect x="1" y="22" width="18" height="16" fill="url(#wvMh)"/><path d="M4,16 l6,-12 M12,16 l6,-12 M24,36 l6,-12 M32,36 l6,-12" stroke="rgba(0,0,0,.10)" stroke-width="1"/></pattern><linearGradient id="wvSh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A8936F"/><stop offset=".5" stop-color="#E6D7BC"/><stop offset="1" stop-color="#A8936F"/></linearGradient><linearGradient id="wvSv" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#93805F"/><stop offset=".5" stop-color="#D9C8A8"/><stop offset="1" stop-color="#93805F"/></linearGradient><pattern id="wvS" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(0) scale(.42)"><rect width="40" height="40" fill="#6A5A43"/><rect x="0" y="2" width="40" height="16" fill="url(#wvSh)"/><rect x="0" y="22" width="40" height="16" fill="url(#wvSh)"/><rect x="2" y="0" width="16" height="40" fill="url(#wvSv)"/><rect x="22" y="0" width="16" height="40" fill="url(#wvSv)"/><rect x="21" y="2" width="18" height="16" fill="url(#wvSh)"/><rect x="1" y="22" width="18" height="16" fill="url(#wvSh)"/><path d="M4,16 l6,-12 M12,16 l6,-12 M24,36 l6,-12 M32,36 l6,-12" stroke="rgba(0,0,0,.10)" stroke-width="1"/></pattern><linearGradient id="wvNh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6C74E6"/><stop offset=".5" stop-color="#A8B6FF"/><stop offset="1" stop-color="#6C74E6"/></linearGradient><linearGradient id="wvNv" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7A6AE0"/><stop offset=".5" stop-color="#C79BFF"/><stop offset="1" stop-color="#7A6AE0"/></linearGradient><pattern id="wvN" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(0) scale(.42)"><rect width="40" height="40" fill="#6F6FE8"/><rect x="0" y="2" width="40" height="16" fill="url(#wvNh)"/><rect x="0" y="22" width="40" height="16" fill="url(#wvNh)"/><rect x="2" y="0" width="16" height="40" fill="url(#wvNv)"/><rect x="22" y="0" width="16" height="40" fill="url(#wvNv)"/><rect x="21" y="2" width="18" height="16" fill="url(#wvNh)"/><rect x="1" y="22" width="18" height="16" fill="url(#wvNh)"/><path d="M4,16 l6,-12 M12,16 l6,-12 M24,36 l6,-12 M32,36 l6,-12" stroke="rgba(0,0,0,.10)" stroke-width="1"/></pattern><linearGradient id="wvGh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6E6E6E"/><stop offset=".5" stop-color="#B9B9B9"/><stop offset="1" stop-color="#6E6E6E"/></linearGradient><linearGradient id="wvGv" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5C5C5C"/><stop offset=".5" stop-color="#A4A4A4"/><stop offset="1" stop-color="#5C5C5C"/></linearGradient><pattern id="wvG" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(0) scale(.42)"><rect width="40" height="40" fill="#3A3A3A"/><rect x="0" y="2" width="40" height="16" fill="url(#wvGh)"/><rect x="0" y="22" width="40" height="16" fill="url(#wvGh)"/><rect x="2" y="0" width="16" height="40" fill="url(#wvGv)"/><rect x="22" y="0" width="16" height="40" fill="url(#wvGv)"/><rect x="21" y="2" width="18" height="16" fill="url(#wvGh)"/><rect x="1" y="22" width="18" height="16" fill="url(#wvGh)"/><path d="M4,16 l6,-12 M12,16 l6,-12 M24,36 l6,-12 M32,36 l6,-12" stroke="rgba(0,0,0,.10)" stroke-width="1"/></pattern><linearGradient id="wvHh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A3A3A"/><stop offset=".5" stop-color="#F2F2F2"/><stop offset="1" stop-color="#3A3A3A"/></linearGradient><linearGradient id="wvHv" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2A2A2A"/><stop offset=".5" stop-color="#D6D6D6"/><stop offset="1" stop-color="#2A2A2A"/></linearGradient><pattern id="wvH" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(0) scale(.42)"><rect width="40" height="40" fill="#0C0C0C"/><rect x="0" y="2" width="40" height="16" fill="url(#wvHh)"/><rect x="0" y="22" width="40" height="16" fill="url(#wvHh)"/><rect x="2" y="0" width="16" height="40" fill="url(#wvHv)"/><rect x="22" y="0" width="16" height="40" fill="url(#wvHv)"/><rect x="21" y="2" width="18" height="16" fill="url(#wvHh)"/><rect x="1" y="22" width="18" height="16" fill="url(#wvHh)"/><path d="M4,16 l6,-12 M12,16 l6,-12 M24,36 l6,-12 M32,36 l6,-12" stroke="rgba(0,0,0,.10)" stroke-width="1"/></pattern><linearGradient id="wvFh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A8936F"/><stop offset=".5" stop-color="#E6D7BC"/><stop offset="1" stop-color="#A8936F"/></linearGradient><linearGradient id="wvFv" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#93805F"/><stop offset=".5" stop-color="#D9C8A8"/><stop offset="1" stop-color="#93805F"/></linearGradient><pattern id="wvF" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(12) scale(.16)"><rect width="40" height="40" fill="#6A5A43"/><rect x="0" y="2" width="40" height="16" fill="url(#wvFh)"/><rect x="0" y="22" width="40" height="16" fill="url(#wvFh)"/><rect x="2" y="0" width="16" height="40" fill="url(#wvFv)"/><rect x="22" y="0" width="16" height="40" fill="url(#wvFv)"/><rect x="21" y="2" width="18" height="16" fill="url(#wvFh)"/><rect x="1" y="22" width="18" height="16" fill="url(#wvFh)"/><path d="M4,16 l6,-12 M12,16 l6,-12 M24,36 l6,-12 M32,36 l6,-12" stroke="rgba(0,0,0,.10)" stroke-width="1"/></pattern></defs></svg>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> 이번 주 착수 가능</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Proposal for yun sunmi · 패션 브랜드 패브릭 원단 3D 영상 제작</span>
+    <h1>화면 속 원단은 평평해 보입니다.<br>원단에 <span class="serif blue">만져질 듯한 질감</span>과,<br><span class="serif coral">실물처럼 흐르는 움직임</span>을 입힙니다.</h1>
+    <p class="subhead">보내주신 스와치 사진으로 <strong>원단별 PBR 머티리얼</strong>을 만들고, Blender 클로스 시뮬레이션으로 <strong>드레이프, 바람, 매크로 조직</strong>을 표현합니다. 결과물은 <strong>30초 히어로 필름 1편과 8초 루프 3편</strong>, 4K 가로와 9:16 세로입니다. 먼저 솔직하게 말씀드립니다. 저는 Blender로 3D 렌더와 애니메이션 쇼츠를 만드는 제작자이며, 패션 원단 필름을 납품한 클라이언트 실적은 아직 없습니다. 그래서 움직임을 만들기 전에, 실제 스와치와 나란히 놓은 스틸로 질감부터 확인받습니다.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">완성 화면 미리 보기</a>
+      <a class="pill ghost" href="#invest">세 가지 옵션 보기</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">3종</div><div class="l">스와치 사진으로 만드는 원단 PBR 머티리얼 (추천 옵션, 최대 3종)</div></div>
+    <div class="stat"><div class="n">30초</div><div class="l">히어로 필름 1편: 매크로 조직, 드레이프, 바람에 날리는 움직임</div></div>
+    <div class="stat"><div class="n">3편</div><div class="l">처음과 끝이 이어지는 8초 루프, 쇼룸 스크린과 웹 배경용</div></div>
+    <div class="stat"><div class="n">4K</div><div class="l">가로 16:9 마스터와 인스타그램용 9:16 세로 버전, 수정 2회 포함</div></div>
+  </div>
+
+  <div class="ask">
+    <div><div class="k">요청 · 원단의 질감</div><b>스와치 사진이 기준입니다</b><p>색상, 조직의 요철, 광택을 스와치 사진에서 가져와 원단마다 머티리얼을 따로 만듭니다. 임의의 기본 천 재질을 쓰지 않습니다.</p></div>
+    <div><div class="k">요청 · 원단의 움직임</div><b>클로스 시뮬레이션</b><p>원단의 중량과 뻣뻣함에 맞춰 떨어지고, 접히고, 바람에 날리는 움직임을 Blender에서 시뮬레이션합니다.</p></div>
+    <div><div class="k">요청 · 최종 렌더링 파일</div><b>채널별로 바로 쓰는 파일</b><p>4K 가로 마스터, 9:16 세로 버전, 8초 루프 3편을 MP4와 고화질 마스터 파일로 전달합니다.</p></div>
+    <div class="straight"><div class="k">솔직한 부분</div><b>원단 필름 실적은 아직 없습니다</b><p>3D 렌더와 애니메이션 쇼츠는 Blender로 꾸준히 만들고 있지만, 패션 원단 필름 클라이언트는 없으며 지어내지 않겠습니다. 한국어 원어민이 아니어서 소통은 영어 또는 번역을 통한 한국어로 진행합니다.</p></div>
+  </div>
+
+  <div class="divider"><span>TEXTURE · DRAPE · WIND · LOOP</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Your problem · 지금의 문제</span>
+    <h2>화면에서는 좋은 원단도 <span class="serif coral">플라스틱처럼</span> 보입니다.</h2>
+    <div class="quote">
+      <p>"원단의 질감과 특성을 효과적으로 표현할 수 있는 영상 결과물을 원합니다."</p>
+      <span>의뢰 글 · Behance · 패션 브랜드 패브릭 원단 3D 영상 제작</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Pain 01</div>
+        <h3>화면 속 원단이 평평하거나 플라스틱처럼 보입니다</h3>
+        <p>의뢰 글에서 "원단의 질감과 특성"을 가장 먼저 말씀하셨습니다. 흔한 3D 영상은 조직의 요철, 실의 굵기, 빛을 받는 방식이 빠져 있어 어떤 원단이든 같은 비닐 표면처럼 보입니다.</p>
+        <div class="cost">Cost today · 지금의 손실: <b>원단이 브랜드의 차별점인데, 화면에서는 그 차이가 보이지 않습니다</b>.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 02</div>
+        <h3>질감과 드레이프가 실제 스와치와 다르면 반품으로 이어집니다</h3>
+        <p>"패브릭 원단의 질감과 움직임을 표현한 3D 영상"은 보기 좋은 영상이 아니라 실물과 맞는 영상이어야 합니다. 화면에서 더 윤기 있고 더 가볍게 떨어지면, 고객이 받은 옷은 화면과 다른 옷이 됩니다.</p>
+        <div class="cost">Cost today · 지금의 손실: <b>화면과 실물의 차이는 실망과 반품의 이유</b>가 됩니다.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 03</div>
+        <h3>영상 한 편이 웹, 인스타그램, 쇼룸 스크린을 모두 맡아야 합니다</h3>
+        <p>결과물로 "최종 렌더링 영상 파일"을 요청하셨습니다. 가로 영상 한 편만 받으면 인스타그램 세로 화면에서는 원단이 잘리고, 쇼룸 스크린에서는 끝날 때마다 끊깁니다.</p>
+        <div class="cost">Cost today · 지금의 손실: <b>채널마다 다시 편집하고 다시 렌더링하는 시간과 추가 비용</b>.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · The fix · 해결 방법</span>
+    <h2>문제 하나에 <span class="serif blue">해결 하나</span>, 그 이상은 없습니다.</h2>
+    <div class="fix">
+      <div class="frow h"><div>불편한 점</div><div></div><div>이렇게 없앱니다</div></div>
+      <div class="frow"><div class="p">원단이 평평하거나 플라스틱처럼 보임<small>Pain 01</small></div><div class="ar">→</div><div class="s"><b>스와치 사진으로 만드는 PBR 머티리얼.</b> 스와치 사진에서 색상, 조직의 요철(노멀), 광택(러프니스), 높이 맵을 만들어 원단마다 고유한 머티리얼을 구성합니다. 매크로 샷에서 실 한 올의 굵기와 짜임이 보입니다.</div></div>
+      <div class="frow"><div class="p">질감과 드레이프가 실물과 다름<small>Pain 02</small></div><div class="ar">→</div><div class="s"><b>스와치와 나란히 놓고 승인받는 룩뎁 스틸.</b> 애니메이션을 시작하기 전에 실제 스와치 사진과 3D 머티리얼을 나란히 놓은 스틸을 보내드립니다. 색, 조직 크기, 광택, 떨어지는 무게감을 확인하고 승인하신 뒤에만 다음 단계로 넘어갑니다.</div></div>
+      <div class="frow"><div class="p">한 편으로 세 채널을 감당해야 함<small>Pain 03</small></div><div class="ar">→</div><div class="s"><b>히어로 필름 1편, 루프 3편, 화면비 2종.</b> 30초 히어로 필름은 4K 가로(16:9)로 렌더링하고, 9:16 세로 버전은 세로 구도에 맞게 다시 프레이밍합니다. 8초 루프 3편은 처음과 끝이 이어져 쇼룸 스크린과 웹 배경에서 끊김 없이 반복됩니다.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>SWATCH · MATERIAL · FILM</span></div>
+
+  <section id="result">
+    <span class="label">04 · The end result · 완성 결과</span>
+    <h2>받게 될 화면을 <span class="serif blue">여기에 미리</span> 그렸습니다.</h2>
+    <p class="lede">아래는 모두 <strong>이 제안서를 위해 그린 컨셉 도식</strong>이며, 실제 렌더나 과거 클라이언트 작업이 아닙니다. 아직 스와치를 받지 못했기 때문에 원단의 색과 조직은 임시입니다. 1단계에서 보내주신 실제 스와치로 교체됩니다.</p>
+
+    <div class="samples">
+      <div>
+        <div class="mockcap">매크로 조직 클로즈업 · 히어로 필름 0:00 ~ 0:05</div>
+        <div class="frame">
+          <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-label="원단 조직 매크로 프레임 도식">
+            <defs>
+              <radialGradient id="mcV" cx=".5" cy=".5" r=".72"><stop offset=".25" stop-color="#17120B" stop-opacity="0"/><stop offset="1" stop-color="#17120B" stop-opacity=".88"/></radialGradient>
+              <linearGradient id="mcS" x1="0" y1="0" x2="1" y2="1"><stop offset=".3" stop-color="#fff" stop-opacity="0"/><stop offset=".48" stop-color="#fff" stop-opacity=".26"/><stop offset=".66" stop-color="#fff" stop-opacity="0"/></linearGradient>
+            </defs>
+            <rect width="640" height="360" fill="url(#wvM)"/>
+            <rect width="640" height="360" fill="url(#mcS)"/>
+            <rect width="640" height="360" fill="url(#mcV)"/>
+          </svg>
+          <div class="focus"></div>
+          <div class="hud tl"><i></i>Macro · 원단 A</div>
+          <div class="hud tr">4K · 16:9</div>
+          <div class="hud bl">0:03 / 0:30</div>
+          <div class="hud br">경사 · 위사 · 실 굵기</div>
+        </div>
+        <div class="fcap">실 한 올의 굵기와 짜임이 보이는 거리까지 들어갑니다. 얕은 심도로 가운데 조직에만 초점을 둡니다.</div>
+      </div>
+
+      <div>
+        <div class="mockcap">바람 속 드레이프 · 히어로 필름 0:11 ~ 0:18</div>
+        <div class="frame">
+          <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-label="바람에 날리는 원단 드레이프 프레임 도식">
+            <defs>
+              <linearGradient id="drB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26211B"/><stop offset="1" stop-color="#0E0C0A"/></linearGradient>
+              <linearGradient id="drC" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F1E8D8"/><stop offset=".55" stop-color="#D8C9B0"/><stop offset="1" stop-color="#A08D70"/></linearGradient>
+              <clipPath id="drP"><path d="M40,36 C180,10 330,70 470,28 C530,12 590,30 620,22 C600,110 640,200 610,300 C540,338 470,270 390,312 C310,350 250,280 170,318 C120,340 80,310 50,330 C80,230 20,130 40,36 Z"/></clipPath>
+              <filter id="drF" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="9"/></filter>
+            </defs>
+            <rect width="640" height="360" fill="url(#drB)"/>
+            <ellipse cx="330" cy="346" rx="300" ry="26" fill="#fff" fill-opacity=".05"/>
+            <path d="M40,36 C180,10 330,70 470,28 C530,12 590,30 620,22 C600,110 640,200 610,300 C540,338 470,270 390,312 C310,350 250,280 170,318 C120,340 80,310 50,330 C80,230 20,130 40,36 Z" fill="url(#drC)"/>
+            <g clip-path="url(#drP)">
+              <rect width="640" height="360" fill="url(#wvF)" opacity=".22"/>
+              <g filter="url(#drF)" fill="none" stroke-linecap="round">
+                <path d="M120,10 C170,120 80,220 150,350" stroke="#4E4231" stroke-opacity=".6" stroke-width="26"/>
+                <path d="M235,20 C290,130 200,230 270,350" stroke="#4E4231" stroke-opacity=".55" stroke-width="24"/>
+                <path d="M350,30 C410,130 330,240 395,350" stroke="#4E4231" stroke-opacity=".6" stroke-width="28"/>
+                <path d="M470,10 C520,120 450,230 505,350" stroke="#4E4231" stroke-opacity=".5" stroke-width="22"/>
+                <path d="M575,10 C610,120 560,220 600,340" stroke="#4E4231" stroke-opacity=".55" stroke-width="22"/>
+                <path d="M175,15 C225,125 140,225 208,350" stroke="#fff" stroke-opacity=".5" stroke-width="16"/>
+                <path d="M292,25 C350,130 262,235 332,350" stroke="#fff" stroke-opacity=".45" stroke-width="16"/>
+                <path d="M410,20 C468,125 388,235 450,350" stroke="#fff" stroke-opacity=".5" stroke-width="16"/>
+                <path d="M525,10 C568,120 506,225 552,345" stroke="#fff" stroke-opacity=".4" stroke-width="14"/>
+              </g>
+            </g>
+            <g stroke="#fff" stroke-opacity=".28" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-dasharray="14 10">
+              <path d="M6,120 C30,112 40,128 64,118"/>
+              <path d="M2,190 C26,182 38,198 60,188"/>
+              <path d="M8,260 C30,252 42,268 66,258"/>
+            </g>
+          </svg>
+          <div class="hud tl"><i></i>Cloth sim · 바람</div>
+          <div class="hud tr">4K · 16:9</div>
+          <div class="hud bl">0:14 / 0:30</div>
+          <div class="hud br">중량 · 뻣뻣함 반영</div>
+        </div>
+        <div class="fcap">원단이 떨어지고 바람을 받는 방식은 중량과 뻣뻣함에 따라 달라집니다. 원단마다 값을 따로 맞춥니다.</div>
+      </div>
+
+      <div class="full">
+        <div class="mockcap">스와치에서 머티리얼까지 · 1단계 룩뎁 카드</div>
+        <div class="ld">
+          <div class="bar">
+            <b>룩뎁 01 · 원단 A (임시 이름)</b>
+            <div class="tabs"><span class="on"><i style="background:#D8C9B0"></i>원단 A</span><span><i style="background:#2B3142"></i>원단 B</span><span><i style="background:#7F8F78"></i>원단 C</span></div>
+          </div>
+          <div class="body">
+            <div class="sw">
+              <div class="ch">보내주신 스와치 사진</div>
+              <div class="sq"><svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice" aria-label="스와치 사진 자리"><rect width="200" height="200" fill="url(#wvS)"/><rect width="200" height="200" fill="#000" opacity=".06"/></svg><span class="tape">SWATCH A · 사진</span></div>
+              <span class="cap">정면, 근접, 비스듬한 빛, 자와 함께 촬영</span>
+            </div>
+            <div class="ar">→</div>
+            <div>
+              <div class="ch">PBR 맵 4종</div>
+              <div class="maps">
+                <div><div class="sq"><svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice"><rect width="200" height="200" fill="url(#wvS)"/></svg></div><small>Base color<br>색상</small></div>
+                <div><div class="sq"><svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice"><rect width="200" height="200" fill="url(#wvN)"/></svg></div><small>Normal<br>조직 요철</small></div>
+                <div><div class="sq"><svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice"><rect width="200" height="200" fill="url(#wvG)"/></svg></div><small>Roughness<br>광택</small></div>
+                <div><div class="sq"><svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice"><rect width="200" height="200" fill="url(#wvH)"/></svg></div><small>Height<br>실의 높이</small></div>
+              </div>
+            </div>
+            <div class="ar">→</div>
+            <div class="rend">
+              <div class="ch">3D 머티리얼 스틸</div>
+              <div class="sq"><svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice" aria-label="머티리얼 볼 도식">
+                <defs>
+                  <radialGradient id="blL" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset=".4" stop-color="#fff" stop-opacity="0"/><stop offset=".72" stop-color="#000" stop-opacity=".35"/><stop offset="1" stop-color="#000" stop-opacity=".8"/></radialGradient>
+                </defs>
+                <rect width="200" height="200" fill="#17140F"/>
+                <ellipse cx="100" cy="176" rx="62" ry="9" fill="#000" opacity=".55"/>
+                <circle cx="100" cy="98" r="70" fill="url(#wvS)"/>
+                <circle cx="100" cy="98" r="70" fill="url(#blL)"/>
+              </svg></div>
+              <span class="cap">같은 빛에서 스와치와 나란히 비교</span>
+            </div>
+          </div>
+          <div class="ft">
+            <div><span class="chip ok">OK</span>색상이 스와치와 일치</div>
+            <div><span class="chip ok">OK</span>조직 크기가 자 기준과 일치</div>
+            <div><span class="chip bad">FIX</span>광택이 실물보다 강함, 낮춤</div>
+            <div><span class="chip ok">OK</span>떨어지는 무게감</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="full">
+        <div class="mockcap">타임라인 · 히어로 필름, 루프, 포맷</div>
+        <div class="tlw">
+          <div class="tln">
+            <div class="hd"><b>히어로 필름 30초 · 샷 구성안</b><small>1단계 승인 후 스토리보드로 확정</small></div>
+            <div class="trk"><div></div><div class="ruler"><span>0s</span><span>5</span><span>10</span><span>15</span><span>20</span><span>25</span><span>30s</span></div></div>
+            <div class="trk">
+              <div class="nm">히어로 필름<small>30초 · 원단 3종</small></div>
+              <div class="lane"><span class="c1" style="flex:5">매크로 조직</span><span class="c2" style="flex:6">드레이프 낙하</span><span class="c3" style="flex:7">바람</span><span class="c4" style="flex:7">원단 B · C</span><span class="c5" style="flex:5">로고 엔드</span></div>
+            </div>
+            <div class="trk">
+              <div class="nm">루프 3편<small>각 8초 · 이음매 없음</small></div>
+              <div class="lane"><span class="c1" style="flex:8">루프 A · 조직</span><span class="gap" style="flex:3"></span><span class="c2" style="flex:8">루프 B · 드레이프</span><span class="gap" style="flex:3"></span><span class="c3" style="flex:8">루프 C · 바람</span></div>
+            </div>
+            <div class="trk" style="margin-top:18px">
+              <div class="nm">포맷<small>최종 파일</small></div>
+              <div class="fm">
+                <div class="w"><i></i>4K 16:9<br>웹 · 쇼룸</div>
+                <div class="v"><i></i>9:16<br>인스타그램</div>
+                <div class="s"><i></i>루프 × 3<br>스크린 반복</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="overflow-x:auto">
+    <div class="roi">
+      <div class="rrow h"><div>달라지는 것</div><div>지금</div><div>이 작업 후</div></div>
+      <div class="rrow"><div class="m">화면 속 원단의 질감<small>조직, 실 굵기, 광택</small></div><div class="rv was">평평함</div><div class="rv now">조직이 보임<span>스와치 기반 PBR 머티리얼</span></div></div>
+      <div class="rrow"><div class="m">드레이프와 움직임<small>떨어짐, 접힘, 바람</small></div><div class="rv was">어림짐작</div><div class="rv now">시뮬레이션<span>중량과 뻣뻣함에 맞춘 클로스</span></div></div>
+      <div class="rrow"><div class="m">실물과 맞는지 확인하는 시점<small>색, 조직 크기, 무게감</small></div><div class="rv was">납품 후</div><div class="rv now">1단계에서<span>스와치와 나란히 놓고 승인</span></div></div>
+      <div class="rrow"><div class="m">바로 쓸 수 있는 채널<small>화면비와 반복 재생</small></div><div class="rv was">가로 1편</div><div class="rv now">3개 채널<span>웹 · 인스타그램 · 쇼룸 스크린</span></div></div>
+      <div class="rrow"><div class="m">받는 영상 자산<small>추천 옵션 기준</small></div><div class="rv was">1편</div><div class="rv now">4편 + 스틸<span>필름 1 · 루프 3 · 매크로 스틸</span></div></div>
+    </div>
+    </div>
+    <div class="roinote">
+      <div class="k">예산으로 따져 본 계산</div>
+      <p>의뢰 글에 적으신 예산은 <b>500만원</b>입니다. 추천 옵션은 <b>₩4,500,000</b>으로, 예산 안에서 <b>₩500,000</b>이 남습니다. 이 금액에 <b>원단 최대 3종의 머티리얼, 30초 히어로 필름, 8초 루프 3편, 4K와 9:16 두 가지 화면비, 수정 2회</b>가 들어가고, 상품 페이지용 매크로 스틸 렌더가 무료로 더해집니다. 영상 4편으로 나누면 <b>편당 ₩1,125,000</b>입니다. 머티리얼과 장면 파일은 귀사 소유로 남기 때문에, 이후 영상은 같은 장면에서 이어서 만들 수 있습니다.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">You get 01 · 받는 것</div><b>만져질 듯한 원단</b><p>실의 굵기와 짜임, 빛을 받는 방식이 보이는 매크로 샷. 원단마다 다른 머티리얼로, 서로 다른 원단이 서로 다르게 보입니다.</p></div>
+      <div><div class="k">You get 02 · 받는 것</div><b>실물과 맞춰 본 영상</b><p>움직임을 만들기 전에 스와치와 나란히 놓고 색, 조직, 광택, 무게감을 승인하십니다. 맞지 않는 부분은 그 단계에서 고칩니다.</p></div>
+      <div><div class="k">You get 03 · 받는 것</div><b>채널별 최종 파일</b><p>웹용 4K 가로, 인스타그램용 9:16 세로, 쇼룸 스크린용 루프 3편. 다시 편집하지 않고 바로 올릴 수 있습니다.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · How the work runs · 진행 방식</span>
+    <h2>세 단계, 스와치를 받은 날부터 <span class="serif blue">약 4주</span>.</h2>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>1주차 · 머티리얼 룩뎁 스틸</h3>
+        <p>움직임보다 질감이 먼저입니다. 이 단계가 승인되기 전에는 애니메이션을 시작하지 않습니다.</p>
+        <ul>
+          <li>스와치 촬영 가이드 전달: 정면, 근접, 비스듬한 빛, 자와 함께</li>
+          <li>원단별 <b>PBR 머티리얼</b> 제작: 색상, 노멀, 러프니스, 높이</li>
+          <li>실제 스와치 사진과 나란히 놓은 <b>룩뎁 스틸</b></li>
+          <li>원단별 드레이프 테스트 스틸: 떨어지는 무게감 확인</li>
+          <li>승인 또는 수정 요청, 그 뒤에 2단계 시작</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>2 ~ 3주차 · 30초 히어로 필름</h3>
+        <p>샷 구성을 먼저 확정하고, 저해상도 미리보기로 움직임을 본 뒤 4K로 렌더링합니다.</p>
+        <ul>
+          <li>샷 구성안과 스토리보드 승인</li>
+          <li><b>클로스 시뮬레이션</b>: 드레이프 낙하, 바람, 매크로 조직</li>
+          <li>저해상도 미리보기 전달, <b>수정 라운드 1</b></li>
+          <li>4K 가로(16:9) 최종 렌더</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>4주차 · 루프와 포맷</h3>
+        <p>히어로 필름의 장면에서 루프와 세로 버전을 만들고, 최종 파일을 정리해 전달합니다.</p>
+        <ul>
+          <li>처음과 끝이 이어지는 <b>8초 루프 3편</b></li>
+          <li>세로 구도로 다시 잡은 <b>9:16 버전</b></li>
+          <li><b>수정 라운드 2</b></li>
+          <li>상품 페이지용 매크로 스틸 렌더 (추천 옵션 보너스)</li>
+          <li>최종 전달: MP4, 고화질 마스터 파일, 머티리얼과 장면 파일</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>MATCHED · MOVING · YOURS</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Why this is an easy yes · 쉽게 결정할 수 있는 이유</span>
+    <h2>약속이 아니라 <span class="serif blue">순서</span>로 위험을 줄입니다.</h2>
+    <div class="yes">
+      <div><div class="k">가치 계산</div><b>예산 안에서 영상 4편</b><p>추천 옵션 ₩4,500,000은 적어 주신 500만원보다 ₩500,000 적습니다. 히어로 필름 1편과 루프 3편, 두 가지 화면비가 모두 들어 있어 채널별 재편집 비용이 따로 들지 않습니다.</p></div>
+      <div><div class="k">남는 것</div><b>전부 귀사 소유입니다</b><p>최종 영상, 스틸, 원단별 머티리얼 텍스처, Blender 장면 파일까지 모두 전달합니다. 다음 영상은 이 파일에서 이어서 만들 수 있습니다.</p></div>
+      <div><div class="k">단계 순서</div><b>움직이기 전에 질감부터 승인</b><p>1단계에서 실제 스와치와 나란히 놓은 스틸을 보고 결정하십니다. 원단 필름 실적이 없는 제작자에게 맡기는 위험은 이 단계에서 직접 확인하실 수 있습니다.</p></div>
+      <div><div class="k">중단 규칙</div><b>1단계에서 멈출 수 있습니다</b><p>룩뎁 스틸이 실물과 맞지 않는다고 판단하시면 거기서 멈추시면 됩니다. 1단계 금액 ₩1,350,000만 정산되고, 스틸과 머티리얼 파일은 가져가십니다.</p></div>
+      <div class="wide"><div class="k">추천 옵션 보너스</div><b>상품 페이지용 매크로 스틸 렌더 무료</b><p>추천 옵션을 고르시면 영상에 쓴 원단별 머티리얼로 매크로 스틸 렌더를 무료로 만들어 드립니다. 상품 상세 페이지에서 조직을 가까이 보여주는 이미지로 쓰실 수 있습니다.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Investment · 투자 금액</span>
+    <h2>세 가지 옵션. <span class="serif coral">대부분 가운데를 고릅니다.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Option 01 · Basic</div>
+        <h3>원단 1종 필름</h3>
+        <div class="who">원단 하나만 먼저 영상으로 보여주고 싶을 때.</div>
+        <div class="amt">₩2,300,000</div>
+        <div class="cur">KRW · 고정 금액</div>
+        <ul>
+          <li>원단 1종 PBR 머티리얼</li>
+          <li>15초 필름 1편</li>
+          <li>스와치와 나란히 놓은 룩뎁 스틸 승인</li>
+          <li class="no">8초 루프 없음</li>
+          <li class="no">9:16 세로 버전 없음</li>
+          <li class="no">매크로 스틸 렌더 없음</li>
+        </ul>
+        <a class="btn" href="#next">원단 1종 필름 선택</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Option 02 · Recommended · 추천</div>
+        <h3>원단 3종 히어로 필름</h3>
+        <div class="who">의뢰 글의 요청 전체. 웹, 인스타그램, 쇼룸 스크린에 바로 쓰는 구성.</div>
+        <div class="amt">₩4,500,000</div>
+        <div class="cur">KRW · 고정 금액 · 3단계 정산</div>
+        <ul>
+          <li>원단 최대 3종, 스와치 사진 기반 PBR 머티리얼</li>
+          <li>클로스 시뮬레이션: 드레이프, 바람, 매크로 조직</li>
+          <li>30초 히어로 필름 1편</li>
+          <li>8초 루프 3편</li>
+          <li>4K 가로와 9:16 세로</li>
+          <li>수정 2회</li>
+          <li>상품 페이지용 매크로 스틸 렌더 (무료 보너스)</li>
+        </ul>
+        <a class="btn" href="#next">원단 3종 히어로 필름 선택</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Option 03 · Premium</div>
+        <h3>원단 6종 + 착장 필름</h3>
+        <div class="who">컬렉션 전체를 원단과 옷으로 함께 보여주고 싶을 때.</div>
+        <div class="amt">₩8,500,000</div>
+        <div class="cur">KRW · 고정 금액</div>
+        <ul>
+          <li>추천 옵션의 모든 구성</li>
+          <li>원단 6종 PBR 머티리얼</li>
+          <li>3D 아바타가 옷을 입고 움직이는 착장 필름</li>
+        </ul>
+        <a class="btn" href="#next">원단 6종 + 착장 필름 선택</a>
+      </div>
+    </div>
+    <p class="note">각 단계는 결과물을 확인하고 승인하신 뒤에 정산됩니다. 보지 않은 단계에 미리 비용을 내는 일은 없습니다. <b>아래는 추천 옵션 기준입니다.</b></p>
+    <div class="ms">
+      <div><div class="k">1단계 · ₩1,350,000</div><b>머티리얼 룩뎁 스틸</b><p>원단별 PBR 머티리얼, 스와치와 나란히 놓은 스틸, 드레이프 테스트 스틸.</p></div>
+      <div><div class="k">2단계 · ₩2,000,000</div><b>30초 히어로 필름</b><p>스토리보드, 클로스 시뮬레이션, 미리보기와 수정, 4K 가로 최종 렌더.</p></div>
+      <div><div class="k">3단계 · ₩1,150,000</div><b>루프와 포맷</b><p>8초 루프 3편, 9:16 세로 버전, 매크로 스틸, 최종 파일 일체.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Next step · 다음 단계</span>
+    <h2>옵션을 고르고 <span class="serif" style="color:var(--yellow)">스와치 사진</span>을 보내주세요.</h2>
+    <p>Behance에서 원하시는 옵션을 알려주시고, 원단 스와치 사진(정면, 근접, 비스듬한 빛)과 참고 영상이 있으면 함께 보내주세요. 사진을 받은 뒤 1주 안에 <b>실제 스와치와 나란히 놓은 룩뎁 스틸</b>을 보내드립니다. 소통은 영어 또는 번역을 통한 한국어로 진행합니다.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/588341/-3D-" target="_blank" rel="noopener">Reply on Behance · Behance에서 답장하기</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">14일간 유효 · 모든 금액은 KRW(원) · 2026년 12월 15일 업데이트 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>

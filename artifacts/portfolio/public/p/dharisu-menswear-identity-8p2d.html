@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Dharisu · Logo and brand identity proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&family=Noto+Serif+Kannada:wght@400;600;700&family=Anek+Kannada:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask>div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+
+  /* END RESULT MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .samples .full{grid-column:1 / -1;}
+  .stack{display:flex;flex-direction:column;gap:26px;min-width:0;}
+  .stack>div{min-width:0;}
+  /* concept brand tokens: one markup, two kits */
+  .bA{--b-bg:#2B1B14;--b-paper:#F4EBDD;--b-acc:#E2672B;--b-soft:#7A5A44;--b-line:#E3D6C3;--b-font:'Inter',sans-serif;--b-w:900;--b-ls:-.045em;}
+  .bB{--b-bg:#23392F;--b-paper:#E7EBE2;--b-acc:#E9B9A5;--b-soft:#6F8A7B;--b-line:#CFD8CC;--b-font:'Instrument Serif',Georgia,serif;--b-w:400;--b-ls:-.01em;}
+  .bh{font-family:var(--b-font);font-weight:var(--b-w);letter-spacing:var(--b-ls);line-height:.98;}
+  .lg{font-family:var(--b-font);font-weight:var(--b-w);letter-spacing:var(--b-ls);display:inline-flex;align-items:baseline;gap:.08em;}
+  .lg i{display:inline-block;width:.32em;height:.32em;border-radius:50%;background:var(--b-acc);}
+  /* brand kit board */
+  .kit{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .kbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .kbar b{font-size:14px;font-weight:800;}
+  .kbar span{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .kgrid{display:grid;grid-template-columns:1fr 1fr;}
+  .kgrid>div{padding:18px;border-bottom:1px solid #ECEAE5;min-width:0;}
+  .kgrid>div:nth-child(odd){border-right:1px solid #ECEAE5;}
+  .kk{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:10px;display:block;}
+  .klogo .lockups{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+  .klogo .lockups div{border-radius:12px;height:74px;display:flex;align-items:center;justify-content:center;font-size:24px;}
+  .klogo .lockups .d{background:var(--b-bg);color:var(--b-paper);}
+  .klogo .lockups .l{background:var(--b-paper);color:var(--b-bg);}
+  .klogo small{display:block;font-size:11.5px;color:var(--muted);margin-top:8px;line-height:1.4;}
+  .ktype .aa{font-size:54px;color:var(--b-bg);}
+  .ktype .tl{font-size:12px;color:var(--ink-soft);margin-top:6px;line-height:1.35;}
+  .ktype .tl b{color:var(--ink);font-weight:700;}
+  .scale{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px;}
+  .scale span{font-family:'JetBrains Mono',monospace;font-size:9.5px;background:var(--card);border-radius:999px;padding:2px 8px;color:var(--ink-soft);}
+  .sws{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;}
+  .sws div{min-width:0;}
+  .sws i{display:block;height:44px;border-radius:9px;border:1px solid rgba(10,10,10,.08);}
+  .sws b{display:block;font-size:10.5px;font-weight:700;margin-top:5px;line-height:1.2;}
+  .sws small{display:block;font-family:'JetBrains Mono',monospace;font-size:8.5px;color:var(--muted);overflow-wrap:anywhere;}
+  .krules ul{list-style:none;}
+  .krules li{position:relative;padding-left:16px;font-size:12px;color:var(--ink-soft);line-height:1.4;margin-bottom:6px;}
+  .krules li:before{content:"";position:absolute;left:0;top:7px;width:7px;height:1.5px;background:var(--b-acc);}
+  .krules li b{color:var(--ink);}
+  /* email */
+  .mail{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .mhead{display:grid;grid-template-columns:30px 1fr auto;gap:10px;align-items:center;padding:11px 14px;border-bottom:1px solid #ECEAE5;}
+  .mhead .av{width:30px;height:30px;border-radius:50%;background:var(--b-bg);color:var(--b-paper);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:13px;}
+  .mhead b{display:block;font-size:13px;font-weight:800;line-height:1.2;}
+  .mhead small{display:block;font-size:11.5px;color:var(--muted);line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .mhead div{min-width:0;}
+  .mhead em{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted);}
+  .em{container-type:inline-size;}
+  .em .in{aspect-ratio:600/260;background:var(--b-paper);display:grid;grid-template-columns:1.35fr 1fr;align-items:center;padding:0 6cqw;gap:3cqw;position:relative;overflow:hidden;}
+  .em small{font-family:'JetBrains Mono',monospace;font-size:2cqw;letter-spacing:.12em;color:var(--b-soft);display:block;margin-bottom:2cqw;}
+  .em .bh{font-size:6.6cqw;color:var(--b-bg);}
+  .em .c{display:inline-block;margin-top:3.2cqw;background:var(--b-acc);color:var(--b-bg);font-weight:800;font-size:2.3cqw;border-radius:99px;padding:1.4cqw 3.4cqw;}
+  .em .vis{position:relative;height:100%;display:flex;align-items:center;justify-content:center;}
+  .em .vis .disc{position:absolute;width:34cqw;height:34cqw;border-radius:50%;background:var(--b-acc);opacity:.9;right:-9cqw;top:50%;transform:translateY(-50%);}
+  .bag{position:relative;width:15cqw;height:21cqw;background:var(--b-bg);border-radius:1.6cqw 1.6cqw 2.2cqw 2.2cqw;display:flex;align-items:center;justify-content:center;box-shadow:0 2cqw 4cqw rgba(0,0,0,.18);}
+  .bag:before{content:"";position:absolute;top:2cqw;left:2cqw;right:2cqw;height:1px;background:rgba(255,255,255,.25);}
+  .bag span{background:var(--b-paper);color:var(--b-bg);font-family:'JetBrains Mono',monospace;font-size:1.6cqw;font-weight:700;letter-spacing:.1em;padding:.8cqw 1.4cqw;border-radius:.6cqw;}
+  /* square post + story */
+  .duo{display:grid;grid-template-columns:1.78fr 1fr;gap:12px;align-items:start;}
+  .post{container-type:inline-size;min-width:0;}
+  .post .in{aspect-ratio:1;background:var(--b-acc);color:var(--b-bg);border-radius:16px;padding:8cqw;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative;}
+  .post small{font-family:'JetBrains Mono',monospace;font-size:4cqw;letter-spacing:.1em;}
+  .post .bh{font-size:12.5cqw;position:relative;z-index:1;}
+  .post .ft{display:flex;justify-content:space-between;align-items:center;}
+  .post .ft .lg{font-size:7cqw;}
+  .post .ft .lg i{background:var(--b-paper);}
+  .post .dots{display:flex;gap:1.6cqw;}
+  .post .dots i{width:2.4cqw;height:2.4cqw;border-radius:50%;background:var(--b-bg);opacity:.3;}
+  .post .dots i.on{opacity:1;}
+  .post .ring{position:absolute;width:62cqw;height:62cqw;border-radius:50%;border:5cqw solid var(--b-paper);opacity:.35;right:-24cqw;top:-22cqw;}
+  .story{container-type:inline-size;min-width:0;}
+  .story .in{aspect-ratio:9/16;background:var(--b-bg);color:var(--b-paper);border-radius:16px;padding:7cqw;display:flex;flex-direction:column;overflow:hidden;position:relative;}
+  .story .pr{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;}
+  .story .pr i{height:1.4cqw;border-radius:9px;background:rgba(255,255,255,.3);}
+  .story .pr i.on{background:var(--b-paper);}
+  .story .who{display:flex;align-items:center;gap:3cqw;margin-top:5cqw;font-size:7.5cqw;}
+  .story .who small{font-family:'Inter',sans-serif;font-weight:400;font-size:5.4cqw;opacity:.65;letter-spacing:0;}
+  .story .cup{margin:auto auto 0;width:44cqw;height:36cqw;background:var(--b-paper);border-radius:0 0 18cqw 18cqw;position:relative;}
+  .story .cup:after{content:"";position:absolute;right:-12cqw;top:6cqw;width:12cqw;height:16cqw;border:3.4cqw solid var(--b-paper);border-left:0;border-radius:0 9cqw 9cqw 0;}
+  .story .cup:before{content:"";position:absolute;left:8cqw;right:8cqw;top:-10cqw;height:6cqw;border-radius:99px;background:var(--b-acc);opacity:.55;}
+  .story .cap{margin-top:9cqw;font-size:11cqw;text-align:center;}
+  .story .cap mark{-webkit-box-decoration-break:clone;box-decoration-break:clone;background:var(--b-acc);color:var(--b-bg);padding:0 1.6cqw;border-radius:2cqw;}
+  .story .sc{margin:6cqw auto 2cqw;background:var(--b-paper);color:var(--b-bg);font-weight:800;font-size:5.6cqw;border-radius:99px;padding:2.6cqw 7cqw;white-space:nowrap;}
+  .cut{margin-top:12px;background:#151312;border-radius:14px;padding:10px 12px 12px;font-family:'JetBrains Mono',monospace;font-size:10px;color:#A39D95;}
+  .cut .row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;}
+  .cut .trk{display:flex;gap:3px;margin-top:8px;height:22px;}
+  .cut .trk i{border-radius:4px;}
+  .cut .trk.t2{height:12px;margin-top:4px;}
+  /* website section */
+  .web{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .wbar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;}
+  .wbar i{width:9px;height:9px;border-radius:50%;background:#DAD7D0;flex:none;}
+  .wbar span{margin-left:10px;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);background:#fff;border:1px solid #ECEAE5;border-radius:99px;padding:2px 12px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-width:0;}
+  .wpage{container-type:inline-size;background:var(--b-paper);}
+  .wp{padding:0 5cqw 5cqw;}
+  .wnav{display:flex;align-items:center;justify-content:space-between;padding:3.6cqw 0;gap:3cqw;}
+  .wnav .lg{font-size:4cqw;color:var(--b-bg);}
+  .wnav .lk{display:flex;gap:3.4cqw;font-size:1.9cqw;color:var(--b-bg);font-weight:600;}
+  .wnav .ob{background:var(--b-bg);color:var(--b-paper);font-size:1.9cqw;font-weight:700;border-radius:99px;padding:1.2cqw 3cqw;}
+  .whero{display:grid;grid-template-columns:1.2fr 1fr;gap:4cqw;align-items:center;padding:3cqw 0 4cqw;}
+  .whero small{font-family:'JetBrains Mono',monospace;font-size:1.7cqw;letter-spacing:.14em;color:var(--b-soft);}
+  .whero .bh{font-size:6.8cqw;color:var(--b-bg);margin-top:1.6cqw;}
+  .whero p{font-size:2.1cqw;color:var(--b-soft);margin-top:2.2cqw;line-height:1.5;max-width:40ch;}
+  .whero .bt{display:flex;gap:1.6cqw;margin-top:3cqw;flex-wrap:wrap;}
+  .whero .bt span{font-size:1.9cqw;font-weight:700;border-radius:99px;padding:1.3cqw 3cqw;border:1.5px solid var(--b-bg);color:var(--b-bg);white-space:nowrap;}
+  .whero .bt span.p{background:var(--b-acc);border-color:var(--b-acc);}
+  .whero .vis{position:relative;height:34cqw;border-radius:2.4cqw;background:var(--b-bg);overflow:hidden;display:flex;align-items:center;justify-content:center;}
+  .whero .vis .disc{position:absolute;width:30cqw;height:30cqw;border-radius:50%;background:var(--b-acc);left:50%;top:50%;transform:translate(-50%,-50%);opacity:.95;}
+  .whero .vis .bag{z-index:1;width:14cqw;height:20cqw;background:var(--b-paper);}
+  .whero .vis .bag span{background:var(--b-bg);color:var(--b-paper);}
+  .wfeat{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;}
+  .wfeat div{background:#fff;border:1px solid var(--b-line);border-radius:1.8cqw;padding:2.2cqw 2.4cqw;}
+  .wfeat b{display:block;font-size:2.1cqw;font-weight:800;color:var(--b-bg);}
+  .wfeat span{display:block;font-size:1.7cqw;color:var(--b-soft);margin-top:.6cqw;line-height:1.35;}
+  .spec{display:flex;flex-wrap:wrap;gap:6px;padding:10px 14px;border-top:1px solid #ECEAE5;}
+  .spec span{font-family:'JetBrains Mono',monospace;font-size:9.5px;padding:2px 8px;border-radius:999px;background:#E6E6FF;color:var(--blue);}
+  .spec span.g{background:#E3F2E7;color:#2C7540;}
+  @container (max-width:520px){
+    .whero{grid-template-columns:1fr;}
+    .whero .bh{font-size:10cqw;}
+    .whero small{font-size:2.8cqw;}
+    .whero p{font-size:3.6cqw;}
+    .whero .bt span,.wnav .ob{font-size:3.2cqw;padding:2cqw 4.4cqw;}
+    .whero .vis{height:46cqw;}
+    .wnav .lk{display:none;}
+    .wnav .lg{font-size:6.4cqw;}
+    .wfeat{grid-template-columns:1fr;}
+    .wfeat b{font-size:3.6cqw;}
+    .wfeat span{font-size:3cqw;}
+    .wfeat div{padding:3cqw 3.6cqw;border-radius:2.6cqw;}
+  }
+  /* second brand row */
+  .trio{display:grid;grid-template-columns:2.31fr 1fr .5625fr;gap:14px;align-items:start;}
+  .trio>div{min-width:0;}
+  .trio .em .in{border-radius:16px;}
+  .kitnote{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;}
+  .kitnote span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 10px;border-radius:999px;background:#fff;border:1px solid rgba(10,10,10,.1);color:var(--ink-soft);}
+  .kitnote span b{color:var(--ink);font-weight:700;}
+  /* ClickUp board */
+  .cu{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .cubar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .cubar b{font-size:14px;font-weight:800;}
+  .cubar .vw{display:flex;gap:6px;}
+  .cubar .vw span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 9px;border-radius:7px;color:var(--muted);border:1px solid #ECEAE5;}
+  .cubar .vw span.on{background:#7B68EE;color:#fff;border-color:#7B68EE;}
+  .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:14px;background:#F6F5F2;}
+  .col{min-width:0;}
+  .col .ch{display:flex;align-items:center;gap:7px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:9px;}
+  .col .ch i{width:9px;height:9px;border-radius:3px;flex:none;}
+  .col .ch em{font-style:normal;margin-left:auto;color:var(--muted);}
+  .tk{background:#fff;border:1px solid #E6E3DC;border-radius:10px;padding:10px 11px;margin-bottom:8px;}
+  .tk .bt{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:700;letter-spacing:.05em;padding:1px 7px;border-radius:999px;}
+  .bt.a{background:#FBE3D6;color:#9A3F10;}
+  .bt.b{background:#DDE6DA;color:#23392F;}
+  .bt.c{background:#E6E6FF;color:var(--blue);}
+  .tk b{display:block;font-size:12.5px;font-weight:700;line-height:1.3;margin-top:6px;}
+  .tk .mt{display:flex;justify-content:space-between;align-items:center;gap:6px;margin-top:8px;font-family:'JetBrains Mono',monospace;font-size:9.5px;color:var(--muted);}
+  .tk .mt .u{width:18px;height:18px;border-radius:50%;background:var(--ink);color:var(--cream);font-family:'Inter',sans-serif;font-weight:900;font-size:9px;display:flex;align-items:center;justify-content:center;flex:none;}
+  .tk .mt .u span{color:var(--yellow);}
+  .tk .cm{margin-top:7px;font-size:11px;color:var(--ink-soft);background:#FAF9F6;border-radius:6px;padding:5px 7px;line-height:1.35;}
+
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;line-height:1.15;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide b{color:var(--cream);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .note{margin-top:28px;font-size:15px;color:var(--muted);max-width:820px;}
+  .note b{color:var(--ink);font-weight:600;}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .close .cta{margin-top:40px;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .ask{grid-template-columns:1fr 1fr;}
+    .pains,.get,.yes,.tiers,.ms{grid-template-columns:1fr;}
+    .yes .wide{grid-column:auto;}
+    .tier.feat{transform:none;}
+    .tier .who{min-height:0;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+    .cols{grid-template-columns:1fr 1fr;}
+  }
+  @media(max-width:700px){
+    .trio{grid-template-columns:1.78fr 1fr;}
+    .trio>div:first-child{grid-column:1 / -1;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.ask>div{padding:26px;}
+    .tier{padding:28px 26px;}
+    .roinote{padding:28px;}
+    .topbar .pill.client{white-space:normal;text-align:center;}
+    .ask{grid-template-columns:1fr;}
+    .kgrid{grid-template-columns:1fr;}
+    .kgrid>div:nth-child(odd){border-right:0;}
+    .cols{gap:8px;padding:10px;}
+    .tk{padding:9px;}
+    .duo{gap:10px;}
+    .f2{display:none;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .tiers{grid-template-columns:repeat(3,1fr)!important;}
+    .pains,.yes{grid-template-columns:repeat(2,1fr)!important;}
+    .ms,.get{grid-template-columns:repeat(3,1fr)!important;}
+    .ask,.cols{grid-template-columns:repeat(4,1fr)!important;}
+    .samples{grid-template-columns:1.1fr 1fr!important;}
+    .trio{grid-template-columns:2.31fr 1fr .5625fr!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .tier.feat{transform:none;}
+    section{padding:34px 0;break-inside:avoid;}
+    .tier,.find,.roinote,.kit,.mail,.web,.cu,.get>div,.yes>div,.ask>div,.ms>div{break-inside:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+
+  /* DHARISU MOCKUPS (concept) */
+  .kn{font-family:'Noto Serif Kannada','Kannada Sangam MN','Noto Sans Kannada',serif;font-style:normal;}
+  .kn2{font-family:'Anek Kannada','Noto Sans Kannada','Kannada Sangam MN',sans-serif;font-style:normal;}
+  .dz{--z-ind:#1F2A44;--z-red:#9B1B30;--z-gold:#B8893B;--z-kora:#EFE6D5;--z-brn:#5A3422;}
+  .dzsprite{position:absolute;width:0;height:0;overflow:hidden;}
+  .lks{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+  .lk{container-type:inline-size;min-width:0;}
+  .lk .in{aspect-ratio:4/3;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;position:relative;text-align:center;padding:6cqw;}
+  .lk .a{background:var(--z-kora);color:var(--z-ind);border:1px solid rgba(10,10,10,.08);}
+  .lk .b{background:var(--z-ind);color:var(--z-kora);}
+  .lk .c{background:var(--z-red);color:var(--z-kora);}
+  .lk .tagc{position:absolute;left:4cqw;top:3.4cqw;font-family:'JetBrains Mono',monospace;font-size:2.7cqw;letter-spacing:.12em;text-transform:uppercase;opacity:.6;}
+  .lk .a .k1{font-size:19cqw;line-height:1.35;font-weight:600;}
+  .lk .rule{display:flex;align-items:center;gap:2.4cqw;width:46cqw;margin:.5cqw 0 3cqw;}
+  .lk .rule i{flex:1;height:1px;background:currentColor;opacity:.45;}
+  .lk .rule svg{width:4.6cqw;height:4.6cqw;flex:none;color:var(--z-red);}
+  .lk .a .l1{font-family:'Inter',sans-serif;font-weight:600;font-size:4.2cqw;letter-spacing:.42em;margin-right:-.42em;}
+  .lk .a .l2{font-family:'JetBrains Mono',monospace;font-size:2.5cqw;letter-spacing:.3em;margin-top:2.2cqw;opacity:.6;}
+  .lk .b .row{display:flex;align-items:center;justify-content:center;gap:4cqw;}
+  .lk .b .k1{font-size:12cqw;line-height:1.4;font-weight:600;}
+  .lk .b .bar{width:1px;height:13cqw;background:var(--z-gold);flex:none;}
+  .lk .b .l1{font-family:'Instrument Serif',Georgia,serif;font-size:11cqw;line-height:1;letter-spacing:.01em;}
+  .lk .b .l2{font-family:'JetBrains Mono',monospace;font-size:2.5cqw;letter-spacing:.3em;margin-top:3.4cqw;color:var(--z-gold);}
+  .lk .c .ring{width:34cqw;height:34cqw;border-radius:50%;border:1px solid var(--z-gold);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 1.6cqw var(--z-red),0 0 0 1.8cqw rgba(184,137,59,.55);}
+  .lk .c .ring span{font-size:17cqw;line-height:1;font-weight:600;color:var(--z-kora);padding-bottom:1.5cqw;}
+  .lk .c .l1{font-family:'Inter',sans-serif;font-weight:600;font-size:3.4cqw;letter-spacing:.42em;margin-right:-.42em;margin-top:6cqw;color:var(--z-gold);}
+  .phnote{margin-top:14px;background:#fff;border:1px dashed rgba(10,10,10,.28);border-radius:14px;padding:14px 18px;font-size:13.5px;color:var(--ink-soft);line-height:1.5;}
+  .phnote b{color:var(--ink);font-weight:700;}
+  .mk{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .mk .art{background:#E3DCCD;padding:18px;}
+  .mk .art svg{display:block;width:100%;height:auto;}
+  .mk .cap{padding:14px 18px;border-top:1px solid #ECEAE5;font-size:13px;color:var(--ink-soft);line-height:1.5;}
+  .mk .cap b{color:var(--ink);font-weight:700;}
+  .tiny{display:flex;align-items:flex-end;gap:18px;flex-wrap:wrap;padding:16px 18px;border-top:1px solid #ECEAE5;background:#FAF9F6;}
+  .tiny div{text-align:center;}
+  .tiny i{display:flex;align-items:center;justify-content:center;background:#1F2A44;color:#B8893B;border-radius:3px;margin:0 auto;font-style:normal;font-weight:600;line-height:1;}
+  .tiny i.s1{width:76px;height:76px;font-size:40px;}
+  .tiny i.s2{width:46px;height:46px;font-size:24px;}
+  .tiny i.s3{width:38px;height:38px;font-size:20px;}
+  .tiny small{display:block;font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted);margin-top:7px;letter-spacing:.06em;}
+  .pal{padding:20px;}
+  .pal .sws i{height:74px;}
+  .pal .sws b{font-size:12px;}
+  .pal .sws small{font-size:9.5px;line-height:1.45;}
+  .pair{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #ECEAE5;}
+  .pair>div{padding:20px;min-width:0;}
+  .pair>div:first-child{border-right:1px solid #ECEAE5;}
+  .pair .big{font-size:44px;line-height:1.35;color:#1F2A44;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;}
+  .pair .big .lt{font-family:'Instrument Serif',Georgia,serif;font-size:42px;}
+  .pair .big .lt2{font-family:'Inter',sans-serif;font-weight:600;font-size:22px;letter-spacing:.3em;}
+  .pair p{font-size:12.5px;color:var(--ink-soft);margin-top:8px;line-height:1.45;}
+  .pair p b{color:var(--ink);font-weight:700;}
+  @media(max-width:900px){
+    .ms.two{grid-template-columns:1fr;}
+  }
+  @media(max-width:700px){
+    .lks{grid-template-columns:1fr;}
+    .pair{grid-template-columns:1fr;}
+    .pair>div:first-child{border-right:0;border-bottom:1px solid #ECEAE5;}
+    .pal .sws{grid-template-columns:repeat(2,1fr);gap:12px;}
+  }
+  @media(max-width:600px){
+    .close .pill{white-space:normal;text-align:center;}
+    .cta .pill{white-space:normal;text-align:center;}
+    .pal{padding:16px;}
+    .mk .art{padding:10px;}
+  }
+  @media print{
+    .lks{grid-template-columns:repeat(3,1fr)!important;}
+    .pair{grid-template-columns:1fr 1fr!important;}
+    .mk,.lk,.phnote{break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Available to start this week</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Proposal for Ojaswin M, Dharisu · Logo and brand identity</span>
+    <h1>Kannada first.<br>Latin beside it.<br>Give Dharisu a <span class="serif blue">bilingual mark</span>,<br>that <span class="serif coral">holds on a 10 mm label</span>.</h1>
+    <p class="subhead">Hi Ojaswin. You said the <strong>Kannada name and identity are central</strong> to Dharisu, and that you want it <strong>traditional yet contemporary</strong>. So the work starts with <span class="kn">ಧರಿಸು</span>, not with the Latin. The Kannada wordmark is drawn first, the Latin is built to sit beside it, and both are tested at the size of a <strong>woven neck label</strong> before anything else is designed. Then come the fonts, the palette, the rudraksha icon, the border strip, the label and hang tag artwork, and a short guide.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">See the identity mockups</a>
+      <a class="pill ghost" href="#invest">See the three options</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">3</div><div class="l">logo directions on the recommended option, each with Kannada and Latin together</div></div>
+    <div class="stat"><div class="n">2</div><div class="l">scripts in one lockup system: stacked, horizontal, Kannada only and Latin only</div></div>
+    <div class="stat"><div class="n">10 mm</div><div class="l">the smallest label size the wordmark and monogram are tested at before sign-off</div></div>
+    <div class="stat"><div class="n">$480</div><div class="l">for the recommended option, inside the US$250 to 500 you posted</div></div>
+  </div>
+
+  <div class="ask">
+    <div><div class="k">You asked · Logo and fonts</div><b>A Kannada and Latin pairing</b><p>A custom bilingual wordmark, plus one Kannada font and one Latin font chosen to work together in body text, on tags and on the website.</p></div>
+    <div><div class="k">You asked · Colour and motifs</div><b>Screen and print values</b><p>A palette with HEX, RGB and CMYK values, a rudraksha icon and a border strip for labels, drawn as clean vectors.</p></div>
+    <div><div class="k">You asked · Applications and guide</div><b>Print-ready label and tag artwork</b><p>Woven label, hang tag and packaging artwork your manufacturer can use directly, and a few pages on how to use it all.</p></div>
+    <div class="straight"><div class="k">The honest part</div><b>I do not read Kannada natively</b><p>So I will not guess at the letterforms. Every Kannada shape is checked with you, or with a native reader you trust, before it is final. That check is built into each milestone.</p></div>
+  </div>
+
+  <div class="divider"><span>LOGO · FONTS · PALETTE · MOTIFS · LABELS · GUIDE</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Your problem</span>
+    <h2>Traditional, contemporary, and <span class="serif coral">in two scripts</span>.</h2>
+    <div class="quote">
+      <p>"Dharisu (<span class="kn">ಧರಿಸು</span>) is a new Bengaluru menswear label that re-imagines traditional Indian fashion. The Kannada name and identity are central to the brand. We want a traditional yet contemporary design identity."</p>
+      <span>Your post, Behance</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Pain 01</div>
+        <h3>In most bilingual logos, the Kannada is an afterthought</h3>
+        <p>The usual route is to design the Latin logo, then type the Kannada name in a stock font underneath. The two scripts end up with different weights, different rhythm and different quality. You said the Kannada name is central, so that route is wrong for Dharisu.</p>
+        <div class="cost">Cost today: <b>a logo where the name you chose reads as the translation</b>, not as the brand.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 02</div>
+        <h3>"Traditional" can tip into costume</h3>
+        <p>You asked for "traditional yet contemporary". Heavy ornament, temple borders on everything and gold on gold look like a wedding card, not a modern menswear label. Strip it all out and the brand could be from anywhere.</p>
+        <div class="cost">Cost today: <b>an identity that either looks dated or says nothing about Bengaluru</b>.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 03</div>
+        <h3>Labels and tags have to work tiny</h3>
+        <p>You need "print-ready artwork for woven labels, hang tags etc". A woven label is small and thread is coarse. Fine strokes and tight curves in a wordmark fill in or break when they are woven, and Kannada letterforms carry a lot of detail.</p>
+        <div class="cost">Cost today: <b>a logo that looks right on screen and unreadable inside the collar</b>, found out after the labels are ordered.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 04</div>
+        <h3>Loose files instead of a system</h3>
+        <p>Your list has six parts: logo, fonts, palette, motifs, applications and a short guide. When these are made as separate pieces, the website, the packaging and the tags each get interpreted differently by whoever produces them.</p>
+        <div class="cost">Cost today: <b>repeat questions from every printer and developer</b>, and a brand that looks slightly different each time.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · The fix</span>
+    <h2>One pain, <span class="serif blue">one answer</span>, no extras.</h2>
+    <div class="fix">
+      <div class="frow h"><div>What hurts</div><div></div><div>What removes it</div></div>
+      <div class="frow"><div class="p">Kannada as an afterthought<small>Pain 01</small></div><div class="ar">→</div><div class="s"><b>The Kannada wordmark is drawn first.</b> Every direction starts from <span class="kn">ಧರಿಸು</span>. The Latin "Dharisu" is then built to match its weight, contrast and proportions, and you see both together in every lockup. You or a native reader check the letterforms before sign-off.</div></div>
+      <div class="frow"><div class="p">Tradition tipping into costume<small>Pain 02</small></div><div class="ar">→</div><div class="s"><b>Restraint, with a few true references.</b> A palette drawn from Karnataka textiles, one rudraksha icon and one border strip, used sparingly on a clean layout. The tradition sits in the script, the colour and the detail, and the layout stays modern.</div></div>
+      <div class="frow"><div class="p">Labels and tags must work tiny<small>Pain 03</small></div><div class="ar">→</div><div class="s"><b>Tested at 10 mm before it is final.</b> The wordmark and the monogram are checked at real woven label size, in one colour, with stroke widths set for thread. If a shape fills in, it is redrawn before you approve it.</div></div>
+      <div class="frow"><div class="p">Loose files, no system<small>Pain 04</small></div><div class="ar">→</div><div class="s"><b>One kit and a short guide.</b> Logo files, fonts, colour values, motifs and print-ready artwork in one folder, with a few pages that show a printer or web developer exactly how to use them.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>KANNADA · LATIN · ONE MARK</span></div>
+
+  <section id="result" class="dz">
+    <svg class="dzsprite" aria-hidden="true"><defs>
+      <symbol id="dz-rud" viewBox="0 0 40 40"><circle cx="20" cy="21" r="15" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M20 6v30M12.5 8.2c-5 8-5 17.6 0 25.600M27.5 8.200c5 8 5 17.6 0 25.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="20" cy="4" r="2.2" fill="currentColor"/></symbol>
+    </defs></svg>
+    <span class="label">04 · The end result</span>
+    <h2>What the Dharisu identity looks like, <span class="serif blue">in use</span>.</h2>
+    <p class="lede">Everything below is a <strong>concept made for this proposal</strong>, to show the system and not the final design. The Kannada is set in existing fonts as a <strong>placeholder for the custom wordmark</strong>. Your references and ideas come first, and the real directions are drawn after we talk.</p>
+
+    <div class="samples">
+      <div class="full">
+        <div class="mockcap">Bilingual lockups · stacked, horizontal, monogram</div>
+        <div class="lks">
+          <div class="lk"><div class="in a">
+            <span class="tagc">Stacked</span>
+            <div class="k1 kn">ಧರಿಸು</div>
+            <div class="rule"><i></i><svg viewBox="0 0 40 40"><use href="#dz-rud"/></svg><i></i></div>
+            <div class="l1">DHARISU</div>
+            <div class="l2">BENGALURU</div>
+          </div></div>
+          <div class="lk"><div class="in b">
+            <span class="tagc">Horizontal</span>
+            <div class="row"><div class="k1 kn">ಧರಿಸು</div><div class="bar"></div><div class="l1">Dharisu</div></div>
+            <div class="l2">MENSWEAR · BENGALURU</div>
+          </div></div>
+          <div class="lk"><div class="in c">
+            <span class="tagc">Monogram</span>
+            <div class="ring"><span class="kn">ಧ</span></div>
+            <div class="l1">DHARISU</div>
+          </div></div>
+        </div>
+        <div class="phnote"><b>Placeholder note.</b> <span class="kn">ಧರಿಸು</span> and <span class="kn">ಧ</span> are set here in Noto Serif Kannada, an existing font. The final wordmark and monogram are custom-drawn, and the letterforms are checked with you or a native Kannada reader before they are approved.</div>
+      </div>
+
+      <div class="stack">
+        <div>
+          <div class="mockcap">Woven label · monogram and border strip</div>
+          <div class="mk">
+            <div class="art">
+              <svg viewBox="0 0 400 240" role="img" aria-label="Concept woven label in indigo with a gold Kannada monogram and a border strip">
+                <defs>
+                  <pattern id="dz-weave" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 1h4M0 3h4" stroke="#fff" stroke-width=".5" opacity=".1"/><path d="M1 0v4M3 0v4" stroke="#000" stroke-width=".5" opacity=".14"/></pattern>
+                  <pattern id="dz-teeth" width="16" height="12" patternUnits="userSpaceOnUse"><path d="M0 12L8 2l8 10z" fill="#B8893B"/></pattern>
+                </defs>
+                <rect x="52" y="34" width="296" height="176" rx="3" fill="#000" opacity=".12" transform="translate(3 5)"/>
+                <rect x="52" y="34" width="296" height="176" rx="3" fill="#1F2A44"/>
+                <rect x="52" y="46" width="296" height="12" fill="url(#dz-teeth)"/>
+                <rect x="52" y="186" width="296" height="12" fill="url(#dz-teeth)" transform="rotate(180 200 192)"/>
+                <path d="M52 62h296M52 182h296" stroke="#B8893B" stroke-width="1"/>
+                <text x="200" y="140" text-anchor="middle" font-size="68" font-weight="600" fill="#B8893B" style="font-family:'Noto Serif Kannada','Kannada Sangam MN','Noto Sans Kannada',serif">ಧ</text>
+                <text x="200" y="172" text-anchor="middle" font-size="10" font-weight="600" fill="#EFE6D5" letter-spacing="5" style="font-family:'Inter',sans-serif">DHARISU</text>
+                <rect x="52" y="34" width="296" height="176" rx="3" fill="url(#dz-weave)"/>
+                <path d="M64 40v164M336 40v164" stroke="#EFE6D5" stroke-width="1.4" stroke-dasharray="5 4" opacity=".75"/>
+              </svg>
+            </div>
+            <div class="tiny">
+              <div><i class="s1 kn">ಧ</i><small>20 MM</small></div>
+              <div><i class="s2 kn">ಧ</i><small>12 MM</small></div>
+              <div><i class="s3 kn">ಧ</i><small>10 MM</small></div>
+              <div style="text-align:left;flex:1;min-width:150px;"><small style="margin-top:0;line-height:1.5;letter-spacing:.02em;">Shown larger than life. The real test is done at true size, in one thread colour.</small></div>
+            </div>
+            <div class="cap"><b>Neck label.</b> One-colour monogram, the border strip top and bottom, fold and stitch margins marked in the print-ready file.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stack">
+        <div>
+          <div class="mockcap">Hang tag · front and back</div>
+          <div class="mk">
+            <div class="art">
+              <svg viewBox="0 0 400 300" role="img" aria-label="Concept hang tag, front in unbleached cotton colour with the bilingual lockup, back in indigo with a rudraksha icon">
+                <defs>
+                  <pattern id="dz-teeth2" width="12" height="9" patternUnits="userSpaceOnUse"><path d="M0 9L6 1.500l6 7.500z" fill="#9B1B30"/></pattern>
+                </defs>
+                <path d="M110 34C150 6 250 6 290 34" fill="none" stroke="#5A3422" stroke-width="1.6"/>
+                <rect x="48" y="30" width="130" height="246" rx="6" fill="#000" opacity=".1" transform="translate(3 5)"/>
+                <rect x="48" y="30" width="130" height="246" rx="6" fill="#EFE6D5"/>
+                <circle cx="113" cy="48" r="5.5" fill="#E3DCCD" stroke="#5A3422" stroke-width="1.2"/>
+                <text x="113" y="146" text-anchor="middle" font-size="31" font-weight="600" fill="#1F2A44" style="font-family:'Noto Serif Kannada','Kannada Sangam MN','Noto Sans Kannada',serif">ಧರಿಸು</text>
+                <path d="M83 166h60" stroke="#1F2A44" stroke-width=".8" opacity=".5"/>
+                <text x="113" y="186" text-anchor="middle" font-size="8.5" font-weight="600" fill="#1F2A44" letter-spacing="4.5" style="font-family:'Inter',sans-serif">DHARISU</text>
+                <text x="113" y="202" text-anchor="middle" font-size="5.5" fill="#5A3422" letter-spacing="2.5" style="font-family:'JetBrains Mono',monospace">BENGALURU</text>
+                <rect x="48" y="252" width="130" height="9" fill="url(#dz-teeth2)"/>
+                <path d="M48 263h130" stroke="#9B1B30" stroke-width="1"/>
+                <rect x="222" y="30" width="130" height="246" rx="6" fill="#000" opacity=".1" transform="translate(3 5)"/>
+                <rect x="222" y="30" width="130" height="246" rx="6" fill="#1F2A44"/>
+                <circle cx="287" cy="48" r="5.5" fill="#E3DCCD" stroke="#B8893B" stroke-width="1.2"/>
+                <svg x="269" y="84" width="36" height="36" viewBox="0 0 40 40" color="#B8893B"><use href="#dz-rud"/></svg>
+                <path d="M244 142h86M244 172h86M244 202h86" stroke="#EFE6D5" stroke-width=".6" opacity=".35"/>
+                <text x="244" y="160" font-size="6.5" fill="#EFE6D5" letter-spacing="2" style="font-family:'JetBrains Mono',monospace">STYLE NAME</text>
+                <text x="244" y="190" font-size="6.5" fill="#EFE6D5" letter-spacing="2" style="font-family:'JetBrains Mono',monospace">FABRIC</text>
+                <text x="244" y="220" font-size="6.5" fill="#EFE6D5" letter-spacing="2" style="font-family:'JetBrains Mono',monospace">SIZE · PRICE</text>
+                <text x="287" y="258" text-anchor="middle" font-size="7" font-weight="600" fill="#B8893B" letter-spacing="4" style="font-family:'Inter',sans-serif">DHARISU</text>
+              </svg>
+            </div>
+            <div class="cap"><b>Hang tag.</b> Lockup on the front, rudraksha icon and garment details on the back. Delivered with bleed, hole position and cut line for your printer. The text fields are placeholders.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="full">
+        <div class="mockcap">Palette card and font pairing</div>
+        <div class="kit">
+          <div class="kbar"><b>Dharisu · colour and type</b><span>CONCEPT · STARTING POINT, NOT FINAL</span></div>
+          <div class="pal">
+            <div class="sws">
+              <div><i style="background:#1F2A44"></i><b>Indigo</b><small>#1F2A44<br>C54 M38 Y0 K73</small></div>
+              <div><i style="background:#9B1B30"></i><b>Ilkal red</b><small>#9B1B30<br>C0 M83 Y69 K39</small></div>
+              <div><i style="background:#B8893B"></i><b>Zari gold</b><small>#B8893B<br>C0 M26 Y68 K28</small></div>
+              <div><i style="background:#EFE6D5"></i><b>Kora</b><small>#EFE6D5<br>C0 M4 Y11 K6</small></div>
+              <div><i style="background:#5A3422"></i><b>Rudraksha brown</b><small>#5A3422<br>C0 M42 Y62 K65</small></div>
+            </div>
+          </div>
+          <div class="pair">
+            <div>
+              <span class="kk">Direction A · serif pairing</span>
+              <div class="big"><span class="kn">ಧರಿಸು</span><span class="lt">Dharisu</span></div>
+              <p><b>Noto Serif Kannada</b> with <b>Instrument Serif</b>. Closer to the traditional side: contrast in the strokes, quiet and formal.</p>
+            </div>
+            <div>
+              <span class="kk">Direction B · sans pairing</span>
+              <div class="big"><span class="kn2" style="font-weight:600">ಧರಿಸು</span><span class="lt2">DHARISU</span></div>
+              <p><b>Anek Kannada</b> with <b>Inter</b>. Closer to the contemporary side: even strokes that also hold up well when woven small.</p>
+            </div>
+          </div>
+          <div class="spec"><span>HEX + RGB for screen</span><span>CMYK for print</span><span class="g">Open-licence fonts, free for commercial use</span></div>
+        </div>
+        <div class="phnote"><b>About these values.</b> The colour names point at Karnataka textile references I would explore with you: Ilkal sari reds, zari gold, unbleached kora cloth and indigo. The CMYK numbers here are a simple conversion to show the format. Final print values are set properly at the applications stage and should be proofed by your printer.</div>
+      </div>
+    </div>
+
+    <div style="overflow-x:auto;">
+    <div class="roi">
+      <div class="rrow h"><div>What changes</div><div>The usual route</div><div>This identity</div></div>
+      <div class="rrow"><div class="m">The Kannada name<small>Where it sits in the design process</small></div><div class="rv was">Typed in last</div><div class="rv now">Drawn first<span>LATIN BUILT TO MATCH IT</span></div></div>
+      <div class="rrow"><div class="m">Smallest size tested<small>Woven label and tag</small></div><div class="rv was">Not tested</div><div class="rv now">10 mm<span>ONE COLOUR, THREAD-SAFE STROKES</span></div></div>
+      <div class="rrow"><div class="m">Tradition in the design<small>How the heritage shows up</small></div><div class="rv was">Ornament</div><div class="rv now">Restraint<span>SCRIPT, COLOUR, ONE ICON, ONE BORDER</span></div></div>
+      <div class="rrow"><div class="m">Colour values<small>Website, packaging and labels</small></div><div class="rv was">Screen only</div><div class="rv now">Screen + print<span>HEX, RGB AND CMYK</span></div></div>
+      <div class="rrow"><div class="m">Label and tag artwork<small>What your manufacturer receives</small></div><div class="rv was">A logo file</div><div class="rv now">Print-ready<span>SIZES, BLEED AND CUT LINES MARKED</span></div></div>
+      <div class="rrow"><div class="m">How to use it all<small>For printers, developers and you</small></div><div class="rv was">Unwritten</div><div class="rv now">Short guide<span>A FEW PAGES, AS YOU ASKED</span></div></div>
+    </div>
+    </div>
+    <div class="roinote">
+      <div class="k">The maths against your own budget</div>
+      <p>You posted <b>US$250 to 500</b>. The recommended option is <b>$480</b>, inside that range, and it covers every line of your deliverables list: <b>logo, Kannada and Latin fonts, palette with screen and print values, the rudraksha icon and border strip, label and hang tag artwork, and the short guide</b>. It is released in two parts, so the first <b>$180</b> buys you three directions to react to before the rest is committed.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">You get 01</div><b>A mark where Kannada leads</b><p>A custom bilingual wordmark and a monogram, in stacked, horizontal, Kannada-only and Latin-only versions.</p></div>
+      <div><div class="k">You get 02</div><b>Artwork a manufacturer can use</b><p>Woven label, hang tag and packaging files with sizes, bleed and cut lines, tested at small size first.</p></div>
+      <div><div class="k">You get 03</div><b>A kit you own outright</b><p>Vector source files, fonts list, colour values, motifs and the guide, all handed over to you at the end.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · How the work runs</span>
+    <h2>Three steps, about <span class="serif blue">two weeks</span>.</h2>
+    <p class="lede">You said you would share references and the idea you have in mind after connecting. That conversation is step one, in writing here on Behance, and <strong>nothing is drawn before it</strong>.</p>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Days 1 to 2 · your references and the brief</h3>
+        <p>You send your references and the idea behind the name. I send back a one-page summary so we agree on the direction before any design time is spent.</p>
+        <ul>
+          <li><b>Your references</b>: labels you admire, garments, textiles, anything you have collected</li>
+          <li><b>The name</b>: what <span class="kn">ಧರಿಸು</span> means to you and how you want it to feel</li>
+          <li><b>Label facts</b>: your manufacturer's label and tag sizes, if you already have them</li>
+          <li><b>One-page brief</b> back to you for a yes before I draw</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Days 3 to 7 · logo directions (milestone 1)</h3>
+        <p>Three distinct directions on the recommended option, each showing the Kannada and Latin together, on light and dark, and at label size.</p>
+        <ul>
+          <li><b>Three logo directions</b>, each with the Kannada wordmark drawn first</li>
+          <li><b>Kannada and Latin font pairing</b> proposed with each direction</li>
+          <li><b>Small-size check</b> of every direction at 10 mm</li>
+          <li><b>Letterform check</b> by you or a native reader, then you pick one direction</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>Days 8 to 14 · final identity, applications and guide (milestone 2)</h3>
+        <p>The chosen direction is refined with up to two rounds of changes, then built out into the full kit.</p>
+        <ul>
+          <li><b>Final lockups and monogram</b> in vector, for light and dark backgrounds</li>
+          <li><b>Palette</b> with screen and print values, plus the rudraksha icon and border strip</li>
+          <li><b>Print-ready artwork</b> for the woven label, hang tag and packaging</li>
+          <li><b>Mini brand guide</b> and the Instagram launch post set</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>BRIEF · DIRECTIONS · FINAL KIT</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Why this is an easy yes</span>
+    <h2>Low risk by <span class="serif blue">design</span>, not by promise.</h2>
+    <div class="yes">
+      <div><div class="k">The value maths</div><b>Your full list, inside your range</b><p>$480 covers all six deliverables in your post. You do not need a separate person for the label artwork or the guide after the logo is done.</p></div>
+      <div><div class="k">What you keep</div><b>Every file, in your name</b><p>Vector source files, the font list with licences, colour values, motifs and print-ready artwork are handed over to you. The fonts proposed are open-licence, so there is no font fee later.</p></div>
+      <div><div class="k">The stop rule</div><b>Milestone 1 is the proof</b><p>The first $180 gets you three logo directions built on your references. If none of them is right for Dharisu, you stop there and keep what was delivered. The second part is only released once you have picked a direction.</p></div>
+      <div><div class="k">Real proof, stated plainly</div><b>Brand and apparel samples you can open</b><p>My brand work is among the 47 projects on behance.net/emeraldjnr. Two apparel samples are live: a kids apparel character system at denvernocode.com/p/fariha-kids-apparel.html and a linen collection with flats and a tech pack at denvernocode.com/p/the-long-afternoon.html. They are samples, not printed products, and I do not read Kannada natively, which is why the native check is in every milestone.</p></div>
+      <div class="wide"><div class="k">Included free on the recommended option</div><b>An Instagram launch post set</b><p>Pick the recommended option and you also get a set of three Instagram launch posts built from the new identity: the name reveal, the meaning behind <span class="kn">ಧರಿಸು</span>, and a launch announcement, ready for your own photos and dates. Yours to keep and edit.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Investment</span>
+    <h2>Three ways to build it. <span class="serif coral">Most people pick the middle.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Option 01</div>
+        <h3>Logo only</h3>
+        <div class="who">The bilingual logo and the fonts, without the rest of your list.</div>
+        <div class="amt">$240</div>
+        <div class="cur">USD · fixed · one milestone</div>
+        <ul>
+          <li>Logo in 2 directions, one taken to final</li>
+          <li>Kannada + Latin font pairing</li>
+          <li>Final logo files in vector and PNG</li>
+          <li class="no">Bilingual lockups and monogram</li>
+          <li class="no">Palette with screen and print values</li>
+          <li class="no">Label, hang tag and packaging artwork</li>
+          <li class="no">Mini brand guide</li>
+          <li class="no">Instagram launch post set</li>
+        </ul>
+        <a class="btn" href="#next">Choose Logo only</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Option 02 · Recommended</div>
+        <h3>The full identity</h3>
+        <div class="who">Everything in your post, with the Kannada leading and the labels tested small.</div>
+        <div class="amt">$480</div>
+        <div class="cur">USD · fixed · two milestones</div>
+        <ul>
+          <li>3 logo directions, one taken to final</li>
+          <li>Bilingual lockups: stacked, horizontal, Kannada only, Latin only</li>
+          <li>Monogram for labels and small spaces</li>
+          <li>Kannada + Latin font pairing</li>
+          <li>Palette from Karnataka textiles, screen and print values</li>
+          <li>Label, hang tag and packaging applications, print-ready, with the rudraksha icon and border strip</li>
+          <li>Mini brand guide</li>
+          <li>Instagram launch post set (free)</li>
+          <li>All source files handed over</li>
+        </ul>
+        <a class="btn" href="#next">Choose the full identity</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Option 03</div>
+        <h3>Identity + launch kit</h3>
+        <div class="who">The full identity, extended to stationery, the shop front and a lookbook.</div>
+        <div class="amt">$900</div>
+        <div class="cur">USD · fixed · three milestones</div>
+        <ul>
+          <li>Everything in the full identity</li>
+          <li>Full stationery: business card, letterhead, invoice, thank-you card</li>
+          <li>Store signage artwork</li>
+          <li>Lookbook layout, ready for your photos</li>
+        </ul>
+        <a class="btn" href="#next">Choose Identity + launch kit</a>
+      </div>
+    </div>
+    <p class="note">All three are fixed prices. <b>The recommended option is released in two parts</b>, each one after you have seen the work:</p>
+    <div class="ms">
+      <div><div class="k">MILESTONE 1 · $180</div><b>Logo directions</b><p>Brief agreed, three logo directions with Kannada and Latin together, font pairing proposed, small-size and letterform checks done.</p></div>
+      <div><div class="k">MILESTONE 2 · $300</div><b>Final, applications and guide</b><p>Final lockups and monogram, palette, rudraksha icon and border strip, label, hang tag and packaging artwork, mini brand guide.</p></div>
+      <div><div class="k">INCLUDED · $0</div><b>Instagram launch post set</b><p>Three launch posts built from the new identity, delivered with milestone 2 on the recommended option.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Next step</span>
+    <h2>Send me your references, and <span class="serif" style="color:var(--yellow)">the Kannada comes first</span>.</h2>
+    <p>Reply on Behance with the option you want and the references and idea you mentioned. I send back a one-page brief for your yes, and <b>three logo directions for Dharisu</b> follow within the first week.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/588611/Logo-and-Brand-identity" target="_blank" rel="noopener">Reply on Behance</a>
+      <a class="pill ghost" style="white-space:normal;text-align:center;" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Valid 14 days · All amounts in USD · Updated 15 December 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>
