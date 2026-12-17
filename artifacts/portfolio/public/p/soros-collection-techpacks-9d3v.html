@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>One Of Soros · Collection and tech packs proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask>div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+
+  /* END RESULT MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .samples .full{grid-column:1 / -1;}
+  .stack{display:flex;flex-direction:column;gap:26px;min-width:0;}
+  .stack>div{min-width:0;}
+  /* concept brand tokens: one markup, two kits */
+  .bA{--b-bg:#2B1B14;--b-paper:#F4EBDD;--b-acc:#E2672B;--b-soft:#7A5A44;--b-line:#E3D6C3;--b-font:'Inter',sans-serif;--b-w:900;--b-ls:-.045em;}
+  .bB{--b-bg:#23392F;--b-paper:#E7EBE2;--b-acc:#E9B9A5;--b-soft:#6F8A7B;--b-line:#CFD8CC;--b-font:'Instrument Serif',Georgia,serif;--b-w:400;--b-ls:-.01em;}
+  .bh{font-family:var(--b-font);font-weight:var(--b-w);letter-spacing:var(--b-ls);line-height:.98;}
+  .lg{font-family:var(--b-font);font-weight:var(--b-w);letter-spacing:var(--b-ls);display:inline-flex;align-items:baseline;gap:.08em;}
+  .lg i{display:inline-block;width:.32em;height:.32em;border-radius:50%;background:var(--b-acc);}
+  /* brand kit board */
+  .kit{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .kbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .kbar b{font-size:14px;font-weight:800;}
+  .kbar span{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .kgrid{display:grid;grid-template-columns:1fr 1fr;}
+  .kgrid>div{padding:18px;border-bottom:1px solid #ECEAE5;min-width:0;}
+  .kgrid>div:nth-child(odd){border-right:1px solid #ECEAE5;}
+  .kk{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:10px;display:block;}
+  .klogo .lockups{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+  .klogo .lockups div{border-radius:12px;height:74px;display:flex;align-items:center;justify-content:center;font-size:24px;}
+  .klogo .lockups .d{background:var(--b-bg);color:var(--b-paper);}
+  .klogo .lockups .l{background:var(--b-paper);color:var(--b-bg);}
+  .klogo small{display:block;font-size:11.5px;color:var(--muted);margin-top:8px;line-height:1.4;}
+  .ktype .aa{font-size:54px;color:var(--b-bg);}
+  .ktype .tl{font-size:12px;color:var(--ink-soft);margin-top:6px;line-height:1.35;}
+  .ktype .tl b{color:var(--ink);font-weight:700;}
+  .scale{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px;}
+  .scale span{font-family:'JetBrains Mono',monospace;font-size:9.5px;background:var(--card);border-radius:999px;padding:2px 8px;color:var(--ink-soft);}
+  .sws{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;}
+  .sws div{min-width:0;}
+  .sws i{display:block;height:44px;border-radius:9px;border:1px solid rgba(10,10,10,.08);}
+  .sws b{display:block;font-size:10.5px;font-weight:700;margin-top:5px;line-height:1.2;}
+  .sws small{display:block;font-family:'JetBrains Mono',monospace;font-size:8.5px;color:var(--muted);overflow-wrap:anywhere;}
+  .krules ul{list-style:none;}
+  .krules li{position:relative;padding-left:16px;font-size:12px;color:var(--ink-soft);line-height:1.4;margin-bottom:6px;}
+  .krules li:before{content:"";position:absolute;left:0;top:7px;width:7px;height:1.5px;background:var(--b-acc);}
+  .krules li b{color:var(--ink);}
+  /* email */
+  .mail{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .mhead{display:grid;grid-template-columns:30px 1fr auto;gap:10px;align-items:center;padding:11px 14px;border-bottom:1px solid #ECEAE5;}
+  .mhead .av{width:30px;height:30px;border-radius:50%;background:var(--b-bg);color:var(--b-paper);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:13px;}
+  .mhead b{display:block;font-size:13px;font-weight:800;line-height:1.2;}
+  .mhead small{display:block;font-size:11.5px;color:var(--muted);line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .mhead div{min-width:0;}
+  .mhead em{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted);}
+  .em{container-type:inline-size;}
+  .em .in{aspect-ratio:600/260;background:var(--b-paper);display:grid;grid-template-columns:1.35fr 1fr;align-items:center;padding:0 6cqw;gap:3cqw;position:relative;overflow:hidden;}
+  .em small{font-family:'JetBrains Mono',monospace;font-size:2cqw;letter-spacing:.12em;color:var(--b-soft);display:block;margin-bottom:2cqw;}
+  .em .bh{font-size:6.6cqw;color:var(--b-bg);}
+  .em .c{display:inline-block;margin-top:3.2cqw;background:var(--b-acc);color:var(--b-bg);font-weight:800;font-size:2.3cqw;border-radius:99px;padding:1.4cqw 3.4cqw;}
+  .em .vis{position:relative;height:100%;display:flex;align-items:center;justify-content:center;}
+  .em .vis .disc{position:absolute;width:34cqw;height:34cqw;border-radius:50%;background:var(--b-acc);opacity:.9;right:-9cqw;top:50%;transform:translateY(-50%);}
+  .bag{position:relative;width:15cqw;height:21cqw;background:var(--b-bg);border-radius:1.6cqw 1.6cqw 2.2cqw 2.2cqw;display:flex;align-items:center;justify-content:center;box-shadow:0 2cqw 4cqw rgba(0,0,0,.18);}
+  .bag:before{content:"";position:absolute;top:2cqw;left:2cqw;right:2cqw;height:1px;background:rgba(255,255,255,.25);}
+  .bag span{background:var(--b-paper);color:var(--b-bg);font-family:'JetBrains Mono',monospace;font-size:1.6cqw;font-weight:700;letter-spacing:.1em;padding:.8cqw 1.4cqw;border-radius:.6cqw;}
+  /* square post + story */
+  .duo{display:grid;grid-template-columns:1.78fr 1fr;gap:12px;align-items:start;}
+  .post{container-type:inline-size;min-width:0;}
+  .post .in{aspect-ratio:1;background:var(--b-acc);color:var(--b-bg);border-radius:16px;padding:8cqw;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative;}
+  .post small{font-family:'JetBrains Mono',monospace;font-size:4cqw;letter-spacing:.1em;}
+  .post .bh{font-size:12.5cqw;position:relative;z-index:1;}
+  .post .ft{display:flex;justify-content:space-between;align-items:center;}
+  .post .ft .lg{font-size:7cqw;}
+  .post .ft .lg i{background:var(--b-paper);}
+  .post .dots{display:flex;gap:1.6cqw;}
+  .post .dots i{width:2.4cqw;height:2.4cqw;border-radius:50%;background:var(--b-bg);opacity:.3;}
+  .post .dots i.on{opacity:1;}
+  .post .ring{position:absolute;width:62cqw;height:62cqw;border-radius:50%;border:5cqw solid var(--b-paper);opacity:.35;right:-24cqw;top:-22cqw;}
+  .story{container-type:inline-size;min-width:0;}
+  .story .in{aspect-ratio:9/16;background:var(--b-bg);color:var(--b-paper);border-radius:16px;padding:7cqw;display:flex;flex-direction:column;overflow:hidden;position:relative;}
+  .story .pr{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;}
+  .story .pr i{height:1.4cqw;border-radius:9px;background:rgba(255,255,255,.3);}
+  .story .pr i.on{background:var(--b-paper);}
+  .story .who{display:flex;align-items:center;gap:3cqw;margin-top:5cqw;font-size:7.5cqw;}
+  .story .who small{font-family:'Inter',sans-serif;font-weight:400;font-size:5.4cqw;opacity:.65;letter-spacing:0;}
+  .story .cup{margin:auto auto 0;width:44cqw;height:36cqw;background:var(--b-paper);border-radius:0 0 18cqw 18cqw;position:relative;}
+  .story .cup:after{content:"";position:absolute;right:-12cqw;top:6cqw;width:12cqw;height:16cqw;border:3.4cqw solid var(--b-paper);border-left:0;border-radius:0 9cqw 9cqw 0;}
+  .story .cup:before{content:"";position:absolute;left:8cqw;right:8cqw;top:-10cqw;height:6cqw;border-radius:99px;background:var(--b-acc);opacity:.55;}
+  .story .cap{margin-top:9cqw;font-size:11cqw;text-align:center;}
+  .story .cap mark{-webkit-box-decoration-break:clone;box-decoration-break:clone;background:var(--b-acc);color:var(--b-bg);padding:0 1.6cqw;border-radius:2cqw;}
+  .story .sc{margin:6cqw auto 2cqw;background:var(--b-paper);color:var(--b-bg);font-weight:800;font-size:5.6cqw;border-radius:99px;padding:2.6cqw 7cqw;white-space:nowrap;}
+  .cut{margin-top:12px;background:#151312;border-radius:14px;padding:10px 12px 12px;font-family:'JetBrains Mono',monospace;font-size:10px;color:#A39D95;}
+  .cut .row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;}
+  .cut .trk{display:flex;gap:3px;margin-top:8px;height:22px;}
+  .cut .trk i{border-radius:4px;}
+  .cut .trk.t2{height:12px;margin-top:4px;}
+  /* website section */
+  .web{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .wbar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;}
+  .wbar i{width:9px;height:9px;border-radius:50%;background:#DAD7D0;flex:none;}
+  .wbar span{margin-left:10px;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);background:#fff;border:1px solid #ECEAE5;border-radius:99px;padding:2px 12px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-width:0;}
+  .wpage{container-type:inline-size;background:var(--b-paper);}
+  .wp{padding:0 5cqw 5cqw;}
+  .wnav{display:flex;align-items:center;justify-content:space-between;padding:3.6cqw 0;gap:3cqw;}
+  .wnav .lg{font-size:4cqw;color:var(--b-bg);}
+  .wnav .lk{display:flex;gap:3.4cqw;font-size:1.9cqw;color:var(--b-bg);font-weight:600;}
+  .wnav .ob{background:var(--b-bg);color:var(--b-paper);font-size:1.9cqw;font-weight:700;border-radius:99px;padding:1.2cqw 3cqw;}
+  .whero{display:grid;grid-template-columns:1.2fr 1fr;gap:4cqw;align-items:center;padding:3cqw 0 4cqw;}
+  .whero small{font-family:'JetBrains Mono',monospace;font-size:1.7cqw;letter-spacing:.14em;color:var(--b-soft);}
+  .whero .bh{font-size:6.8cqw;color:var(--b-bg);margin-top:1.6cqw;}
+  .whero p{font-size:2.1cqw;color:var(--b-soft);margin-top:2.2cqw;line-height:1.5;max-width:40ch;}
+  .whero .bt{display:flex;gap:1.6cqw;margin-top:3cqw;flex-wrap:wrap;}
+  .whero .bt span{font-size:1.9cqw;font-weight:700;border-radius:99px;padding:1.3cqw 3cqw;border:1.5px solid var(--b-bg);color:var(--b-bg);white-space:nowrap;}
+  .whero .bt span.p{background:var(--b-acc);border-color:var(--b-acc);}
+  .whero .vis{position:relative;height:34cqw;border-radius:2.4cqw;background:var(--b-bg);overflow:hidden;display:flex;align-items:center;justify-content:center;}
+  .whero .vis .disc{position:absolute;width:30cqw;height:30cqw;border-radius:50%;background:var(--b-acc);left:50%;top:50%;transform:translate(-50%,-50%);opacity:.95;}
+  .whero .vis .bag{z-index:1;width:14cqw;height:20cqw;background:var(--b-paper);}
+  .whero .vis .bag span{background:var(--b-bg);color:var(--b-paper);}
+  .wfeat{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;}
+  .wfeat div{background:#fff;border:1px solid var(--b-line);border-radius:1.8cqw;padding:2.2cqw 2.4cqw;}
+  .wfeat b{display:block;font-size:2.1cqw;font-weight:800;color:var(--b-bg);}
+  .wfeat span{display:block;font-size:1.7cqw;color:var(--b-soft);margin-top:.6cqw;line-height:1.35;}
+  .spec{display:flex;flex-wrap:wrap;gap:6px;padding:10px 14px;border-top:1px solid #ECEAE5;}
+  .spec span{font-family:'JetBrains Mono',monospace;font-size:9.5px;padding:2px 8px;border-radius:999px;background:#E6E6FF;color:var(--blue);}
+  .spec span.g{background:#E3F2E7;color:#2C7540;}
+  @container (max-width:520px){
+    .whero{grid-template-columns:1fr;}
+    .whero .bh{font-size:10cqw;}
+    .whero small{font-size:2.8cqw;}
+    .whero p{font-size:3.6cqw;}
+    .whero .bt span,.wnav .ob{font-size:3.2cqw;padding:2cqw 4.4cqw;}
+    .whero .vis{height:46cqw;}
+    .wnav .lk{display:none;}
+    .wnav .lg{font-size:6.4cqw;}
+    .wfeat{grid-template-columns:1fr;}
+    .wfeat b{font-size:3.6cqw;}
+    .wfeat span{font-size:3cqw;}
+    .wfeat div{padding:3cqw 3.6cqw;border-radius:2.6cqw;}
+  }
+  /* second brand row */
+  .trio{display:grid;grid-template-columns:2.31fr 1fr .5625fr;gap:14px;align-items:start;}
+  .trio>div{min-width:0;}
+  .trio .em .in{border-radius:16px;}
+  .kitnote{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;}
+  .kitnote span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 10px;border-radius:999px;background:#fff;border:1px solid rgba(10,10,10,.1);color:var(--ink-soft);}
+  .kitnote span b{color:var(--ink);font-weight:700;}
+  /* ClickUp board */
+  .cu{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .cubar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .cubar b{font-size:14px;font-weight:800;}
+  .cubar .vw{display:flex;gap:6px;}
+  .cubar .vw span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 9px;border-radius:7px;color:var(--muted);border:1px solid #ECEAE5;}
+  .cubar .vw span.on{background:#7B68EE;color:#fff;border-color:#7B68EE;}
+  .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:14px;background:#F6F5F2;}
+  .col{min-width:0;}
+  .col .ch{display:flex;align-items:center;gap:7px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:9px;}
+  .col .ch i{width:9px;height:9px;border-radius:3px;flex:none;}
+  .col .ch em{font-style:normal;margin-left:auto;color:var(--muted);}
+  .tk{background:#fff;border:1px solid #E6E3DC;border-radius:10px;padding:10px 11px;margin-bottom:8px;}
+  .tk .bt{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:700;letter-spacing:.05em;padding:1px 7px;border-radius:999px;}
+  .bt.a{background:#FBE3D6;color:#9A3F10;}
+  .bt.b{background:#DDE6DA;color:#23392F;}
+  .bt.c{background:#E6E6FF;color:var(--blue);}
+  .tk b{display:block;font-size:12.5px;font-weight:700;line-height:1.3;margin-top:6px;}
+  .tk .mt{display:flex;justify-content:space-between;align-items:center;gap:6px;margin-top:8px;font-family:'JetBrains Mono',monospace;font-size:9.5px;color:var(--muted);}
+  .tk .mt .u{width:18px;height:18px;border-radius:50%;background:var(--ink);color:var(--cream);font-family:'Inter',sans-serif;font-weight:900;font-size:9px;display:flex;align-items:center;justify-content:center;flex:none;}
+  .tk .mt .u span{color:var(--yellow);}
+  .tk .cm{margin-top:7px;font-size:11px;color:var(--ink-soft);background:#FAF9F6;border-radius:6px;padding:5px 7px;line-height:1.35;}
+
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;line-height:1.15;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide b{color:var(--cream);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .note{margin-top:28px;font-size:15px;color:var(--muted);max-width:820px;}
+  .note b{color:var(--ink);font-weight:600;}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .close .cta{margin-top:40px;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .ask{grid-template-columns:1fr 1fr;}
+    .pains,.get,.yes,.tiers,.ms{grid-template-columns:1fr;}
+    .yes .wide{grid-column:auto;}
+    .tier.feat{transform:none;}
+    .tier .who{min-height:0;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+    .cols{grid-template-columns:1fr 1fr;}
+  }
+  @media(max-width:700px){
+    .trio{grid-template-columns:1.78fr 1fr;}
+    .trio>div:first-child{grid-column:1 / -1;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.ask>div{padding:26px;}
+    .tier{padding:28px 26px;}
+    .roinote{padding:28px;}
+    .topbar .pill.client{white-space:normal;text-align:center;}
+    .ask{grid-template-columns:1fr;}
+    .kgrid{grid-template-columns:1fr;}
+    .kgrid>div:nth-child(odd){border-right:0;}
+    .cols{gap:8px;padding:10px;}
+    .tk{padding:9px;}
+    .duo{gap:10px;}
+    .f2{display:none;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .tiers{grid-template-columns:repeat(3,1fr)!important;}
+    .pains,.yes{grid-template-columns:repeat(2,1fr)!important;}
+    .ms,.get{grid-template-columns:repeat(3,1fr)!important;}
+    .ask,.cols{grid-template-columns:repeat(4,1fr)!important;}
+    .samples{grid-template-columns:1.1fr 1fr!important;}
+    .trio{grid-template-columns:2.31fr 1fr .5625fr!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .tier.feat{transform:none;}
+    section{padding:34px 0;break-inside:avoid;}
+    .tier,.find,.roinote,.kit,.mail,.web,.cu,.get>div,.yes>div,.ask>div,.ms>div{break-inside:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+
+  /* SOROS MOCKUPS */
+  .hid{position:absolute;width:0;height:0;overflow:hidden;}
+  .bd{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;min-width:0;}
+  .bd .kbar b{font-size:14px;font-weight:800;}
+  .bdp{padding:16px;}
+  .mood{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;padding:14px;background:#F6F2EA;}
+  .mt{container-type:inline-size;min-width:0;}
+  .mt .in{aspect-ratio:1;border-radius:12px;overflow:hidden;position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding:9cqw;}
+  .mt.w2{grid-column:span 2;}
+  .mt.w2 .in{aspect-ratio:auto;height:100%;padding:4.5cqw;justify-content:space-between;background:#1F2A44;color:#EFE6D6;}
+  .mt.w2 small{font-family:'JetBrains Mono',monospace;font-size:max(9px,2.6cqw);letter-spacing:.12em;text-transform:uppercase;opacity:.75;}
+  .mt.w2 .ttl{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:17cqw;line-height:.95;}
+  .mt.w2 p{font-size:max(10px,3.4cqw);line-height:1.35;opacity:.85;margin:0;}
+  .mt b{font-size:max(9.5px,8.4cqw);font-weight:800;line-height:1.15;display:block;}
+  .mt span{font-family:'JetBrains Mono',monospace;font-size:max(8px,6cqw);display:block;opacity:.8;overflow-wrap:anywhere;}
+  .mt svg{position:absolute;inset:0;width:100%;height:100%;}
+  .mt .cap{position:relative;z-index:1;}
+  .mt .kw{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:13cqw;line-height:1.05;color:#2A2420;}
+  .lineup{background:#F6F2EA;overflow-x:auto;}
+  .lineup svg{display:block;width:100%;min-width:560px;height:auto;}
+  .pcs{display:flex;flex-wrap:wrap;gap:6px;padding:12px 16px;border-top:1px solid #ECEAE5;}
+  .pcs span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 9px;border-radius:999px;background:var(--card);color:var(--ink-soft);}
+  .pcs span.h{background:#E6E6FF;color:var(--blue);}
+  .flats{padding:16px;}
+  .flats svg{display:block;width:100%;height:auto;}
+  .cw{display:grid;grid-template-columns:repeat(3,1fr) 1.15fr;gap:10px;padding:16px;align-items:stretch;}
+  .cw>div{min-width:0;border:1px solid #ECEAE5;border-radius:12px;padding:10px 8px 8px;text-align:center;background:#FAF9F6;}
+  .cw svg{display:block;width:100%;height:auto;}
+  .cw b{display:block;font-size:11.5px;font-weight:700;margin-top:6px;line-height:1.2;}
+  .cw small{display:block;font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--muted);}
+  .cw .prt{padding:0;overflow:hidden;display:flex;flex-direction:column;}
+  .cw .prt svg{flex:1;min-height:90px;}
+  .cw .prt b,.cw .prt small{padding:0 8px;}
+  .cw .prt small{padding-bottom:8px;}
+  .tp{font-size:12px;}
+  .tph{display:grid;grid-template-columns:96px 1fr;gap:14px;padding:14px 16px;border-bottom:1px solid #ECEAE5;align-items:center;}
+  .tph svg{display:block;width:100%;height:auto;}
+  .tpm{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;min-width:0;}
+  .tpm div{min-width:0;}
+  .tpm small{display:block;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  .tpm b{display:block;font-size:12.5px;font-weight:700;line-height:1.25;}
+  .tps{padding:12px 16px 4px;}
+  .tps .kk{margin-bottom:6px;}
+  .tscroll{overflow-x:auto;}
+  .tp table{width:100%;min-width:380px;border-collapse:collapse;font-size:11.5px;}
+  .tp th{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:left;font-weight:500;padding:5px 6px;border-bottom:1.5px solid var(--ink);}
+  .tp td{padding:5px 6px;border-bottom:1px solid #ECEAE5;color:var(--ink-soft);vertical-align:top;line-height:1.35;}
+  .tp td:first-child{font-family:'JetBrains Mono',monospace;font-weight:700;color:var(--blue);white-space:nowrap;}
+  .tp td.n{font-weight:700;color:var(--ink);white-space:nowrap;}
+  .tp ul{list-style:none;padding:0 0 10px;}
+  .tp li{position:relative;padding-left:14px;font-size:11.5px;color:var(--ink-soft);line-height:1.4;margin-bottom:4px;}
+  .tp li:before{content:"";position:absolute;left:0;top:7px;width:7px;height:1.5px;background:var(--blue);}
+  .close .pill{white-space:normal;text-align:center;max-width:100%;}
+  .yes a,.lede a{color:var(--blue);font-weight:600;overflow-wrap:anywhere;}
+  @media(max-width:600px){
+    .mood{grid-template-columns:repeat(3,1fr);padding:10px;gap:6px;}
+    .mt.w2 .in{aspect-ratio:2/1;height:auto;}
+    .cw{grid-template-columns:repeat(3,1fr);}
+    .cw .prt{grid-column:1 / -1;}
+    .tph{grid-template-columns:70px 1fr;}
+    .tpm{grid-template-columns:1fr;}
+  }
+  @media print{
+    .mood{grid-template-columns:repeat(6,1fr)!important;}
+    .bd{break-inside:avoid;}
+  }
+.samples>*,.stack>*,.full{min-width:0;}
+</style>
+</head>
+<body>
+<svg class="hid" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="pr" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#E9C46A"/>
+      <path d="M2,12 a6,6 0 0 1 12,0" fill="none" stroke="#B5653A" stroke-width="1.6"/>
+      <circle cx="8" cy="12" r="1.6" fill="#1F2A44"/>
+    </pattern>
+    <pattern id="lin" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#EFE6D6"/>
+      <path d="M0,1.5 H6 M0,4.5 H6" stroke="#D9CCB5" stroke-width=".8"/>
+      <path d="M1.5,0 V6 M4.5,0 V6" stroke="#E4D9C4" stroke-width=".8"/>
+    </pattern>
+    <symbol id="croq" viewBox="0 0 100 280">
+      <g stroke="#D8C4B0" stroke-linecap="round" fill="none">
+        <path d="M35,48 L29,128 M65,48 L71,128" stroke-width="5"/>
+        <path d="M44,140 L43,262 M56,140 L57,262" stroke-width="6.5"/>
+      </g>
+      <path d="M36,44 L64,44 L61,100 L63,146 L37,146 L39,100 Z" fill="#D8C4B0"/>
+      <rect x="47" y="30" width="6" height="15" fill="#D8C4B0"/>
+      <ellipse cx="50" cy="21" rx="8.5" ry="11" fill="#D8C4B0"/>
+      <path d="M41,20 Q41,7 50,7 Q59,7 59,20 Q55,12 50,12 Q45,12 41,20 Z" fill="#2A2420"/>
+      <ellipse cx="42" cy="266" rx="7" ry="3" fill="#2A2420"/>
+      <ellipse cx="58" cy="266" rx="7" ry="3" fill="#2A2420"/>
+    </symbol>
+    <symbol id="jf" viewBox="0 0 160 135">
+      <g style="fill:var(--gf,#fff);stroke:#111;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round">
+        <path d="M31,30 L6,112 L25,119 L36,72 Z"/>
+        <path d="M129,30 L154,112 L135,119 L124,72 Z"/>
+        <path d="M58,20 L31,30 L28,122 L132,122 L129,30 L102,20 Q80,34 58,20 Z"/>
+        <path d="M58,20 L66,44 L80,31 L94,44 L102,20 Q80,34 58,20 Z"/>
+        <rect x="42" y="58" width="24" height="26"/>
+        <rect x="94" y="58" width="24" height="26"/>
+        <path d="M42,66 H66 M94,66 H118 M80,31 V122 M28,112 H132 M9,103 L27.5,110 M151,103 L132.5,110" fill="none"/>
+        <path d="M76,38 V112" fill="none" stroke-width=".8" stroke-dasharray="2.5 2.5"/>
+        <g style="fill:#111;stroke:none"><circle cx="84" cy="48" r="1.9"/><circle cx="84" cy="68" r="1.9"/><circle cx="84" cy="88" r="1.9"/><circle cx="84" cy="117" r="1.9"/></g>
+      </g>
+    </symbol>
+    <symbol id="jb" viewBox="0 0 160 135">
+      <g style="fill:var(--gf,#fff);stroke:#111;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round">
+        <path d="M31,30 L6,112 L25,119 L36,72 Z"/>
+        <path d="M129,30 L154,112 L135,119 L124,72 Z"/>
+        <path d="M58,20 L31,30 L28,122 L132,122 L129,30 L102,20 Q80,26 58,20 Z"/>
+        <path d="M58,20 Q80,26 102,20 L99,13 Q80,18 61,13 Z"/>
+        <path d="M30,50 Q80,57 130,50 M80,54 V112 M28,112 H132 M9,103 L27.5,110 M151,103 L132.5,110" fill="none"/>
+        <path d="M30,54 Q80,61 130,54" fill="none" stroke-width=".8" stroke-dasharray="2.5 2.5"/>
+      </g>
+    </symbol>
+    <symbol id="tf" viewBox="0 0 120 260">
+      <g style="fill:#fff;stroke:#111;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round">
+        <path d="M22,18 L98,18 L112,250 L66,250 L60,92 L54,250 L8,250 Z"/>
+        <rect x="22" y="8" width="76" height="10"/>
+        <rect x="34" y="6" width="4" height="14"/><rect x="82" y="6" width="4" height="14"/>
+        <path d="M60,18 V72 M32,18 Q30,48 17,62 M88,18 Q90,48 103,62 M43,18 L42,50 M77,18 L78,50" fill="none"/>
+        <path d="M66,18 V62 Q66,70 60,72 M8.6,243 H54.3 M65.7,243 H111.4" fill="none" stroke-width=".8" stroke-dasharray="2.5 2.5"/>
+        <circle cx="60" cy="13" r="1.9" style="fill:#111;stroke:none"/>
+      </g>
+    </symbol>
+    <symbol id="tb" viewBox="0 0 120 260">
+      <g style="fill:#fff;stroke:#111;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round">
+        <path d="M22,18 L98,18 L112,250 L66,250 L60,92 L54,250 L8,250 Z"/>
+        <rect x="22" y="8" width="76" height="10"/>
+        <rect x="34" y="6" width="4" height="14"/><rect x="58" y="6" width="4" height="14"/><rect x="82" y="6" width="4" height="14"/>
+        <path d="M60,18 V92 M42,18 L43,42 M78,18 L77,42" fill="none"/>
+        <rect x="30" y="50" width="22" height="4"/><rect x="68" y="50" width="22" height="4"/>
+        <path d="M8.6,243 H54.3 M65.7,243 H111.4" fill="none" stroke-width=".8" stroke-dasharray="2.5 2.5"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Available to start this week</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Proposal for One Of Soros · Fashion Design Illustrations, CADs and Production-Ready Tech Packs</span>
+    <h1>Trend-led.<br>Factory-ready.<br>Build a <span class="serif blue">collection</span>,<br>that <span class="serif coral">a factory can read</span>.</h1>
+    <p class="subhead">Hi SOROS Vestiario team. You want a designer to take one of your Soros from <strong>market and trend research to an original collection</strong>, then to illustrations, boards, CAD flats and tech packs. My way of doing that: the research ends in <strong>one written point of view</strong>, every piece is designed from it, and every flat is drawn with the <strong>measurements, materials and construction notes</strong> a sample room needs. Illustrations are AI-assisted and refined by me. Flats and tech packs are built as clean vectors.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">See the collection mockups</a>
+      <a class="pill ghost" href="#invest">See the three options</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">8</div><div class="l">pieces in the collection, with colourways and prints, on the recommended option</div></div>
+    <div class="stat"><div class="n">16</div><div class="l">CAD flats: a front and a back view for all 8 pieces</div></div>
+    <div class="stat"><div class="n">4</div><div class="l">tech packs for the hero pieces, with measurements, BOM and construction notes</div></div>
+    <div class="stat"><div class="n">3</div><div class="l">milestones of $300, each released after you have seen the work</div></div>
+  </div>
+
+  <div class="ask">
+    <div><div class="k">You asked · Research</div><b>Market and trends, written down</b><p>A short report on the market your Soro sells into and the trends worth using, ending in one direction for the collection.</p></div>
+    <div><div class="k">You asked · Collection and boards</div><b>An original line, illustrated</b><p>A moodboard, an illustrated line-up, colourways and prints, laid out on boards your team can present.</p></div>
+    <div><div class="k">You asked · CADs and tech packs</div><b>Flats and specs for sampling</b><p>Front and back flats for every piece, and tech packs with a measurement table, bill of materials and construction notes.</p></div>
+    <div class="straight"><div class="k">The honest part</div><b>AI-assisted, refined by me</b><p>Your post is tagged AI-assisted, and that is how I work. Illustrations start in AI tools and I refine each one. Flats and tech packs are built as clean vectors. My fashion work so far is sample collections, so your factory or pattern maker confirms the spec at first fit.</p></div>
+  </div>
+
+  <div class="divider"><span>RESEARCH · MOODBOARD · LINE-UP · FLATS · TECH PACKS</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Your problem</span>
+    <h2>From moodboard to sample, <span class="serif coral">without the gaps</span>.</h2>
+    <div class="quote">
+      <p>"If you have a strong eye for silhouettes, prints, and trend forward design and love bringing fresh concepts from moodboard to final sample we’d love to work with you."</p>
+      <span>Your post, Behance</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Pain 01</div>
+        <h3>Collections that follow trends without a point of view</h3>
+        <p>You asked for "a new and original collection based on trend and market research". Research that stops at a folder of trend images leads to a line that looks like everyone else's that season.</p>
+        <div class="cost">Cost today: <b>a collection buyers have already seen</b>, with no reason to pick your Soro's version.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 02</div>
+        <h3>Boards that look good but cannot be sampled</h3>
+        <p>You want "illustrations and boards for the collection". A beautiful illustration can hide what a pattern maker needs to know: where the seams sit, how it closes, what the back looks like.</p>
+        <div class="cost">Cost today: <b>designs redrawn after sign-off</b>, once someone tries to make them.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 03</div>
+        <h3>Flats and tech packs with missing measurements</h3>
+        <p>You asked for "technical CAD flats and production-ready tech packs". When a spec leaves out a point of measure, a tolerance or a trim, the factory guesses, and the sample comes back wrong.</p>
+        <div class="cost">Cost today: <b>extra sampling rounds</b>, each one adding fabric, freight and weeks.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 04</div>
+        <h3>A slow handoff from moodboard to factory</h3>
+        <p>You want concepts taken "from moodboard to final sample". When research, illustration and technical drawing sit with different people, every handoff means re-briefing and waiting.</p>
+        <div class="cost">Cost today: <b>a season calendar that slips</b> before the first sample is cut.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · The fix</span>
+    <h2>One pain, <span class="serif blue">one answer</span>, no extras.</h2>
+    <div class="fix">
+      <div class="frow h"><div>What hurts</div><div></div><div>What removes it</div></div>
+      <div class="frow"><div class="p">Trends without a point of view<small>Pain 01</small></div><div class="ar">→</div><div class="s"><b>Research that ends in one direction.</b> I map the market your Soro sells into and the trends that fit it, then write a one-page direction: the idea, the customer, the silhouettes, the palette and what the collection will not do. You approve it before a single piece is designed.</div></div>
+      <div class="frow"><div class="p">Boards that cannot be sampled<small>Pain 02</small></div><div class="ar">→</div><div class="s"><b>Every illustration has a flat behind it.</b> Each piece in the line-up is drawn as a front and back CAD flat in the same milestone, so seams, closures and proportions are decided while the design can still change.</div></div>
+      <div class="frow"><div class="p">Missing measurements<small>Pain 03</small></div><div class="ar">→</div><div class="s"><b>One tech pack template, filled in full.</b> Each hero piece gets lettered points of measure on the flat, a measurement table with tolerances, a bill of materials and construction notes. No blank cells: anything your factory must decide is marked as theirs to confirm.</div></div>
+      <div class="frow"><div class="p">Slow handoff to the factory<small>Pain 04</small></div><div class="ar">→</div><div class="s"><b>One person, three milestones.</b> Research, illustration, flats and tech packs come from the same hand, in order, about three weeks end to end. Nothing is re-briefed between stages.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>ONE DIRECTION · EIGHT PIECES</span></div>
+
+  <section id="result">
+    <span class="label">04 · The end result</span>
+    <h2>What you receive, <span class="serif blue">board by board</span>.</h2>
+    <p class="lede">Everything below is a <strong>concept made for this proposal</strong>, not your collection and not client work. "Slow Heat" is an invented direction, and the measurements are example figures. The real direction comes out of the research for your Soro. The point is to show <strong>the four deliverables</strong> and how each one leads to the next.</p>
+
+    <div class="samples">
+      <div class="full">
+        <div class="mockcap">Deliverable 1 · Moodboard and direction · concept</div>
+        <div class="bd">
+          <div class="kbar"><b>Slow Heat · moodboard</b><span>Milestone 1 · concept</span></div>
+          <div class="mood">
+            <div class="mt w2"><div class="in"><small>Direction · season to be confirmed</small><div class="ttl">Slow Heat</div><p>Workwear shapes, softened. Sun-faded colour, loose tailoring, one print.</p></div></div>
+            <div class="mt"><div class="in" style="background:#B5653A;color:#fff"><b>Terracotta</b><span>#B5653A</span></div></div>
+            <div class="mt"><div class="in" style="color:#2A2420"><svg aria-hidden="true"><rect width="100%" height="100%" fill="url(#lin)"/></svg><div class="cap"><b>Washed linen</b><span>Open weave</span></div></div></div>
+            <div class="mt"><div class="in" style="background:#EFE6D6;justify-content:center"><div class="kw">soft utility,<br>sun-faded,<br>wrapped</div></div></div>
+            <div class="mt"><div class="in" style="color:#2A2420"><svg aria-hidden="true"><rect width="100%" height="100%" fill="url(#pr)"/></svg><div class="cap" style="background:#EFE6D6;border-radius:6px;padding:3cqw 5cqw;align-self:flex-start"><b>Print 01</b><span>Low sun</span></div></div></div>
+            <div class="mt"><div class="in" style="background:#6B6B3A;color:#fff"><b>Olive</b><span>#6B6B3A</span></div></div>
+            <div class="mt"><div class="in" style="background:#fff;border:1px solid #E4DCCB;color:#2A2420"><svg viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#2A2420" stroke-width="1.6" stroke-linejoin="round"><path d="M34,14 H66 L70,42 H30 Z"/><path d="M36,42 H64 L74,66 H26 Z" stroke-dasharray="3 3"/></g></svg><div class="cap"><b>Silhouette</b><span>Boxy over wide</span></div></div></div>
+            <div class="mt"><div class="in" style="background:repeating-linear-gradient(90deg,#E9C46A 0 10px,#EFE6D6 10px 14px);color:#2A2420"><div class="cap" style="background:#EFE6D6;border-radius:6px;padding:3cqw 5cqw;align-self:flex-start"><b>Butter stripe</b><span>Yarn dyed</span></div></div></div>
+            <div class="mt"><div class="in" style="background:#EFE6D6;color:#2A2420"><svg viewBox="0 0 100 100" aria-hidden="true"><g fill="#C9B79A" stroke="#2A2420" stroke-width="1.4"><circle cx="34" cy="32" r="13"/><circle cx="66" cy="38" r="9"/></g><g fill="#2A2420"><circle cx="30" cy="30" r="1.6"/><circle cx="38" cy="30" r="1.6"/><circle cx="30" cy="36" r="1.6"/><circle cx="38" cy="36" r="1.6"/><circle cx="64" cy="38" r="1.2"/><circle cx="68" cy="38" r="1.2"/></g></svg><div class="cap"><b>Trims</b><span>Corozo, tonal</span></div></div></div>
+            <div class="mt"><div class="in" style="background:#1F2A44;color:#EFE6D6"><b>Midnight</b><span>#1F2A44</span></div></div>
+            <div class="mt"><div class="in" style="background:#fff;border:1px solid #E4DCCB;color:#2A2420;justify-content:space-between"><span>Market note</span><b>Where the line sits, and the gap it fills</b></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="full">
+        <div class="mockcap">Deliverable 2 · Illustrated line-up · 8 pieces across 6 looks · concept</div>
+        <div class="bd">
+          <div class="kbar"><b>Slow Heat · line-up</b><span>Milestone 2 · AI-assisted, refined by me</span></div>
+          <div class="lineup">
+            <svg viewBox="0 0 720 300" role="img" aria-label="Six illustrated looks showing the eight pieces of the concept collection">
+              <rect width="720" height="300" fill="#F6F2EA"/>
+              <path d="M0,270 H720" stroke="#E0D8C8" stroke-width="1"/>
+              <g font-family="JetBrains Mono, monospace" font-size="10" fill="#7B7770" text-anchor="middle" letter-spacing="1">
+                <text x="68" y="292">LOOK 01</text><text x="186" y="292">LOOK 02</text><text x="304" y="292">LOOK 03</text><text x="422" y="292">LOOK 04</text><text x="540" y="292">LOOK 05</text><text x="658" y="292">LOOK 06</text>
+              </g>
+              <!-- Look 01: cropped utility jacket + wide-leg trouser -->
+              <g transform="translate(18,2)" stroke="#2A2420" stroke-width="1" stroke-linejoin="round">
+                <use href="#croq" width="100" height="280" stroke="none"/>
+                <path d="M37,98 L63,98 L72,258 L53,258 L50,135 L47,258 L28,258 Z" fill="#EFE6D6"/>
+                <path d="M34,46 L28,124 M66,46 L72,124" stroke="#B5653A" stroke-width="10" fill="none"/>
+                <path d="M33,42 L67,42 L70,104 L30,104 Z" fill="#B5653A"/>
+                <path d="M50,42 V104 M30,97 H70" fill="none" stroke-width=".8"/>
+                <rect x="37" y="60" width="9" height="10" fill="none" stroke-width=".8"/><rect x="54" y="60" width="9" height="10" fill="none" stroke-width=".8"/>
+              </g>
+              <!-- Look 02: column slip dress -->
+              <g transform="translate(136,2)" stroke="#2A2420" stroke-width="1" stroke-linejoin="round">
+                <use href="#croq" width="100" height="280" stroke="none"/>
+                <path d="M43,36 L42,52 M57,36 L58,52" stroke="#1F2A44" stroke-width="2" fill="none"/>
+                <path d="M40,50 Q50,56 60,50 L63,100 L69,236 L31,236 L37,100 Z" fill="#1F2A44"/>
+              </g>
+              <!-- Look 03: printed camp shirt + pleated midi skirt -->
+              <g transform="translate(254,2)" stroke="#2A2420" stroke-width="1" stroke-linejoin="round">
+                <use href="#croq" width="100" height="280" stroke="none"/>
+                <path d="M38,100 L62,100 L78,214 L22,214 Z" fill="#6B6B3A"/>
+                <path d="M43,104 L34,214 M48,104 L45,214 M52,104 L55,214 M57,104 L66,214" fill="none" stroke-width=".7" opacity=".6"/>
+                <path d="M34,46 L30,80 M66,46 L70,80" stroke="#E9C46A" stroke-width="11" fill="none"/>
+                <path d="M33,42 L67,42 L68,106 L32,106 Z" fill="url(#pr)"/>
+                <path d="M44,42 L50,54 L56,42 M50,54 V106" fill="none" stroke-width=".8"/>
+              </g>
+              <!-- Look 04: knit vest + wide-leg trouser, colourway 2 -->
+              <g transform="translate(372,2)" stroke="#2A2420" stroke-width="1" stroke-linejoin="round">
+                <use href="#croq" width="100" height="280" stroke="none"/>
+                <path d="M37,96 L63,96 L72,258 L53,258 L50,135 L47,258 L28,258 Z" fill="#1F2A44"/>
+                <path d="M37,42 L44,42 L50,58 L56,42 L63,42 L65,100 L35,100 Z" fill="#E9C46A"/>
+                <path d="M35,94 H65 M40,94 V100 M45,94 V100 M50,94 V100 M55,94 V100 M60,94 V100" fill="none" stroke-width=".7"/>
+              </g>
+              <!-- Look 05: belted trench -->
+              <g transform="translate(490,2)" stroke="#2A2420" stroke-width="1" stroke-linejoin="round">
+                <use href="#croq" width="100" height="280" stroke="none"/>
+                <path d="M34,46 L28,126 M66,46 L72,126" stroke="#6B6B3A" stroke-width="10" fill="none"/>
+                <path d="M33,42 L67,42 L70,102 L76,226 L24,226 L30,102 Z" fill="#6B6B3A"/>
+                <path d="M43,42 L50,62 L57,42 M50,62 V226" fill="none" stroke-width=".8"/>
+                <rect x="30" y="99" width="40" height="6" fill="#4F4F2A"/>
+              </g>
+              <!-- Look 06: wrap shirt + wide-leg trouser, colourway 3 -->
+              <g transform="translate(608,2)" stroke="#2A2420" stroke-width="1" stroke-linejoin="round">
+                <use href="#croq" width="100" height="280" stroke="none"/>
+                <path d="M37,100 L63,100 L72,258 L53,258 L50,135 L47,258 L28,258 Z" fill="#B5653A"/>
+                <path d="M34,46 L28,124 M66,46 L72,124" stroke="#EFE6D6" stroke-width="10" fill="none"/>
+                <path d="M33,42 L67,42 L69,108 L31,108 Z" fill="#EFE6D6"/>
+                <path d="M42,42 L64,102 M58,42 L50,62" fill="none" stroke-width=".8"/>
+                <path d="M64,100 L74,112" fill="none" stroke-width="1.6"/>
+              </g>
+            </svg>
+          </div>
+          <div class="pcs"><span class="h">SH-01 Cropped utility jacket</span><span class="h">SH-02 Wide-leg trouser</span><span class="h">SH-03 Column slip dress</span><span class="h">SH-04 Printed camp shirt</span><span>SH-05 Pleated midi skirt</span><span>SH-06 Knit vest</span><span>SH-07 Belted trench</span><span>SH-08 Wrap shirt</span><span class="h">Blue = hero piece with a tech pack</span></div>
+        </div>
+      </div>
+
+      <div class="stack">
+        <div>
+          <div class="mockcap">Deliverable 3 · CAD flats · front and back · vector</div>
+          <div class="bd">
+            <div class="kbar"><b>SH-01 and SH-02 · technical flats</b><span>Milestone 2 · AI / SVG / PDF</span></div>
+            <div class="flats">
+              <svg viewBox="0 0 680 300" role="img" aria-label="Front and back CAD flats of a cropped utility jacket and a wide-leg trouser with lettered points of measure">
+                <g font-family="JetBrains Mono, monospace" font-size="11" fill="#7B7770" letter-spacing="1">
+                  <text x="10" y="16">SH-01 · CROPPED UTILITY JACKET</text>
+                  <text x="430" y="16">SH-02 · WIDE-LEG TROUSER</text>
+                  <g text-anchor="middle"><text x="105" y="292">FRONT</text><text x="310" y="292">BACK</text><text x="487" y="292">FRONT</text><text x="612" y="292">BACK</text></g>
+                </g>
+                <use href="#jf" x="10" y="70" width="190" height="160.3"/>
+                <use href="#jb" x="215" y="70" width="190" height="160.3"/>
+                <use href="#tf" x="431" y="28" width="112" height="242.7"/>
+                <use href="#tb" x="556" y="28" width="112" height="242.7"/>
+                <g stroke="#1B1BFF" stroke-width="1.2" fill="none">
+                  <path d="M45,132 H165 M45,128 V136 M165,128 V136"/>
+                  <path d="M43,238 H167 M43,234 V242 M167,234 V242"/>
+                  <path d="M252,60 H368 M252,56 V64 M368,56 V64"/>
+                  <path d="M298,98 V215 M294,98 H302 M294,215 H302" stroke-dasharray="4 3"/>
+                </g>
+                <g font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" text-anchor="middle">
+                  <g fill="#1B1BFF"><circle cx="136" cy="132" r="8"/><circle cx="105" cy="238" r="8"/><circle cx="310" cy="60" r="8"/><circle cx="298" cy="160" r="8"/></g>
+                  <g fill="#fff"><text x="136" y="136">A</text><text x="105" y="242">E</text><text x="310" y="64">C</text><text x="298" y="164">B</text></g>
+                </g>
+              </svg>
+            </div>
+            <div class="spec"><span>Line weight 1.5pt</span><span>Topstitch shown dashed</span><span>Points of measure lettered</span><span class="g">Editable vector, yours to keep</span></div>
+          </div>
+        </div>
+        <div>
+          <div class="mockcap">Colourways and print · per piece</div>
+          <div class="bd">
+            <div class="cw">
+              <div style="--gf:#B5653A"><svg viewBox="0 0 160 135" aria-hidden="true"><use href="#jf" width="160" height="135"/></svg><b>Terracotta</b><small>Colourway 1</small></div>
+              <div style="--gf:#6B6B3A"><svg viewBox="0 0 160 135" aria-hidden="true"><use href="#jf" width="160" height="135"/></svg><b>Olive</b><small>Colourway 2</small></div>
+              <div style="--gf:#EFE6D6"><svg viewBox="0 0 160 135" aria-hidden="true"><use href="#jf" width="160" height="135"/></svg><b>Bone</b><small>Colourway 3</small></div>
+              <div class="prt"><svg aria-hidden="true"><rect width="100%" height="100%" fill="url(#pr)"/></svg><b>Print 01 · Low sun</b><small>Repeat tile, 3 colours</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stack">
+        <div>
+          <div class="mockcap">Deliverable 4 · Tech pack page · hero piece · example figures</div>
+          <div class="bd tp">
+            <div class="kbar"><b>Tech pack · SH-01</b><span>Milestone 3 · page 2 of 5</span></div>
+            <div class="tph">
+              <svg viewBox="0 0 160 135" aria-hidden="true"><use href="#jf" width="160" height="135"/></svg>
+              <div class="tpm">
+                <div><small>Style</small><b>Cropped utility jacket</b></div>
+                <div><small>Style no.</small><b>SH-01</b></div>
+                <div><small>Size range · base</small><b>XS to XL · M</b></div>
+                <div><small>Shell</small><b>Cotton twill, 280 gsm</b></div>
+              </div>
+            </div>
+            <div class="tps">
+              <span class="kk">Measurements · base size M · cm</span>
+              <div class="tscroll">
+                <table>
+                  <tr><th>POM</th><th>Point of measure</th><th>M</th><th>Tol.</th></tr>
+                  <tr><td>A</td><td>Chest width, 2.5 cm below armhole (half)</td><td class="n">56.0</td><td>± 1.0</td></tr>
+                  <tr><td>B</td><td>Centre back length</td><td class="n">48.0</td><td>± 1.0</td></tr>
+                  <tr><td>C</td><td>Shoulder width, point to point</td><td class="n">46.0</td><td>± 0.5</td></tr>
+                  <tr><td>D</td><td>Sleeve length from shoulder point</td><td class="n">60.0</td><td>± 1.0</td></tr>
+                  <tr><td>E</td><td>Hem width (half)</td><td class="n">54.0</td><td>± 1.0</td></tr>
+                  <tr><td>F</td><td>Cuff opening (half)</td><td class="n">12.5</td><td>± 0.5</td></tr>
+                </table>
+              </div>
+            </div>
+            <div class="tps">
+              <span class="kk">Bill of materials</span>
+              <div class="tscroll">
+                <table>
+                  <tr><th>Item</th><th>Description</th><th>Placement</th><th>Qty</th></tr>
+                  <tr><td>Shell</td><td>100% cotton twill, 280 gsm, Terracotta</td><td>Body, sleeves, collar</td><td class="n">Factory to confirm</td></tr>
+                  <tr><td>Button</td><td>Corozo, 4 hole, 20 mm, tonal</td><td>Centre front, hem band</td><td class="n">4 + 1 spare</td></tr>
+                  <tr><td>Thread</td><td>Poly core, Tex 40, tonal</td><td>All seams and topstitch</td><td class="n">As needed</td></tr>
+                  <tr><td>Label</td><td>Main woven label, your artwork</td><td>Centre back neck</td><td class="n">1</td></tr>
+                  <tr><td>Care</td><td>Printed care and size label</td><td>Left side seam, 10 cm up</td><td class="n">1</td></tr>
+                </table>
+              </div>
+            </div>
+            <div class="tps">
+              <span class="kk">Construction notes</span>
+              <ul>
+                <li>Twin-needle topstitch, 6 mm, at yoke, armhole and hem band</li>
+                <li>Flat-felled side and sleeve seams</li>
+                <li>Bartack at all pocket corners</li>
+                <li>Light fusing at collar, placket and pocket flaps</li>
+              </ul>
+            </div>
+            <div class="spec"><span>PDF for the factory</span><span>Editable spreadsheet</span><span class="g">No blank cells</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="roi">
+      <div class="rrow h"><div>What changes</div><div>The usual way</div><div>With this build</div></div>
+      <div class="rrow"><div class="m">Trend research<small>What it produces</small></div><div class="rv was">Image folder</div><div class="rv now">One direction<span>WRITTEN, APPROVED BEFORE DESIGN</span></div></div>
+      <div class="rrow"><div class="m">The collection<small>How pieces relate</small></div><div class="rv was">Loose styles</div><div class="rv now">8 pieces<span>ONE PALETTE, ONE PRINT STORY</span></div></div>
+      <div class="rrow"><div class="m">Boards and illustrations<small>What sits behind each look</small></div><div class="rv was">Picture only</div><div class="rv now">Flat for each<span>FRONT AND BACK, ALL 8</span></div></div>
+      <div class="rrow"><div class="m">Tech pack measurements<small>Points of measure and tolerances</small></div><div class="rv was">Gaps</div><div class="rv now">Filled<span>LETTERED ON THE FLAT, NO BLANK CELLS</span></div></div>
+      <div class="rrow"><div class="m">Handoff to the factory<small>From moodboard to spec</small></div><div class="rv was">Several people</div><div class="rv now">One<span>ABOUT THREE WEEKS, THREE MILESTONES</span></div></div>
+      <div class="rrow"><div class="m">Selling the line<small>What buyers receive</small></div><div class="rv was">Extra job</div><div class="rv now">Line sheet<span>BUYER PDF INCLUDED AS A BONUS</span></div></div>
+    </div>
+    <div class="roinote">
+      <div class="k">The maths against your own budget</div>
+      <p>You posted <b>US$500 to 1,000</b>. The recommended option is <b>$900</b>, inside that range, and it covers all four deliverables in your post: <b>research, an original 8-piece collection, illustrations and boards, CAD flats and tech packs</b>. A sample made from an incomplete spec has to be made again. A complete tech pack costs the same to write once as an incomplete one, so the hero pieces get every measurement the first time.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">You get 01</div><b>A collection with a reason</b><p>A research report, a moodboard and a one-page direction, so every piece can be explained to a buyer in one sentence.</p></div>
+      <div><div class="k">You get 02</div><b>Boards you can present</b><p>An illustrated line-up, colourways, prints and a line sheet for all 8 pieces, laid out and ready to show.</p></div>
+      <div><div class="k">You get 03</div><b>Specs a factory can read</b><p>Front and back flats for all 8 pieces and full tech packs for the 4 hero pieces, as PDFs and editable source files.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · How the work runs</span>
+    <h2>Three milestones, about <span class="serif blue">three weeks</span>.</h2>
+    <p class="lede">Each milestone ends with something you can <strong>open, mark up and approve</strong>. The next one starts only after you say yes. Timing assumes feedback within two working days.</p>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Days 1 to 5 · research, moodboard and direction · $300</h3>
+        <p>You send what you know about the Soro: customer, price band, season, fabrics you already source and any styles that sold well. I do the rest.</p>
+        <ul>
+          <li><b>Market and trend report</b>: who else sells to this customer, and the trends worth using</li>
+          <li><b>Moodboard</b>: colour, fabric, print, silhouette and trim references</li>
+          <li><b>One-page direction</b>: the idea, the palette and the piece list for the collection</li>
+          <li><b>Your sign-off</b> before any piece is designed</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Days 6 to 11 · collection illustrations and flats · $300</h3>
+        <p>The direction becomes 8 pieces. Each one is illustrated and drawn as a flat at the same time, so nothing gets approved that cannot be made.</p>
+        <ul>
+          <li><b>8-piece collection</b> with colourways and prints</li>
+          <li><b>Illustrations and line sheet</b>, laid out on presentation boards</li>
+          <li><b>CAD flats, front and back</b>, for all 8 pieces as clean vectors</li>
+          <li><b>One round of changes</b> on the line-up before tech packs start</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>Days 12 to 15 · tech packs and handover · $300</h3>
+        <p>You pick the 4 hero pieces. Each gets a full tech pack, and everything is handed over in one folder.</p>
+        <ul>
+          <li><b>4 tech packs</b>: lettered flats, measurement table with tolerances, BOM and construction notes</li>
+          <li><b>Buyer line sheet PDF</b>, the bonus on this option</li>
+          <li><b>Source files</b>: vectors, spreadsheets and PDFs, named by style number</li>
+          <li><b>Factory questions</b> on the 4 tech packs answered for 14 days after handover</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>DIRECTION · LINE-UP · FLATS · SPEC</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Why this is an easy yes</span>
+    <h2>Low risk by <span class="serif blue">design</span>, not by promise.</h2>
+    <div class="yes">
+      <div><div class="k">The value maths</div><b>All four deliverables, inside your range</b><p>At $900 you get the research, the 8-piece collection, the boards, 16 flats and 4 tech packs from one person. No separate illustrator and technical designer to brief and coordinate.</p></div>
+      <div><div class="k">What you keep</div><b>Every file, editable, in your name</b><p>Research report, moodboard, illustrations, vector flats, tech pack spreadsheets and PDFs are yours after each milestone. Your team or factory can edit them without me.</p></div>
+      <div><div class="k">The order removes the risk</div><b>You see the direction first</b><p>Milestone 1 is the research, the moodboard and the written direction for your Soro. You judge my eye for silhouette, print and trend on your own brand before any collection work is released.</p></div>
+      <div><div class="k">The stop rule</div><b>Stop after any milestone</b><p>If the direction or the line-up is not right for you, stop at the end of that milestone. You keep everything delivered up to that point and owe nothing for the stages that have not started.</p></div>
+      <div><div class="k">Real proof</div><b>Two samples you can open now</b><p>A linen fashion collection sample with flats and a tech pack: <a href="https://www.denvernocode.com/p/the-long-afternoon.html" target="_blank" rel="noopener">denvernocode.com/p/the-long-afternoon.html</a>. A kids apparel character system sample: <a href="https://www.denvernocode.com/p/fariha-kids-apparel.html" target="_blank" rel="noopener">denvernocode.com/p/fariha-kids-apparel.html</a>. Both are samples, not manufactured garments.</p></div>
+      <div><div class="k">How it is made</div><b>AI-assisted, and said so</b><p>Illustrations are AI-assisted with my own refinement, which is what keeps 8 pieces inside this budget. Flats and tech packs are built as clean vectors and checked line by line. 47 projects at behance.net/emeraldjnr.</p></div>
+      <div class="wide"><div class="k">Bonus on the recommended option</div><b>A free line sheet PDF for buyers</b><p>Pick the recommended option and the collection also comes as a buyer-ready line sheet: every piece with its flat, style number, colourways and size range, with space for your wholesale prices. Ready to send to stockists the day the samples are approved.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Investment</span>
+    <h2>Three ways to build it. <span class="serif coral">Most people pick the middle.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Option 01</div>
+        <h3>Concept line-up</h3>
+        <div class="who">The direction and the illustrated looks, without the technical work.</div>
+        <div class="amt">$450</div>
+        <div class="cur">USD · fixed · about 8 working days</div>
+        <ul>
+          <li>Trend research</li>
+          <li>Moodboard</li>
+          <li>6-look illustrated line-up</li>
+          <li class="no">Colourways and prints per piece</li>
+          <li class="no">CAD flats, front and back</li>
+          <li class="no">Production-ready tech packs</li>
+          <li class="no">Buyer line sheet PDF</li>
+        </ul>
+        <a class="btn" href="#next">Choose Concept line-up</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Option 02 · Recommended</div>
+        <h3>Collection to tech pack</h3>
+        <div class="who">Everything in your post, from research to tech packs, in three milestones.</div>
+        <div class="amt">$900</div>
+        <div class="cur">USD · fixed · about 3 weeks</div>
+        <ul>
+          <li>Trend and market research</li>
+          <li>Moodboard</li>
+          <li>8-piece collection with colourways and prints</li>
+          <li>Illustrations and line sheet</li>
+          <li>CAD flats, front and back, for all 8 pieces</li>
+          <li>Production-ready tech packs for 4 hero pieces, with measurements, BOM and construction notes</li>
+          <li>Free line sheet PDF for buyers (bonus)</li>
+          <li>All source files, yours to keep</li>
+        </ul>
+        <a class="btn" href="#next">Choose Collection to tech pack</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Option 03</div>
+        <h3>Full range, graded</h3>
+        <div class="who">A larger collection with a tech pack for every piece and a graded size spec.</div>
+        <div class="amt">$1,700</div>
+        <div class="cur">USD · fixed · about 5 weeks</div>
+        <ul>
+          <li>Everything in Collection to tech pack</li>
+          <li>12 pieces instead of 8</li>
+          <li>Tech packs for all 12 pieces</li>
+          <li>Graded size spec across your size range</li>
+        </ul>
+        <a class="btn" href="#next">Choose Full range, graded</a>
+      </div>
+    </div>
+    <p class="note">Every option is a fixed price. <b>The recommended option is released in three milestones of $300</b>, each one after you have seen and approved the work:</p>
+    <div class="ms">
+      <div><div class="k">MILESTONE 1 · $300</div><b>Research, moodboard and direction</b><p>Market and trend report, moodboard and the one-page direction for the collection.</p></div>
+      <div><div class="k">MILESTONE 2 · $300</div><b>Collection illustrations and flats</b><p>8 pieces with colourways and prints, illustrations, line sheet and front and back CAD flats.</p></div>
+      <div><div class="k">MILESTONE 3 · $300</div><b>Tech packs</b><p>Tech packs for the 4 hero pieces, the buyer line sheet PDF and all source files.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Next step</span>
+    <h2>Tell me which Soro, and <span class="serif" style="color:var(--yellow)">the season</span>.</h2>
+    <p>Reply on Behance with the option you want, the Soro this collection is for and the season you are designing. Send anything you already have on the customer and price band, and <b>the research, moodboard and direction</b> come back within five working days.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/589363/Fashion-Design-Illustrations-CADs-and-Production-Ready-Tech-Packs" target="_blank" rel="noopener">Reply on Behance</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Valid 14 days · All amounts in USD · Updated 17 December 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>

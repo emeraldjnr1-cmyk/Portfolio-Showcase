@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Nicolas Juarez · Logos e iconos para apps de Play Store</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask>div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+
+  /* END RESULT MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .samples .full{grid-column:1 / -1;}
+  .stack{display:flex;flex-direction:column;gap:26px;min-width:0;}
+  .stack>div{min-width:0;}
+  /* concept brand tokens: one markup, two kits */
+  .bA{--b-bg:#2B1B14;--b-paper:#F4EBDD;--b-acc:#E2672B;--b-soft:#7A5A44;--b-line:#E3D6C3;--b-font:'Inter',sans-serif;--b-w:900;--b-ls:-.045em;}
+  .bB{--b-bg:#23392F;--b-paper:#E7EBE2;--b-acc:#E9B9A5;--b-soft:#6F8A7B;--b-line:#CFD8CC;--b-font:'Instrument Serif',Georgia,serif;--b-w:400;--b-ls:-.01em;}
+  .bh{font-family:var(--b-font);font-weight:var(--b-w);letter-spacing:var(--b-ls);line-height:.98;}
+  .lg{font-family:var(--b-font);font-weight:var(--b-w);letter-spacing:var(--b-ls);display:inline-flex;align-items:baseline;gap:.08em;}
+  .lg i{display:inline-block;width:.32em;height:.32em;border-radius:50%;background:var(--b-acc);}
+  /* brand kit board */
+  .kit{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .kbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .kbar b{font-size:14px;font-weight:800;}
+  .kbar span{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .kgrid{display:grid;grid-template-columns:1fr 1fr;}
+  .kgrid>div{padding:18px;border-bottom:1px solid #ECEAE5;min-width:0;}
+  .kgrid>div:nth-child(odd){border-right:1px solid #ECEAE5;}
+  .kk{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:10px;display:block;}
+  .klogo .lockups{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+  .klogo .lockups div{border-radius:12px;height:74px;display:flex;align-items:center;justify-content:center;font-size:24px;}
+  .klogo .lockups .d{background:var(--b-bg);color:var(--b-paper);}
+  .klogo .lockups .l{background:var(--b-paper);color:var(--b-bg);}
+  .klogo small{display:block;font-size:11.5px;color:var(--muted);margin-top:8px;line-height:1.4;}
+  .ktype .aa{font-size:54px;color:var(--b-bg);}
+  .ktype .tl{font-size:12px;color:var(--ink-soft);margin-top:6px;line-height:1.35;}
+  .ktype .tl b{color:var(--ink);font-weight:700;}
+  .scale{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px;}
+  .scale span{font-family:'JetBrains Mono',monospace;font-size:9.5px;background:var(--card);border-radius:999px;padding:2px 8px;color:var(--ink-soft);}
+  .sws{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;}
+  .sws div{min-width:0;}
+  .sws i{display:block;height:44px;border-radius:9px;border:1px solid rgba(10,10,10,.08);}
+  .sws b{display:block;font-size:10.5px;font-weight:700;margin-top:5px;line-height:1.2;}
+  .sws small{display:block;font-family:'JetBrains Mono',monospace;font-size:8.5px;color:var(--muted);overflow-wrap:anywhere;}
+  .krules ul{list-style:none;}
+  .krules li{position:relative;padding-left:16px;font-size:12px;color:var(--ink-soft);line-height:1.4;margin-bottom:6px;}
+  .krules li:before{content:"";position:absolute;left:0;top:7px;width:7px;height:1.5px;background:var(--b-acc);}
+  .krules li b{color:var(--ink);}
+  /* email */
+  .mail{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .mhead{display:grid;grid-template-columns:30px 1fr auto;gap:10px;align-items:center;padding:11px 14px;border-bottom:1px solid #ECEAE5;}
+  .mhead .av{width:30px;height:30px;border-radius:50%;background:var(--b-bg);color:var(--b-paper);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:13px;}
+  .mhead b{display:block;font-size:13px;font-weight:800;line-height:1.2;}
+  .mhead small{display:block;font-size:11.5px;color:var(--muted);line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .mhead div{min-width:0;}
+  .mhead em{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted);}
+  .em{container-type:inline-size;}
+  .em .in{aspect-ratio:600/260;background:var(--b-paper);display:grid;grid-template-columns:1.35fr 1fr;align-items:center;padding:0 6cqw;gap:3cqw;position:relative;overflow:hidden;}
+  .em small{font-family:'JetBrains Mono',monospace;font-size:2cqw;letter-spacing:.12em;color:var(--b-soft);display:block;margin-bottom:2cqw;}
+  .em .bh{font-size:6.6cqw;color:var(--b-bg);}
+  .em .c{display:inline-block;margin-top:3.2cqw;background:var(--b-acc);color:var(--b-bg);font-weight:800;font-size:2.3cqw;border-radius:99px;padding:1.4cqw 3.4cqw;}
+  .em .vis{position:relative;height:100%;display:flex;align-items:center;justify-content:center;}
+  .em .vis .disc{position:absolute;width:34cqw;height:34cqw;border-radius:50%;background:var(--b-acc);opacity:.9;right:-9cqw;top:50%;transform:translateY(-50%);}
+  .bag{position:relative;width:15cqw;height:21cqw;background:var(--b-bg);border-radius:1.6cqw 1.6cqw 2.2cqw 2.2cqw;display:flex;align-items:center;justify-content:center;box-shadow:0 2cqw 4cqw rgba(0,0,0,.18);}
+  .bag:before{content:"";position:absolute;top:2cqw;left:2cqw;right:2cqw;height:1px;background:rgba(255,255,255,.25);}
+  .bag span{background:var(--b-paper);color:var(--b-bg);font-family:'JetBrains Mono',monospace;font-size:1.6cqw;font-weight:700;letter-spacing:.1em;padding:.8cqw 1.4cqw;border-radius:.6cqw;}
+  /* square post + story */
+  .duo{display:grid;grid-template-columns:1.78fr 1fr;gap:12px;align-items:start;}
+  .post{container-type:inline-size;min-width:0;}
+  .post .in{aspect-ratio:1;background:var(--b-acc);color:var(--b-bg);border-radius:16px;padding:8cqw;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative;}
+  .post small{font-family:'JetBrains Mono',monospace;font-size:4cqw;letter-spacing:.1em;}
+  .post .bh{font-size:12.5cqw;position:relative;z-index:1;}
+  .post .ft{display:flex;justify-content:space-between;align-items:center;}
+  .post .ft .lg{font-size:7cqw;}
+  .post .ft .lg i{background:var(--b-paper);}
+  .post .dots{display:flex;gap:1.6cqw;}
+  .post .dots i{width:2.4cqw;height:2.4cqw;border-radius:50%;background:var(--b-bg);opacity:.3;}
+  .post .dots i.on{opacity:1;}
+  .post .ring{position:absolute;width:62cqw;height:62cqw;border-radius:50%;border:5cqw solid var(--b-paper);opacity:.35;right:-24cqw;top:-22cqw;}
+  .story{container-type:inline-size;min-width:0;}
+  .story .in{aspect-ratio:9/16;background:var(--b-bg);color:var(--b-paper);border-radius:16px;padding:7cqw;display:flex;flex-direction:column;overflow:hidden;position:relative;}
+  .story .pr{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;}
+  .story .pr i{height:1.4cqw;border-radius:9px;background:rgba(255,255,255,.3);}
+  .story .pr i.on{background:var(--b-paper);}
+  .story .who{display:flex;align-items:center;gap:3cqw;margin-top:5cqw;font-size:7.5cqw;}
+  .story .who small{font-family:'Inter',sans-serif;font-weight:400;font-size:5.4cqw;opacity:.65;letter-spacing:0;}
+  .story .cup{margin:auto auto 0;width:44cqw;height:36cqw;background:var(--b-paper);border-radius:0 0 18cqw 18cqw;position:relative;}
+  .story .cup:after{content:"";position:absolute;right:-12cqw;top:6cqw;width:12cqw;height:16cqw;border:3.4cqw solid var(--b-paper);border-left:0;border-radius:0 9cqw 9cqw 0;}
+  .story .cup:before{content:"";position:absolute;left:8cqw;right:8cqw;top:-10cqw;height:6cqw;border-radius:99px;background:var(--b-acc);opacity:.55;}
+  .story .cap{margin-top:9cqw;font-size:11cqw;text-align:center;}
+  .story .cap mark{-webkit-box-decoration-break:clone;box-decoration-break:clone;background:var(--b-acc);color:var(--b-bg);padding:0 1.6cqw;border-radius:2cqw;}
+  .story .sc{margin:6cqw auto 2cqw;background:var(--b-paper);color:var(--b-bg);font-weight:800;font-size:5.6cqw;border-radius:99px;padding:2.6cqw 7cqw;white-space:nowrap;}
+  .cut{margin-top:12px;background:#151312;border-radius:14px;padding:10px 12px 12px;font-family:'JetBrains Mono',monospace;font-size:10px;color:#A39D95;}
+  .cut .row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;}
+  .cut .trk{display:flex;gap:3px;margin-top:8px;height:22px;}
+  .cut .trk i{border-radius:4px;}
+  .cut .trk.t2{height:12px;margin-top:4px;}
+  /* website section */
+  .web{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .wbar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;}
+  .wbar i{width:9px;height:9px;border-radius:50%;background:#DAD7D0;flex:none;}
+  .wbar span{margin-left:10px;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);background:#fff;border:1px solid #ECEAE5;border-radius:99px;padding:2px 12px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-width:0;}
+  .wpage{container-type:inline-size;background:var(--b-paper);}
+  .wp{padding:0 5cqw 5cqw;}
+  .wnav{display:flex;align-items:center;justify-content:space-between;padding:3.6cqw 0;gap:3cqw;}
+  .wnav .lg{font-size:4cqw;color:var(--b-bg);}
+  .wnav .lk{display:flex;gap:3.4cqw;font-size:1.9cqw;color:var(--b-bg);font-weight:600;}
+  .wnav .ob{background:var(--b-bg);color:var(--b-paper);font-size:1.9cqw;font-weight:700;border-radius:99px;padding:1.2cqw 3cqw;}
+  .whero{display:grid;grid-template-columns:1.2fr 1fr;gap:4cqw;align-items:center;padding:3cqw 0 4cqw;}
+  .whero small{font-family:'JetBrains Mono',monospace;font-size:1.7cqw;letter-spacing:.14em;color:var(--b-soft);}
+  .whero .bh{font-size:6.8cqw;color:var(--b-bg);margin-top:1.6cqw;}
+  .whero p{font-size:2.1cqw;color:var(--b-soft);margin-top:2.2cqw;line-height:1.5;max-width:40ch;}
+  .whero .bt{display:flex;gap:1.6cqw;margin-top:3cqw;flex-wrap:wrap;}
+  .whero .bt span{font-size:1.9cqw;font-weight:700;border-radius:99px;padding:1.3cqw 3cqw;border:1.5px solid var(--b-bg);color:var(--b-bg);white-space:nowrap;}
+  .whero .bt span.p{background:var(--b-acc);border-color:var(--b-acc);}
+  .whero .vis{position:relative;height:34cqw;border-radius:2.4cqw;background:var(--b-bg);overflow:hidden;display:flex;align-items:center;justify-content:center;}
+  .whero .vis .disc{position:absolute;width:30cqw;height:30cqw;border-radius:50%;background:var(--b-acc);left:50%;top:50%;transform:translate(-50%,-50%);opacity:.95;}
+  .whero .vis .bag{z-index:1;width:14cqw;height:20cqw;background:var(--b-paper);}
+  .whero .vis .bag span{background:var(--b-bg);color:var(--b-paper);}
+  .wfeat{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;}
+  .wfeat div{background:#fff;border:1px solid var(--b-line);border-radius:1.8cqw;padding:2.2cqw 2.4cqw;}
+  .wfeat b{display:block;font-size:2.1cqw;font-weight:800;color:var(--b-bg);}
+  .wfeat span{display:block;font-size:1.7cqw;color:var(--b-soft);margin-top:.6cqw;line-height:1.35;}
+  .spec{display:flex;flex-wrap:wrap;gap:6px;padding:10px 14px;border-top:1px solid #ECEAE5;}
+  .spec span{font-family:'JetBrains Mono',monospace;font-size:9.5px;padding:2px 8px;border-radius:999px;background:#E6E6FF;color:var(--blue);}
+  .spec span.g{background:#E3F2E7;color:#2C7540;}
+  @container (max-width:520px){
+    .whero{grid-template-columns:1fr;}
+    .whero .bh{font-size:10cqw;}
+    .whero small{font-size:2.8cqw;}
+    .whero p{font-size:3.6cqw;}
+    .whero .bt span,.wnav .ob{font-size:3.2cqw;padding:2cqw 4.4cqw;}
+    .whero .vis{height:46cqw;}
+    .wnav .lk{display:none;}
+    .wnav .lg{font-size:6.4cqw;}
+    .wfeat{grid-template-columns:1fr;}
+    .wfeat b{font-size:3.6cqw;}
+    .wfeat span{font-size:3cqw;}
+    .wfeat div{padding:3cqw 3.6cqw;border-radius:2.6cqw;}
+  }
+  /* second brand row */
+  .trio{display:grid;grid-template-columns:2.31fr 1fr .5625fr;gap:14px;align-items:start;}
+  .trio>div{min-width:0;}
+  .trio .em .in{border-radius:16px;}
+  .kitnote{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;}
+  .kitnote span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 10px;border-radius:999px;background:#fff;border:1px solid rgba(10,10,10,.1);color:var(--ink-soft);}
+  .kitnote span b{color:var(--ink);font-weight:700;}
+  /* ClickUp board */
+  .cu{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .cubar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .cubar b{font-size:14px;font-weight:800;}
+  .cubar .vw{display:flex;gap:6px;}
+  .cubar .vw span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 9px;border-radius:7px;color:var(--muted);border:1px solid #ECEAE5;}
+  .cubar .vw span.on{background:#7B68EE;color:#fff;border-color:#7B68EE;}
+  .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:14px;background:#F6F5F2;}
+  .col{min-width:0;}
+  .col .ch{display:flex;align-items:center;gap:7px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:9px;}
+  .col .ch i{width:9px;height:9px;border-radius:3px;flex:none;}
+  .col .ch em{font-style:normal;margin-left:auto;color:var(--muted);}
+  .tk{background:#fff;border:1px solid #E6E3DC;border-radius:10px;padding:10px 11px;margin-bottom:8px;}
+  .tk .bt{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:700;letter-spacing:.05em;padding:1px 7px;border-radius:999px;}
+  .bt.a{background:#FBE3D6;color:#9A3F10;}
+  .bt.b{background:#DDE6DA;color:#23392F;}
+  .bt.c{background:#E6E6FF;color:var(--blue);}
+  .tk b{display:block;font-size:12.5px;font-weight:700;line-height:1.3;margin-top:6px;}
+  .tk .mt{display:flex;justify-content:space-between;align-items:center;gap:6px;margin-top:8px;font-family:'JetBrains Mono',monospace;font-size:9.5px;color:var(--muted);}
+  .tk .mt .u{width:18px;height:18px;border-radius:50%;background:var(--ink);color:var(--cream);font-family:'Inter',sans-serif;font-weight:900;font-size:9px;display:flex;align-items:center;justify-content:center;flex:none;}
+  .tk .mt .u span{color:var(--yellow);}
+  .tk .cm{margin-top:7px;font-size:11px;color:var(--ink-soft);background:#FAF9F6;border-radius:6px;padding:5px 7px;line-height:1.35;}
+
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;line-height:1.15;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide b{color:var(--cream);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .note{margin-top:28px;font-size:15px;color:var(--muted);max-width:820px;}
+  .note b{color:var(--ink);font-weight:600;}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .close .cta{margin-top:40px;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .ask{grid-template-columns:1fr 1fr;}
+    .pains,.get,.yes,.tiers,.ms{grid-template-columns:1fr;}
+    .yes .wide{grid-column:auto;}
+    .tier.feat{transform:none;}
+    .tier .who{min-height:0;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+    .cols{grid-template-columns:1fr 1fr;}
+  }
+  @media(max-width:700px){
+    .trio{grid-template-columns:1.78fr 1fr;}
+    .trio>div:first-child{grid-column:1 / -1;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.ask>div{padding:26px;}
+    .tier{padding:28px 26px;}
+    .roinote{padding:28px;}
+    .topbar .pill.client{white-space:normal;text-align:center;}
+    .ask{grid-template-columns:1fr;}
+    .kgrid{grid-template-columns:1fr;}
+    .kgrid>div:nth-child(odd){border-right:0;}
+    .cols{gap:8px;padding:10px;}
+    .tk{padding:9px;}
+    .duo{gap:10px;}
+    .f2{display:none;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .tiers{grid-template-columns:repeat(3,1fr)!important;}
+    .pains,.yes{grid-template-columns:repeat(2,1fr)!important;}
+    .ms,.get{grid-template-columns:repeat(3,1fr)!important;}
+    .ask,.cols{grid-template-columns:repeat(4,1fr)!important;}
+    .samples{grid-template-columns:1.1fr 1fr!important;}
+    .trio{grid-template-columns:2.31fr 1fr .5625fr!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .tier.feat{transform:none;}
+    section{padding:34px 0;break-inside:avoid;}
+    .tier,.find,.roinote,.kit,.mail,.web,.cu,.get>div,.yes>div,.ask>div,.ms>div{break-inside:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+
+  /* PLAY STORE ICON MOCKUPS (this proposal) */
+  .ic{display:block;aspect-ratio:1;overflow:hidden;flex:none;}
+  .ic svg{display:block;width:100%;height:100%;}
+  .ic.circ{border-radius:50%;} .ic.sq{border-radius:30%;} .ic.rs{border-radius:18%;} .ic.st{border-radius:22%;}
+  .gen{display:flex;align-items:center;justify-content:center;aspect-ratio:1;border-radius:22%;color:#fff;font-weight:700;font-size:22px;flex:none;}
+  .panel{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .pbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .pbar b{font-size:14px;font-weight:800;}
+  .pbar span{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .pbody{padding:18px;}
+  .psearch{display:flex;align-items:center;gap:10px;background:#F1F3F4;border-radius:99px;padding:11px 18px;font-size:14px;color:#3C4043;margin-bottom:8px;}
+  .psearch i{width:12px;height:12px;border:2px solid #5F6368;border-radius:50%;flex:none;}
+  .prow{display:grid;grid-template-columns:56px 1fr auto;gap:14px;align-items:center;padding:12px 10px;border-radius:14px;}
+  .prow>div{min-width:0;}
+  .prow .ic,.prow .gen{width:56px;}
+  .prow b{display:block;font-size:14.5px;font-weight:700;line-height:1.25;color:#202124;}
+  .prow small{display:block;font-size:12px;color:#5F6368;line-height:1.35;}
+  .prow em{font-style:normal;font-size:12px;font-weight:700;color:#01875F;border:1px solid #DADCE0;border-radius:99px;padding:5px 14px;white-space:nowrap;}
+  .prow.me{background:#F0F0FF;outline:1.5px solid var(--blue);}
+  .prow.me small b{display:inline;font-size:12px;color:var(--blue);}
+  .pfoot{font-size:12px;color:var(--muted);padding:10px 10px 0;line-height:1.45;}
+  .masks{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+  .masks>div{min-width:0;text-align:center;}
+  .masks .ic{width:100%;max-width:110px;margin:0 auto;}
+  .masks span,.sizes span,.layers span{display:block;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:9px;line-height:1.35;}
+  .layers{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px;padding-top:18px;border-top:1px solid #ECEAE5;}
+  .layers>div{min-width:0;text-align:center;}
+  .layers .ic{width:100%;max-width:110px;margin:0 auto;border-radius:8px;border:1px solid #ECEAE5;background:repeating-conic-gradient(#EFEDE8 0 25%,#fff 0 50%) 0 0/14px 14px;}
+  .sizes{display:flex;align-items:flex-end;gap:22px;flex-wrap:wrap;}
+  .sizes>div{text-align:center;}
+  .sizes .ic{margin:0 auto;}
+  .cmp{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px;padding-top:18px;border-top:1px solid #ECEAE5;}
+  .cmp>div{display:flex;align-items:center;gap:12px;min-width:0;background:#FAF9F6;border-radius:12px;padding:12px;}
+  .cmp .ic,.cmp .old{width:48px;}
+  .cmp p{font-size:12px;color:var(--ink-soft);line-height:1.35;}
+  .cmp p b{display:block;color:var(--ink);}
+  .old{aspect-ratio:1;border-radius:22%;background:linear-gradient(135deg,#6FA8FF,#2D6BE0);flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;font-size:5px;line-height:1.2;filter:blur(.5px);text-align:center;overflow:hidden;}
+  .old i{display:block;width:18px;height:12px;border:1px solid #fff;border-radius:2px;margin-bottom:2px;}
+  .fgs{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  .fg{container-type:inline-size;min-width:0;}
+  .fg .in{aspect-ratio:1024/500;border-radius:14px;overflow:hidden;position:relative;display:grid;grid-template-columns:auto 1fr;gap:5cqw;align-items:center;padding:0 7cqw;}
+  .fg .ic{width:22cqw;box-shadow:0 2cqw 5cqw rgba(0,0,0,.25);}
+  .fg b{display:block;font-weight:900;letter-spacing:-.04em;font-size:9cqw;line-height:1;}
+  .fg small{display:block;font-size:3.4cqw;margin-top:2cqw;line-height:1.3;opacity:.85;}
+  .fg .ring{position:absolute;width:46cqw;height:46cqw;border-radius:50%;right:-16cqw;top:-18cqw;opacity:.18;border:6cqw solid #fff;}
+  .fg .in>div{position:relative;z-index:1;min-width:0;}
+  .fa{background:#0F3D2E;color:#F4EBDD;} .fb{background:#2325C9;color:#fff;}
+  .close .pill{white-space:normal;text-align:center;max-width:100%;}
+  .tblx{overflow-x:auto;}
+  @media(max-width:600px){
+    .pbody{padding:12px;}
+    .prow{grid-template-columns:46px 1fr auto;gap:10px;padding:10px 6px;}
+    .prow .ic,.prow .gen{width:46px;}
+    .prow em{padding:4px 10px;font-size:11px;}
+    .fgs,.cmp{grid-template-columns:1fr;}
+    .sizes{gap:14px;}
+  }
+  @media print{
+    .panel,.fg{break-inside:avoid;}
+    .fgs{grid-template-columns:1fr 1fr!important;}
+  }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <g id="a-bg"><rect width="108" height="108" fill="#0F3D2E"/></g>
+  <g id="a-fg"><circle cx="54" cy="54" r="24" fill="#F5C842"/><path d="M42 65V44l12 13 12-13v21" fill="none" stroke="#0F3D2E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="icA"><use href="#a-bg"/><use href="#a-fg"/></g>
+  <g id="b-bg"><rect width="108" height="108" fill="#2325C9"/></g>
+  <g id="b-fg"><rect x="30" y="30" width="48" height="48" rx="15" fill="#fff"/><path d="M42 55l8 8 16-17" fill="none" stroke="#E85445" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="icB"><use href="#b-bg"/><use href="#b-fg"/></g>
+</defs></svg>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Disponible para empezar esta semana</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Propuesta para Nicolas Juarez · Logos e iconos para apps de Play Store</span>
+    <h1>Un icono genérico<br>se pierde.<br>Dale a cada app un <span class="serif blue">icono nítido</span>,<br>que <span class="serif coral">destaca en la búsqueda</span>.</h1>
+    <p class="subhead">Hola Nicolas. Buscas <strong>logo e icono para tus apps publicadas en Google Play</strong>. El icono es lo primero que ve una persona en la búsqueda y lo único que queda en su pantalla de inicio. Por eso cada app recibe <strong>un logo y un icono probados en los tamaños reales</strong>: 512 px en la ficha, 48 dp en el launcher, y dentro de las máscaras de círculo y squircle de Android. Diseño interfaces de apps y también <strong>construyo apps</strong>, así que entrego archivos que se suben a Play Console sin retoques.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">Ver los mockups del icono</a>
+      <a class="pill ghost" href="#invest">Ver las tres opciones</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">2</div><div class="l">apps en la opción recomendada, cada una con su logo y su icono. Se pueden añadir más</div></div>
+    <div class="stat"><div class="n">512</div><div class="l">píxeles: el icono de la ficha de Play Store, en PNG, listo para Play Console</div></div>
+    <div class="stat"><div class="n">48 dp</div><div class="l">el tamaño más pequeño del launcher. Cada icono se prueba ahí antes de entregarse</div></div>
+    <div class="stat"><div class="n">3</div><div class="l">máscaras de Android probadas: círculo, squircle y cuadrado redondeado</div></div>
+  </div>
+
+  <div class="ask">
+    <div><div class="k">Pediste · Logo</div><b>Un logo por app</b><p>"Logo diseñado para la identidad de la aplicación". Símbolo, nombre y colores de cada app, en vector.</p></div>
+    <div><div class="k">Pediste · Icono</div><b>Listo para Play Store</b><p>"Icono de aplicación listo para su uso en Google Play Store". PNG de 512 x 512 con las medidas que pide Play Console.</p></div>
+    <div><div class="k">Lo que añado</div><b>Capas adaptables y banner</b><p>Icono adaptable con capa frontal y capa de fondo, y el gráfico de funciones de 1024 x 500 para la ficha.</p></div>
+    <div class="straight"><div class="k">La parte honesta</div><b>Los iconos de esta página son conceptos</b><p>Monedero y Turno son apps inventadas para esta propuesta, no trabajo de cliente. Mi portafolio público es de interfaces de apps: paneles, apps de reservas y CRMs.</p></div>
+  </div>
+
+  <div class="divider"><span>LOGO · ICONO · 512 PX · 48 DP · MÁSCARAS · BANNER</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Tu problema</span>
+    <h2>Apps publicadas, <span class="serif coral">iconos</span> que no ayudan.</h2>
+    <div class="quote">
+      <p>"Busco un creador de logos e iconos para aplicaciones publicadas en Google Play Store. Necesito diseños visuales adecuados para la identidad y presentación de las apps."</p>
+      <span>Tu publicación, Behance, diciembre de 2026</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Problema 01</div>
+        <h3>El icono se ve borroso a 48 dp</h3>
+        <p>Un icono con texto, degradados finos o muchos detalles se ve bien en grande y se convierte en una mancha en el launcher, que es donde la persona lo busca cada día.</p>
+        <div class="cost">Coste hoy: <b>una app instalada que cuesta encontrar</b> en la pantalla de inicio.</div>
+      </div>
+      <div class="find">
+        <div class="k">Problema 02</div>
+        <h3>Play y Android recortan el icono</h3>
+        <p>Play aplica su propia máscara al icono de 512 px, y cada launcher recorta el icono adaptable en círculo, squircle o cuadrado redondeado. Si el símbolo toca los bordes, se corta.</p>
+        <div class="cost">Coste hoy: <b>un logo cortado</b>, o archivos que hay que rehacer antes de publicar.</div>
+      </div>
+      <div class="find">
+        <div class="k">Problema 03</div>
+        <h3>Tus apps no parecen del mismo creador</h3>
+        <p>Cuando cada icono se hace por separado, las apps de una misma cuenta de desarrollador parecen de autores distintos. Quien ya confía en una no reconoce la otra.</p>
+        <div class="cost">Coste hoy: <b>cada app empieza de cero</b> en confianza, aunque sean tuyas.</div>
+      </div>
+      <div class="find">
+        <div class="k">Problema 04</div>
+        <h3>En la búsqueda, el icono se parece a todos</h3>
+        <p>En la lista de resultados el icono compite con los de al lado. Si usa el mismo azul y el mismo símbolo que los demás, el ojo pasa de largo.</p>
+        <div class="cost">Coste hoy: <b>menos toques desde la búsqueda</b>, con la misma posición en la lista.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · La solución</span>
+    <h2>Un problema, <span class="serif blue">una respuesta</span>, sin extras.</h2>
+    <div class="fix">
+      <div class="frow h"><div>Lo que duele</div><div></div><div>Lo que lo resuelve</div></div>
+      <div class="frow"><div class="p">Borroso a 48 dp<small>Problema 01</small></div><div class="ar">→</div><div class="s"><b>Un símbolo simple, probado en pequeño.</b> Una sola forma con trazo grueso, sin texto dentro del icono. Cada versión se revisa a 512, 192 y 48 antes de enviártela.</div></div>
+      <div class="frow"><div class="p">Recortes de Play y Android<small>Problema 02</small></div><div class="ar">→</div><div class="s"><b>Icono adaptable en dos capas.</b> Capa frontal y capa de fondo de 108 dp, con el símbolo dentro de la zona segura de 66 dp. Probado en círculo, squircle y cuadrado redondeado.</div></div>
+      <div class="frow"><div class="p">Apps que no parecen relacionadas<small>Problema 03</small></div><div class="ar">→</div><div class="s"><b>Un mismo sistema para todas.</b> Mismo grosor de trazo, misma proporción y misma lógica de color en cada app. Cada una tiene su símbolo, y juntas se ven como una familia.</div></div>
+      <div class="frow"><div class="p">Icono genérico en la búsqueda<small>Problema 04</small></div><div class="ar">→</div><div class="s"><b>Diseñado contra tus competidores reales.</b> Antes de cerrar el color y la forma, pongo cada icono junto a los 5 primeros resultados de su búsqueda y elijo lo que ellos no usan.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>UN SISTEMA · CADA APP</span></div>
+
+  <section id="result">
+    <span class="label">04 · El resultado final</span>
+    <h2>Así se ve un icono <span class="serif blue">listo para Play</span>.</h2>
+    <p class="lede">Todo lo de abajo es un <strong>concepto hecho para esta propuesta</strong>. Monedero y Turno son apps inventadas. Lo que importa es el sistema: el mismo icono en la búsqueda, en cada máscara, en cada tamaño y en el banner de la ficha.</p>
+
+    <div class="samples">
+      <div>
+        <div class="mockcap">Búsqueda en Play Store · el icono junto a 5 competidores</div>
+        <div class="panel">
+          <div class="pbar"><b>Prueba de búsqueda</b><span>Concepto · Monedero</span></div>
+          <div class="pbody">
+            <div class="psearch"><i></i>control de gastos</div>
+            <div class="prow"><span class="gen" style="background:linear-gradient(135deg,#6FA8FF,#2D6BE0)">$</span><div><b>App de gastos A</b><small>Finanzas</small></div><em>Instalar</em></div>
+            <div class="prow"><span class="gen" style="background:linear-gradient(135deg,#5BC0F0,#2A86D8)">%</span><div><b>App de gastos B</b><small>Finanzas</small></div><em>Instalar</em></div>
+            <div class="prow me"><span class="ic st"><svg viewBox="18 18 72 72"><use href="#icA"/></svg></span><div><b>Monedero</b><small>Finanzas · <b>tu app</b></small></div><em>Instalar</em></div>
+            <div class="prow"><span class="gen" style="background:linear-gradient(135deg,#7C9BFF,#4257D6)">$</span><div><b>App de gastos C</b><small>Finanzas</small></div><em>Instalar</em></div>
+            <div class="prow"><span class="gen" style="background:linear-gradient(135deg,#63B6FF,#1F78D1)">€</span><div><b>App de gastos D</b><small>Finanzas</small></div><em>Instalar</em></div>
+            <div class="prow"><span class="gen" style="background:linear-gradient(135deg,#4FA3F7,#2E62C9)">$</span><div><b>App de gastos E</b><small>Finanzas</small></div><em>Instalar</em></div>
+            <p class="pfoot">La posición en la lista es la misma. Cambia qué icono ve primero la persona. En tu prueba real uso los 5 primeros resultados de tu propia búsqueda.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="stack">
+        <div>
+          <div class="mockcap">Icono adaptable · máscaras y capas</div>
+          <div class="panel">
+            <div class="pbar"><b>Máscaras de Android</b><span>108 dp · zona segura 66 dp</span></div>
+            <div class="pbody">
+              <div class="masks">
+                <div><span class="ic circ"><svg viewBox="18 18 72 72"><use href="#icA"/></svg></span><span>Círculo</span></div>
+                <div><span class="ic sq"><svg viewBox="18 18 72 72"><use href="#icA"/></svg></span><span>Squircle</span></div>
+                <div><span class="ic rs"><svg viewBox="18 18 72 72"><use href="#icA"/></svg></span><span>Cuadrado redondeado</span></div>
+              </div>
+              <div class="layers">
+                <div><span class="ic"><svg viewBox="0 0 108 108"><use href="#a-fg"/></svg></span><span>Capa frontal</span></div>
+                <div><span class="ic"><svg viewBox="0 0 108 108"><use href="#a-bg"/></svg></span><span>Capa de fondo</span></div>
+                <div><span class="ic"><svg viewBox="0 0 108 108"><use href="#icA"/><circle cx="54" cy="54" r="33" fill="none" stroke="#fff" stroke-width="1.2" stroke-dasharray="3 3"/><rect x="18" y="18" width="72" height="72" fill="none" stroke="#E85445" stroke-width="1.2"/></svg></span><span>Zona segura y recorte</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="mockcap">Prueba de tamaño · a escala</div>
+          <div class="panel">
+            <div class="pbar"><b>512 · 192 · 48</b><span>Mismo archivo, tres tamaños</span></div>
+            <div class="pbody">
+              <div class="sizes">
+                <div><span class="ic st" style="width:128px"><svg viewBox="18 18 72 72"><use href="#icA"/></svg></span><span>512 px · ficha</span></div>
+                <div><span class="ic st" style="width:72px"><svg viewBox="18 18 72 72"><use href="#icA"/></svg></span><span>192 px</span></div>
+                <div><span class="ic st" style="width:36px"><svg viewBox="18 18 72 72"><use href="#icA"/></svg></span><span>48 dp</span></div>
+              </div>
+              <div class="cmp">
+                <div><span class="old"><i></i>Mi App de Gastos</span><p><b>Con texto y detalle fino</b>A 48 dp no se lee.</p></div>
+                <div><span class="ic st"><svg viewBox="18 18 72 72"><use href="#icA"/></svg></span><p><b>Una forma, trazo grueso</b>A 48 dp se reconoce.</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="full">
+        <div class="mockcap">Gráfico de funciones 1024 x 500 · dos apps, un mismo sistema</div>
+        <div class="fgs">
+          <div class="fg"><div class="in fa"><span class="ring"></span><span class="ic st"><svg viewBox="18 18 72 72"><use href="#icA"/></svg></span><div><b>Monedero</b><small>Tus gastos del mes, de un vistazo.</small></div></div></div>
+          <div class="fg"><div class="in fb"><span class="ring"></span><span class="ic st"><svg viewBox="18 18 72 72"><use href="#icB"/></svg></span><div><b>Turno</b><small>Reserva tu cita en dos toques.</small></div></div></div>
+        </div>
+        <div class="kitnote"><span><b>Igual:</b> forma central, grosor de trazo, proporción</span><span><b>Distinto:</b> símbolo y color de cada app</span><span><b>Resultado:</b> dos apps que se reconocen como tuyas</span></div>
+      </div>
+    </div>
+
+    <div class="tblx"><div class="roi">
+      <div class="rrow h"><div>Lo que cambia</div><div>Hoy</div><div>Con el nuevo icono</div></div>
+      <div class="rrow"><div class="m">El icono a 48 dp<small>Launcher y cajón de apps</small></div><div class="rv was">Borroso</div><div class="rv now">Nítido<span>UNA FORMA, PROBADA EN PEQUEÑO</span></div></div>
+      <div class="rrow"><div class="m">Máscaras de Play y Android<small>Círculo, squircle, cuadrado redondeado</small></div><div class="rv was">Recortado</div><div class="rv now">Zona segura<span>SÍMBOLO DENTRO DE 66 DP</span></div></div>
+      <div class="rrow"><div class="m">Tus apps en la tienda<small>Página de desarrollador</small></div><div class="rv was">Sin relación</div><div class="rv now">Una familia<span>MISMO SISTEMA, SÍMBOLO PROPIO</span></div></div>
+      <div class="rrow"><div class="m">En la lista de búsqueda<small>Junto a los 5 primeros resultados</small></div><div class="rv was">Genérico</div><div class="rv now">Distinto<span>COLOR Y FORMA QUE ELLOS NO USAN</span></div></div>
+      <div class="rrow"><div class="m">Archivos por app<small>Lo que recibes en la opción recomendada</small></div><div class="rv was">Un PNG</div><div class="rv now">4 piezas<span>LOGO, ICONO 512, CAPAS, BANNER</span></div></div>
+    </div></div>
+    <div class="roinote">
+      <div class="k">Las cuentas contra tu presupuesto</div>
+      <p>Publicaste <b>menos de US$100</b>. La opción recomendada son <b>$95 por 2 apps</b>, dentro de ese límite: <b>$47,50 por app</b>. Cada app recibe cuatro piezas: logo, icono de 512 x 512, capas del icono adaptable y gráfico de funciones de 1024 x 500. Si tienes más apps, se añaden con el mismo sistema.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">Recibes 01</div><b>Un logo por app</b><p>Símbolo y nombre de cada app en vector, con sus colores, para la ficha, la pantalla de inicio de la app y tu web.</p></div>
+      <div><div class="k">Recibes 02</div><b>Iconos que Play acepta</b><p>PNG de 512 x 512 y capas adaptables de frente y fondo, con las medidas de Play Console y Android.</p></div>
+      <div><div class="k">Recibes 03</div><b>La prueba, a la vista</b><p>Cada icono en las tres máscaras, en tres tamaños y junto a sus 5 competidores en la búsqueda, para que decidas viéndolo.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · Cómo funciona el trabajo</span>
+    <h2>Tres pasos, <span class="serif blue">cinco días</span> hábiles.</h2>
+    <p class="lede">Me envías los enlaces de tus apps en Play Store y empiezo. <strong>Apruebas la primera app antes de que toque la segunda.</strong></p>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Día 1 · tus apps y sus competidores</h3>
+        <p>Reviso la ficha de cada app, qué hace y para quién es, y busco sus términos principales en Play Store.</p>
+        <ul>
+          <li><b>Captura de los 5 primeros resultados</b> de la búsqueda de cada app</li>
+          <li><b>Dirección de color y forma</b> que ninguno de ellos usa</li>
+          <li><b>Reglas del sistema</b>: grosor de trazo, proporción y zona segura</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Días 2 y 3 · app 1 completa</h3>
+        <p>La primera app recibe todo y tú lo revisas en los tamaños reales.</p>
+        <ul>
+          <li><b>Logo</b> de la app</li>
+          <li><b>Icono de 512 x 512</b> y <b>capas adaptables</b> de frente y fondo</li>
+          <li><b>Gráfico de funciones</b> de 1024 x 500</li>
+          <li><b>Prueba</b> en máscaras, en tamaños de launcher y junto a los competidores</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>Días 4 y 5 · app 2 y archivos finales</h3>
+        <p>La segunda app se diseña con el mismo sistema, y recibes la carpeta completa de las dos.</p>
+        <ul>
+          <li><b>Las mismas cuatro piezas</b> para la app 2</li>
+          <li><b>Carpeta por app</b>: vectores, PNG y capas con nombres claros</li>
+          <li><b>Guía de una página</b>: qué archivo va en cada campo de Play Console</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>BÚSQUEDA · APP 1 · APP 2 · ARCHIVOS</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Por qué es un sí fácil</span>
+    <h2>Poco riesgo por <span class="serif blue">diseño</span>, no por promesa.</h2>
+    <div class="yes">
+      <div><div class="k">Las cuentas</div><b>Dos apps completas, dentro de tu límite</b><p>$95 cubren dos apps con cuatro piezas cada una. Son $47,50 por app, y ninguna pieza hay que encargarla aparte para publicar.</p></div>
+      <div><div class="k">Lo que conservas</div><b>Todos los archivos son tuyos</b><p>Vectores editables, PNG y capas de cada app. Puedes usarlos en la tienda, en la app y en tu web, conmigo o sin mí.</p></div>
+      <div><div class="k">La regla de parada</div><b>La app 1 es la prueba</b><p>La primera parte cubre solo la app 1. Si el resultado no te convence, paras ahí y conservas todo lo entregado. La app 2 empieza solo cuando tú lo dices.</p></div>
+      <div><div class="k">Prueba real</div><b>Diseño apps y también las construyo</b><p>En behance.net/emeraldjnr hay 47 proyectos: paneles, apps de reservas, CRMs y trabajo de marca. También construí y mantengo Cashout, una plataforma inmobiliaria con IA en Singapur. Sé cómo se usa un icono dentro de un producto real.</p></div>
+      <div class="wide"><div class="k">Incluido sin coste en la opción recomendada</div><b>La prueba junto a tus 5 competidores</b><p>Cada icono se coloca junto a los 5 primeros resultados de su búsqueda en Play Store, como en el mockup de arriba. Ves si destaca antes de aprobarlo, y la imagen de la prueba es tuya.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Inversión</span>
+    <h2>Tres formas de hacerlo. <span class="serif coral">Casi todos eligen la del medio.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Opción 01</div>
+        <h3>Básico</h3>
+        <div class="who">Una app: su logo y su icono para Play Store.</div>
+        <div class="amt">$45</div>
+        <div class="cur">USD · precio fijo · 1 app</div>
+        <ul>
+          <li>Logo de la app</li>
+          <li>Icono para Play Store</li>
+          <li class="no">Capas del icono adaptable</li>
+          <li class="no">Gráfico de funciones 1024 x 500</li>
+          <li class="no">Prueba en máscaras y tamaños de launcher</li>
+          <li class="no">Prueba junto a 5 competidores</li>
+        </ul>
+        <a class="btn" href="#next">Elegir Básico</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Opción 02 · Recomendada</div>
+        <h3>Dos apps, listas para Play</h3>
+        <div class="who">Dos apps con todo lo que pide la ficha, probado antes de entregar.</div>
+        <div class="amt">$95</div>
+        <div class="cur">USD · precio fijo · 2 apps</div>
+        <ul>
+          <li>Logo de cada app</li>
+          <li>Icono de Play Store 512 x 512 de cada app</li>
+          <li>Icono adaptable: capa frontal y capa de fondo</li>
+          <li>Gráfico de funciones 1024 x 500 de cada app</li>
+          <li>Probado en tamaños de launcher</li>
+          <li>Probado en máscaras de círculo y squircle</li>
+          <li>Prueba junto a los 5 competidores principales, sin coste</li>
+          <li>Se pueden añadir más apps</li>
+        </ul>
+        <a class="btn" href="#next">Elegir dos apps</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Opción 03</div>
+        <h3>Premium</h3>
+        <div class="who">Cuatro apps y los marcos para sus capturas de pantalla.</div>
+        <div class="amt">$180</div>
+        <div class="cur">USD · precio fijo · 4 apps</div>
+        <ul>
+          <li>Todo lo de la opción recomendada, para 4 apps</li>
+          <li>Set de marcos para capturas de pantalla de la ficha</li>
+          <li>Un mismo sistema visual en las 4 apps</li>
+        </ul>
+        <a class="btn" href="#next">Elegir Premium</a>
+      </div>
+    </div>
+    <p class="note">Todos los precios son fijos. <b>La opción recomendada se libera en dos partes</b>, cada una después de que hayas visto el trabajo:</p>
+    <div class="ms">
+      <div><div class="k">INICIO · $0</div><b>Día 1: búsqueda y dirección</b><p>Captura de competidores y dirección de color y forma. No se libera nada todavía.</p></div>
+      <div><div class="k">PARTE 1 · $45</div><b>App 1 completa</b><p>Logo, icono de 512 x 512, capas adaptables, gráfico de funciones y pruebas de la primera app.</p></div>
+      <div><div class="k">PARTE 2 · $50</div><b>App 2 y archivos</b><p>Las mismas piezas para la segunda app, más la carpeta final y la guía para Play Console.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Siguiente paso</span>
+    <h2>Dime qué app va <span class="serif" style="color:var(--yellow)">primero</span>.</h2>
+    <p>Responde en Behance con la opción que eliges y los enlaces de tus apps en Play Store. <b>La prueba de búsqueda y la primera app completa</b> llegan en los tres primeros días hábiles.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/589249/Creacion-de-Logos-e-Iconos-para-Aplicaciones-de-Play-Store" target="_blank" rel="noopener">Reply on Behance · Responder en Behance</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Válido 14 días · Todos los importes en USD · Actualizado 17 de diciembre de 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>
