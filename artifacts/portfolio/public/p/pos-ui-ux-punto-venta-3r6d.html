@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Digrafik Studio's · Propuesta de diseño UI/UX para punto de venta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask>div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+
+  /* END RESULT MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .samples .full{grid-column:1 / -1;}
+  .stack{display:flex;flex-direction:column;gap:26px;min-width:0;}
+  .stack>div{min-width:0;}
+  /* concept brand tokens: one markup, two kits */
+  .bA{--b-bg:#2B1B14;--b-paper:#F4EBDD;--b-acc:#E2672B;--b-soft:#7A5A44;--b-line:#E3D6C3;--b-font:'Inter',sans-serif;--b-w:900;--b-ls:-.045em;}
+  .bB{--b-bg:#23392F;--b-paper:#E7EBE2;--b-acc:#E9B9A5;--b-soft:#6F8A7B;--b-line:#CFD8CC;--b-font:'Instrument Serif',Georgia,serif;--b-w:400;--b-ls:-.01em;}
+  .bh{font-family:var(--b-font);font-weight:var(--b-w);letter-spacing:var(--b-ls);line-height:.98;}
+  .lg{font-family:var(--b-font);font-weight:var(--b-w);letter-spacing:var(--b-ls);display:inline-flex;align-items:baseline;gap:.08em;}
+  .lg i{display:inline-block;width:.32em;height:.32em;border-radius:50%;background:var(--b-acc);}
+  /* brand kit board */
+  .kit{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .kbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .kbar b{font-size:14px;font-weight:800;}
+  .kbar span{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .kgrid{display:grid;grid-template-columns:1fr 1fr;}
+  .kgrid>div{padding:18px;border-bottom:1px solid #ECEAE5;min-width:0;}
+  .kgrid>div:nth-child(odd){border-right:1px solid #ECEAE5;}
+  .kk{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:10px;display:block;}
+  .klogo .lockups{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+  .klogo .lockups div{border-radius:12px;height:74px;display:flex;align-items:center;justify-content:center;font-size:24px;}
+  .klogo .lockups .d{background:var(--b-bg);color:var(--b-paper);}
+  .klogo .lockups .l{background:var(--b-paper);color:var(--b-bg);}
+  .klogo small{display:block;font-size:11.5px;color:var(--muted);margin-top:8px;line-height:1.4;}
+  .ktype .aa{font-size:54px;color:var(--b-bg);}
+  .ktype .tl{font-size:12px;color:var(--ink-soft);margin-top:6px;line-height:1.35;}
+  .ktype .tl b{color:var(--ink);font-weight:700;}
+  .scale{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px;}
+  .scale span{font-family:'JetBrains Mono',monospace;font-size:9.5px;background:var(--card);border-radius:999px;padding:2px 8px;color:var(--ink-soft);}
+  .sws{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;}
+  .sws div{min-width:0;}
+  .sws i{display:block;height:44px;border-radius:9px;border:1px solid rgba(10,10,10,.08);}
+  .sws b{display:block;font-size:10.5px;font-weight:700;margin-top:5px;line-height:1.2;}
+  .sws small{display:block;font-family:'JetBrains Mono',monospace;font-size:8.5px;color:var(--muted);overflow-wrap:anywhere;}
+  .krules ul{list-style:none;}
+  .krules li{position:relative;padding-left:16px;font-size:12px;color:var(--ink-soft);line-height:1.4;margin-bottom:6px;}
+  .krules li:before{content:"";position:absolute;left:0;top:7px;width:7px;height:1.5px;background:var(--b-acc);}
+  .krules li b{color:var(--ink);}
+  /* email */
+  .mail{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .mhead{display:grid;grid-template-columns:30px 1fr auto;gap:10px;align-items:center;padding:11px 14px;border-bottom:1px solid #ECEAE5;}
+  .mhead .av{width:30px;height:30px;border-radius:50%;background:var(--b-bg);color:var(--b-paper);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:13px;}
+  .mhead b{display:block;font-size:13px;font-weight:800;line-height:1.2;}
+  .mhead small{display:block;font-size:11.5px;color:var(--muted);line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .mhead div{min-width:0;}
+  .mhead em{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted);}
+  .em{container-type:inline-size;}
+  .em .in{aspect-ratio:600/260;background:var(--b-paper);display:grid;grid-template-columns:1.35fr 1fr;align-items:center;padding:0 6cqw;gap:3cqw;position:relative;overflow:hidden;}
+  .em small{font-family:'JetBrains Mono',monospace;font-size:2cqw;letter-spacing:.12em;color:var(--b-soft);display:block;margin-bottom:2cqw;}
+  .em .bh{font-size:6.6cqw;color:var(--b-bg);}
+  .em .c{display:inline-block;margin-top:3.2cqw;background:var(--b-acc);color:var(--b-bg);font-weight:800;font-size:2.3cqw;border-radius:99px;padding:1.4cqw 3.4cqw;}
+  .em .vis{position:relative;height:100%;display:flex;align-items:center;justify-content:center;}
+  .em .vis .disc{position:absolute;width:34cqw;height:34cqw;border-radius:50%;background:var(--b-acc);opacity:.9;right:-9cqw;top:50%;transform:translateY(-50%);}
+  .bag{position:relative;width:15cqw;height:21cqw;background:var(--b-bg);border-radius:1.6cqw 1.6cqw 2.2cqw 2.2cqw;display:flex;align-items:center;justify-content:center;box-shadow:0 2cqw 4cqw rgba(0,0,0,.18);}
+  .bag:before{content:"";position:absolute;top:2cqw;left:2cqw;right:2cqw;height:1px;background:rgba(255,255,255,.25);}
+  .bag span{background:var(--b-paper);color:var(--b-bg);font-family:'JetBrains Mono',monospace;font-size:1.6cqw;font-weight:700;letter-spacing:.1em;padding:.8cqw 1.4cqw;border-radius:.6cqw;}
+  /* square post + story */
+  .duo{display:grid;grid-template-columns:1.78fr 1fr;gap:12px;align-items:start;}
+  .post{container-type:inline-size;min-width:0;}
+  .post .in{aspect-ratio:1;background:var(--b-acc);color:var(--b-bg);border-radius:16px;padding:8cqw;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative;}
+  .post small{font-family:'JetBrains Mono',monospace;font-size:4cqw;letter-spacing:.1em;}
+  .post .bh{font-size:12.5cqw;position:relative;z-index:1;}
+  .post .ft{display:flex;justify-content:space-between;align-items:center;}
+  .post .ft .lg{font-size:7cqw;}
+  .post .ft .lg i{background:var(--b-paper);}
+  .post .dots{display:flex;gap:1.6cqw;}
+  .post .dots i{width:2.4cqw;height:2.4cqw;border-radius:50%;background:var(--b-bg);opacity:.3;}
+  .post .dots i.on{opacity:1;}
+  .post .ring{position:absolute;width:62cqw;height:62cqw;border-radius:50%;border:5cqw solid var(--b-paper);opacity:.35;right:-24cqw;top:-22cqw;}
+  .story{container-type:inline-size;min-width:0;}
+  .story .in{aspect-ratio:9/16;background:var(--b-bg);color:var(--b-paper);border-radius:16px;padding:7cqw;display:flex;flex-direction:column;overflow:hidden;position:relative;}
+  .story .pr{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;}
+  .story .pr i{height:1.4cqw;border-radius:9px;background:rgba(255,255,255,.3);}
+  .story .pr i.on{background:var(--b-paper);}
+  .story .who{display:flex;align-items:center;gap:3cqw;margin-top:5cqw;font-size:7.5cqw;}
+  .story .who small{font-family:'Inter',sans-serif;font-weight:400;font-size:5.4cqw;opacity:.65;letter-spacing:0;}
+  .story .cup{margin:auto auto 0;width:44cqw;height:36cqw;background:var(--b-paper);border-radius:0 0 18cqw 18cqw;position:relative;}
+  .story .cup:after{content:"";position:absolute;right:-12cqw;top:6cqw;width:12cqw;height:16cqw;border:3.4cqw solid var(--b-paper);border-left:0;border-radius:0 9cqw 9cqw 0;}
+  .story .cup:before{content:"";position:absolute;left:8cqw;right:8cqw;top:-10cqw;height:6cqw;border-radius:99px;background:var(--b-acc);opacity:.55;}
+  .story .cap{margin-top:9cqw;font-size:11cqw;text-align:center;}
+  .story .cap mark{-webkit-box-decoration-break:clone;box-decoration-break:clone;background:var(--b-acc);color:var(--b-bg);padding:0 1.6cqw;border-radius:2cqw;}
+  .story .sc{margin:6cqw auto 2cqw;background:var(--b-paper);color:var(--b-bg);font-weight:800;font-size:5.6cqw;border-radius:99px;padding:2.6cqw 7cqw;white-space:nowrap;}
+  .cut{margin-top:12px;background:#151312;border-radius:14px;padding:10px 12px 12px;font-family:'JetBrains Mono',monospace;font-size:10px;color:#A39D95;}
+  .cut .row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;}
+  .cut .trk{display:flex;gap:3px;margin-top:8px;height:22px;}
+  .cut .trk i{border-radius:4px;}
+  .cut .trk.t2{height:12px;margin-top:4px;}
+  /* website section */
+  .web{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .wbar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;}
+  .wbar i{width:9px;height:9px;border-radius:50%;background:#DAD7D0;flex:none;}
+  .wbar span{margin-left:10px;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);background:#fff;border:1px solid #ECEAE5;border-radius:99px;padding:2px 12px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-width:0;}
+  .wpage{container-type:inline-size;background:var(--b-paper);}
+  .wp{padding:0 5cqw 5cqw;}
+  .wnav{display:flex;align-items:center;justify-content:space-between;padding:3.6cqw 0;gap:3cqw;}
+  .wnav .lg{font-size:4cqw;color:var(--b-bg);}
+  .wnav .lk{display:flex;gap:3.4cqw;font-size:1.9cqw;color:var(--b-bg);font-weight:600;}
+  .wnav .ob{background:var(--b-bg);color:var(--b-paper);font-size:1.9cqw;font-weight:700;border-radius:99px;padding:1.2cqw 3cqw;}
+  .whero{display:grid;grid-template-columns:1.2fr 1fr;gap:4cqw;align-items:center;padding:3cqw 0 4cqw;}
+  .whero small{font-family:'JetBrains Mono',monospace;font-size:1.7cqw;letter-spacing:.14em;color:var(--b-soft);}
+  .whero .bh{font-size:6.8cqw;color:var(--b-bg);margin-top:1.6cqw;}
+  .whero p{font-size:2.1cqw;color:var(--b-soft);margin-top:2.2cqw;line-height:1.5;max-width:40ch;}
+  .whero .bt{display:flex;gap:1.6cqw;margin-top:3cqw;flex-wrap:wrap;}
+  .whero .bt span{font-size:1.9cqw;font-weight:700;border-radius:99px;padding:1.3cqw 3cqw;border:1.5px solid var(--b-bg);color:var(--b-bg);white-space:nowrap;}
+  .whero .bt span.p{background:var(--b-acc);border-color:var(--b-acc);}
+  .whero .vis{position:relative;height:34cqw;border-radius:2.4cqw;background:var(--b-bg);overflow:hidden;display:flex;align-items:center;justify-content:center;}
+  .whero .vis .disc{position:absolute;width:30cqw;height:30cqw;border-radius:50%;background:var(--b-acc);left:50%;top:50%;transform:translate(-50%,-50%);opacity:.95;}
+  .whero .vis .bag{z-index:1;width:14cqw;height:20cqw;background:var(--b-paper);}
+  .whero .vis .bag span{background:var(--b-bg);color:var(--b-paper);}
+  .wfeat{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;}
+  .wfeat div{background:#fff;border:1px solid var(--b-line);border-radius:1.8cqw;padding:2.2cqw 2.4cqw;}
+  .wfeat b{display:block;font-size:2.1cqw;font-weight:800;color:var(--b-bg);}
+  .wfeat span{display:block;font-size:1.7cqw;color:var(--b-soft);margin-top:.6cqw;line-height:1.35;}
+  .spec{display:flex;flex-wrap:wrap;gap:6px;padding:10px 14px;border-top:1px solid #ECEAE5;}
+  .spec span{font-family:'JetBrains Mono',monospace;font-size:9.5px;padding:2px 8px;border-radius:999px;background:#E6E6FF;color:var(--blue);}
+  .spec span.g{background:#E3F2E7;color:#2C7540;}
+  @container (max-width:520px){
+    .whero{grid-template-columns:1fr;}
+    .whero .bh{font-size:10cqw;}
+    .whero small{font-size:2.8cqw;}
+    .whero p{font-size:3.6cqw;}
+    .whero .bt span,.wnav .ob{font-size:3.2cqw;padding:2cqw 4.4cqw;}
+    .whero .vis{height:46cqw;}
+    .wnav .lk{display:none;}
+    .wnav .lg{font-size:6.4cqw;}
+    .wfeat{grid-template-columns:1fr;}
+    .wfeat b{font-size:3.6cqw;}
+    .wfeat span{font-size:3cqw;}
+    .wfeat div{padding:3cqw 3.6cqw;border-radius:2.6cqw;}
+  }
+  /* second brand row */
+  .trio{display:grid;grid-template-columns:2.31fr 1fr .5625fr;gap:14px;align-items:start;}
+  .trio>div{min-width:0;}
+  .trio .em .in{border-radius:16px;}
+  .kitnote{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;}
+  .kitnote span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 10px;border-radius:999px;background:#fff;border:1px solid rgba(10,10,10,.1);color:var(--ink-soft);}
+  .kitnote span b{color:var(--ink);font-weight:700;}
+  /* ClickUp board */
+  .cu{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .cubar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .cubar b{font-size:14px;font-weight:800;}
+  .cubar .vw{display:flex;gap:6px;}
+  .cubar .vw span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 9px;border-radius:7px;color:var(--muted);border:1px solid #ECEAE5;}
+  .cubar .vw span.on{background:#7B68EE;color:#fff;border-color:#7B68EE;}
+  .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:14px;background:#F6F5F2;}
+  .col{min-width:0;}
+  .col .ch{display:flex;align-items:center;gap:7px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:9px;}
+  .col .ch i{width:9px;height:9px;border-radius:3px;flex:none;}
+  .col .ch em{font-style:normal;margin-left:auto;color:var(--muted);}
+  .tk{background:#fff;border:1px solid #E6E3DC;border-radius:10px;padding:10px 11px;margin-bottom:8px;}
+  .tk .bt{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:700;letter-spacing:.05em;padding:1px 7px;border-radius:999px;}
+  .bt.a{background:#FBE3D6;color:#9A3F10;}
+  .bt.b{background:#DDE6DA;color:#23392F;}
+  .bt.c{background:#E6E6FF;color:var(--blue);}
+  .tk b{display:block;font-size:12.5px;font-weight:700;line-height:1.3;margin-top:6px;}
+  .tk .mt{display:flex;justify-content:space-between;align-items:center;gap:6px;margin-top:8px;font-family:'JetBrains Mono',monospace;font-size:9.5px;color:var(--muted);}
+  .tk .mt .u{width:18px;height:18px;border-radius:50%;background:var(--ink);color:var(--cream);font-family:'Inter',sans-serif;font-weight:900;font-size:9px;display:flex;align-items:center;justify-content:center;flex:none;}
+  .tk .mt .u span{color:var(--yellow);}
+  .tk .cm{margin-top:7px;font-size:11px;color:var(--ink-soft);background:#FAF9F6;border-radius:6px;padding:5px 7px;line-height:1.35;}
+
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;line-height:1.15;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide b{color:var(--cream);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .note{margin-top:28px;font-size:15px;color:var(--muted);max-width:820px;}
+  .note b{color:var(--ink);font-weight:600;}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .close .cta{margin-top:40px;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .ask{grid-template-columns:1fr 1fr;}
+    .pains,.get,.yes,.tiers,.ms{grid-template-columns:1fr;}
+    .yes .wide{grid-column:auto;}
+    .tier.feat{transform:none;}
+    .tier .who{min-height:0;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+    .cols{grid-template-columns:1fr 1fr;}
+  }
+  @media(max-width:700px){
+    .trio{grid-template-columns:1.78fr 1fr;}
+    .trio>div:first-child{grid-column:1 / -1;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.ask>div{padding:26px;}
+    .tier{padding:28px 26px;}
+    .roinote{padding:28px;}
+    .topbar .pill.client{white-space:normal;text-align:center;}
+    .ask{grid-template-columns:1fr;}
+    .kgrid{grid-template-columns:1fr;}
+    .kgrid>div:nth-child(odd){border-right:0;}
+    .cols{gap:8px;padding:10px;}
+    .tk{padding:9px;}
+    .duo{gap:10px;}
+    .f2{display:none;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .tiers{grid-template-columns:repeat(3,1fr)!important;}
+    .pains,.yes{grid-template-columns:repeat(2,1fr)!important;}
+    .ms,.get{grid-template-columns:repeat(3,1fr)!important;}
+    .ask,.cols{grid-template-columns:repeat(4,1fr)!important;}
+    .samples{grid-template-columns:1.1fr 1fr!important;}
+    .trio{grid-template-columns:2.31fr 1fr .5625fr!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .tier.feat{transform:none;}
+    section{padding:34px 0;break-inside:avoid;}
+    .tier,.find,.roinote,.kit,.mail,.web,.cu,.get>div,.yes>div,.ask>div,.ms>div{break-inside:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+
+  /* POS MOCKUPS (this proposal) */
+  .pos-block{margin-top:50px;}
+  .pos-row{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:34px;align-items:start;}
+  .pos-row.pos-wide{grid-template-columns:1.6fr 1fr;}
+  .pos-row>div{min-width:0;}
+  .pos-tab{background:#16161A;border-radius:26px;padding:14px;box-shadow:0 24px 50px rgba(10,10,10,.16);}
+  .pos-scr{container-type:inline-size;border-radius:14px;overflow:hidden;}
+  .pos-ui{--u:1cqw;--p-bg:#F4F5F7;--p-card:#FFFFFF;--p-ink:#14161B;--p-soft:#6A6F7A;--p-line:#E3E5EA;--p-acc:#1F7A4D;--p-acc-ink:#FFFFFF;--p-chip:#E9EBEF;aspect-ratio:16/10;display:grid;grid-template-columns:1.78fr 1fr;background:var(--p-bg);color:var(--p-ink);font-family:'Inter',sans-serif;line-height:1.25;overflow:hidden;}
+  .pos-dark .pos-ui{--p-bg:#0F1115;--p-card:#1A1D23;--p-ink:#F2F3F5;--p-soft:#9AA0AB;--p-line:#2A2E36;--p-acc:#3DDC84;--p-acc-ink:#0F1115;--p-chip:#23272F;}
+  .pos-main{display:grid;grid-template-rows:auto auto 1fr;gap:calc(var(--u)*1.2);padding:calc(var(--u)*1.6);min-width:0;min-height:0;}
+  .pos-top{display:flex;align-items:center;gap:calc(var(--u)*1.2);min-width:0;}
+  .pos-search{flex:1;background:var(--p-card);border:1px solid var(--p-line);border-radius:calc(var(--u)*1);padding:calc(var(--u)*.9) calc(var(--u)*1.3);font-size:calc(var(--u)*1.25);color:var(--p-soft);min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .pos-user{font-size:calc(var(--u)*1.15);color:var(--p-soft);white-space:nowrap;}
+  .pos-user b{color:var(--p-ink);font-weight:700;}
+  .pos-cats{display:flex;gap:calc(var(--u)*.7);overflow:hidden;min-width:0;}
+  .pos-cats span{font-size:calc(var(--u)*1.2);font-weight:600;padding:calc(var(--u)*.75) calc(var(--u)*1.4);border-radius:99px;background:var(--p-chip);color:var(--p-ink);white-space:nowrap;flex:none;}
+  .pos-cats span.on{background:var(--p-ink);color:var(--p-bg);}
+  .pos-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(3,1fr);gap:calc(var(--u)*1);min-height:0;}
+  .pos-item{background:var(--p-card);border:1px solid var(--p-line);border-radius:calc(var(--u)*1.2);padding:calc(var(--u)*1.1);display:flex;flex-direction:column;justify-content:space-between;gap:calc(var(--u)*.5);min-width:0;min-height:0;overflow:hidden;position:relative;}
+  .pos-item i{display:block;width:calc(var(--u)*2.6);height:calc(var(--u)*2.6);border-radius:calc(var(--u)*.7);flex:none;}
+  .pos-item b{display:block;font-size:calc(var(--u)*1.3);font-weight:700;line-height:1.2;}
+  .pos-item em{display:block;font-style:normal;font-size:calc(var(--u)*1.35);font-weight:800;margin-top:calc(var(--u)*.3);}
+  .pos-item.pos-sel{border-color:var(--p-acc);box-shadow:inset 0 0 0 1px var(--p-acc);}
+  .pos-q{position:absolute;top:calc(var(--u)*.9);right:calc(var(--u)*.9);background:var(--p-acc);color:var(--p-acc-ink);border-radius:99px;font-size:calc(var(--u)*1.1);font-weight:800;min-width:calc(var(--u)*2.3);height:calc(var(--u)*2.3);display:flex;align-items:center;justify-content:center;}
+  .pos-cart{background:var(--p-card);border-left:1px solid var(--p-line);display:flex;flex-direction:column;padding:calc(var(--u)*1.6);min-width:0;min-height:0;}
+  .pos-chd{display:flex;justify-content:space-between;align-items:baseline;gap:calc(var(--u)*1);font-size:calc(var(--u)*1.5);font-weight:800;padding-bottom:calc(var(--u)*1.1);border-bottom:1px solid var(--p-line);}
+  .pos-chd small{font-family:'JetBrains Mono',monospace;font-size:calc(var(--u)*1.05);font-weight:500;color:var(--p-soft);white-space:nowrap;}
+  .pos-lines{flex:1;min-height:0;overflow:hidden;}
+  .pos-line{display:grid;grid-template-columns:auto 1fr auto;gap:calc(var(--u)*1);align-items:center;padding:calc(var(--u)*.95) 0;border-bottom:1px solid var(--p-line);font-size:calc(var(--u)*1.25);}
+  .pos-line u{text-decoration:none;background:var(--p-chip);border-radius:calc(var(--u)*.7);font-weight:800;min-width:calc(var(--u)*2.6);padding:calc(var(--u)*.5) 0;text-align:center;}
+  .pos-line span{min-width:0;font-weight:600;}
+  .pos-line b{font-weight:800;}
+  .pos-tot{font-size:calc(var(--u)*1.2);color:var(--p-soft);padding-top:calc(var(--u)*1);}
+  .pos-tot div{display:flex;justify-content:space-between;padding:calc(var(--u)*.3) 0;}
+  .pos-tot .pos-t{font-size:calc(var(--u)*2.1);font-weight:900;color:var(--p-ink);letter-spacing:-.03em;padding-top:calc(var(--u)*.7);}
+  .pos-pay{margin-top:calc(var(--u)*1.2);background:var(--p-acc);color:var(--p-acc-ink);border-radius:calc(var(--u)*1.3);padding:calc(var(--u)*1.7);font-size:calc(var(--u)*1.8);font-weight:800;display:flex;justify-content:space-between;gap:calc(var(--u)*1);}
+  .pos-sec{display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--u)*.8);margin-top:calc(var(--u)*.8);}
+  .pos-sec span{text-align:center;border:1px solid var(--p-line);border-radius:calc(var(--u)*1);padding:calc(var(--u)*.9) calc(var(--u)*.4);font-size:calc(var(--u)*1.15);font-weight:600;}
+  @container (max-width:500px){
+    .pos-ui{--u:2.5cqw;aspect-ratio:auto;grid-template-columns:1fr;}
+    .pos-grid{grid-template-columns:repeat(3,1fr);grid-template-rows:none;grid-auto-rows:calc(var(--u)*9.5);}
+    .pos-cart{border-left:0;border-top:1px solid var(--p-line);}
+    .pos-user{display:none;}
+  }
+  .pos-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;}
+  .pos-tags span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 10px;border-radius:999px;background:#fff;border:1px solid rgba(10,10,10,.1);color:var(--ink-soft);}
+  .pos-tags span b{color:var(--ink);font-weight:700;}
+  /* payment modal */
+  .pos-dim{background:#14161B;border-radius:22px;padding:22px;}
+  .pos-modal{background:#fff;border-radius:16px;padding:22px;color:#14161B;line-height:1.3;}
+  .pos-mh{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;}
+  .pos-mh small{display:block;font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:#6A6F7A;}
+  .pos-mh b{font-size:17px;font-weight:800;}
+  .pos-mh strong{font-size:34px;font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .pos-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;background:#E9EBEF;border-radius:12px;padding:5px;margin-top:16px;}
+  .pos-tabs span{text-align:center;font-size:13.5px;font-weight:700;padding:9px 4px;border-radius:9px;color:#6A6F7A;}
+  .pos-tabs span.on{background:#fff;color:#14161B;box-shadow:0 1px 3px rgba(0,0,0,.12);}
+  .pos-split{margin-top:14px;border:1px solid #E3E5EA;border-radius:12px;}
+  .pos-split div{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 14px;font-size:14.5px;font-weight:600;}
+  .pos-split div + div{border-top:1px solid #E3E5EA;}
+  .pos-split small{display:block;font-size:11.5px;font-weight:400;color:#6A6F7A;margin-top:2px;}
+  .pos-split b{font-size:18px;font-weight:800;white-space:nowrap;}
+  .pos-quick{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px;}
+  .pos-quick span{text-align:center;border:1px solid #E3E5EA;border-radius:10px;padding:10px 2px;font-size:14px;font-weight:700;}
+  .pos-quick span.on{border-color:#1F7A4D;color:#1F7A4D;box-shadow:inset 0 0 0 1px #1F7A4D;}
+  .pos-left{display:flex;justify-content:space-between;gap:10px;margin-top:14px;font-size:14px;color:#6A6F7A;}
+  .pos-left b{color:#1F7A4D;font-weight:800;}
+  .pos-go{margin-top:12px;background:#1F7A4D;color:#fff;border-radius:12px;padding:15px 16px;font-size:16px;font-weight:800;display:flex;justify-content:space-between;gap:10px;}
+  /* cash close */
+  .pos-close{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;color:#14161B;line-height:1.3;}
+  .pos-cbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 20px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .pos-cbar b{font-size:15px;font-weight:800;}
+  .pos-cbar span{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .pos-crow{display:flex;justify-content:space-between;gap:12px;padding:11px 20px;font-size:14.5px;border-bottom:1px solid #F0EEE9;}
+  .pos-crow span{color:#4A4A4A;}
+  .pos-crow b{font-weight:700;white-space:nowrap;}
+  .pos-crow.pos-sum{background:#F4F5F7;font-weight:800;}
+  .pos-crow.pos-sum span{color:#14161B;font-weight:800;}
+  .pos-crow.pos-diff b{color:var(--coral);}
+  .pos-cnote{margin:14px 20px 0;background:#FDECEA;border-radius:10px;padding:10px 12px;font-size:12.5px;color:#8A2A20;}
+  .pos-cbtn{margin:14px 20px 20px;background:#14161B;color:#fff;border-radius:12px;padding:14px;text-align:center;font-size:15px;font-weight:800;}
+  /* flow diagram */
+  .pos-flow{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .pos-fl{display:grid;grid-template-columns:210px 1fr;gap:18px;align-items:center;padding:16px 20px;border-bottom:1px solid #F0EEE9;}
+  .pos-fl:last-child{border-bottom:0;}
+  .pos-fl>div{min-width:0;}
+  .pos-fn b{display:block;font-size:15.5px;font-weight:800;letter-spacing:-.01em;line-height:1.25;}
+  .pos-fn small{display:block;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin-top:4px;}
+  .pos-steps{display:flex;flex-wrap:wrap;align-items:center;gap:8px;}
+  .pos-steps span{font-size:13px;font-weight:600;background:var(--card);border-radius:10px;padding:8px 12px;color:var(--ink);line-height:1.25;}
+  .pos-steps span.pos-end{background:#E3F2E7;color:#2C7540;}
+  .pos-steps i{font-style:normal;font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:13px;}
+  /* component kit */
+  .pos-kit{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);padding:20px;color:#14161B;}
+  .pos-kit .pos-kk{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:16px 0 8px;display:block;}
+  .pos-kit .pos-kk:first-child{margin-top:0;}
+  .pos-kr{display:flex;flex-wrap:wrap;gap:8px;align-items:center;}
+  .pos-b{font-size:13px;font-weight:800;border-radius:10px;padding:10px 16px;line-height:1.2;}
+  .pos-b.p{background:#1F7A4D;color:#fff;}
+  .pos-b.s{border:1px solid #D5D8DE;}
+  .pos-b.d{background:#FDECEA;color:#B03A2E;}
+  .pos-c{font-size:12px;font-weight:600;border-radius:99px;padding:6px 12px;background:#E9EBEF;}
+  .pos-c.on{background:#14161B;color:#fff;}
+  .pos-in{flex:1;min-width:140px;border:1px solid #D5D8DE;border-radius:10px;padding:10px 12px;font-size:13px;color:#6A6F7A;}
+  .pos-keys{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;}
+  .pos-keys span{text-align:center;background:#F4F5F7;border-radius:8px;padding:9px 0;font-size:14px;font-weight:700;}
+  .pos-sw{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;}
+  .pos-sw i{display:block;height:34px;border-radius:8px;border:1px solid rgba(10,10,10,.08);}
+  .pos-sw small{display:block;font-family:'JetBrains Mono',monospace;font-size:8.5px;color:var(--muted);margin-top:4px;overflow-wrap:anywhere;}
+  .close .pill{white-space:normal;text-align:center;}
+  @media(max-width:980px){
+    .pos-row,.pos-row.pos-wide{grid-template-columns:1fr;}
+  }
+  @media(max-width:600px){
+    .pos-tab{padding:9px;border-radius:20px;}
+    .pos-dim{padding:12px;}
+    .pos-modal{padding:16px;}
+    .pos-fl{grid-template-columns:1fr;gap:10px;padding:16px;}
+    .pos-crow,.pos-cbar{padding-left:16px;padding-right:16px;}
+    .pos-cnote,.pos-cbtn{margin-left:16px;margin-right:16px;}
+    .pos-keys{grid-template-columns:repeat(4,1fr);}
+    .pos-mh strong{font-size:28px;}
+  }
+  @media print{
+    .pos-row{grid-template-columns:1fr 1fr!important;}
+    .pos-row.pos-wide{grid-template-columns:1.6fr 1fr!important;}
+    .pos-fl{grid-template-columns:210px 1fr!important;}
+    .pos-tab{box-shadow:none;}
+    .pos-tab,.pos-dim,.pos-close,.pos-flow,.pos-kit,.pos-fl{break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Disponible para empezar esta semana</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Propuesta para Digrafik Studio's · Diseño UI/UX para Interfaz de Punto de Venta</span>
+    <h1>Cada toque cuenta.<br>Un punto de venta<br>con un <span class="serif blue">flujo claro</span>,<br>que se <span class="serif coral">aprende en minutos</span>.</h1>
+    <p class="subhead">Hola. Buscas una interfaz de punto de venta <strong>clara y funcional, enfocada en la experiencia de uso</strong>. Mi forma de lograrlo: primero se define el flujo de cada tarea del mostrador, <strong>vender, cobrar, devolver y cerrar caja</strong>, y después se diseñan las pantallas sobre ese flujo. Recibes las pantallas y un <strong>prototipo navegable que abre en cualquier tablet</strong>, para probarlo en el mostrador antes de programar una sola línea.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">Ver las pantallas</a>
+      <a class="pill ghost" href="#invest">Ver las tres opciones</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">8</div><div class="l">pantallas en la opción recomendada, de la venta al cierre de caja</div></div>
+    <div class="stat"><div class="n">5</div><div class="l">flujos principales definidos paso a paso antes de diseñar</div></div>
+    <div class="stat"><div class="n">1</div><div class="l">prototipo navegable del flujo principal, en un enlace que abre en cualquier tablet</div></div>
+    <div class="stat"><div class="n">2</div><div class="l">hitos de $120: ves y apruebas las primeras 4 pantallas antes de seguir</div></div>
+  </div>
+
+  <div class="ask">
+    <div><div class="k">Pediste · Interfaz de usuario</div><b>Pantallas del punto de venta</b><p>Venta, cobro, buscador, clientes, devoluciones, cierre de caja, inventario rápido y reportes del día.</p></div>
+    <div><div class="k">Pediste · Prototipo de los flujos</div><b>Un prototipo que se toca</b><p>El flujo principal, de elegir el producto a entregar el ticket, navegable con el dedo en una tablet.</p></div>
+    <div><div class="k">Pediste · Clara y funcional</div><b>Una acción principal por pantalla</b><p>Botones grandes, totales siempre visibles y el mismo lugar para cada cosa, para que nadie tenga que buscar.</p></div>
+    <div class="straight"><div class="k">La parte honesta</div><b>Diseño en código, no en Figma</b><p>Mi prototipo es una página web navegable, no un archivo de Figma. Si tu equipo necesita Figma sí o sí, dímelo antes de empezar y lo vemos primero.</p></div>
+  </div>
+
+  <div class="divider"><span>VENDER · COBRAR · DEVOLVER · CERRAR CAJA</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Tu problema</span>
+    <h2>Un punto de venta se usa <span class="serif coral">todo el día</span>, con prisa.</h2>
+    <div class="quote">
+      <p>"Necesito un diseñador UI y UX para diseñar una interfaz de punto de venta. Busco una solución clara y funcional enfocada en la experiencia de uso."</p>
+      <span>Tu publicación en Behance</span>
+    </div>
+    <p class="lede">Tu publicación es corta, así que no conozco todavía el negocio que va a usar el sistema. Lo que sí sé es dónde suele fallar una interfaz de caja cuando no es <strong>"clara y funcional"</strong>. Estos son los cuatro puntos que esta propuesta resuelve.</p>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Dolor 01</div>
+        <h3>Cada toque de más se repite en todas las ventas</h3>
+        <p>El cajero hace la misma venta decenas o cientos de veces al día. Un paso extra para buscar un producto o para llegar al cobro parece poco, hasta que hay fila en el mostrador.</p>
+        <div class="cost">Costo hoy: <b>filas más lentas y errores de cobro</b> cuando el cajero trabaja con prisa.</div>
+      </div>
+      <div class="find">
+        <div class="k">Dolor 02</div>
+        <h3>El personal de caja cambia seguido</h3>
+        <p>Si la pantalla necesita explicación, cada persona nueva depende de alguien que le enseñe. Una interfaz de caja tiene que entenderse sola, desde el primer turno.</p>
+        <div class="cost">Costo hoy: <b>horas de capacitación</b> y ventas mal registradas en los primeros días de cada persona.</div>
+      </div>
+      <div class="find">
+        <div class="k">Dolor 03</div>
+        <h3>El cierre de caja y las devoluciones son donde se pierde dinero</h3>
+        <p>Son tareas que se hacen pocas veces, así que nadie las domina. Si el flujo no deja claro qué se esperaba, qué se contó y por qué se devolvió, las diferencias no se pueden explicar.</p>
+        <div class="cost">Costo hoy: <b>diferencias de caja sin explicación</b> y devoluciones sin registro del motivo.</div>
+      </div>
+      <div class="find">
+        <div class="k">Dolor 04</div>
+        <h3>Pantallas que se ven bien y fallan en la tablet</h3>
+        <p>Un diseño aprobado en un monitor grande puede tener botones pequeños para el dedo, texto difícil de leer a un brazo de distancia o un total que queda fuera de la vista.</p>
+        <div class="cost">Costo hoy: <b>rediseño y reprogramación</b> cuando el problema aparece ya en uso.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · La solución</span>
+    <h2>Un dolor, <span class="serif blue">una respuesta</span>, sin extras.</h2>
+    <div class="fix">
+      <div class="frow h"><div>Lo que duele</div><div></div><div>Lo que lo resuelve</div></div>
+      <div class="frow"><div class="p">Toques de más en cada venta<small>Dolor 01</small></div><div class="ar">→</div><div class="s"><b>El flujo se define antes que las pantallas.</b> Cada tarea se escribe paso a paso y se le quitan los pasos que sobran. La pantalla de venta deja productos, carrito, total y el botón Cobrar a la vista, sin cambiar de pantalla.</div></div>
+      <div class="frow"><div class="p">Personal que cambia seguido<small>Dolor 02</small></div><div class="ar">→</div><div class="s"><b>Una acción principal por pantalla.</b> Un solo botón grande y de color en cada paso, textos en palabras de mostrador ("Cobrar", "Devolver", "Cerrar turno") y cada cosa siempre en el mismo lugar.</div></div>
+      <div class="frow"><div class="p">Cierre de caja y devoluciones confusos<small>Dolor 03</small></div><div class="ar">→</div><div class="s"><b>Dos flujos guiados, incluidos en la opción recomendada.</b> El cierre muestra lo esperado, lo contado y la diferencia en una sola pantalla. La devolución parte del ticket y pide el motivo antes del reembolso.</div></div>
+      <div class="frow"><div class="p">Diseños que fallan en la tablet<small>Dolor 04</small></div><div class="ar">→</div><div class="s"><b>Un prototipo web navegable.</b> Lo abres con un enlace en tu propia tablet y lo pruebas con el dedo en el mostrador. Yo lo reviso en tamaños de tablet y lo que no funcione al tocarlo se corrige antes de programar.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>UNA PANTALLA · UNA ACCIÓN</span></div>
+
+  <section id="result">
+    <span class="label">04 · El resultado final</span>
+    <h2>Así se ve la caja, <span class="serif blue">en uso</span>.</h2>
+    <p class="lede">Todo lo de abajo es un <strong>concepto hecho para esta propuesta</strong>, construido en código, sin imágenes. Los productos y precios son de ejemplo, de una cafetería inventada. En el trabajo real se usan <strong>tu catálogo, tus categorías y tu marca</strong>.</p>
+
+    <div class="pos-block">
+      <div class="mockcap">Pantalla de venta · tablet horizontal · productos, carrito y cobro en una sola vista</div>
+      <div class="pos-tab"><div class="pos-scr"><div class="pos-ui">
+            <div class="pos-main">
+              <div class="pos-top"><div class="pos-search">Buscar producto o escanear código</div><div class="pos-user"><b>Ana</b> · Caja 1 · Turno mañana</div></div>
+              <div class="pos-cats"><span class="on">Todo</span><span>Café</span><span>Bebidas frías</span><span>Panadería</span><span>Comidas</span><span>Postres</span></div>
+              <div class="pos-grid"><div class="pos-item"><i style="background:#6B4A36"></i><div><b>Café americano</b><em>$2.50</em></div></div><div class="pos-item pos-sel"><span class="pos-q">2</span><i style="background:#B98A5E"></i><div><b>Capuchino</b><em>$3.20</em></div></div><div class="pos-item"><i style="background:#E0C9A6"></i><div><b>Latte vainilla</b><em>$3.80</em></div></div><div class="pos-item"><i style="background:#C96F3B"></i><div><b>Té chai</b><em>$3.00</em></div></div><div class="pos-item"><i style="background:#F2A541"></i><div><b>Jugo de naranja</b><em>$3.50</em></div></div><div class="pos-item pos-sel"><span class="pos-q">1</span><i style="background:#7FB7E6"></i><div><b>Agua mineral</b><em>$1.50</em></div></div><div class="pos-item"><i style="background:#E3B25C"></i><div><b>Croissant</b><em>$2.80</em></div></div><div class="pos-item pos-sel"><span class="pos-q">1</span><i style="background:#8FAE6B"></i><div><b>Sándwich de pollo</b><em>$6.50</em></div></div><div class="pos-item"><i style="background:#D08C4A"></i><div><b>Empanada de carne</b><em>$2.20</em></div></div><div class="pos-item pos-sel"><span class="pos-q">1</span><i style="background:#4A2F25"></i><div><b>Brownie</b><em>$2.60</em></div></div><div class="pos-item"><i style="background:#C9A27A"></i><div><b>Galleta de avena</b><em>$1.80</em></div></div><div class="pos-item"><i style="background:#5E9A62"></i><div><b>Ensalada César</b><em>$7.20</em></div></div></div>
+            </div>
+            <div class="pos-cart">
+              <div class="pos-chd"><span>Venta actual</span><small>Ticket #0148</small></div>
+              <div class="pos-lines">
+                <div class="pos-line"><u>2</u><span>Capuchino</span><b>$6.40</b></div>
+                <div class="pos-line"><u>1</u><span>Sándwich de pollo</span><b>$6.50</b></div>
+                <div class="pos-line"><u>1</u><span>Brownie</span><b>$2.60</b></div>
+                <div class="pos-line"><u>1</u><span>Agua mineral</span><b>$1.50</b></div>
+              </div>
+              <div class="pos-tot"><div><span>Subtotal</span><span>$17.00</span></div><div><span>Impuesto (10%)</span><span>$1.70</span></div><div class="pos-t"><span>Total</span><span>$18.70</span></div></div>
+              <div class="pos-pay"><span>Cobrar</span><span>$18.70</span></div>
+              <div class="pos-sec"><span>Descuento</span><span>Guardar venta</span></div>
+            </div>
+          </div></div></div>
+      <div class="pos-tags"><span><b>Categorías</b> arriba, un toque para filtrar</span><span><b>Carrito</b> siempre visible a la derecha</span><span><b>Cobrar</b> es el botón más grande y muestra el total</span></div>
+    </div>
+
+    <div class="pos-row">
+      <div>
+        <div class="mockcap">Cobro · pago mixto · el resto se calcula solo</div>
+        <div class="pos-dim"><div class="pos-modal">
+          <div class="pos-mh"><div><small>Ticket #0148</small><b>Total a cobrar</b></div><strong>$18.70</strong></div>
+          <div class="pos-tabs"><span>Efectivo</span><span>Tarjeta</span><span class="on">Mixto</span></div>
+          <div class="pos-split">
+            <div><span>Efectivo recibido<small>Toca un monto o escríbelo</small></span><b>$10.00</b></div>
+            <div><span>Tarjeta<small>El resto, calculado automáticamente</small></span><b>$8.70</b></div>
+          </div>
+          <div class="pos-quick"><span>$5</span><span class="on">$10</span><span>$20</span><span>Exacto</span></div>
+          <div class="pos-left"><span>Falta por cobrar</span><b>$0.00</b></div>
+          <div class="pos-go"><span>Confirmar cobro</span><span>$18.70</span></div>
+        </div></div>
+      </div>
+      <div>
+        <div class="mockcap">Cierre de caja · esperado, contado y diferencia</div>
+        <div class="pos-close">
+          <div class="pos-cbar"><b>Cierre de caja · Caja 1</b><span>Turno mañana · Ana</span></div>
+          <div class="pos-crow"><span>Fondo inicial</span><b>$100.00</b></div>
+          <div class="pos-crow"><span>Ventas en efectivo</span><b>$321.80</b></div>
+          <div class="pos-crow"><span>Devoluciones en efectivo (2)</span><b>-$9.30</b></div>
+          <div class="pos-crow pos-sum"><span>Efectivo esperado</span><b>$412.50</b></div>
+          <div class="pos-crow"><span>Efectivo contado</span><b>$410.00</b></div>
+          <div class="pos-crow pos-diff"><span>Diferencia</span><b>-$2.50</b></div>
+          <div class="pos-crow"><span>Ventas con tarjeta</span><b>$655.30</b></div>
+          <div class="pos-cnote">Faltan $2.50. Escribe una nota antes de cerrar el turno.</div>
+          <div class="pos-cbtn">Cerrar turno</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="pos-block">
+      <div class="mockcap">Mapa de flujos · los 5 flujos principales, paso a paso</div>
+      <div class="pos-flow">
+        <div class="pos-fl"><div class="pos-fn"><b>Venta</b><small>Flujo 01 · el más usado</small></div><div class="pos-steps"><span>Tocar o buscar producto</span><i>→</i><span>Revisar carrito</span><i>→</i><span>Cobrar</span><i>→</i><span class="pos-end">Ticket</span></div></div>
+        <div class="pos-fl"><div class="pos-fn"><b>Cobro mixto</b><small>Flujo 02 · efectivo + tarjeta</small></div><div class="pos-steps"><span>Cobrar</span><i>→</i><span>Monto en efectivo</span><i>→</i><span>Resto a tarjeta</span><i>→</i><span class="pos-end">Ticket</span></div></div>
+        <div class="pos-fl"><div class="pos-fn"><b>Devolución</b><small>Flujo 03 · parte del ticket</small></div><div class="pos-steps"><span>Buscar ticket</span><i>→</i><span>Elegir producto</span><i>→</i><span>Motivo</span><i>→</i><span class="pos-end">Reembolso</span></div></div>
+        <div class="pos-fl"><div class="pos-fn"><b>Cierre de caja</b><small>Flujo 04 · fin de turno</small></div><div class="pos-steps"><span>Contar efectivo</span><i>→</i><span>Comparar con lo esperado</span><i>→</i><span>Nota si hay diferencia</span><i>→</i><span class="pos-end">Turno cerrado</span></div></div>
+        <div class="pos-fl"><div class="pos-fn"><b>Inventario rápido</b><small>Flujo 05 · sin salir de caja</small></div><div class="pos-steps"><span>Buscar producto</span><i>→</i><span>Ajustar existencia</span><i>→</i><span class="pos-end">Guardado</span></div></div>
+      </div>
+    </div>
+
+    <div class="pos-row pos-wide">
+      <div>
+        <div class="mockcap">Modo oscuro · la misma pantalla de venta · regalo en la opción recomendada</div>
+        <div class="pos-tab pos-dark"><div class="pos-scr"><div class="pos-ui">
+            <div class="pos-main">
+              <div class="pos-top"><div class="pos-search">Buscar producto o escanear código</div><div class="pos-user"><b>Ana</b> · Caja 1 · Turno mañana</div></div>
+              <div class="pos-cats"><span class="on">Todo</span><span>Café</span><span>Bebidas frías</span><span>Panadería</span><span>Comidas</span><span>Postres</span></div>
+              <div class="pos-grid"><div class="pos-item"><i style="background:#6B4A36"></i><div><b>Café americano</b><em>$2.50</em></div></div><div class="pos-item pos-sel"><span class="pos-q">2</span><i style="background:#B98A5E"></i><div><b>Capuchino</b><em>$3.20</em></div></div><div class="pos-item"><i style="background:#E0C9A6"></i><div><b>Latte vainilla</b><em>$3.80</em></div></div><div class="pos-item"><i style="background:#C96F3B"></i><div><b>Té chai</b><em>$3.00</em></div></div><div class="pos-item"><i style="background:#F2A541"></i><div><b>Jugo de naranja</b><em>$3.50</em></div></div><div class="pos-item pos-sel"><span class="pos-q">1</span><i style="background:#7FB7E6"></i><div><b>Agua mineral</b><em>$1.50</em></div></div><div class="pos-item"><i style="background:#E3B25C"></i><div><b>Croissant</b><em>$2.80</em></div></div><div class="pos-item pos-sel"><span class="pos-q">1</span><i style="background:#8FAE6B"></i><div><b>Sándwich de pollo</b><em>$6.50</em></div></div><div class="pos-item"><i style="background:#D08C4A"></i><div><b>Empanada de carne</b><em>$2.20</em></div></div><div class="pos-item pos-sel"><span class="pos-q">1</span><i style="background:#4A2F25"></i><div><b>Brownie</b><em>$2.60</em></div></div><div class="pos-item"><i style="background:#C9A27A"></i><div><b>Galleta de avena</b><em>$1.80</em></div></div><div class="pos-item"><i style="background:#5E9A62"></i><div><b>Ensalada César</b><em>$7.20</em></div></div></div>
+            </div>
+            <div class="pos-cart">
+              <div class="pos-chd"><span>Venta actual</span><small>Ticket #0148</small></div>
+              <div class="pos-lines">
+                <div class="pos-line"><u>2</u><span>Capuchino</span><b>$6.40</b></div>
+                <div class="pos-line"><u>1</u><span>Sándwich de pollo</span><b>$6.50</b></div>
+                <div class="pos-line"><u>1</u><span>Brownie</span><b>$2.60</b></div>
+                <div class="pos-line"><u>1</u><span>Agua mineral</span><b>$1.50</b></div>
+              </div>
+              <div class="pos-tot"><div><span>Subtotal</span><span>$17.00</span></div><div><span>Impuesto (10%)</span><span>$1.70</span></div><div class="pos-t"><span>Total</span><span>$18.70</span></div></div>
+              <div class="pos-pay"><span>Cobrar</span><span>$18.70</span></div>
+              <div class="pos-sec"><span>Descuento</span><span>Guardar venta</span></div>
+            </div>
+          </div></div></div>
+      </div>
+      <div>
+        <div class="mockcap">Kit de componentes · las piezas que se repiten</div>
+        <div class="pos-kit">
+          <span class="pos-kk">Botones</span>
+          <div class="pos-kr"><span class="pos-b p">Cobrar</span><span class="pos-b s">Guardar venta</span><span class="pos-b d">Anular</span></div>
+          <span class="pos-kk">Categorías</span>
+          <div class="pos-kr"><span class="pos-c on">Todo</span><span class="pos-c">Café</span><span class="pos-c">Panadería</span></div>
+          <span class="pos-kk">Campo de búsqueda</span>
+          <div class="pos-kr"><span class="pos-in">Buscar producto</span></div>
+          <span class="pos-kk">Teclado de montos</span>
+          <div class="pos-keys"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span><span>.</span><span>C</span></div>
+          <span class="pos-kk">Color</span>
+          <div class="pos-sw"><div><i style="background:#14161B"></i><small>#14161B</small></div><div><i style="background:#1F7A4D"></i><small>#1F7A4D</small></div><div><i style="background:#F4F5F7"></i><small>#F4F5F7</small></div><div><i style="background:#E9EBEF"></i><small>#E9EBEF</small></div><div><i style="background:#E85445"></i><small>#E85445</small></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="roi">
+      <div class="rrow h"><div>Qué cambia</div><div>Sin un flujo definido</div><div>Con esta propuesta</div></div>
+      <div class="rrow"><div class="m">Una venta en efectivo<small>De elegir el producto al ticket</small></div><div class="rv was">Varias pantallas</div><div class="rv now">Una vista<span>PRODUCTOS, CARRITO Y COBRAR JUNTOS</span></div></div>
+      <div class="rrow"><div class="m">Una persona nueva en caja<small>Su primer turno</small></div><div class="rv was">Pregunta todo</div><div class="rv now">Se guía sola<span>UNA ACCIÓN PRINCIPAL POR PANTALLA</span></div></div>
+      <div class="rrow"><div class="m">Un cobro mixto<small>Parte en efectivo, parte con tarjeta</small></div><div class="rv was">Cuenta aparte</div><div class="rv now">En el cobro<span>EL RESTO SE CALCULA SOLO</span></div></div>
+      <div class="rrow"><div class="m">El cierre de caja<small>Fin de cada turno</small></div><div class="rv was">A mano</div><div class="rv now">Un resumen<span>ESPERADO, CONTADO Y DIFERENCIA</span></div></div>
+      <div class="rrow"><div class="m">Una devolución<small>Qué se devolvió y por qué</small></div><div class="rv was">Sin registro</div><div class="rv now">Con motivo<span>PARTE DEL TICKET ORIGINAL</span></div></div>
+      <div class="rrow"><div class="m">La prueba en tablet<small>Cuándo se descubre lo que falla</small></div><div class="rv was">Ya en uso</div><div class="rv now">Antes de programar<span>UN ENLACE QUE ABRE EN TU TABLET</span></div></div>
+    </div>
+    <div class="roinote">
+      <div class="k">Las cuentas contra tu propio presupuesto</div>
+      <p>Publicaste <b>US$100 a 250</b>. La opción recomendada cuesta <b>$240</b>, dentro de ese rango, y cubre los dos entregables de tu publicación: <b>el diseño de la interfaz y el prototipo de los flujos principales</b>. Son 8 pantallas, es decir <b>$30 por pantalla</b>, con el prototipo navegable y el kit de componentes incluidos. Si solo necesitas lo esencial, la opción básica son 4 pantallas por <b>$120</b>.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">Recibes 01</div><b>Las pantallas del punto de venta</b><p>Diseñadas para tablet, con datos realistas, listas para que tu equipo de desarrollo las tome como referencia.</p></div>
+      <div><div class="k">Recibes 02</div><b>Un prototipo que se prueba con el dedo</b><p>El flujo principal navegable en un enlace. Lo abres en tu tablet, lo pruebas en el mostrador y me dices qué cambiar.</p></div>
+      <div><div class="k">Recibes 03</div><b>Un kit pequeño de componentes</b><p>Botones, categorías, campos, teclado de montos y colores, para que las pantallas futuras se vean iguales a estas.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · Cómo se trabaja</span>
+    <h2>Tres pasos, unos <span class="serif blue">10 días hábiles</span>.</h2>
+    <p class="lede">Los tiempos son para la opción recomendada y cuentan desde que me envías la información del negocio. <strong>Cada paso se aprueba antes de pasar al siguiente.</strong></p>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Días 1 a 2 · el flujo, antes que las pantallas</h3>
+        <p>Me cuentas qué tipo de negocio usa la caja, qué se vende y cómo se cobra. Con eso escribo los 5 flujos paso a paso y los apruebas.</p>
+        <ul>
+          <li><b>Preguntas iniciales</b>: tipo de negocio, catálogo, formas de pago, tamaño de tablet</li>
+          <li><b>Mapa de los 5 flujos</b>: venta, cobro, devolución, cierre de caja, inventario rápido</li>
+          <li><b>Tu marca</b>: logo, colores y tipografía, si ya existen</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Días 3 a 5 · las primeras 4 pantallas (hito 1)</h3>
+        <p>Las pantallas que más se usan, en un enlace que abres en tu tablet. Aquí se fija el estilo visual de todo lo demás.</p>
+        <ul>
+          <li><b>Venta</b> con carrito</li>
+          <li><b>Cobro</b> con efectivo, tarjeta y mixto</li>
+          <li><b>Buscador y categorías</b></li>
+          <li><b>Clientes</b></li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>Días 6 a 10 · las 8 pantallas y el prototipo (hito 2)</h3>
+        <p>Se suman las pantallas que faltan y se conecta el flujo principal para que se pueda recorrer tocando.</p>
+        <ul>
+          <li><b>Devoluciones, cierre de caja, inventario rápido y reportes del día</b></li>
+          <li><b>Prototipo navegable</b> del flujo principal, del producto al ticket</li>
+          <li><b>Kit de componentes</b> y el modo oscuro de la pantalla de venta</li>
+          <li><b>Una ronda de ajustes</b> sobre lo que encuentres al probarlo</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>FLUJO · PANTALLAS · PROTOTIPO</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Por qué es un sí fácil</span>
+    <h2>Poco riesgo por <span class="serif blue">diseño</span>, no por promesa.</h2>
+    <div class="yes">
+      <div><div class="k">Las cuentas</div><b>Dentro de tu presupuesto</b><p>$240 por 8 pantallas, el prototipo navegable y el kit de componentes: $30 por pantalla, dentro del rango de US$100 a 250 que publicaste.</p></div>
+      <div><div class="k">Lo que conservas</div><b>Todos los archivos son tuyos</b><p>Las pantallas, el prototipo y el kit se entregan como archivos web (HTML y CSS) más capturas en imagen. Tu equipo puede abrirlos, revisarlos y reutilizarlos sin depender de mí.</p></div>
+      <div><div class="k">La regla para detenerse</div><b>El hito 1 es la prueba</b><p>Los primeros $120 cubren el flujo y 4 pantallas. Si la dirección no te convence, te detienes ahí y conservas todo lo entregado. El segundo hito solo empieza con tu aprobación.</p></div>
+      <div><div class="k">Prueba real</div><b>Construyo productos que se usan</b><p>Construí y opero Cashout, una plataforma inmobiliaria con IA en Singapur. En behance.net/emeraldjnr hay tableros, CRM y apps de reservas hechos por mí. Diseño sabiendo cómo se programa cada pantalla.</p></div>
+      <div class="wide"><div class="k">Regalo en la opción recomendada</div><b>La pantalla de venta en modo oscuro</b><p>Si eliges la opción recomendada, la pantalla de venta se entrega también en modo oscuro, sin costo. Es útil en locales con poca luz o en turnos de noche, y tu equipo puede extenderlo a las demás pantallas con el kit de componentes.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Inversión</span>
+    <h2>Tres opciones. <span class="serif coral">La mayoría elige la del medio.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Opción 01</div>
+        <h3>Básico</h3>
+        <div class="who">Las 4 pantallas esenciales para tablet.</div>
+        <div class="amt">$120</div>
+        <div class="cur">USD · precio fijo</div>
+        <ul>
+          <li>4 pantallas para tablet</li>
+          <li>Venta con carrito</li>
+          <li>Cobro</li>
+          <li>Buscador de productos</li>
+          <li>Ticket</li>
+          <li class="no">Prototipo navegable del flujo principal</li>
+          <li class="no">Devoluciones y cierre de caja</li>
+          <li class="no">Kit de componentes</li>
+          <li class="no">Modo oscuro de la pantalla de venta</li>
+        </ul>
+        <a class="btn" href="#next">Elegir Básico</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Opción 02 · Recomendado</div>
+        <h3>Recomendado</h3>
+        <div class="who">8 pantallas, el prototipo navegable y el kit de componentes.</div>
+        <div class="amt">$240</div>
+        <div class="cur">USD · precio fijo · 2 hitos de $120</div>
+        <ul>
+          <li>8 pantallas para tablet</li>
+          <li>Venta</li>
+          <li>Cobro con efectivo, tarjeta y mixto</li>
+          <li>Buscador y categorías</li>
+          <li>Clientes</li>
+          <li>Devoluciones</li>
+          <li>Cierre de caja</li>
+          <li>Inventario rápido</li>
+          <li>Reportes del día</li>
+          <li>Prototipo navegable del flujo principal</li>
+          <li>Kit pequeño de componentes</li>
+          <li>Regalo: modo oscuro de la pantalla de venta</li>
+        </ul>
+        <a class="btn" href="#next">Elegir Recomendado</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Opción 03</div>
+        <h3>Premium</h3>
+        <div class="who">16 pantallas, escritorio y tablet, con un prototipo en código.</div>
+        <div class="amt">$450</div>
+        <div class="cur">USD · precio fijo</div>
+        <ul>
+          <li>16 pantallas</li>
+          <li>Versiones para escritorio y tablet</li>
+          <li>Sistema de diseño completo</li>
+          <li>Prototipo front-end en código (HTML, CSS y JS) del que tus desarrolladores pueden partir</li>
+        </ul>
+        <a class="btn" href="#next">Elegir Premium</a>
+      </div>
+    </div>
+    <p class="note">Las tres opciones son a precio fijo. <b>La opción recomendada se libera en dos hitos</b>, cada uno después de que hayas visto el trabajo:</p>
+    <div class="ms">
+      <div><div class="k">HITO 1 · $120</div><b>Flujo y 4 pantallas</b><p>El mapa de flujos aprobado y las primeras 4 pantallas, en un enlace para tu tablet.</p></div>
+      <div><div class="k">HITO 2 · $120</div><b>Las 8 pantallas + prototipo</b><p>Las 8 pantallas completas, el prototipo navegable del flujo principal y el kit de componentes.</p></div>
+      <div><div class="k">REGALO · $0</div><b>Modo oscuro de la venta</b><p>La pantalla de venta en modo oscuro, entregada junto con el hito 2.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Siguiente paso</span>
+    <h2>Dime qué negocio va a <span class="serif" style="color:var(--yellow)">usar la caja</span>.</h2>
+    <p>Responde en Behance con la opción que prefieres y tres datos: <b>qué tipo de negocio usa el punto de venta, en qué tablet y si tu equipo necesita Figma</b>. Con eso empiezo por el mapa de flujos y las primeras 4 pantallas.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/591473/Diseno-UIUX-para-Interfaz-de-Punto-de-Venta" target="_blank" rel="noopener" data-cta="Reply on Behance">Responder en Behance</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Válido 14 días · Montos en USD · Actualizado 23 de diciembre de 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+
+</body>
+</html>

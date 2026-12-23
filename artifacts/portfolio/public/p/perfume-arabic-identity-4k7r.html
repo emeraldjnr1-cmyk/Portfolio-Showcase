@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Perfume house identity · Proposal for Mohd Ismail</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask>div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+
+  /* END RESULT MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .samples .full{grid-column:1 / -1;}
+  .stack{display:flex;flex-direction:column;gap:26px;min-width:0;}
+  .stack>div{min-width:0;}
+  /* concept brand tokens: one markup, two kits */
+  .bA{--b-bg:#2B1B14;--b-paper:#F4EBDD;--b-acc:#E2672B;--b-soft:#7A5A44;--b-line:#E3D6C3;--b-font:'Inter',sans-serif;--b-w:900;--b-ls:-.045em;}
+  .bB{--b-bg:#23392F;--b-paper:#E7EBE2;--b-acc:#E9B9A5;--b-soft:#6F8A7B;--b-line:#CFD8CC;--b-font:'Instrument Serif',Georgia,serif;--b-w:400;--b-ls:-.01em;}
+  .bh{font-family:var(--b-font);font-weight:var(--b-w);letter-spacing:var(--b-ls);line-height:.98;}
+  .lg{font-family:var(--b-font);font-weight:var(--b-w);letter-spacing:var(--b-ls);display:inline-flex;align-items:baseline;gap:.08em;}
+  .lg i{display:inline-block;width:.32em;height:.32em;border-radius:50%;background:var(--b-acc);}
+  /* brand kit board */
+  .kit{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .kbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .kbar b{font-size:14px;font-weight:800;}
+  .kbar span{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .kgrid{display:grid;grid-template-columns:1fr 1fr;}
+  .kgrid>div{padding:18px;border-bottom:1px solid #ECEAE5;min-width:0;}
+  .kgrid>div:nth-child(odd){border-right:1px solid #ECEAE5;}
+  .kk{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:10px;display:block;}
+  .klogo .lockups{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+  .klogo .lockups div{border-radius:12px;height:74px;display:flex;align-items:center;justify-content:center;font-size:24px;}
+  .klogo .lockups .d{background:var(--b-bg);color:var(--b-paper);}
+  .klogo .lockups .l{background:var(--b-paper);color:var(--b-bg);}
+  .klogo small{display:block;font-size:11.5px;color:var(--muted);margin-top:8px;line-height:1.4;}
+  .ktype .aa{font-size:54px;color:var(--b-bg);}
+  .ktype .tl{font-size:12px;color:var(--ink-soft);margin-top:6px;line-height:1.35;}
+  .ktype .tl b{color:var(--ink);font-weight:700;}
+  .scale{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px;}
+  .scale span{font-family:'JetBrains Mono',monospace;font-size:9.5px;background:var(--card);border-radius:999px;padding:2px 8px;color:var(--ink-soft);}
+  .sws{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;}
+  .sws div{min-width:0;}
+  .sws i{display:block;height:44px;border-radius:9px;border:1px solid rgba(10,10,10,.08);}
+  .sws b{display:block;font-size:10.5px;font-weight:700;margin-top:5px;line-height:1.2;}
+  .sws small{display:block;font-family:'JetBrains Mono',monospace;font-size:8.5px;color:var(--muted);overflow-wrap:anywhere;}
+  .krules ul{list-style:none;}
+  .krules li{position:relative;padding-left:16px;font-size:12px;color:var(--ink-soft);line-height:1.4;margin-bottom:6px;}
+  .krules li:before{content:"";position:absolute;left:0;top:7px;width:7px;height:1.5px;background:var(--b-acc);}
+  .krules li b{color:var(--ink);}
+  /* email */
+  .mail{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .mhead{display:grid;grid-template-columns:30px 1fr auto;gap:10px;align-items:center;padding:11px 14px;border-bottom:1px solid #ECEAE5;}
+  .mhead .av{width:30px;height:30px;border-radius:50%;background:var(--b-bg);color:var(--b-paper);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:13px;}
+  .mhead b{display:block;font-size:13px;font-weight:800;line-height:1.2;}
+  .mhead small{display:block;font-size:11.5px;color:var(--muted);line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .mhead div{min-width:0;}
+  .mhead em{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted);}
+  .em{container-type:inline-size;}
+  .em .in{aspect-ratio:600/260;background:var(--b-paper);display:grid;grid-template-columns:1.35fr 1fr;align-items:center;padding:0 6cqw;gap:3cqw;position:relative;overflow:hidden;}
+  .em small{font-family:'JetBrains Mono',monospace;font-size:2cqw;letter-spacing:.12em;color:var(--b-soft);display:block;margin-bottom:2cqw;}
+  .em .bh{font-size:6.6cqw;color:var(--b-bg);}
+  .em .c{display:inline-block;margin-top:3.2cqw;background:var(--b-acc);color:var(--b-bg);font-weight:800;font-size:2.3cqw;border-radius:99px;padding:1.4cqw 3.4cqw;}
+  .em .vis{position:relative;height:100%;display:flex;align-items:center;justify-content:center;}
+  .em .vis .disc{position:absolute;width:34cqw;height:34cqw;border-radius:50%;background:var(--b-acc);opacity:.9;right:-9cqw;top:50%;transform:translateY(-50%);}
+  .bag{position:relative;width:15cqw;height:21cqw;background:var(--b-bg);border-radius:1.6cqw 1.6cqw 2.2cqw 2.2cqw;display:flex;align-items:center;justify-content:center;box-shadow:0 2cqw 4cqw rgba(0,0,0,.18);}
+  .bag:before{content:"";position:absolute;top:2cqw;left:2cqw;right:2cqw;height:1px;background:rgba(255,255,255,.25);}
+  .bag span{background:var(--b-paper);color:var(--b-bg);font-family:'JetBrains Mono',monospace;font-size:1.6cqw;font-weight:700;letter-spacing:.1em;padding:.8cqw 1.4cqw;border-radius:.6cqw;}
+  /* square post + story */
+  .duo{display:grid;grid-template-columns:1.78fr 1fr;gap:12px;align-items:start;}
+  .post{container-type:inline-size;min-width:0;}
+  .post .in{aspect-ratio:1;background:var(--b-acc);color:var(--b-bg);border-radius:16px;padding:8cqw;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative;}
+  .post small{font-family:'JetBrains Mono',monospace;font-size:4cqw;letter-spacing:.1em;}
+  .post .bh{font-size:12.5cqw;position:relative;z-index:1;}
+  .post .ft{display:flex;justify-content:space-between;align-items:center;}
+  .post .ft .lg{font-size:7cqw;}
+  .post .ft .lg i{background:var(--b-paper);}
+  .post .dots{display:flex;gap:1.6cqw;}
+  .post .dots i{width:2.4cqw;height:2.4cqw;border-radius:50%;background:var(--b-bg);opacity:.3;}
+  .post .dots i.on{opacity:1;}
+  .post .ring{position:absolute;width:62cqw;height:62cqw;border-radius:50%;border:5cqw solid var(--b-paper);opacity:.35;right:-24cqw;top:-22cqw;}
+  .story{container-type:inline-size;min-width:0;}
+  .story .in{aspect-ratio:9/16;background:var(--b-bg);color:var(--b-paper);border-radius:16px;padding:7cqw;display:flex;flex-direction:column;overflow:hidden;position:relative;}
+  .story .pr{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;}
+  .story .pr i{height:1.4cqw;border-radius:9px;background:rgba(255,255,255,.3);}
+  .story .pr i.on{background:var(--b-paper);}
+  .story .who{display:flex;align-items:center;gap:3cqw;margin-top:5cqw;font-size:7.5cqw;}
+  .story .who small{font-family:'Inter',sans-serif;font-weight:400;font-size:5.4cqw;opacity:.65;letter-spacing:0;}
+  .story .cup{margin:auto auto 0;width:44cqw;height:36cqw;background:var(--b-paper);border-radius:0 0 18cqw 18cqw;position:relative;}
+  .story .cup:after{content:"";position:absolute;right:-12cqw;top:6cqw;width:12cqw;height:16cqw;border:3.4cqw solid var(--b-paper);border-left:0;border-radius:0 9cqw 9cqw 0;}
+  .story .cup:before{content:"";position:absolute;left:8cqw;right:8cqw;top:-10cqw;height:6cqw;border-radius:99px;background:var(--b-acc);opacity:.55;}
+  .story .cap{margin-top:9cqw;font-size:11cqw;text-align:center;}
+  .story .cap mark{-webkit-box-decoration-break:clone;box-decoration-break:clone;background:var(--b-acc);color:var(--b-bg);padding:0 1.6cqw;border-radius:2cqw;}
+  .story .sc{margin:6cqw auto 2cqw;background:var(--b-paper);color:var(--b-bg);font-weight:800;font-size:5.6cqw;border-radius:99px;padding:2.6cqw 7cqw;white-space:nowrap;}
+  .cut{margin-top:12px;background:#151312;border-radius:14px;padding:10px 12px 12px;font-family:'JetBrains Mono',monospace;font-size:10px;color:#A39D95;}
+  .cut .row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;}
+  .cut .trk{display:flex;gap:3px;margin-top:8px;height:22px;}
+  .cut .trk i{border-radius:4px;}
+  .cut .trk.t2{height:12px;margin-top:4px;}
+  /* website section */
+  .web{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .wbar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;}
+  .wbar i{width:9px;height:9px;border-radius:50%;background:#DAD7D0;flex:none;}
+  .wbar span{margin-left:10px;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);background:#fff;border:1px solid #ECEAE5;border-radius:99px;padding:2px 12px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-width:0;}
+  .wpage{container-type:inline-size;background:var(--b-paper);}
+  .wp{padding:0 5cqw 5cqw;}
+  .wnav{display:flex;align-items:center;justify-content:space-between;padding:3.6cqw 0;gap:3cqw;}
+  .wnav .lg{font-size:4cqw;color:var(--b-bg);}
+  .wnav .lk{display:flex;gap:3.4cqw;font-size:1.9cqw;color:var(--b-bg);font-weight:600;}
+  .wnav .ob{background:var(--b-bg);color:var(--b-paper);font-size:1.9cqw;font-weight:700;border-radius:99px;padding:1.2cqw 3cqw;}
+  .whero{display:grid;grid-template-columns:1.2fr 1fr;gap:4cqw;align-items:center;padding:3cqw 0 4cqw;}
+  .whero small{font-family:'JetBrains Mono',monospace;font-size:1.7cqw;letter-spacing:.14em;color:var(--b-soft);}
+  .whero .bh{font-size:6.8cqw;color:var(--b-bg);margin-top:1.6cqw;}
+  .whero p{font-size:2.1cqw;color:var(--b-soft);margin-top:2.2cqw;line-height:1.5;max-width:40ch;}
+  .whero .bt{display:flex;gap:1.6cqw;margin-top:3cqw;flex-wrap:wrap;}
+  .whero .bt span{font-size:1.9cqw;font-weight:700;border-radius:99px;padding:1.3cqw 3cqw;border:1.5px solid var(--b-bg);color:var(--b-bg);white-space:nowrap;}
+  .whero .bt span.p{background:var(--b-acc);border-color:var(--b-acc);}
+  .whero .vis{position:relative;height:34cqw;border-radius:2.4cqw;background:var(--b-bg);overflow:hidden;display:flex;align-items:center;justify-content:center;}
+  .whero .vis .disc{position:absolute;width:30cqw;height:30cqw;border-radius:50%;background:var(--b-acc);left:50%;top:50%;transform:translate(-50%,-50%);opacity:.95;}
+  .whero .vis .bag{z-index:1;width:14cqw;height:20cqw;background:var(--b-paper);}
+  .whero .vis .bag span{background:var(--b-bg);color:var(--b-paper);}
+  .wfeat{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;}
+  .wfeat div{background:#fff;border:1px solid var(--b-line);border-radius:1.8cqw;padding:2.2cqw 2.4cqw;}
+  .wfeat b{display:block;font-size:2.1cqw;font-weight:800;color:var(--b-bg);}
+  .wfeat span{display:block;font-size:1.7cqw;color:var(--b-soft);margin-top:.6cqw;line-height:1.35;}
+  .spec{display:flex;flex-wrap:wrap;gap:6px;padding:10px 14px;border-top:1px solid #ECEAE5;}
+  .spec span{font-family:'JetBrains Mono',monospace;font-size:9.5px;padding:2px 8px;border-radius:999px;background:#E6E6FF;color:var(--blue);}
+  .spec span.g{background:#E3F2E7;color:#2C7540;}
+  @container (max-width:520px){
+    .whero{grid-template-columns:1fr;}
+    .whero .bh{font-size:10cqw;}
+    .whero small{font-size:2.8cqw;}
+    .whero p{font-size:3.6cqw;}
+    .whero .bt span,.wnav .ob{font-size:3.2cqw;padding:2cqw 4.4cqw;}
+    .whero .vis{height:46cqw;}
+    .wnav .lk{display:none;}
+    .wnav .lg{font-size:6.4cqw;}
+    .wfeat{grid-template-columns:1fr;}
+    .wfeat b{font-size:3.6cqw;}
+    .wfeat span{font-size:3cqw;}
+    .wfeat div{padding:3cqw 3.6cqw;border-radius:2.6cqw;}
+  }
+  /* second brand row */
+  .trio{display:grid;grid-template-columns:2.31fr 1fr .5625fr;gap:14px;align-items:start;}
+  .trio>div{min-width:0;}
+  .trio .em .in{border-radius:16px;}
+  .kitnote{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;}
+  .kitnote span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 10px;border-radius:999px;background:#fff;border:1px solid rgba(10,10,10,.1);color:var(--ink-soft);}
+  .kitnote span b{color:var(--ink);font-weight:700;}
+  /* ClickUp board */
+  .cu{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .cubar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .cubar b{font-size:14px;font-weight:800;}
+  .cubar .vw{display:flex;gap:6px;}
+  .cubar .vw span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 9px;border-radius:7px;color:var(--muted);border:1px solid #ECEAE5;}
+  .cubar .vw span.on{background:#7B68EE;color:#fff;border-color:#7B68EE;}
+  .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:14px;background:#F6F5F2;}
+  .col{min-width:0;}
+  .col .ch{display:flex;align-items:center;gap:7px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:9px;}
+  .col .ch i{width:9px;height:9px;border-radius:3px;flex:none;}
+  .col .ch em{font-style:normal;margin-left:auto;color:var(--muted);}
+  .tk{background:#fff;border:1px solid #E6E3DC;border-radius:10px;padding:10px 11px;margin-bottom:8px;}
+  .tk .bt{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:700;letter-spacing:.05em;padding:1px 7px;border-radius:999px;}
+  .bt.a{background:#FBE3D6;color:#9A3F10;}
+  .bt.b{background:#DDE6DA;color:#23392F;}
+  .bt.c{background:#E6E6FF;color:var(--blue);}
+  .tk b{display:block;font-size:12.5px;font-weight:700;line-height:1.3;margin-top:6px;}
+  .tk .mt{display:flex;justify-content:space-between;align-items:center;gap:6px;margin-top:8px;font-family:'JetBrains Mono',monospace;font-size:9.5px;color:var(--muted);}
+  .tk .mt .u{width:18px;height:18px;border-radius:50%;background:var(--ink);color:var(--cream);font-family:'Inter',sans-serif;font-weight:900;font-size:9px;display:flex;align-items:center;justify-content:center;flex:none;}
+  .tk .mt .u span{color:var(--yellow);}
+  .tk .cm{margin-top:7px;font-size:11px;color:var(--ink-soft);background:#FAF9F6;border-radius:6px;padding:5px 7px;line-height:1.35;}
+
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;line-height:1.15;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide b{color:var(--cream);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .note{margin-top:28px;font-size:15px;color:var(--muted);max-width:820px;}
+  .note b{color:var(--ink);font-weight:600;}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .close .cta{margin-top:40px;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .ask{grid-template-columns:1fr 1fr;}
+    .pains,.get,.yes,.tiers,.ms{grid-template-columns:1fr;}
+    .yes .wide{grid-column:auto;}
+    .tier.feat{transform:none;}
+    .tier .who{min-height:0;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+    .cols{grid-template-columns:1fr 1fr;}
+  }
+  @media(max-width:700px){
+    .trio{grid-template-columns:1.78fr 1fr;}
+    .trio>div:first-child{grid-column:1 / -1;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.ask>div{padding:26px;}
+    .tier{padding:28px 26px;}
+    .roinote{padding:28px;}
+    .topbar .pill.client{white-space:normal;text-align:center;}
+    .ask{grid-template-columns:1fr;}
+    .kgrid{grid-template-columns:1fr;}
+    .kgrid>div:nth-child(odd){border-right:0;}
+    .cols{gap:8px;padding:10px;}
+    .tk{padding:9px;}
+    .duo{gap:10px;}
+    .f2{display:none;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .tiers{grid-template-columns:repeat(3,1fr)!important;}
+    .pains,.yes{grid-template-columns:repeat(2,1fr)!important;}
+    .ms,.get{grid-template-columns:repeat(3,1fr)!important;}
+    .ask,.cols{grid-template-columns:repeat(4,1fr)!important;}
+    .samples{grid-template-columns:1.1fr 1fr!important;}
+    .trio{grid-template-columns:2.31fr 1fr .5625fr!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .tier.feat{transform:none;}
+    section{padding:34px 0;break-inside:avoid;}
+    .tier,.find,.roinote,.kit,.mail,.web,.cu,.get>div,.yes>div,.ask>div,.ms>div{break-inside:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+
+  /* PERFUME IDENTITY MOCKUPS (pf-) */
+  .close .pill{white-space:normal;text-align:center;max-width:100%;}
+  .pf-defs{position:absolute;width:0;height:0;overflow:hidden;}
+  .pf-svg{display:block;width:100%;height:auto;}
+  .pf-w{font-family:'Instrument Serif',Georgia,serif;letter-spacing:.16em;}
+  .pf-s{font-family:'Instrument Serif',Georgia,serif;}
+  .pf-m{font-family:'JetBrains Mono',monospace;letter-spacing:.14em;}
+  .pf-board{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;--b-acc:#C8A24A;}
+  .pf-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .pf-bar b{font-size:14px;font-weight:800;}
+  .pf-bar span{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .pf-logos{display:grid;grid-template-columns:4fr 4fr 3fr;}
+  .pf-logos>div{min-width:0;}
+  .pf-cap{padding:12px 16px 16px;font-size:12px;color:var(--ink-soft);line-height:1.4;border-top:1px solid #ECEAE5;}
+  .pf-cap b{display:block;color:var(--ink);font-size:12.5px;font-weight:800;margin-bottom:2px;}
+  .pf-logos>div + div{border-left:1px solid #ECEAE5;}
+  .pf-pack{border-radius:22px;overflow:hidden;border:1px solid rgba(10,10,10,.1);background:#EFE6D6;}
+  .pf-ig{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .pf-ighead{display:flex;align-items:center;gap:10px;padding:11px 14px;}
+  .pf-ighead .pf-av{width:32px;height:32px;border-radius:50%;background:#1C1410;display:flex;align-items:center;justify-content:center;flex:none;color:#C8A24A;}
+  .pf-ighead .pf-av svg{width:20px;height:20px;}
+  .pf-ighead b{display:block;font-size:13px;font-weight:800;line-height:1.2;}
+  .pf-ighead small{display:block;font-size:11px;color:var(--muted);line-height:1.3;}
+  .pf-igcap{padding:12px 14px 16px;font-size:12.5px;color:var(--ink-soft);line-height:1.45;}
+  .pf-igcap b{color:var(--ink);font-weight:800;}
+  .pf-igcap span{display:block;font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted);margin-top:6px;}
+  .pf-pat{display:grid;grid-template-columns:1fr 1.5fr;}
+  .pf-pat>div{min-width:0;}
+  .pf-patinfo{padding:22px 24px;display:flex;flex-direction:column;gap:20px;border-left:1px solid #ECEAE5;}
+  .pf-spreads{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+  .pf-spreads>div{min-width:0;}
+  .pf-spread{border-radius:14px;overflow:hidden;border:1px solid rgba(10,10,10,.12);background:#FBF8F2;box-shadow:0 10px 26px rgba(10,10,10,.07);}
+  .pf-spreads .mockcap{margin-top:10px;margin-bottom:0;font-size:10.5px;}
+  @media(max-width:700px){
+    .pf-logos{grid-template-columns:1fr 1fr;}
+    .pf-logos>div:nth-child(3){grid-column:1 / -1;border-left:0;border-top:1px solid #ECEAE5;}
+    .pf-logos>div:nth-child(3) .pf-svg{max-width:240px;margin:0 auto;}
+    .pf-logos>div:nth-child(3) .pf-sealbg{background:#7A2E2A;}
+    .pf-pat{grid-template-columns:1fr;}
+    .pf-patinfo{border-left:0;border-top:1px solid #ECEAE5;padding:18px;}
+    .pf-spreads{grid-template-columns:1fr;}
+  }
+  @media print{
+    .pf-logos{grid-template-columns:4fr 4fr 3fr!important;}
+    .pf-pat{grid-template-columns:1fr 1.5fr!important;}
+    .pf-spreads{grid-template-columns:1fr 1fr!important;}
+    .pf-board,.pf-pack,.pf-ig,.pf-spread{break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Available to start this week</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Proposal for Mohd Ismail · Complete Brand Identity for a Niche Perfume Brand</span>
+    <h1>Nobody smells it first.<br>Give your house <span class="serif blue">one story</span>,<br>that <span class="serif coral">holds from box to feed</span>.</h1>
+    <p class="subhead">Hi Mohd. A niche perfume is chosen on its story and its shelf presence, long before anyone lifts the cap. You asked for a <strong>premium, heritage-led identity with Arabic cultural influence and a modern look</strong>. My plan: write <strong>the story and concept first</strong>, then draw the logo suite, the pattern, the packaging and the guidelines from that one idea, so the box, the bottle label and the Instagram post all read as the same house. One designer, one system, <strong>released in three milestones</strong>.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">See the identity mockups</a>
+      <a class="pill ghost" href="#invest">See the three options</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">1</div><div class="l">story and concept that every piece is drawn from, written before any logo work</div></div>
+    <div class="stat"><div class="n">3</div><div class="l">logo lockups: primary, Arabic and Latin together, and a monogram for cap and seal</div></div>
+    <div class="stat"><div class="n">3</div><div class="l">places the packaging is checked: the outer box, the bottle label and an Instagram post</div></div>
+    <div class="stat"><div class="n">30</div><div class="l">pages of brand guidelines, about, on the recommended option</div></div>
+  </div>
+
+  <div class="ask">
+    <div><div class="k">You asked · Storytelling and concept</div><b>The story is written first</b><p>A brand concept and a story line you sign off before any drawing starts. Every later choice points back to it.</p></div>
+    <div><div class="k">You asked · Logo suite and identity</div><b>Arabic and Latin, drawn together</b><p>Primary logo, a bilingual lockup, a monogram, palette, type and a pattern built from Arabic geometry and calligraphic rhythm.</p></div>
+    <div><div class="k">You asked · Packaging and guidelines</div><b>Box, label, seal, rulebook</b><p>Outer box artwork, bottle label and cap mark for your hero fragrance, then guidelines that keep future scents in the family.</p></div>
+    <div class="straight"><div class="k">The honest part</div><b>Three things to know now</b><p>I design print-ready artwork to your printer's dieline. I do not print or manufacture. I am not a native Arabic reader, so the Arabic wording is set with you and checked by a native reader before final. And yours would be my first perfume house.</p></div>
+  </div>
+
+  <div class="divider"><span>STORY · MARK · PATTERN · BOX · LABEL · GUIDE</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Your problem</span>
+    <h2>Heritage and modern, <span class="serif coral">in one mark</span>.</h2>
+    <div class="quote">
+      <p>"Premium, heritage-led identity with Arabic cultural influence with a modern look and feel"</p>
+      <span>Your post, Behance · Design style</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Pain 01</div>
+        <h3>The perfume is judged before it is smelled</h3>
+        <p>You position the brand "in the niche perfume market". Online, and on a crowded shelf, a buyer meets the name, the box and the story first. If those do not say premium, the scent never gets its turn.</p>
+        <div class="cost">Cost today: <b>a fragrance that has to explain itself</b>, where an identity should do the talking.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 02</div>
+        <h3>Heritage can turn into a costume</h3>
+        <p>You want "Arabic cultural influence with a modern look and feel". Lean too far one way and it becomes arabesque decoration used as a theme. Too far the other and it looks like every minimalist Western niche house, with the roots left out.</p>
+        <div class="cost">Cost today: <b>a brand that is either a cliche or anonymous</b>, and in both cases easy to forget.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 03</div>
+        <h3>Pieces made apart do not hold together</h3>
+        <p>You asked for "a cohesive visual identity". When the logo comes from one person, the box from another and the guidelines from a third, each piece can be good and the brand still feels assembled.</p>
+        <div class="cost">Cost today: <b>rework at every handover</b>, and a box that does not match the logo it carries.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 04</div>
+        <h3>One design has to work at three sizes</h3>
+        <p>"Luxury perfume packaging design" has to work as a printed box, as a small label on glass, and as a square photo on a phone. A mark with fine detail can look rich on screen and fill in at label size.</p>
+        <div class="cost">Cost today: <b>reprints and redraws</b> when the artwork meets the real bottle and the real feed.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · The fix</span>
+    <h2>One pain, <span class="serif blue">one answer</span>, no extras.</h2>
+    <div class="fix">
+      <div class="frow h"><div>What hurts</div><div></div><div>What removes it</div></div>
+      <div class="frow"><div class="p">Judged before it is smelled<small>Pain 01</small></div><div class="ar">→</div><div class="s"><b>Story and concept first.</b> Milestone one is the brand concept and a story line in plain words: where the house comes from, what it stands for, how it speaks. You sign it off, and the logo, the box and the launch posts are all drawn to tell it.</div></div>
+      <div class="frow"><div class="p">Heritage as a costume<small>Pain 02</small></div><div class="ar">→</div><div class="s"><b>Structure from the heritage, restraint from the modern.</b> The pattern is built from Arabic geometry and calligraphic rhythm and used sparingly, as a band or a lining, never as wallpaper. The Arabic and Latin wordmarks are drawn as a pair, so neither is a translation stuck beside the other.</div></div>
+      <div class="frow"><div class="p">Pieces that do not hold together<small>Pain 03</small></div><div class="ar">→</div><div class="s"><b>One designer, one system.</b> Logo suite, palette, type, pattern, packaging and guidelines come from the same hand and the same concept, in one file set. Nothing is handed over between people halfway.</div></div>
+      <div class="frow"><div class="p">One design, three sizes<small>Pain 04</small></div><div class="ar">→</div><div class="s"><b>Every mark is tested at all three sizes.</b> Before sign-off, the logo and pattern are placed on the box front, on the bottle label at real size, and in a square post. The monogram is drawn for the smallest uses: the cap and the seal.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>ONE HOUSE · EVERY SURFACE</span></div>
+
+  <section id="result">
+    <span class="label">04 · The end result</span>
+    <h2>What you hold at the end, <span class="serif blue">drawn here</span>.</h2>
+    <p class="lede">Everything below is a <strong>concept made for this proposal</strong>, to show the set of pieces and how they connect. It is not your identity yet. <strong>[Your House]</strong> is a placeholder for your brand name, the Arabic wordmark is left as an empty slot on purpose, and the colours and shapes will come from your story.</p>
+
+    <svg class="pf-defs" aria-hidden="true" focusable="false">
+      <defs>
+        <symbol id="pf-star" viewBox="-20 -20 40 40">
+          <rect x="-12" y="-12" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.3"/>
+          <rect x="-12" y="-12" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.3" transform="rotate(45)"/>
+          <circle r="2.6" fill="currentColor"/>
+        </symbol>
+        <pattern id="pf-geo-gold" width="40" height="40" patternUnits="userSpaceOnUse">
+          <g fill="none" stroke="#C8A24A" stroke-width=".8">
+            <rect x="5.86" y="5.86" width="28.28" height="28.28"/>
+            <rect x="5.86" y="5.86" width="28.28" height="28.28" transform="rotate(45 20 20)"/>
+            <rect x="-4" y="-4" width="8" height="8"/><rect x="36" y="-4" width="8" height="8"/><rect x="-4" y="36" width="8" height="8"/><rect x="36" y="36" width="8" height="8"/>
+            <circle cx="20" cy="20" r="3"/>
+          </g>
+        </pattern>
+        <pattern id="pf-geo-ink" width="40" height="40" patternUnits="userSpaceOnUse">
+          <g fill="none" stroke="#1C1410" stroke-width=".8">
+            <rect x="5.86" y="5.86" width="28.28" height="28.28"/>
+            <rect x="5.86" y="5.86" width="28.28" height="28.28" transform="rotate(45 20 20)"/>
+            <rect x="-4" y="-4" width="8" height="8"/><rect x="36" y="-4" width="8" height="8"/><rect x="-4" y="36" width="8" height="8"/><rect x="36" y="36" width="8" height="8"/>
+            <circle cx="20" cy="20" r="3"/>
+          </g>
+        </pattern>
+      </defs>
+    </svg>
+
+    <div class="samples">
+      <div class="full">
+        <div class="mockcap">Logo suite · primary, Arabic and Latin lockup, monogram · concept</div>
+        <div class="pf-board">
+          <div class="pf-bar"><b>[Your House] · logo suite</b><span>Vector · SVG, PDF, PNG · concept</span></div>
+          <div class="pf-logos">
+            <div>
+              <svg class="pf-svg" viewBox="0 0 400 300" role="img" aria-label="Primary logo lockup concept on dark">
+                <rect width="400" height="300" fill="#1C1410"/>
+                <use href="#pf-star" x="162" y="58" width="76" height="76" style="color:#C8A24A"/>
+                <text x="200" y="186" text-anchor="middle" class="pf-w" font-size="28" fill="#F3EBDD">[YOUR HOUSE]</text>
+                <line x1="176" y1="204" x2="224" y2="204" stroke="#C8A24A" stroke-width=".8"/>
+                <text x="200" y="228" text-anchor="middle" class="pf-m" font-size="9.5" fill="#C8A24A">PARFUMS</text>
+              </svg>
+              <div class="pf-cap"><b>Primary lockup</b>Mark above the name. For the box front, the website and the guidelines cover.</div>
+            </div>
+            <div>
+              <svg class="pf-svg" viewBox="0 0 400 300" role="img" aria-label="Arabic and Latin lockup concept on ivory">
+                <rect width="400" height="300" fill="#F3EBDD"/>
+                <use href="#pf-star" x="182" y="48" width="36" height="36" style="color:#1C1410"/>
+                <rect x="38" y="114" width="144" height="76" rx="6" fill="none" stroke="#8A7F72" stroke-width="1" stroke-dasharray="5 4"/>
+                <text x="110" y="149" text-anchor="middle" class="pf-m" font-size="9.5" fill="#1C1410">ARABIC WORDMARK</text>
+                <text x="110" y="166" text-anchor="middle" class="pf-m" font-size="7.5" fill="#8A7F72">WORDING SET WITH YOU</text>
+                <line x1="200" y1="112" x2="200" y2="192" stroke="#C8A24A" stroke-width="1"/>
+                <text x="296" y="150" text-anchor="middle" class="pf-w" font-size="19" fill="#1C1410">[YOUR HOUSE]</text>
+                <text x="296" y="172" text-anchor="middle" class="pf-m" font-size="8" fill="#8A7F72">PARFUMS</text>
+                <text x="200" y="244" text-anchor="middle" class="pf-m" font-size="7.5" fill="#8A7F72">EQUAL WEIGHT · SHARED BASELINE · ONE STROKE CONTRAST</text>
+              </svg>
+              <div class="pf-cap"><b>Arabic and Latin lockup</b>Two scripts drawn as a pair at equal weight. The Arabic is checked by a native reader before final.</div>
+            </div>
+            <div class="pf-sealbg">
+              <svg class="pf-svg" viewBox="0 0 300 300" role="img" aria-label="Monogram and seal concept">
+                <rect width="300" height="300" fill="#7A2E2A"/>
+                <circle cx="150" cy="150" r="96" fill="none" stroke="#F3EBDD" stroke-width="1"/>
+                <circle cx="150" cy="150" r="88" fill="none" stroke="#F3EBDD" stroke-width=".5"/>
+                <use href="#pf-star" x="92" y="92" width="116" height="116" style="color:#F3EBDD"/>
+              </svg>
+              <div class="pf-cap"><b>Monogram and seal</b>The smallest mark, for the cap, the box seal and the profile picture.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stack">
+        <div>
+          <div class="mockcap">Packaging · hero fragrance · box front, bottle label, cap seal</div>
+          <div class="pf-pack">
+            <svg class="pf-svg" viewBox="0 0 640 460" role="img" aria-label="Perfume box front and bottle with label, concept">
+              <rect width="640" height="460" fill="#EFE6D6"/>
+              <ellipse cx="195" cy="414" rx="140" ry="9" fill="#1C1410" opacity=".13"/>
+              <ellipse cx="470" cy="404" rx="88" ry="7" fill="#1C1410" opacity=".13"/>
+              <!-- box -->
+              <polygon points="280,50 308,68 308,416 280,400" fill="#0F0A07"/>
+              <rect x="70" y="50" width="210" height="350" fill="#1C1410"/>
+              <rect x="84" y="64" width="182" height="322" fill="none" stroke="#C8A24A" stroke-width=".8"/>
+              <rect x="84" y="64" width="182" height="80" fill="url(#pf-geo-gold)" opacity=".6"/>
+              <line x1="84" y1="144" x2="266" y2="144" stroke="#C8A24A" stroke-width=".8"/>
+              <use href="#pf-star" x="149" y="160" width="52" height="52" style="color:#C8A24A"/>
+              <rect x="125" y="226" width="100" height="24" rx="3" fill="none" stroke="#8A7F72" stroke-width=".8" stroke-dasharray="4 3"/>
+              <text x="175" y="241.500" text-anchor="middle" class="pf-m" font-size="6.5" fill="#B9AE9F">ARABIC NAME</text>
+              <text x="175" y="282" text-anchor="middle" class="pf-w" font-size="17" fill="#F3EBDD">[YOUR HOUSE]</text>
+              <line x1="158" y1="296" x2="192" y2="296" stroke="#C8A24A" stroke-width=".8"/>
+              <text x="175" y="318" text-anchor="middle" class="pf-m" font-size="7.5" fill="#C8A24A">FRAGRANCE 01</text>
+              <text x="175" y="340" text-anchor="middle" class="pf-s" font-style="italic" font-size="15" fill="#F3EBDD">scent name here</text>
+              <text x="175" y="374" text-anchor="middle" class="pf-m" font-size="6.500" fill="#8A7F72">EAU DE PARFUM · 50 ML</text>
+              <!-- bottle -->
+              <rect x="440" y="88" width="60" height="72" rx="3" fill="#C8A24A"/>
+              <rect x="440" y="88" width="9" height="72" fill="#fff" opacity=".22"/>
+              <use href="#pf-star" x="455" y="109" width="30" height="30" style="color:#1C1410"/>
+              <rect x="455" y="160" width="30" height="16" fill="#A8843A"/>
+              <rect x="400" y="176" width="140" height="224" rx="10" fill="#D7A765" opacity=".62"/>
+              <rect x="400" y="176" width="140" height="224" rx="10" fill="none" stroke="#A8843A" stroke-width="1.2"/>
+              <rect x="410" y="188" width="9" height="200" rx="4" fill="#fff" opacity=".38"/>
+              <rect x="425" y="232" width="90" height="124" fill="#F3EBDD"/>
+              <rect x="430" y="237" width="80" height="114" fill="none" stroke="#C8A24A" stroke-width=".6"/>
+              <use href="#pf-star" x="458" y="246" width="24" height="24" style="color:#1C1410"/>
+              <text x="470" y="292" text-anchor="middle" class="pf-s" font-size="8.500" letter-spacing=".1em" fill="#1C1410">[YOUR HOUSE]</text>
+              <line x1="460" y1="300" x2="480" y2="300" stroke="#C8A24A" stroke-width=".6"/>
+              <text x="470" y="314" text-anchor="middle" class="pf-m" font-size="5" fill="#7A2E2A">FRAGRANCE 01</text>
+              <text x="470" y="340" text-anchor="middle" class="pf-m" font-size="4.500" fill="#8A7F72">EAU DE PARFUM</text>
+              <text x="189" y="442" text-anchor="middle" class="pf-m" font-size="9" fill="#8A7F72">OUTER BOX · FRONT</text>
+              <text x="470" y="442" text-anchor="middle" class="pf-m" font-size="9" fill="#8A7F72">BOTTLE LABEL + CAP SEAL</text>
+            </svg>
+            <div class="spec" style="background:#fff"><span>Artwork to your printer's dieline</span><span>Foil and emboss on separate layers</span><span>CMYK + spot colours named</span><span class="g">Print-ready PDF and SVG</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stack">
+        <div>
+          <div class="mockcap">Launch social kit · Instagram post 1:1 · same system</div>
+          <div class="pf-ig">
+            <div class="pf-ighead"><span class="pf-av"><svg viewBox="0 0 40 40" aria-hidden="true"><use href="#pf-star" width="40" height="40"/></svg></span><div><b>yourhouse</b><small>Placeholder handle</small></div></div>
+            <svg class="pf-svg" viewBox="0 0 400 400" role="img" aria-label="Instagram launch post concept">
+              <rect width="400" height="400" fill="#1C1410"/>
+              <rect x="312" y="0" width="88" height="400" fill="url(#pf-geo-gold)" opacity=".55"/>
+              <line x1="312" y1="0" x2="312" y2="400" stroke="#C8A24A" stroke-width=".8"/>
+              <text x="36" y="58" class="pf-m" font-size="10" fill="#C8A24A">LAUNCH · 01 / 06</text>
+              <text x="36" y="158" class="pf-s" font-size="46" fill="#F3EBDD">Before the</text>
+              <text x="36" y="208" class="pf-s" font-size="46" fill="#F3EBDD">first spray,</text>
+              <text x="36" y="258" class="pf-s" font-style="italic" font-size="46" fill="#C8A24A">a story.</text>
+              <use href="#pf-star" x="34" y="326" width="38" height="38" style="color:#C8A24A"/>
+              <text x="84" y="350" class="pf-w" font-size="12" fill="#F3EBDD">[YOUR HOUSE]</text>
+            </svg>
+            <div class="pf-igcap"><b>yourhouse</b> Post 1 of the launch kit. The line on the tile is a placeholder until your story is written.<span>SAME MARK, PATTERN BAND AND TYPE AS THE BOX</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="full">
+        <div class="mockcap">Brand pattern · swatch tile, where it is used, concept palette</div>
+        <div class="pf-board">
+          <div class="pf-bar"><b>Pattern and palette</b><span>Repeat tile · vector · concept</span></div>
+          <div class="pf-pat">
+            <div>
+              <svg class="pf-svg" viewBox="0 0 400 400" role="img" aria-label="Geometric pattern swatch tile concept">
+                <rect width="400" height="400" fill="#1C1410"/>
+                <rect width="400" height="400" fill="url(#pf-geo-gold)" opacity=".8"/>
+                <rect x="240" y="240" width="160" height="160" fill="#F3EBDD"/>
+                <rect x="240" y="240" width="160" height="160" fill="url(#pf-geo-ink)" opacity=".4"/>
+                <rect x="14" y="14" width="126" height="22" rx="11" fill="#1C1410" stroke="#C8A24A" stroke-width=".6"/>
+                <text x="77" y="29" text-anchor="middle" class="pf-m" font-size="8" fill="#C8A24A">TILE 40 × 40 MM</text>
+              </svg>
+            </div>
+            <div class="pf-patinfo">
+              <div class="krules"><span class="kk">Where the pattern comes from, and where it goes</span><ul>
+                <li>Built on the <b>same eight-point grid as the monogram</b>, so the mark and the pattern are one drawing</li>
+                <li>Used as a <b>band, a lining or a seal</b>, never edge to edge on the front</li>
+                <li>Line weight set to hold in <b>foil at label size</b></li>
+                <li>Gold on dark for the box, <b>ink on ivory</b> for stationery and tissue</li>
+                <li>The final geometry comes from <b>your story</b>, not from a stock motif</li>
+              </ul></div>
+              <div><span class="kk">Concept palette · the real one is named from your story</span><div class="sws"><div><i style="background:#1C1410"></i><b>Oud</b><small>#1C1410</small></div><div><i style="background:#F3EBDD"></i><b>Ivory</b><small>#F3EBDD</small></div><div><i style="background:#C8A24A"></i><b>Amber</b><small>#C8A24A</small></div><div><i style="background:#7A2E2A"></i><b>Rose</b><small>#7A2E2A</small></div><div><i style="background:#8A7F72"></i><b>Smoke</b><small>#8A7F72</small></div></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="full">
+        <div class="mockcap">Brand guidelines · two of about 30 pages · concept</div>
+        <div class="pf-spreads">
+          <div>
+            <div class="pf-spread">
+              <svg class="pf-svg" viewBox="0 0 640 400" role="img" aria-label="Guidelines spread: logo clear space and misuse">
+                <rect width="640" height="400" fill="#FBF8F2"/>
+                <line x1="320" y1="0" x2="320" y2="400" stroke="#E4DCCD" stroke-width="1"/>
+                <text x="32" y="40" class="pf-m" font-size="9" fill="#7A2E2A">02 · LOGO</text>
+                <text x="32" y="86" class="pf-s" font-size="27" fill="#1C1410">Clear space and</text>
+                <text x="32" y="116" class="pf-s" font-size="27" fill="#1C1410">minimum size</text>
+                <rect x="32" y="140" width="230" height="5" rx="2" fill="#D9D0C0"/><rect x="32" y="153" width="250" height="5" rx="2" fill="#D9D0C0"/><rect x="32" y="166" width="190" height="5" rx="2" fill="#D9D0C0"/>
+                <text x="32" y="216" class="pf-m" font-size="8" fill="#8A7F72">MINIMUM SIZE</text>
+                <use href="#pf-star" x="32" y="230" width="56" height="56" style="color:#1C1410"/>
+                <use href="#pf-star" x="112" y="246" width="32" height="32" style="color:#1C1410"/>
+                <use href="#pf-star" x="170" y="256" width="18" height="18" style="color:#1C1410"/>
+                <text x="60" y="306" text-anchor="middle" class="pf-m" font-size="7.5" fill="#8A7F72">BOX</text>
+                <text x="128" y="306" text-anchor="middle" class="pf-m" font-size="7.5" fill="#8A7F72">LABEL</text>
+                <text x="179" y="306" text-anchor="middle" class="pf-m" font-size="7.5" fill="#8A7F72">CAP</text>
+                <text x="32" y="372" class="pf-m" font-size="8" fill="#B9AE9F">08</text>
+                <rect x="352" y="40" width="256" height="190" fill="#1C1410"/>
+                <rect x="392" y="66" width="176" height="138" fill="none" stroke="#C8A24A" stroke-width=".8" stroke-dasharray="4 3"/>
+                <use href="#pf-star" x="456" y="88" width="48" height="48" style="color:#C8A24A"/>
+                <text x="480" y="166" text-anchor="middle" class="pf-w" font-size="15" fill="#F3EBDD">[YOUR HOUSE]</text>
+                <text x="372" y="139" text-anchor="middle" class="pf-m" font-size="9" fill="#C8A24A">x</text>
+                <text x="588" y="139" text-anchor="middle" class="pf-m" font-size="9" fill="#C8A24A">x</text>
+                <rect x="352" y="250" width="120" height="96" fill="#F3EBDD" stroke="#E4DCCD"/>
+                <g transform="translate(412 298) scale(1.7 .8)"><use href="#pf-star" x="-22" y="-22" width="44" height="44" style="color:#1C1410"/></g>
+                <line x1="362" y1="260" x2="462" y2="336" stroke="#E85445" stroke-width="1.5"/>
+                <rect x="488" y="250" width="120" height="96" fill="#F3EBDD" stroke="#E4DCCD"/>
+                <use href="#pf-star" x="526" y="276" width="44" height="44" style="color:#3D8BD9"/>
+                <line x1="498" y1="260" x2="598" y2="336" stroke="#E85445" stroke-width="1.5"/>
+                <text x="412" y="364" text-anchor="middle" class="pf-m" font-size="7.5" fill="#8A7F72">DO NOT STRETCH</text>
+                <text x="548" y="364" text-anchor="middle" class="pf-m" font-size="7.5" fill="#8A7F72">DO NOT RECOLOUR</text>
+                <text x="608" y="386" text-anchor="end" class="pf-m" font-size="8" fill="#B9AE9F">09</text>
+              </svg>
+            </div>
+            <div class="mockcap">Spread · logo rules, sizes for box, label and cap</div>
+          </div>
+          <div>
+            <div class="pf-spread">
+              <svg class="pf-svg" viewBox="0 0 640 400" role="img" aria-label="Guidelines spread: packaging dieline and finishes">
+                <rect width="640" height="400" fill="#FBF8F2"/>
+                <line x1="320" y1="0" x2="320" y2="400" stroke="#E4DCCD" stroke-width="1"/>
+                <text x="32" y="40" class="pf-m" font-size="9" fill="#7A2E2A">06 · PACKAGING</text>
+                <text x="32" y="86" class="pf-s" font-size="27" fill="#1C1410">Box, label</text>
+                <text x="32" y="116" class="pf-s" font-size="27" fill="#1C1410">and seal</text>
+                <g fill="none" stroke="#8A7F72" stroke-width=".9">
+                  <rect x="40" y="170" width="60" height="150" fill="#1C1410" stroke="#1C1410"/>
+                  <rect x="100" y="170" width="44" height="150" stroke-dasharray="4 3"/>
+                  <rect x="144" y="170" width="60" height="150" stroke-dasharray="4 3"/>
+                  <rect x="204" y="170" width="44" height="150" stroke-dasharray="4 3"/>
+                  <rect x="248" y="170" width="14" height="150"/>
+                  <rect x="40" y="140" width="60" height="30"/><rect x="144" y="146" width="60" height="24"/>
+                  <rect x="40" y="320" width="60" height="30"/><rect x="144" y="320" width="60" height="24"/>
+                </g>
+                <rect x="46" y="176" width="48" height="26" fill="url(#pf-geo-gold)" opacity=".7"/>
+                <use href="#pf-star" x="58" y="222" width="24" height="24" style="color:#C8A24A"/>
+                <text x="70" y="366" text-anchor="middle" class="pf-m" font-size="7" fill="#8A7F72">FRONT</text>
+                <text x="122" y="366" text-anchor="middle" class="pf-m" font-size="7" fill="#8A7F72">SIDE</text>
+                <text x="174" y="366" text-anchor="middle" class="pf-m" font-size="7" fill="#8A7F72">BACK</text>
+                <text x="226" y="366" text-anchor="middle" class="pf-m" font-size="7" fill="#8A7F72">SIDE</text>
+                <text x="32" y="386" class="pf-m" font-size="8" fill="#B9AE9F">22</text>
+                <text x="352" y="40" class="pf-m" font-size="8" fill="#8A7F72">FINISH NOTES FOR THE PRINTER</text>
+                <circle cx="364" cy="76" r="12" fill="#C8A24A"/><text x="388" y="73" class="pf-s" font-size="15" fill="#1C1410">Gold foil</text><text x="388" y="88" class="pf-m" font-size="7" fill="#8A7F72">MARK, FRAME, PATTERN BAND</text>
+                <circle cx="364" cy="122" r="12" fill="#1C1410"/><text x="388" y="119" class="pf-s" font-size="15" fill="#1C1410">Soft-touch dark board</text><text x="388" y="134" class="pf-m" font-size="7" fill="#8A7F72">OUTER BOX</text>
+                <circle cx="364" cy="168" r="12" fill="#F3EBDD" stroke="#D9D0C0"/><text x="388" y="165" class="pf-s" font-size="15" fill="#1C1410">Uncoated ivory</text><text x="388" y="180" class="pf-m" font-size="7" fill="#8A7F72">BOTTLE LABEL, INSERT CARD</text>
+                <line x1="352" y1="206" x2="608" y2="206" stroke="#E4DCCD"/>
+                <text x="352" y="232" class="pf-m" font-size="8" fill="#8A7F72">TYPE ON PACK</text>
+                <text x="352" y="304" class="pf-s" font-size="72" fill="#1C1410">Aa</text>
+                <text x="450" y="262" class="pf-s" font-size="14" fill="#1C1410">Display serif, Latin</text>
+                <text x="450" y="282" class="pf-s" font-size="14" fill="#1C1410">Arabic companion face</text>
+                <text x="450" y="300" class="pf-m" font-size="6.500" fill="#8A7F72">MATCHED FOR WEIGHT AND RHYTHM</text>
+                <rect x="352" y="330" width="256" height="5" rx="2" fill="#D9D0C0"/><rect x="352" y="343" width="210" height="5" rx="2" fill="#D9D0C0"/>
+                <text x="608" y="386" text-anchor="end" class="pf-m" font-size="8" fill="#B9AE9F">23</text>
+              </svg>
+            </div>
+            <div class="mockcap">Spread · packaging panels, finishes and type on pack</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="roi">
+      <div class="rrow h"><div>What changes</div><div>Pieces made apart</div><div>One system</div></div>
+      <div class="rrow"><div class="m">The brand story<small>What the house says about itself</small></div><div class="rv was">Added last</div><div class="rv now">Written first<span>EVERY PIECE IS DRAWN FROM IT</span></div></div>
+      <div class="rrow"><div class="m">Arabic and Latin<small>The two wordmarks together</small></div><div class="rv was">A translation</div><div class="rv now">A pair<span>DRAWN TOGETHER, CHECKED BY A NATIVE READER</span></div></div>
+      <div class="rrow"><div class="m">Heritage on the pack<small>How the Arabic roots show</small></div><div class="rv was">Decoration</div><div class="rv now">Structure<span>ONE GRID FOR MARK AND PATTERN</span></div></div>
+      <div class="rrow"><div class="m">Logo and packaging<small>Who designs which</small></div><div class="rv was">Two hands</div><div class="rv now">One hand<span>SAME CONCEPT, SAME FILE SET</span></div></div>
+      <div class="rrow"><div class="m">The mark at small size<small>Label, cap and profile picture</small></div><div class="rv was">Hoped for</div><div class="rv now">Tested<span>BOX, LABEL AND POST BEFORE SIGN-OFF</span></div></div>
+      <div class="rrow"><div class="m">The next fragrance<small>Adding a scent to the range</small></div><div class="rv was">New design</div><div class="rv now">Follow the guide<span>ABOUT 30 PAGES OF RULES</span></div></div>
+    </div>
+    <div class="roinote">
+      <div class="k">The maths against your own budget</div>
+      <p>You posted <b>US$1,000 to 2,500</b>. The recommended option is <b>$1,950</b>, inside that range, and it covers all six lines of your brief: <b>storytelling and concept, logo suite, the visual identity system, luxury packaging for your hero fragrance and comprehensive guidelines</b>. That is one designer and one system, where the usual route is a logo designer, a packaging designer and someone to write the guidelines afterwards. The launch social kit is added free.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">You get 01</div><b>A story you can tell in one line</b><p>The brand concept and story line, in words you can use on the box insert, the website and in every conversation with a stockist.</p></div>
+      <div><div class="k">You get 02</div><b>An identity that is one family</b><p>Logo suite, pattern, palette, type and packaging drawn from the same idea, so every surface is recognisably the same house.</p></div>
+      <div><div class="k">You get 03</div><b>Files a printer can use</b><p>Print-ready packaging artwork on your printer's dieline, vector logos in every format, and guidelines for whoever designs next.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · How the work runs</span>
+    <h2>Three milestones, about <span class="serif blue">five weeks</span>.</h2>
+    <p class="lede">Each milestone ends with something you can look at and approve. Nothing moves to the next stage until you have signed off the one before, so <strong>the story is fixed before the logo, and the logo before the box</strong>.</p>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Weeks 1 to 2 · concept, story and logo directions</h3>
+        <p>You send the brand name in Arabic and Latin, what you know about the house and its fragrances, and any brands you admire or want to avoid.</p>
+        <ul>
+          <li><b>Brand concept and story line</b>, written in plain words for your sign-off</li>
+          <li><b>Logo directions</b> shown on a box front, a bottle label and a square post, so you choose in context</li>
+          <li><b>Arabic wording agreed with you</b> before any lettering is drawn</li>
+          <li><b>First palette and type direction</b> tied to the story</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Weeks 3 to 4 · identity system and packaging</h3>
+        <p>The chosen direction is refined and built out into the full system, then applied to your hero fragrance.</p>
+        <ul>
+          <li><b>Final logo suite</b>: primary, Arabic and Latin lockup, monogram</li>
+          <li><b>Pattern</b> derived from Arabic geometry and calligraphic rhythm, with photography and layout direction</li>
+          <li><b>Packaging for one hero fragrance</b>: outer box dieline artwork, bottle label, cap and seal mark</li>
+          <li><b>Native-reader check</b> of all Arabic lettering before anything is called final</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>Week 5 · guidelines and final files</h3>
+        <p>Everything is documented and packaged so a printer, a web designer or a photographer can work from it without asking me.</p>
+        <ul>
+          <li><b>Comprehensive brand guidelines</b>, about 30 pages</li>
+          <li><b>Print-ready packaging files</b> with foil and emboss on separate layers</li>
+          <li><b>Logo files</b> in vector and screen formats, dark and light versions</li>
+          <li><b>6-post launch social kit</b>, included free on the recommended option</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>STORY · SYSTEM · PACK · GUIDE</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Why this is an easy yes</span>
+    <h2>Low risk by <span class="serif blue">design</span>, not by promise.</h2>
+    <div class="yes">
+      <div><div class="k">The value maths</div><b>Your whole brief, inside your range</b><p>$1,950 sits inside the US$1,000 to 2,500 you posted and covers every deliverable you listed. One brief, one designer, one set of files, with no handover between a logo person and a packaging person.</p></div>
+      <div><div class="k">What you keep</div><b>Every file, in your name</b><p>The story document, vector logos, pattern tile, packaging artwork and guidelines are yours as each milestone is released. Source files included, so any designer or printer can pick them up.</p></div>
+      <div><div class="k">The stop rule</div><b>Milestone one is the proof</b><p>The first $650 buys the concept, the story line and the logo directions. If the direction is not right for your house, you stop there and keep everything delivered. The packaging stage only starts once you have approved the mark.</p></div>
+      <div><div class="k">Real proof, stated plainly</div><b>System work you can check</b><p>I have not designed for a perfume house before, and I will not pretend otherwise. What you can check: a linen fashion collection sample built from one concept (denvernocode.com/p/the-long-afternoon.html), a kids apparel character system, and 47 projects on behance.net/emeraldjnr. This page runs on my own brand system.</p></div>
+      <div class="wide"><div class="k">Included free on the recommended option</div><b>A 6-post launch social kit</b><p>Six Instagram posts designed in the new identity, ready for launch week: the story, the hero fragrance, the box, the mark and two more agreed with you. Delivered as editable files with the final milestone, at no extra cost.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Investment</span>
+    <h2>Three ways to build it. <span class="serif coral">Most people pick the middle.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Option 01 · Basic</div>
+        <h3>Mark and story</h3>
+        <div class="who">The concept, the logo suite and a mini guide. No packaging.</div>
+        <div class="amt">$950</div>
+        <div class="cur">USD · fixed price</div>
+        <ul>
+          <li>Brand concept and story line</li>
+          <li>Logo suite: primary, Arabic and Latin lockup, monogram</li>
+          <li>Colour palette</li>
+          <li>Type selection</li>
+          <li>6-page mini brand guide</li>
+          <li class="no">Pattern, photography and layout direction</li>
+          <li class="no">Luxury packaging design</li>
+          <li class="no">Comprehensive guidelines, about 30 pages</li>
+          <li class="no">Launch social kit</li>
+        </ul>
+        <a class="btn" href="#next">Choose Mark and story</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Option 02 · Recommended</div>
+        <h3>The complete identity</h3>
+        <div class="who">Everything in your brief, for one hero fragrance, plus the launch kit.</div>
+        <div class="amt">$1,950</div>
+        <div class="cur">USD · fixed price · 3 milestones</div>
+        <ul>
+          <li>Everything in Mark and story</li>
+          <li>Full visual identity system: pattern derived from Arabic geometry and calligraphic rhythm</li>
+          <li>Photography and layout direction</li>
+          <li>Luxury packaging for one hero fragrance: outer box dieline artwork, bottle label, cap and seal mark</li>
+          <li>Comprehensive brand guidelines, about 30 pages</li>
+          <li>Arabic lettering checked by a native reader</li>
+          <li>6-post launch social kit (free)</li>
+          <li>All source and print-ready files</li>
+        </ul>
+        <a class="btn" href="#next">Choose the complete identity</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Option 03 · Premium</div>
+        <h3>The house launch</h3>
+        <div class="who">The complete identity, extended to a range, a gift set and a launch page.</div>
+        <div class="amt">$3,700</div>
+        <div class="cur">USD · fixed price</div>
+        <ul>
+          <li>Everything in the complete identity</li>
+          <li>Packaging extended to a 3-fragrance range</li>
+          <li>Gift set box design</li>
+          <li>Launch landing page design</li>
+          <li>Social kit grows to 12 posts plus 6 Stories</li>
+        </ul>
+        <a class="btn" href="#next">Choose the house launch</a>
+      </div>
+    </div>
+    <p class="note">Packaging is delivered as <b>print-ready artwork on your printer's dieline</b>. Printing and manufacturing are done by your supplier, not by me. <b>The recommended option is released in three equal parts</b>, each one after you have seen the work:</p>
+    <div class="ms">
+      <div><div class="k">MILESTONE 1 · $650</div><b>Concept, story and logo directions</b><p>Brand concept and story line signed off, logo directions shown on box, label and post.</p></div>
+      <div><div class="k">MILESTONE 2 · $650</div><b>Identity system and packaging</b><p>Final logo suite, pattern, photography and layout direction, hero fragrance box, label and seal.</p></div>
+      <div><div class="k">MILESTONE 3 · $650</div><b>Guidelines and final files</b><p>Guidelines of about 30 pages, print-ready packaging files, all logo formats, the 6-post launch kit.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Next step</span>
+    <h2>Send me the name, <span class="serif" style="color:var(--yellow)">in both scripts</span>.</h2>
+    <p>Reply on Behance with the option you want and the brand name in Arabic and Latin. Add a few lines on where the house comes from and the fragrance you want to launch first. <b>The concept, the story line and the logo directions</b> come back within the first two weeks, before anything else is released.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/591789/Complete-Brand-Identity-for-a-Niche-Perfume-Brand-With-Arabic-Roots" target="_blank" rel="noopener">Reply on Behance</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Valid 14 days · All amounts in USD · Updated 23 December 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>

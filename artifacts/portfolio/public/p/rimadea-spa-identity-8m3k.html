@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Rimadea · Propuesta de identidad de marca y logotipo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask>div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+
+  /* END RESULT MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .samples .full{grid-column:1 / -1;}
+  .stack{display:flex;flex-direction:column;gap:26px;min-width:0;}
+  .stack>div{min-width:0;}
+  /* concept brand tokens: one markup, two kits */
+  .bA{--b-bg:#2B1B14;--b-paper:#F4EBDD;--b-acc:#E2672B;--b-soft:#7A5A44;--b-line:#E3D6C3;--b-font:'Inter',sans-serif;--b-w:900;--b-ls:-.045em;}
+  .bB{--b-bg:#23392F;--b-paper:#E7EBE2;--b-acc:#E9B9A5;--b-soft:#6F8A7B;--b-line:#CFD8CC;--b-font:'Instrument Serif',Georgia,serif;--b-w:400;--b-ls:-.01em;}
+  .bh{font-family:var(--b-font);font-weight:var(--b-w);letter-spacing:var(--b-ls);line-height:.98;}
+  .lg{font-family:var(--b-font);font-weight:var(--b-w);letter-spacing:var(--b-ls);display:inline-flex;align-items:baseline;gap:.08em;}
+  .lg i{display:inline-block;width:.32em;height:.32em;border-radius:50%;background:var(--b-acc);}
+  /* brand kit board */
+  .kit{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .kbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .kbar b{font-size:14px;font-weight:800;}
+  .kbar span{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .kgrid{display:grid;grid-template-columns:1fr 1fr;}
+  .kgrid>div{padding:18px;border-bottom:1px solid #ECEAE5;min-width:0;}
+  .kgrid>div:nth-child(odd){border-right:1px solid #ECEAE5;}
+  .kk{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:10px;display:block;}
+  .klogo .lockups{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+  .klogo .lockups div{border-radius:12px;height:74px;display:flex;align-items:center;justify-content:center;font-size:24px;}
+  .klogo .lockups .d{background:var(--b-bg);color:var(--b-paper);}
+  .klogo .lockups .l{background:var(--b-paper);color:var(--b-bg);}
+  .klogo small{display:block;font-size:11.5px;color:var(--muted);margin-top:8px;line-height:1.4;}
+  .ktype .aa{font-size:54px;color:var(--b-bg);}
+  .ktype .tl{font-size:12px;color:var(--ink-soft);margin-top:6px;line-height:1.35;}
+  .ktype .tl b{color:var(--ink);font-weight:700;}
+  .scale{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px;}
+  .scale span{font-family:'JetBrains Mono',monospace;font-size:9.5px;background:var(--card);border-radius:999px;padding:2px 8px;color:var(--ink-soft);}
+  .sws{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;}
+  .sws div{min-width:0;}
+  .sws i{display:block;height:44px;border-radius:9px;border:1px solid rgba(10,10,10,.08);}
+  .sws b{display:block;font-size:10.5px;font-weight:700;margin-top:5px;line-height:1.2;}
+  .sws small{display:block;font-family:'JetBrains Mono',monospace;font-size:8.5px;color:var(--muted);overflow-wrap:anywhere;}
+  .krules ul{list-style:none;}
+  .krules li{position:relative;padding-left:16px;font-size:12px;color:var(--ink-soft);line-height:1.4;margin-bottom:6px;}
+  .krules li:before{content:"";position:absolute;left:0;top:7px;width:7px;height:1.5px;background:var(--b-acc);}
+  .krules li b{color:var(--ink);}
+  /* email */
+  .mail{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .mhead{display:grid;grid-template-columns:30px 1fr auto;gap:10px;align-items:center;padding:11px 14px;border-bottom:1px solid #ECEAE5;}
+  .mhead .av{width:30px;height:30px;border-radius:50%;background:var(--b-bg);color:var(--b-paper);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:13px;}
+  .mhead b{display:block;font-size:13px;font-weight:800;line-height:1.2;}
+  .mhead small{display:block;font-size:11.5px;color:var(--muted);line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .mhead div{min-width:0;}
+  .mhead em{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted);}
+  .em{container-type:inline-size;}
+  .em .in{aspect-ratio:600/260;background:var(--b-paper);display:grid;grid-template-columns:1.35fr 1fr;align-items:center;padding:0 6cqw;gap:3cqw;position:relative;overflow:hidden;}
+  .em small{font-family:'JetBrains Mono',monospace;font-size:2cqw;letter-spacing:.12em;color:var(--b-soft);display:block;margin-bottom:2cqw;}
+  .em .bh{font-size:6.6cqw;color:var(--b-bg);}
+  .em .c{display:inline-block;margin-top:3.2cqw;background:var(--b-acc);color:var(--b-bg);font-weight:800;font-size:2.3cqw;border-radius:99px;padding:1.4cqw 3.4cqw;}
+  .em .vis{position:relative;height:100%;display:flex;align-items:center;justify-content:center;}
+  .em .vis .disc{position:absolute;width:34cqw;height:34cqw;border-radius:50%;background:var(--b-acc);opacity:.9;right:-9cqw;top:50%;transform:translateY(-50%);}
+  .bag{position:relative;width:15cqw;height:21cqw;background:var(--b-bg);border-radius:1.6cqw 1.6cqw 2.2cqw 2.2cqw;display:flex;align-items:center;justify-content:center;box-shadow:0 2cqw 4cqw rgba(0,0,0,.18);}
+  .bag:before{content:"";position:absolute;top:2cqw;left:2cqw;right:2cqw;height:1px;background:rgba(255,255,255,.25);}
+  .bag span{background:var(--b-paper);color:var(--b-bg);font-family:'JetBrains Mono',monospace;font-size:1.6cqw;font-weight:700;letter-spacing:.1em;padding:.8cqw 1.4cqw;border-radius:.6cqw;}
+  /* square post + story */
+  .duo{display:grid;grid-template-columns:1.78fr 1fr;gap:12px;align-items:start;}
+  .post{container-type:inline-size;min-width:0;}
+  .post .in{aspect-ratio:1;background:var(--b-acc);color:var(--b-bg);border-radius:16px;padding:8cqw;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative;}
+  .post small{font-family:'JetBrains Mono',monospace;font-size:4cqw;letter-spacing:.1em;}
+  .post .bh{font-size:12.5cqw;position:relative;z-index:1;}
+  .post .ft{display:flex;justify-content:space-between;align-items:center;}
+  .post .ft .lg{font-size:7cqw;}
+  .post .ft .lg i{background:var(--b-paper);}
+  .post .dots{display:flex;gap:1.6cqw;}
+  .post .dots i{width:2.4cqw;height:2.4cqw;border-radius:50%;background:var(--b-bg);opacity:.3;}
+  .post .dots i.on{opacity:1;}
+  .post .ring{position:absolute;width:62cqw;height:62cqw;border-radius:50%;border:5cqw solid var(--b-paper);opacity:.35;right:-24cqw;top:-22cqw;}
+  .story{container-type:inline-size;min-width:0;}
+  .story .in{aspect-ratio:9/16;background:var(--b-bg);color:var(--b-paper);border-radius:16px;padding:7cqw;display:flex;flex-direction:column;overflow:hidden;position:relative;}
+  .story .pr{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;}
+  .story .pr i{height:1.4cqw;border-radius:9px;background:rgba(255,255,255,.3);}
+  .story .pr i.on{background:var(--b-paper);}
+  .story .who{display:flex;align-items:center;gap:3cqw;margin-top:5cqw;font-size:7.5cqw;}
+  .story .who small{font-family:'Inter',sans-serif;font-weight:400;font-size:5.4cqw;opacity:.65;letter-spacing:0;}
+  .story .cup{margin:auto auto 0;width:44cqw;height:36cqw;background:var(--b-paper);border-radius:0 0 18cqw 18cqw;position:relative;}
+  .story .cup:after{content:"";position:absolute;right:-12cqw;top:6cqw;width:12cqw;height:16cqw;border:3.4cqw solid var(--b-paper);border-left:0;border-radius:0 9cqw 9cqw 0;}
+  .story .cup:before{content:"";position:absolute;left:8cqw;right:8cqw;top:-10cqw;height:6cqw;border-radius:99px;background:var(--b-acc);opacity:.55;}
+  .story .cap{margin-top:9cqw;font-size:11cqw;text-align:center;}
+  .story .cap mark{-webkit-box-decoration-break:clone;box-decoration-break:clone;background:var(--b-acc);color:var(--b-bg);padding:0 1.6cqw;border-radius:2cqw;}
+  .story .sc{margin:6cqw auto 2cqw;background:var(--b-paper);color:var(--b-bg);font-weight:800;font-size:5.6cqw;border-radius:99px;padding:2.6cqw 7cqw;white-space:nowrap;}
+  .cut{margin-top:12px;background:#151312;border-radius:14px;padding:10px 12px 12px;font-family:'JetBrains Mono',monospace;font-size:10px;color:#A39D95;}
+  .cut .row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;}
+  .cut .trk{display:flex;gap:3px;margin-top:8px;height:22px;}
+  .cut .trk i{border-radius:4px;}
+  .cut .trk.t2{height:12px;margin-top:4px;}
+  /* website section */
+  .web{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .wbar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;}
+  .wbar i{width:9px;height:9px;border-radius:50%;background:#DAD7D0;flex:none;}
+  .wbar span{margin-left:10px;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);background:#fff;border:1px solid #ECEAE5;border-radius:99px;padding:2px 12px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-width:0;}
+  .wpage{container-type:inline-size;background:var(--b-paper);}
+  .wp{padding:0 5cqw 5cqw;}
+  .wnav{display:flex;align-items:center;justify-content:space-between;padding:3.6cqw 0;gap:3cqw;}
+  .wnav .lg{font-size:4cqw;color:var(--b-bg);}
+  .wnav .lk{display:flex;gap:3.4cqw;font-size:1.9cqw;color:var(--b-bg);font-weight:600;}
+  .wnav .ob{background:var(--b-bg);color:var(--b-paper);font-size:1.9cqw;font-weight:700;border-radius:99px;padding:1.2cqw 3cqw;}
+  .whero{display:grid;grid-template-columns:1.2fr 1fr;gap:4cqw;align-items:center;padding:3cqw 0 4cqw;}
+  .whero small{font-family:'JetBrains Mono',monospace;font-size:1.7cqw;letter-spacing:.14em;color:var(--b-soft);}
+  .whero .bh{font-size:6.8cqw;color:var(--b-bg);margin-top:1.6cqw;}
+  .whero p{font-size:2.1cqw;color:var(--b-soft);margin-top:2.2cqw;line-height:1.5;max-width:40ch;}
+  .whero .bt{display:flex;gap:1.6cqw;margin-top:3cqw;flex-wrap:wrap;}
+  .whero .bt span{font-size:1.9cqw;font-weight:700;border-radius:99px;padding:1.3cqw 3cqw;border:1.5px solid var(--b-bg);color:var(--b-bg);white-space:nowrap;}
+  .whero .bt span.p{background:var(--b-acc);border-color:var(--b-acc);}
+  .whero .vis{position:relative;height:34cqw;border-radius:2.4cqw;background:var(--b-bg);overflow:hidden;display:flex;align-items:center;justify-content:center;}
+  .whero .vis .disc{position:absolute;width:30cqw;height:30cqw;border-radius:50%;background:var(--b-acc);left:50%;top:50%;transform:translate(-50%,-50%);opacity:.95;}
+  .whero .vis .bag{z-index:1;width:14cqw;height:20cqw;background:var(--b-paper);}
+  .whero .vis .bag span{background:var(--b-bg);color:var(--b-paper);}
+  .wfeat{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;}
+  .wfeat div{background:#fff;border:1px solid var(--b-line);border-radius:1.8cqw;padding:2.2cqw 2.4cqw;}
+  .wfeat b{display:block;font-size:2.1cqw;font-weight:800;color:var(--b-bg);}
+  .wfeat span{display:block;font-size:1.7cqw;color:var(--b-soft);margin-top:.6cqw;line-height:1.35;}
+  .spec{display:flex;flex-wrap:wrap;gap:6px;padding:10px 14px;border-top:1px solid #ECEAE5;}
+  .spec span{font-family:'JetBrains Mono',monospace;font-size:9.5px;padding:2px 8px;border-radius:999px;background:#E6E6FF;color:var(--blue);}
+  .spec span.g{background:#E3F2E7;color:#2C7540;}
+  @container (max-width:520px){
+    .whero{grid-template-columns:1fr;}
+    .whero .bh{font-size:10cqw;}
+    .whero small{font-size:2.8cqw;}
+    .whero p{font-size:3.6cqw;}
+    .whero .bt span,.wnav .ob{font-size:3.2cqw;padding:2cqw 4.4cqw;}
+    .whero .vis{height:46cqw;}
+    .wnav .lk{display:none;}
+    .wnav .lg{font-size:6.4cqw;}
+    .wfeat{grid-template-columns:1fr;}
+    .wfeat b{font-size:3.6cqw;}
+    .wfeat span{font-size:3cqw;}
+    .wfeat div{padding:3cqw 3.6cqw;border-radius:2.6cqw;}
+  }
+  /* second brand row */
+  .trio{display:grid;grid-template-columns:2.31fr 1fr .5625fr;gap:14px;align-items:start;}
+  .trio>div{min-width:0;}
+  .trio .em .in{border-radius:16px;}
+  .kitnote{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;}
+  .kitnote span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 10px;border-radius:999px;background:#fff;border:1px solid rgba(10,10,10,.1);color:var(--ink-soft);}
+  .kitnote span b{color:var(--ink);font-weight:700;}
+  /* ClickUp board */
+  .cu{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .cubar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .cubar b{font-size:14px;font-weight:800;}
+  .cubar .vw{display:flex;gap:6px;}
+  .cubar .vw span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 9px;border-radius:7px;color:var(--muted);border:1px solid #ECEAE5;}
+  .cubar .vw span.on{background:#7B68EE;color:#fff;border-color:#7B68EE;}
+  .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:14px;background:#F6F5F2;}
+  .col{min-width:0;}
+  .col .ch{display:flex;align-items:center;gap:7px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:9px;}
+  .col .ch i{width:9px;height:9px;border-radius:3px;flex:none;}
+  .col .ch em{font-style:normal;margin-left:auto;color:var(--muted);}
+  .tk{background:#fff;border:1px solid #E6E3DC;border-radius:10px;padding:10px 11px;margin-bottom:8px;}
+  .tk .bt{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:700;letter-spacing:.05em;padding:1px 7px;border-radius:999px;}
+  .bt.a{background:#FBE3D6;color:#9A3F10;}
+  .bt.b{background:#DDE6DA;color:#23392F;}
+  .bt.c{background:#E6E6FF;color:var(--blue);}
+  .tk b{display:block;font-size:12.5px;font-weight:700;line-height:1.3;margin-top:6px;}
+  .tk .mt{display:flex;justify-content:space-between;align-items:center;gap:6px;margin-top:8px;font-family:'JetBrains Mono',monospace;font-size:9.5px;color:var(--muted);}
+  .tk .mt .u{width:18px;height:18px;border-radius:50%;background:var(--ink);color:var(--cream);font-family:'Inter',sans-serif;font-weight:900;font-size:9px;display:flex;align-items:center;justify-content:center;flex:none;}
+  .tk .mt .u span{color:var(--yellow);}
+  .tk .cm{margin-top:7px;font-size:11px;color:var(--ink-soft);background:#FAF9F6;border-radius:6px;padding:5px 7px;line-height:1.35;}
+
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;line-height:1.15;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide b{color:var(--cream);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .note{margin-top:28px;font-size:15px;color:var(--muted);max-width:820px;}
+  .note b{color:var(--ink);font-weight:600;}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .close .cta{margin-top:40px;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .ask{grid-template-columns:1fr 1fr;}
+    .pains,.get,.yes,.tiers,.ms{grid-template-columns:1fr;}
+    .yes .wide{grid-column:auto;}
+    .tier.feat{transform:none;}
+    .tier .who{min-height:0;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+    .cols{grid-template-columns:1fr 1fr;}
+  }
+  @media(max-width:700px){
+    .trio{grid-template-columns:1.78fr 1fr;}
+    .trio>div:first-child{grid-column:1 / -1;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.ask>div{padding:26px;}
+    .tier{padding:28px 26px;}
+    .roinote{padding:28px;}
+    .topbar .pill.client{white-space:normal;text-align:center;}
+    .ask{grid-template-columns:1fr;}
+    .kgrid{grid-template-columns:1fr;}
+    .kgrid>div:nth-child(odd){border-right:0;}
+    .cols{gap:8px;padding:10px;}
+    .tk{padding:9px;}
+    .duo{gap:10px;}
+    .f2{display:none;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .tiers{grid-template-columns:repeat(3,1fr)!important;}
+    .pains,.yes{grid-template-columns:repeat(2,1fr)!important;}
+    .ms,.get{grid-template-columns:repeat(3,1fr)!important;}
+    .ask,.cols{grid-template-columns:repeat(4,1fr)!important;}
+    .samples{grid-template-columns:1.1fr 1fr!important;}
+    .trio{grid-template-columns:2.31fr 1fr .5625fr!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .tier.feat{transform:none;}
+    section{padding:34px 0;break-inside:avoid;}
+    .tier,.find,.roinote,.kit,.mail,.web,.cu,.get>div,.yes>div,.ask>div,.ms>div{break-inside:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+
+  /* RIMADEA MOCKUPS (rm-) */
+  .close .pill{white-space:normal;text-align:center;}
+  .rm-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .rm-grid>div{min-width:0;}
+  .rm-full{grid-column:1 / -1;}
+  .rm-tile{border-radius:22px;overflow:hidden;border:1px solid rgba(10,10,10,.1);}
+  .rm-tile svg.rm-scene{display:block;width:100%;height:auto;}
+  .rm-defs{position:absolute;width:0;height:0;overflow:hidden;}
+  .rm-wm{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;letter-spacing:.26em;margin-right:-.26em;text-transform:uppercase;line-height:1;display:block;white-space:nowrap;}
+  .rm-ds{font-family:'Jost','Inter',sans-serif;font-weight:400;letter-spacing:.42em;margin-right:-.42em;text-transform:uppercase;line-height:1;display:block;white-space:nowrap;}
+  .rm-sheet{display:grid;grid-template-columns:1.45fr 1fr;background:#FAF7F0;}
+  .rm-pan{container-type:inline-size;min-width:0;position:relative;}
+  .rm-pan + .rm-pan{border-left:1px solid #DCCDB8;}
+  .rm-pan .rm-tag{position:absolute;left:16px;top:14px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#7B7770;}
+  .rm-pan .rm-in{display:flex;align-items:center;justify-content:center;padding:8cqw 5cqw;}
+  .rm-h .rm-in{aspect-ratio:16/9;}
+  .rm-s .rm-in{height:100%;}
+  .rm-lock-h{display:flex;align-items:center;gap:4.2cqw;color:#30483F;}
+  .rm-lock-h svg{width:13.5cqw;height:16.2cqw;color:#B89A67;flex:none;}
+  .rm-lock-h .rm-rule{width:1px;height:13cqw;background:#B89A67;flex:none;}
+  .rm-lock-h .rm-wm{font-size:7.4cqw;}
+  .rm-lock-h .rm-ds{font-size:1.7cqw;margin-top:2cqw;opacity:.78;}
+  .rm-lock-s{display:flex;flex-direction:column;align-items:center;text-align:center;color:#30483F;}
+  .rm-lock-s svg{width:21cqw;height:25.2cqw;color:#B89A67;}
+  .rm-lock-s .rm-wm{font-size:9.4cqw;margin-top:5cqw;}
+  .rm-lock-s .rm-ds{font-size:2.3cqw;margin-top:2.8cqw;opacity:.78;}
+  .rm-mono{container-type:inline-size;background:#30483F;}
+  .rm-mono .rm-in{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;}
+  .rm-mono svg{width:25cqw;height:30cqw;color:#B89A67;}
+  .rm-vers{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px;}
+  .rm-ver{container-type:inline-size;min-width:0;}
+  .rm-ver .rm-in{aspect-ratio:1;border-radius:14px;border:1px solid rgba(10,10,10,.1);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7cqw;overflow:hidden;}
+  .rm-ver svg{width:28cqw;height:33.6cqw;}
+  .rm-ver .rm-wm{font-size:10.5cqw;}
+  .rm-ver small{display:block;margin-top:7px;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:center;}
+  .rm-cards{background:#DCCDB8;padding:clamp(18px,4vw,46px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,3vw,38px);align-items:center;}
+  .rm-card{container-type:inline-size;min-width:0;}
+  .rm-card .rm-in{aspect-ratio:9/5;border-radius:2.2cqw;box-shadow:0 3cqw 6cqw rgba(48,72,63,.28);position:relative;overflow:hidden;}
+  .rm-front .rm-in{background:#30483F;display:flex;flex-direction:column;align-items:center;justify-content:center;}
+  .rm-front svg{width:12cqw;height:14.4cqw;}
+  .rm-front .rm-wm{font-size:6.2cqw;margin-top:3.6cqw;}
+  .rm-foil{background:linear-gradient(115deg,#8E7443 0%,#B89A67 28%,#F0E3C2 48%,#B89A67 64%,#8A6F40 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;}
+  .rm-back .rm-in{background:#FAF7F0;color:#30483F;padding:7cqw 8cqw;display:flex;flex-direction:column;justify-content:space-between;}
+  .rm-back svg{width:7cqw;height:8.4cqw;color:#B89A67;}
+  .rm-back .rm-nm{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:5.6cqw;line-height:1.1;}
+  .rm-back .rm-rl{font-family:'Jost','Inter',sans-serif;font-size:1.9cqw;letter-spacing:.3em;text-transform:uppercase;margin-top:1.4cqw;opacity:.75;}
+  .rm-back .rm-ct{font-family:'Jost','Inter',sans-serif;font-size:2.3cqw;line-height:1.6;border-top:1px solid #B89A67;padding-top:2.4cqw;display:flex;justify-content:space-between;gap:3cqw;flex-wrap:wrap;}
+  .rm-ig{background:#fff;padding:22px;}
+  .rm-ighead{display:flex;align-items:center;gap:16px;}
+  .rm-ighead b{display:block;font-size:16px;font-weight:800;line-height:1.2;}
+  .rm-ighead span{display:block;font-size:13px;color:var(--muted);margin-top:3px;line-height:1.35;}
+  .rm-av{border-radius:50%;background:#30483F;color:#B89A67;display:flex;align-items:center;justify-content:center;flex:none;}
+  .rm-av svg{width:42%;aspect-ratio:100/120;height:auto;}
+  .rm-av.rm-ring{box-shadow:0 0 0 3px #fff,0 0 0 5px #B89A67;}
+  .rm-sizes{display:flex;align-items:flex-end;gap:24px;margin-top:24px;padding-top:20px;border-top:1px solid #ECEAE5;flex-wrap:wrap;}
+  .rm-sizes>div{display:flex;flex-direction:column;align-items:center;gap:8px;}
+  .rm-sizes small{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.08em;color:var(--muted);}
+  .rm-sws{grid-template-columns:repeat(5,1fr);}
+  .rm-sws small{font-size:8.5px;line-height:1.45;}
+  .rm-clear{border:1px dashed #B89A67;border-radius:8px;padding:20px 16px;background:#FAF7F0;color:#30483F;display:flex;align-items:center;justify-content:center;position:relative;}
+  .rm-clear .rm-wm{font-size:20px;}
+  .rm-clear i{position:absolute;font-style:normal;font-family:'JetBrains Mono',monospace;font-size:9px;color:#8E7443;}
+  .rm-clear i.t{top:4px;left:50%;transform:translateX(-50%);}
+  .rm-clear i.l{left:5px;top:50%;transform:translateY(-50%);}
+  .rm-kspan{grid-column:1 / -1;}
+  @media(max-width:980px){
+    .rm-grid{grid-template-columns:1fr;}
+  }
+  @media(max-width:600px){
+    .rm-sheet{grid-template-columns:1fr;}
+    .rm-pan + .rm-pan{border-left:0;border-top:1px solid #DCCDB8;}
+    .rm-s .rm-in{aspect-ratio:4/3;height:auto;}
+    .rm-vers{grid-template-columns:repeat(2,1fr);}
+    .rm-cards{grid-template-columns:1fr;}
+    .rm-sws{grid-template-columns:repeat(2,1fr);gap:10px;}
+    .rm-ig{padding:18px;}
+    .rm-sizes{gap:18px;}
+  }
+  @media print{
+    .rm-grid{grid-template-columns:1.15fr 1fr!important;}
+    .rm-sheet{grid-template-columns:1.45fr 1fr!important;}
+    .rm-vers{grid-template-columns:repeat(4,1fr)!important;}
+    .rm-cards{grid-template-columns:1fr 1fr!important;}
+    .rm-tile,.rm-vers,.rm-grid>div{break-inside:avoid;}
+    .close .pill{display:none!important;}
+  }
+</style>
+</head>
+<body>
+<svg class="rm-defs" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="rm-mono" viewBox="0 0 100 120">
+      <path d="M8 116V50a42 42 0 0 1 84 0v66z" fill="none" stroke="currentColor" stroke-width="2.4"/>
+      <text x="50" y="87" text-anchor="middle" font-family="'Cormorant Garamond',Georgia,serif" font-size="70" font-weight="500" fill="currentColor">R</text>
+    </symbol>
+    <linearGradient id="rm-foilg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8E7443"/><stop offset=".3" stop-color="#B89A67"/><stop offset=".5" stop-color="#F0E3C2"/><stop offset=".66" stop-color="#B89A67"/><stop offset="1" stop-color="#8A6F40"/>
+    </linearGradient>
+    <pattern id="rm-stitch" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(58)">
+      <rect width="3" height="3" fill="#B89A67"/><rect width="1" height="3" fill="#8E7443"/>
+    </pattern>
+    <pattern id="rm-pique" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#FAF7F0" opacity=".1"/><circle cx="4.5" cy="4.5" r="1" fill="#000" opacity=".12"/>
+    </pattern>
+    <clipPath id="rm-zoomclip"><circle cx="135" cy="275" r="104"/></clipPath>
+  </defs>
+</svg>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Disponible para empezar esta semana</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Propuesta para Rimadea · Identidad de marca y logotipo</span>
+    <h1>La paleta ya está.<br>Falta la firma.<br>Dale a Rimadea un <span class="serif blue">logotipo sereno</span>,<br>que <span class="serif coral">aguante hilo y foil</span>.</h1>
+    <p class="subhead">Hola, Stewart. Rimadea ya tiene nombre, una paleta aprobada y una personalidad clara: <strong>lujo natural, serenidad, confianza y respaldo médico</strong>. Lo que falta es el logotipo que lo diga sin gritar. Mi propuesta: un <strong>logotipo tipográfico con monograma propio</strong>, dibujado desde el primer boceto para sus cuatro usos más exigentes: <strong>fachada, bordado de uniformes, foil en tarjetas y avatar de Instagram</strong>. Todo con tus cinco colores Organic Luxury, sin cambiar un solo HEX.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">Ver los mockups</a>
+      <a class="pill ghost" href="#invest">Ver las tres opciones</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">5</div><div class="l">colores de tu paleta Organic Luxury, usados tal como los aprobaste</div></div>
+    <div class="stat"><div class="n">4</div><div class="l">versiones del logotipo: a color, una tinta, positivo y negativo</div></div>
+    <div class="stat"><div class="n">4</div><div class="l">pruebas de uso real: fachada, bordado, foil y avatar de Instagram</div></div>
+    <div class="stat"><div class="n">2</div><div class="l">hitos: apruebas la dirección antes de que se produzcan los archivos finales</div></div>
+  </div>
+
+  <div class="ask">
+    <div><div class="k">Pediste · Logotipo tipográfico</div><b>Horizontal y apilado</b><p>Un logotipo principal de letras, con una versión horizontal y otra apilada que conservan las mismas proporciones.</p></div>
+    <div><div class="k">Pediste · Monograma</div><b>Un símbolo que vive solo</b><p>Monograma independiente para avatar, bordado y sello, en color, una tinta, positivo y negativo.</p></div>
+    <div><div class="k">Pediste · Archivos y mini guía</div><b>Vectores, PNG y reglas</b><p>Guía con HEX, RGB, CMYK y Pantone, tipografías, área de respeto y tamaño mínimo.</p></div>
+    <div class="straight"><div class="k">La parte honesta</div><b>SVG y PDF, no .AI nativo</b><p>Entrego los vectores en SVG y PDF. Los dos se abren y se editan en Illustrator. Si tu imprenta pide un .AI, el PDF es editable en Illustrator y cumple esa función.</p></div>
+  </div>
+
+  <div class="divider"><span>FACHADA · BORDADO · FOIL · AVATAR · PAPELERÍA</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Tu problema</span>
+    <h2>Un logotipo, <span class="serif coral">cuatro pruebas</span> difíciles.</h2>
+    <div class="quote">
+      <p>"El logotipo debe funcionar en fachada, bordado de uniformes, foil en tarjetas y en el avatar de Instagram."</p>
+      <span>Tu publicación en Behance</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Dolor 01</div>
+        <h3>Abrir con una imagen genérica</h3>
+        <p>Rimadea abre en Toluca como centro "premium no quirúrgico". Si el logotipo se parece al de cualquier estética, la gente decide que es una más antes de conocer los tratamientos.</p>
+        <div class="cost">Costo hoy: <b>el precio premium se pierde antes de la primera visita</b>.</div>
+      </div>
+      <div class="find">
+        <div class="k">Dolor 02</div>
+        <h3>Un logotipo que falla en hilo o en foil</h3>
+        <p>Los trazos muy finos se empastan en el bordado y se rompen en el foil. Si eso se descubre con los uniformes y las tarjetas ya producidos, hay que rediseñar y volver a producir.</p>
+        <div class="cost">Costo hoy: <b>rehacer el logotipo después de imprimir</b>, con la apertura encima.</div>
+      </div>
+      <div class="find">
+        <div class="k">Dolor 03</div>
+        <h3>Demasiado clínica o demasiado salón</h3>
+        <p>Tu brief pide "lujo natural" y "respaldo médico" a la vez. Si la marca se inclina a lo clínico, se siente fría. Si se inclina al salón de belleza, pierde la confianza médica.</p>
+        <div class="cost">Costo hoy: <b>una marca que no comunica el equilibrio</b> que ya definiste.</div>
+      </div>
+      <div class="find">
+        <div class="k">Dolor 04</div>
+        <h3>Proveedores sin archivos ni reglas</h3>
+        <p>El rotulista, la bordadora y la imprenta necesitan cada uno su archivo y sus valores de color. Sin vectores ni guía, cada proveedor interpreta el verde y el champán a su manera.</p>
+        <div class="cost">Costo hoy: <b>cinco colores aprobados que salen distintos</b> en cada material.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · La solución</span>
+    <h2>Un dolor, <span class="serif blue">una respuesta</span>, sin extras.</h2>
+    <div class="fix">
+      <div class="frow h"><div>Lo que duele</div><div></div><div>Lo que lo resuelve</div></div>
+      <div class="frow"><div class="p">Imagen genérica<small>Dolor 01</small></div><div class="ar">→</div><div class="s"><b>Un logotipo tipográfico con letras ajustadas a mano.</b> Espaciado amplio, proporciones propias y un monograma que solo pertenece a Rimadea. Sin plantillas ni íconos de catálogo.</div></div>
+      <div class="frow"><div class="p">Falla en hilo o en foil<small>Dolor 02</small></div><div class="ar">→</div><div class="s"><b>Pruebas antes de entregar.</b> Defino el grosor mínimo de trazo y reviso el logotipo a tamaño de bordado, en una tinta para foil y a 32 px para el avatar. Lo que no pasa la prueba se corrige antes del archivo final.</div></div>
+      <div class="frow"><div class="p">Demasiado clínica o demasiado salón<small>Dolor 03</small></div><div class="ar">→</div><div class="s"><b>Dos direcciones para elegir.</b> En el primer hito ves dos caminos tipográficos sobre tu paleta, cada uno con el equilibrio entre calidez y precisión resuelto de forma distinta. Eliges uno y se refina.</div></div>
+      <div class="frow"><div class="p">Proveedores sin archivos<small>Dolor 04</small></div><div class="ar">→</div><div class="s"><b>Paquete de archivos y mini guía.</b> SVG, PDF y PNG de cada versión, más una guía con HEX, RGB, CMYK y Pantone, tipografías, área de respeto y tamaño mínimo. Se la envías a cualquier proveedor tal cual.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>ORGANIC LUXURY · RIMADEA</span></div>
+
+  <section id="result">
+    <span class="label">04 · El resultado final</span>
+    <h2>Cómo se ve Rimadea, <span class="serif blue">en uso</span>.</h2>
+    <p class="lede">Todo lo de abajo es una <strong>dirección de concepto hecha para esta propuesta</strong>, con tu paleta exacta. No es el logotipo final: ese se define contigo en el primer hito, a partir de tu brief de una página. La idea es mostrar el sistema completo y <strong>dónde tiene que funcionar</strong>.</p>
+
+    <div class="rm-grid">
+      <div class="rm-full">
+        <div class="mockcap">Logotipo principal · horizontal y apilado · sobre Marfil #FAF7F0</div>
+        <div class="rm-tile rm-sheet">
+          <div class="rm-pan rm-h"><span class="rm-tag">Horizontal</span><div class="rm-in">
+            <div class="rm-lock-h"><svg viewBox="0 0 100 120"><use href="#rm-mono"/></svg><span class="rm-rule"></span><div><span class="rm-wm">Rimadea</span><span class="rm-ds">Estética y spa</span></div></div>
+          </div></div>
+          <div class="rm-pan rm-s"><span class="rm-tag">Apilado</span><div class="rm-in">
+            <div class="rm-lock-s"><svg viewBox="0 0 100 120"><use href="#rm-mono"/></svg><span class="rm-wm">Rimadea</span><span class="rm-ds">Estética y spa</span></div>
+          </div></div>
+        </div>
+      </div>
+
+      <div>
+        <div class="mockcap">Monograma independiente · Champán sobre Verde profundo #30483F</div>
+        <div class="rm-tile rm-mono"><div class="rm-in"><svg viewBox="0 0 100 120"><use href="#rm-mono"/></svg></div></div>
+        <div class="rm-vers">
+          <div class="rm-ver"><div class="rm-in" style="background:#FAF7F0;color:#30483F"><svg viewBox="0 0 100 120" style="color:#B89A67"><use href="#rm-mono"/></svg><span class="rm-wm">Rimadea</span></div><small>A color</small></div>
+          <div class="rm-ver"><div class="rm-in" style="background:#FAF7F0;color:#30483F"><svg viewBox="0 0 100 120"><use href="#rm-mono"/></svg><span class="rm-wm">Rimadea</span></div><small>Una tinta</small></div>
+          <div class="rm-ver"><div class="rm-in" style="background:#fff;color:#0A0A0A"><svg viewBox="0 0 100 120"><use href="#rm-mono"/></svg><span class="rm-wm">Rimadea</span></div><small>Positivo</small></div>
+          <div class="rm-ver"><div class="rm-in" style="background:#30483F;color:#FAF7F0"><svg viewBox="0 0 100 120"><use href="#rm-mono"/></svg><span class="rm-wm">Rimadea</span></div><small>Negativo</small></div>
+        </div>
+      </div>
+
+      <div>
+        <div class="mockcap">Mini guía de uso · una página para tus proveedores</div>
+        <div class="kit" style="--b-bg:#30483F;--b-paper:#FAF7F0;--b-acc:#B89A67;--b-font:'Cormorant Garamond',Georgia,serif;--b-w:500;--b-ls:0;">
+          <div class="kbar"><b>Rimadea · mini guía</b><span>PDF · concepto</span></div>
+          <div class="kgrid">
+            <div class="klogo"><span class="kk">Logotipo</span><div class="lockups"><div class="d"><span class="rm-wm" style="font-size:15px">Rimadea</span></div><div class="l"><span class="rm-wm" style="font-size:15px">Rimadea</span></div></div><small>Negativo y positivo. Sobre foto, solo la versión en una tinta.</small></div>
+            <div class="ktype"><span class="kk">Tipografías</span><div class="aa bh">Aa</div><div class="tl"><b>Logotipo</b> Cormorant Garamond 500, espaciado amplio</div><div class="tl"><b>Apoyo</b> Jost 400, en mayúsculas</div><div class="scale"><span>Licencia abierta</span><span>Dirección de ejemplo</span></div></div>
+            <div class="kcol rm-kspan"><span class="kk">Color · Organic Luxury</span><div class="sws rm-sws">
+              <div><i style="background:#30483F"></i><b>Verde profundo</b><small>#30483F<br>RGB 48 72 63<br>C33 M0 Y13 K72</small></div>
+              <div><i style="background:#A9B6A1"></i><b>Verde salvia</b><small>#A9B6A1<br>RGB 169 182 161<br>C7 M0 Y12 K29</small></div>
+              <div><i style="background:#DCCDB8"></i><b>Beige arena</b><small>#DCCDB8<br>RGB 220 205 184<br>C0 M7 Y16 K14</small></div>
+              <div><i style="background:#FAF7F0"></i><b>Marfil</b><small>#FAF7F0<br>RGB 250 247 240<br>C0 M1 Y4 K2</small></div>
+              <div><i style="background:#B89A67"></i><b>Champán</b><small>#B89A67<br>RGB 184 154 103<br>C0 M16 Y44 K28</small></div>
+            </div><div class="scale"><span>CMYK de partida, se ajusta al perfil de tu imprenta</span><span>Pantone más cercano de cada color, incluido en la guía final</span></div></div>
+            <div><span class="kk">Área de respeto</span><div class="rm-clear"><i class="t">x</i><i class="l">x</i><span class="rm-wm">Rimadea</span></div><div class="tl" style="font-size:12px;color:var(--ink-soft);margin-top:9px;line-height:1.4">x es la altura de la R. Nada entra en ese margen.</div></div>
+            <div class="krules"><span class="kk">Tamaño mínimo y reglas</span><ul><li><b>Tamaño mínimo</b> de cada versión, en mm y en px</li><li><b>Grosor mínimo de trazo</b> para bordado y foil</li><li>Monograma solo cuando el espacio es <b>menor al mínimo</b></li><li>Champán sobre Verde profundo o Marfil, <b>nunca sobre Salvia</b></li></ul></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rm-full">
+        <div class="mockcap">Tarjeta de presentación · frente con foil champán y vuelta · 9 × 5 cm · regalo en la opción recomendada</div>
+        <div class="rm-tile rm-cards">
+          <div class="rm-card rm-front"><div class="rm-in">
+            <svg viewBox="0 0 100 120"><path d="M8 116V50a42 42 0 0 1 84 0v66z" fill="none" stroke="url(#rm-foilg)" stroke-width="2.4"/><text x="50" y="87" text-anchor="middle" font-family="'Cormorant Garamond',Georgia,serif" font-size="70" font-weight="500" fill="url(#rm-foilg)">R</text></svg>
+            <span class="rm-wm rm-foil">Rimadea</span>
+          </div></div>
+          <div class="rm-card rm-back"><div class="rm-in">
+            <svg viewBox="0 0 100 120"><use href="#rm-mono"/></svg>
+            <div><div class="rm-nm">Nombre Apellido</div><div class="rm-rl">Cargo</div></div>
+            <div class="rm-ct"><span>Toluca, Estado de México</span><span>rimadea.com</span></div>
+          </div></div>
+        </div>
+        <div class="kitnote"><span><b>Foil:</b> versión en una tinta, sin degradados ni trazos por debajo del mínimo</span><span><b>Vuelta:</b> datos de ejemplo, se cambian por los tuyos</span></div>
+      </div>
+
+      <div>
+        <div class="mockcap">Bordado en uniforme · detalle de pecho</div>
+        <div class="rm-tile">
+          <svg class="rm-scene" viewBox="0 0 600 400" role="img" aria-label="Polo verde profundo con el monograma de Rimadea bordado en champán y un detalle ampliado de la puntada">
+            <rect width="600" height="400" fill="#DCCDB8"/>
+            <path d="M0 400V160Q60 96 170 62L240 40Q300 92 360 40L430 62Q540 96 600 160V400Z" fill="#30483F"/>
+            <path d="M0 400V160Q60 96 170 62L240 40Q300 92 360 40L430 62Q540 96 600 160V400Z" fill="url(#rm-pique)"/>
+            <path d="M240 40Q300 92 360 40Q300 60 240 40Z" fill="#22342D"/>
+            <path d="M240 40L300 112L264 152L202 74Z" fill="#3A554A" stroke="#22342D" stroke-width="1.5"/>
+            <path d="M360 40L300 112L336 152L398 74Z" fill="#3A554A" stroke="#22342D" stroke-width="1.5"/>
+            <rect x="288" y="112" width="24" height="118" fill="#2A4037"/>
+            <path d="M288 112V230M312 112V230" stroke="#22342D" stroke-width="1"/>
+            <circle cx="300" cy="150" r="4.5" fill="#B89A67"/><circle cx="300" cy="192" r="4.5" fill="#B89A67"/>
+            <use href="#rm-mono" x="392" y="168" width="44" height="52.8" style="color:#B89A67"/>
+            <path d="M388 204L228 248" stroke="#FAF7F0" stroke-width="1.2" stroke-dasharray="4 4" opacity=".7"/>
+            <circle cx="135" cy="275" r="104" fill="#30483F"/>
+            <g clip-path="url(#rm-zoomclip)">
+              <rect x="20" y="160" width="230" height="230" fill="url(#rm-pique)"/>
+              <path d="M88 348V264a47 47 0 0 1 94 0v84z" fill="none" stroke="url(#rm-stitch)" stroke-width="6"/>
+              <text x="135" y="319" text-anchor="middle" font-family="'Cormorant Garamond',Georgia,serif" font-size="82" font-weight="600" fill="url(#rm-stitch)" stroke="#8E7443" stroke-width=".8">R</text>
+            </g>
+            <circle cx="135" cy="275" r="104" fill="none" stroke="#FAF7F0" stroke-width="4"/>
+          </svg>
+          <div class="spec"><span>Hilo champán sobre Verde profundo</span><span>Trazo engrosado para puntada</span><span class="g">Sin detalles por debajo del mínimo</span></div>
+        </div>
+      </div>
+
+      <div>
+        <div class="mockcap">Avatar de Instagram · monograma en círculo</div>
+        <div class="rm-tile rm-ig">
+          <div class="rm-ighead">
+            <div class="rm-av rm-ring" style="width:86px;height:86px"><svg viewBox="0 0 100 120"><use href="#rm-mono"/></svg></div>
+            <div><b>Rimadea</b><span>Centro de estética y spa premium<br>Toluca, Estado de México</span></div>
+          </div>
+          <div class="rm-sizes">
+            <div><div class="rm-av" style="width:110px;height:110px"><svg viewBox="0 0 100 120"><use href="#rm-mono"/></svg></div><small>PERFIL · 110 PX</small></div>
+            <div><div class="rm-av" style="width:56px;height:56px"><svg viewBox="0 0 100 120"><use href="#rm-mono"/></svg></div><small>HISTORIA · 56 PX</small></div>
+            <div><div class="rm-av" style="width:32px;height:32px"><svg viewBox="0 0 100 120"><use href="#rm-mono"/></svg></div><small>COMENTARIO · 32 PX</small></div>
+            <div><div class="rm-av" style="width:56px;height:56px;background:#FAF7F0;color:#30483F;border:1px solid #DCCDB8"><svg viewBox="0 0 100 120"><use href="#rm-mono"/></svg></div><small>CLARO · 56 PX</small></div>
+          </div>
+        </div>
+        <div class="kitnote"><span><b>Prueba:</b> el monograma se revisa a 32 px antes de entregar</span></div>
+      </div>
+
+      <div class="rm-full">
+        <div class="mockcap">Fachada · letras champán sobre muro Marfil y bandera con monograma</div>
+        <div class="rm-tile">
+          <svg class="rm-scene" viewBox="0 0 800 400" role="img" aria-label="Fachada de Rimadea con letras champán, puerta en arco verde profundo y bandera con monograma">
+            <rect width="800" height="400" fill="#FAF7F0"/>
+            <rect y="0" width="800" height="26" fill="#DCCDB8"/>
+            <rect y="366" width="800" height="34" fill="#DCCDB8"/>
+            <rect y="364" width="800" height="2" fill="#A9B6A1"/>
+            <text x="411" y="123" text-anchor="middle" font-family="'Cormorant Garamond',Georgia,serif" font-size="64" font-weight="500" letter-spacing="22" fill="#8E7443" opacity=".35">RIMADEA</text>
+            <text x="409" y="120" text-anchor="middle" font-family="'Cormorant Garamond',Georgia,serif" font-size="64" font-weight="500" letter-spacing="22" fill="#B89A67">RIMADEA</text>
+            <text x="405" y="150" text-anchor="middle" font-family="'Jost','Inter',sans-serif" font-size="11" letter-spacing="9" fill="#30483F">ESTÉTICA Y SPA</text>
+            <path d="M338 366V246a62 62 0 0 1 124 0v120z" fill="#30483F"/>
+            <path d="M350 366V248a50 50 0 0 1 100 0v118z" fill="none" stroke="#B89A67" stroke-width="1.5"/>
+            <path d="M400 198V366" stroke="#22342D" stroke-width="2"/>
+            <rect x="388" y="286" width="4" height="34" rx="2" fill="#B89A67"/><rect x="408" y="286" width="4" height="34" rx="2" fill="#B89A67"/>
+            <rect x="96" y="206" width="170" height="130" rx="4" fill="#A9B6A1"/>
+            <rect x="96" y="206" width="170" height="130" rx="4" fill="none" stroke="#30483F" stroke-width="3"/>
+            <path d="M181 206V336" stroke="#30483F" stroke-width="2"/>
+            <rect x="534" y="206" width="170" height="130" rx="4" fill="#A9B6A1"/>
+            <rect x="534" y="206" width="170" height="130" rx="4" fill="none" stroke="#30483F" stroke-width="3"/>
+            <path d="M619 206V336" stroke="#30483F" stroke-width="2"/>
+            <rect x="292" y="330" width="26" height="36" rx="3" fill="#30483F"/><circle cx="305" cy="312" r="22" fill="#A9B6A1"/>
+            <rect x="482" y="330" width="26" height="36" rx="3" fill="#30483F"/><circle cx="495" cy="312" r="22" fill="#A9B6A1"/>
+            <path d="M722 96H762" stroke="#30483F" stroke-width="3"/>
+            <circle cx="742" cy="132" r="33" fill="#30483F"/>
+            <use href="#rm-mono" x="728" y="115" width="28" height="33.6" style="color:#B89A67"/>
+            <path d="M742 96V100" stroke="#30483F" stroke-width="3"/>
+          </svg>
+          <div class="spec"><span>Logotipo horizontal para letras corpóreas</span><span>Monograma para bandera y vinil de puerta</span><span class="g">Plano de rótulo con medidas: opción Premium</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="roi">
+      <div class="rrow h"><div>Qué cambia</div><div>Logotipo sin sistema</div><div>Con el sistema Rimadea</div></div>
+      <div class="rrow"><div class="m">Primera impresión en la calle<small>Fachada y bandera</small></div><div class="rv was">Una más</div><div class="rv now">Premium<span>LETRAS CHAMPÁN SOBRE MARFIL</span></div></div>
+      <div class="rrow"><div class="m">Bordado de uniformes<small>Pecho, 25 mm aprox.</small></div><div class="rv was">Se empasta</div><div class="rv now">Probado<span>TRAZO MÍNIMO DEFINIDO</span></div></div>
+      <div class="rrow"><div class="m">Foil en tarjetas<small>Una sola tinta metálica</small></div><div class="rv was">Sorpresas</div><div class="rv now">Listo<span>VERSIÓN EN UNA TINTA</span></div></div>
+      <div class="rrow"><div class="m">Avatar de Instagram<small>Círculo pequeño</small></div><div class="rv was">Ilegible</div><div class="rv now">Monograma<span>REVISADO A 32 PX</span></div></div>
+      <div class="rrow"><div class="m">Archivos para proveedores<small>Rotulista, bordadora, imprenta</small></div><div class="rv was">Solo PNG</div><div class="rv now">SVG + PDF<span>VECTORES EDITABLES EN ILLUSTRATOR</span></div></div>
+      <div class="rrow"><div class="m">Color en cada material<small>Pantalla, papel, hilo, vinil</small></div><div class="rv was">A ojo</div><div class="rv now">4 valores<span>HEX, RGB, CMYK Y PANTONE</span></div></div>
+    </div>
+    <div class="roinote">
+      <div class="k">Las cuentas contra tu propio presupuesto</div>
+      <p>Publicaste un presupuesto de <b>menos de US$100</b>. La opción recomendada cuesta <b>$95</b> y cubre <b>toda tu lista</b>: logotipo horizontal y apilado, monograma, las cuatro versiones, vectores, PNG y la mini guía. Además incluye las pruebas de bordado, foil y avatar, y el diseño de tu tarjeta de presentación sin costo. Un solo lote de tarjetas con foil o de uniformes bordados que haya que repetir puede costar más que el proyecto completo.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">Recibes 01</div><b>Un logotipo con monograma</b><p>Horizontal, apilado y símbolo independiente, en color, una tinta, positivo y negativo.</p></div>
+      <div><div class="k">Recibes 02</div><b>Archivos para cada proveedor</b><p>SVG y PDF vectoriales, más PNG con fondo transparente. Todo ordenado por versión y por uso.</p></div>
+      <div><div class="k">Recibes 03</div><b>Una guía de una página</b><p>Colores en cuatro sistemas, tipografías, área de respeto y tamaño mínimo, lista para reenviar.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · Cómo se trabaja</span>
+    <h2>De tu brief a los archivos, en <span class="serif blue">ocho días</span>.</h2>
+    <p class="lede">Los tiempos son para la opción recomendada y cuentan desde que recibo tu <strong>brief de una página</strong>. Tú apruebas cada paso antes de que empiece el siguiente.</p>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Días 1 a 3 · dos direcciones sobre tu paleta</h3>
+        <p>Leo el brief y preparo dos direcciones tipográficas. Cada una llega ya montada en horizontal, apilado y monograma.</p>
+        <ul>
+          <li><b>Dos direcciones</b> de logotipo, cada una con su monograma</li>
+          <li><b>Tu paleta exacta</b> aplicada en positivo y negativo</li>
+          <li><b>Vista previa</b> en avatar y en fachada para comparar</li>
+          <li>Cierra el <b>hito 1</b>: eliges una dirección</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Días 4 a 6 · refinamiento y pruebas</h3>
+        <p>La dirección elegida se afina letra por letra y se revisa en los cuatro usos que pediste.</p>
+        <ul>
+          <li><b>Dos rondas de ajustes</b> sobre la dirección elegida</li>
+          <li><b>Prueba de bordado:</b> grosor de trazo a tamaño de pecho</li>
+          <li><b>Prueba de foil:</b> versión en una tinta, sin degradados</li>
+          <li><b>Prueba de avatar:</b> monograma legible a 32 px</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>Días 7 a 8 · archivos finales y mini guía</h3>
+        <p>Con el logotipo aprobado, preparo el paquete completo y la guía de uso.</p>
+        <ul>
+          <li><b>SVG, PDF y PNG</b> de cada versión, en una carpeta ordenada</li>
+          <li><b>Mini guía en PDF:</b> HEX, RGB, CMYK, Pantone, tipografías, área de respeto y tamaño mínimo</li>
+          <li><b>Tarjeta de presentación</b>, frente y vuelta, lista para imprenta</li>
+          <li>Cierra el <b>hito 2</b>: recibes todo</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>DIRECCIONES · PRUEBAS · ARCHIVOS</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Por qué es un sí fácil</span>
+    <h2>Poco riesgo por <span class="serif blue">diseño</span>, no por promesa.</h2>
+    <div class="yes">
+      <div><div class="k">Las cuentas</div><b>Toda tu lista, dentro de tu presupuesto</b><p>Por $95 recibes todo lo que pediste en la publicación, más las pruebas de bordado, foil y avatar. No hay costos extra por versiones ni por formatos.</p></div>
+      <div><div class="k">Lo que conservas</div><b>Los archivos y los derechos son tuyos</b><p>Vectores, PNG y guía quedan a nombre de Rimadea. Las tipografías que propongo tienen licencia abierta, así que no pagas licencias aparte para usarlas.</p></div>
+      <div><div class="k">El orden quita el riesgo</div><b>Primero la dirección, después los archivos</b><p>El hito 1 ($45) solo cubre las dos direcciones. Si ninguna te convence, te detienes ahí, conservas lo entregado y no liberas el segundo hito.</p></div>
+      <div><div class="k">Prueba real</div><b>Lo que sí puedo mostrarte</b><p>No tengo un spa en mi portafolio, y prefiero decirlo. Lo que sí hay: el sitio web de una clínica, Center for Vocal Health en Beverly Hills, donde el tono también debía transmitir confianza médica, y 47 proyectos en behance.net/emeraldjnr, con trabajo de marca entre ellos. Los mockups de esta página están hechos para Rimadea.</p></div>
+      <div class="wide"><div class="k">Regalo en la opción recomendada</div><b>El diseño de tu tarjeta de presentación, frente y vuelta</b><p>Si eliges la opción recomendada, diseño sin costo la tarjeta de presentación de Rimadea, con el frente preparado para foil y la vuelta con tus datos. Se entrega lista para imprenta junto con los archivos finales.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Inversión</span>
+    <h2>Tres opciones. <span class="serif coral">La del medio cubre tu lista.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Opción 01 · Básico</div>
+        <h3>Logotipo esencial</h3>
+        <div class="who">Solo el logotipo tipográfico principal, a color.</div>
+        <div class="amt">$50</div>
+        <div class="cur">USD · precio fijo</div>
+        <ul>
+          <li>Logotipo tipográfico principal</li>
+          <li>Versión horizontal y versión apilada</li>
+          <li>Versión a color con tu paleta</li>
+          <li>Archivos PNG y SVG</li>
+          <li class="no">Monograma independiente</li>
+          <li class="no">Una tinta, positivo y negativo</li>
+          <li class="no">Mini guía de uso</li>
+          <li class="no">Pruebas de bordado, foil y avatar</li>
+        </ul>
+        <a class="btn" href="#next">Elegir Básico</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Opción 02 · Recomendado</div>
+        <h3>Identidad completa</h3>
+        <div class="who">Todo lo que pediste en tu publicación, probado en sus cuatro usos.</div>
+        <div class="amt">$95</div>
+        <div class="cur">USD · precio fijo · 2 hitos</div>
+        <ul>
+          <li>Logotipo horizontal y apilado</li>
+          <li>Monograma independiente</li>
+          <li>Versiones a color, una tinta, positivo y negativo</li>
+          <li>Archivos SVG, PDF y PNG</li>
+          <li>Mini guía con HEX, RGB, CMYK y Pantone</li>
+          <li>Tipografías, área de respeto y tamaño mínimo</li>
+          <li>Pruebas de bordado, foil y avatar de Instagram</li>
+          <li>Regalo: tarjeta de presentación, frente y vuelta</li>
+        </ul>
+        <a class="btn" href="#next">Elegir Recomendado</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Opción 03 · Premium</div>
+        <h3>Identidad + aplicaciones</h3>
+        <div class="who">La identidad completa, más las aplicaciones opcionales de tu lista.</div>
+        <div class="amt">$180</div>
+        <div class="cur">USD · precio fijo</div>
+        <ul>
+          <li>Todo lo de Recomendado</li>
+          <li>Set de papelería</li>
+          <li>Plano del rótulo de fachada</li>
+          <li>Plantilla de etiqueta de producto para empaques</li>
+        </ul>
+        <a class="btn" href="#next">Elegir Premium</a>
+      </div>
+    </div>
+    <p class="note">Los vectores se entregan en <b>SVG y PDF</b>, y ambos se abren y se editan en Illustrator. Si necesitas un .AI nativo, el PDF es editable en Illustrator. <b>La opción recomendada se divide en dos hitos</b>, y cada uno se libera después de que ves el trabajo:</p>
+    <div class="ms">
+      <div><div class="k">HITO 1 · $45</div><b>Direcciones</b><p>Dos direcciones de logotipo con monograma, sobre tu paleta. Eliges una.</p></div>
+      <div><div class="k">HITO 2 · $50</div><b>Archivos finales y guía</b><p>Logotipo refinado y probado, SVG, PDF y PNG de cada versión, y la mini guía de uso.</p></div>
+      <div><div class="k">REGALO · $0</div><b>Tarjeta de presentación</b><p>Diseño de frente y vuelta, listo para imprenta, entregado con el hito 2.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Siguiente paso</span>
+    <h2>Envíame el brief y elige <span class="serif" style="color:var(--yellow)">tu opción</span>.</h2>
+    <p>Responde en Behance con la opción que prefieres y comparte el brief de una página. <b>Las dos direcciones de logotipo</b> llegan en los primeros tres días, sobre tu paleta Organic Luxury.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/591743/Identidad-de-marca-y-logotipo-para-un-centro-de-esttica-premium" target="_blank" rel="noopener">Responder en Behance</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Válido 14 días · Montos en USD · Actualizado 23 de diciembre de 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>
