@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Russovoir LLC · Lenticular book cover proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask>div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+
+  /* END RESULT MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .samples .full{grid-column:1 / -1;}
+  .stack{display:flex;flex-direction:column;gap:26px;min-width:0;}
+  .stack>div{min-width:0;}
+  /* concept brand tokens: one markup, two kits */
+  .bA{--b-bg:#2B1B14;--b-paper:#F4EBDD;--b-acc:#E2672B;--b-soft:#7A5A44;--b-line:#E3D6C3;--b-font:'Inter',sans-serif;--b-w:900;--b-ls:-.045em;}
+  .bB{--b-bg:#23392F;--b-paper:#E7EBE2;--b-acc:#E9B9A5;--b-soft:#6F8A7B;--b-line:#CFD8CC;--b-font:'Instrument Serif',Georgia,serif;--b-w:400;--b-ls:-.01em;}
+  .bh{font-family:var(--b-font);font-weight:var(--b-w);letter-spacing:var(--b-ls);line-height:.98;}
+  .lg{font-family:var(--b-font);font-weight:var(--b-w);letter-spacing:var(--b-ls);display:inline-flex;align-items:baseline;gap:.08em;}
+  .lg i{display:inline-block;width:.32em;height:.32em;border-radius:50%;background:var(--b-acc);}
+  /* brand kit board */
+  .kit{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .kbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .kbar b{font-size:14px;font-weight:800;}
+  .kbar span{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .kgrid{display:grid;grid-template-columns:1fr 1fr;}
+  .kgrid>div{padding:18px;border-bottom:1px solid #ECEAE5;min-width:0;}
+  .kgrid>div:nth-child(odd){border-right:1px solid #ECEAE5;}
+  .kk{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:10px;display:block;}
+  .klogo .lockups{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+  .klogo .lockups div{border-radius:12px;height:74px;display:flex;align-items:center;justify-content:center;font-size:24px;}
+  .klogo .lockups .d{background:var(--b-bg);color:var(--b-paper);}
+  .klogo .lockups .l{background:var(--b-paper);color:var(--b-bg);}
+  .klogo small{display:block;font-size:11.5px;color:var(--muted);margin-top:8px;line-height:1.4;}
+  .ktype .aa{font-size:54px;color:var(--b-bg);}
+  .ktype .tl{font-size:12px;color:var(--ink-soft);margin-top:6px;line-height:1.35;}
+  .ktype .tl b{color:var(--ink);font-weight:700;}
+  .scale{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px;}
+  .scale span{font-family:'JetBrains Mono',monospace;font-size:9.5px;background:var(--card);border-radius:999px;padding:2px 8px;color:var(--ink-soft);}
+  .sws{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;}
+  .sws div{min-width:0;}
+  .sws i{display:block;height:44px;border-radius:9px;border:1px solid rgba(10,10,10,.08);}
+  .sws b{display:block;font-size:10.5px;font-weight:700;margin-top:5px;line-height:1.2;}
+  .sws small{display:block;font-family:'JetBrains Mono',monospace;font-size:8.5px;color:var(--muted);overflow-wrap:anywhere;}
+  .krules ul{list-style:none;}
+  .krules li{position:relative;padding-left:16px;font-size:12px;color:var(--ink-soft);line-height:1.4;margin-bottom:6px;}
+  .krules li:before{content:"";position:absolute;left:0;top:7px;width:7px;height:1.5px;background:var(--b-acc);}
+  .krules li b{color:var(--ink);}
+  /* email */
+  .mail{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .mhead{display:grid;grid-template-columns:30px 1fr auto;gap:10px;align-items:center;padding:11px 14px;border-bottom:1px solid #ECEAE5;}
+  .mhead .av{width:30px;height:30px;border-radius:50%;background:var(--b-bg);color:var(--b-paper);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:13px;}
+  .mhead b{display:block;font-size:13px;font-weight:800;line-height:1.2;}
+  .mhead small{display:block;font-size:11.5px;color:var(--muted);line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .mhead div{min-width:0;}
+  .mhead em{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted);}
+  .em{container-type:inline-size;}
+  .em .in{aspect-ratio:600/260;background:var(--b-paper);display:grid;grid-template-columns:1.35fr 1fr;align-items:center;padding:0 6cqw;gap:3cqw;position:relative;overflow:hidden;}
+  .em small{font-family:'JetBrains Mono',monospace;font-size:2cqw;letter-spacing:.12em;color:var(--b-soft);display:block;margin-bottom:2cqw;}
+  .em .bh{font-size:6.6cqw;color:var(--b-bg);}
+  .em .c{display:inline-block;margin-top:3.2cqw;background:var(--b-acc);color:var(--b-bg);font-weight:800;font-size:2.3cqw;border-radius:99px;padding:1.4cqw 3.4cqw;}
+  .em .vis{position:relative;height:100%;display:flex;align-items:center;justify-content:center;}
+  .em .vis .disc{position:absolute;width:34cqw;height:34cqw;border-radius:50%;background:var(--b-acc);opacity:.9;right:-9cqw;top:50%;transform:translateY(-50%);}
+  .bag{position:relative;width:15cqw;height:21cqw;background:var(--b-bg);border-radius:1.6cqw 1.6cqw 2.2cqw 2.2cqw;display:flex;align-items:center;justify-content:center;box-shadow:0 2cqw 4cqw rgba(0,0,0,.18);}
+  .bag:before{content:"";position:absolute;top:2cqw;left:2cqw;right:2cqw;height:1px;background:rgba(255,255,255,.25);}
+  .bag span{background:var(--b-paper);color:var(--b-bg);font-family:'JetBrains Mono',monospace;font-size:1.6cqw;font-weight:700;letter-spacing:.1em;padding:.8cqw 1.4cqw;border-radius:.6cqw;}
+  /* square post + story */
+  .duo{display:grid;grid-template-columns:1.78fr 1fr;gap:12px;align-items:start;}
+  .post{container-type:inline-size;min-width:0;}
+  .post .in{aspect-ratio:1;background:var(--b-acc);color:var(--b-bg);border-radius:16px;padding:8cqw;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative;}
+  .post small{font-family:'JetBrains Mono',monospace;font-size:4cqw;letter-spacing:.1em;}
+  .post .bh{font-size:12.5cqw;position:relative;z-index:1;}
+  .post .ft{display:flex;justify-content:space-between;align-items:center;}
+  .post .ft .lg{font-size:7cqw;}
+  .post .ft .lg i{background:var(--b-paper);}
+  .post .dots{display:flex;gap:1.6cqw;}
+  .post .dots i{width:2.4cqw;height:2.4cqw;border-radius:50%;background:var(--b-bg);opacity:.3;}
+  .post .dots i.on{opacity:1;}
+  .post .ring{position:absolute;width:62cqw;height:62cqw;border-radius:50%;border:5cqw solid var(--b-paper);opacity:.35;right:-24cqw;top:-22cqw;}
+  .story{container-type:inline-size;min-width:0;}
+  .story .in{aspect-ratio:9/16;background:var(--b-bg);color:var(--b-paper);border-radius:16px;padding:7cqw;display:flex;flex-direction:column;overflow:hidden;position:relative;}
+  .story .pr{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;}
+  .story .pr i{height:1.4cqw;border-radius:9px;background:rgba(255,255,255,.3);}
+  .story .pr i.on{background:var(--b-paper);}
+  .story .who{display:flex;align-items:center;gap:3cqw;margin-top:5cqw;font-size:7.5cqw;}
+  .story .who small{font-family:'Inter',sans-serif;font-weight:400;font-size:5.4cqw;opacity:.65;letter-spacing:0;}
+  .story .cup{margin:auto auto 0;width:44cqw;height:36cqw;background:var(--b-paper);border-radius:0 0 18cqw 18cqw;position:relative;}
+  .story .cup:after{content:"";position:absolute;right:-12cqw;top:6cqw;width:12cqw;height:16cqw;border:3.4cqw solid var(--b-paper);border-left:0;border-radius:0 9cqw 9cqw 0;}
+  .story .cup:before{content:"";position:absolute;left:8cqw;right:8cqw;top:-10cqw;height:6cqw;border-radius:99px;background:var(--b-acc);opacity:.55;}
+  .story .cap{margin-top:9cqw;font-size:11cqw;text-align:center;}
+  .story .cap mark{-webkit-box-decoration-break:clone;box-decoration-break:clone;background:var(--b-acc);color:var(--b-bg);padding:0 1.6cqw;border-radius:2cqw;}
+  .story .sc{margin:6cqw auto 2cqw;background:var(--b-paper);color:var(--b-bg);font-weight:800;font-size:5.6cqw;border-radius:99px;padding:2.6cqw 7cqw;white-space:nowrap;}
+  .cut{margin-top:12px;background:#151312;border-radius:14px;padding:10px 12px 12px;font-family:'JetBrains Mono',monospace;font-size:10px;color:#A39D95;}
+  .cut .row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;}
+  .cut .trk{display:flex;gap:3px;margin-top:8px;height:22px;}
+  .cut .trk i{border-radius:4px;}
+  .cut .trk.t2{height:12px;margin-top:4px;}
+  /* website section */
+  .web{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .wbar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;}
+  .wbar i{width:9px;height:9px;border-radius:50%;background:#DAD7D0;flex:none;}
+  .wbar span{margin-left:10px;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);background:#fff;border:1px solid #ECEAE5;border-radius:99px;padding:2px 12px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-width:0;}
+  .wpage{container-type:inline-size;background:var(--b-paper);}
+  .wp{padding:0 5cqw 5cqw;}
+  .wnav{display:flex;align-items:center;justify-content:space-between;padding:3.6cqw 0;gap:3cqw;}
+  .wnav .lg{font-size:4cqw;color:var(--b-bg);}
+  .wnav .lk{display:flex;gap:3.4cqw;font-size:1.9cqw;color:var(--b-bg);font-weight:600;}
+  .wnav .ob{background:var(--b-bg);color:var(--b-paper);font-size:1.9cqw;font-weight:700;border-radius:99px;padding:1.2cqw 3cqw;}
+  .whero{display:grid;grid-template-columns:1.2fr 1fr;gap:4cqw;align-items:center;padding:3cqw 0 4cqw;}
+  .whero small{font-family:'JetBrains Mono',monospace;font-size:1.7cqw;letter-spacing:.14em;color:var(--b-soft);}
+  .whero .bh{font-size:6.8cqw;color:var(--b-bg);margin-top:1.6cqw;}
+  .whero p{font-size:2.1cqw;color:var(--b-soft);margin-top:2.2cqw;line-height:1.5;max-width:40ch;}
+  .whero .bt{display:flex;gap:1.6cqw;margin-top:3cqw;flex-wrap:wrap;}
+  .whero .bt span{font-size:1.9cqw;font-weight:700;border-radius:99px;padding:1.3cqw 3cqw;border:1.5px solid var(--b-bg);color:var(--b-bg);white-space:nowrap;}
+  .whero .bt span.p{background:var(--b-acc);border-color:var(--b-acc);}
+  .whero .vis{position:relative;height:34cqw;border-radius:2.4cqw;background:var(--b-bg);overflow:hidden;display:flex;align-items:center;justify-content:center;}
+  .whero .vis .disc{position:absolute;width:30cqw;height:30cqw;border-radius:50%;background:var(--b-acc);left:50%;top:50%;transform:translate(-50%,-50%);opacity:.95;}
+  .whero .vis .bag{z-index:1;width:14cqw;height:20cqw;background:var(--b-paper);}
+  .whero .vis .bag span{background:var(--b-bg);color:var(--b-paper);}
+  .wfeat{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;}
+  .wfeat div{background:#fff;border:1px solid var(--b-line);border-radius:1.8cqw;padding:2.2cqw 2.4cqw;}
+  .wfeat b{display:block;font-size:2.1cqw;font-weight:800;color:var(--b-bg);}
+  .wfeat span{display:block;font-size:1.7cqw;color:var(--b-soft);margin-top:.6cqw;line-height:1.35;}
+  .spec{display:flex;flex-wrap:wrap;gap:6px;padding:10px 14px;border-top:1px solid #ECEAE5;}
+  .spec span{font-family:'JetBrains Mono',monospace;font-size:9.5px;padding:2px 8px;border-radius:999px;background:#E6E6FF;color:var(--blue);}
+  .spec span.g{background:#E3F2E7;color:#2C7540;}
+  @container (max-width:520px){
+    .whero{grid-template-columns:1fr;}
+    .whero .bh{font-size:10cqw;}
+    .whero small{font-size:2.8cqw;}
+    .whero p{font-size:3.6cqw;}
+    .whero .bt span,.wnav .ob{font-size:3.2cqw;padding:2cqw 4.4cqw;}
+    .whero .vis{height:46cqw;}
+    .wnav .lk{display:none;}
+    .wnav .lg{font-size:6.4cqw;}
+    .wfeat{grid-template-columns:1fr;}
+    .wfeat b{font-size:3.6cqw;}
+    .wfeat span{font-size:3cqw;}
+    .wfeat div{padding:3cqw 3.6cqw;border-radius:2.6cqw;}
+  }
+  /* second brand row */
+  .trio{display:grid;grid-template-columns:2.31fr 1fr .5625fr;gap:14px;align-items:start;}
+  .trio>div{min-width:0;}
+  .trio .em .in{border-radius:16px;}
+  .kitnote{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;}
+  .kitnote span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 10px;border-radius:999px;background:#fff;border:1px solid rgba(10,10,10,.1);color:var(--ink-soft);}
+  .kitnote span b{color:var(--ink);font-weight:700;}
+  /* ClickUp board */
+  .cu{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .cubar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .cubar b{font-size:14px;font-weight:800;}
+  .cubar .vw{display:flex;gap:6px;}
+  .cubar .vw span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 9px;border-radius:7px;color:var(--muted);border:1px solid #ECEAE5;}
+  .cubar .vw span.on{background:#7B68EE;color:#fff;border-color:#7B68EE;}
+  .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:14px;background:#F6F5F2;}
+  .col{min-width:0;}
+  .col .ch{display:flex;align-items:center;gap:7px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:9px;}
+  .col .ch i{width:9px;height:9px;border-radius:3px;flex:none;}
+  .col .ch em{font-style:normal;margin-left:auto;color:var(--muted);}
+  .tk{background:#fff;border:1px solid #E6E3DC;border-radius:10px;padding:10px 11px;margin-bottom:8px;}
+  .tk .bt{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:700;letter-spacing:.05em;padding:1px 7px;border-radius:999px;}
+  .bt.a{background:#FBE3D6;color:#9A3F10;}
+  .bt.b{background:#DDE6DA;color:#23392F;}
+  .bt.c{background:#E6E6FF;color:var(--blue);}
+  .tk b{display:block;font-size:12.5px;font-weight:700;line-height:1.3;margin-top:6px;}
+  .tk .mt{display:flex;justify-content:space-between;align-items:center;gap:6px;margin-top:8px;font-family:'JetBrains Mono',monospace;font-size:9.5px;color:var(--muted);}
+  .tk .mt .u{width:18px;height:18px;border-radius:50%;background:var(--ink);color:var(--cream);font-family:'Inter',sans-serif;font-weight:900;font-size:9px;display:flex;align-items:center;justify-content:center;flex:none;}
+  .tk .mt .u span{color:var(--yellow);}
+  .tk .cm{margin-top:7px;font-size:11px;color:var(--ink-soft);background:#FAF9F6;border-radius:6px;padding:5px 7px;line-height:1.35;}
+
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;line-height:1.15;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide b{color:var(--cream);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .note{margin-top:28px;font-size:15px;color:var(--muted);max-width:820px;}
+  .note b{color:var(--ink);font-weight:600;}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .close .cta{margin-top:40px;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .ask{grid-template-columns:1fr 1fr;}
+    .pains,.get,.yes,.tiers,.ms{grid-template-columns:1fr;}
+    .yes .wide{grid-column:auto;}
+    .tier.feat{transform:none;}
+    .tier .who{min-height:0;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+    .cols{grid-template-columns:1fr 1fr;}
+  }
+  @media(max-width:700px){
+    .trio{grid-template-columns:1.78fr 1fr;}
+    .trio>div:first-child{grid-column:1 / -1;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.ask>div{padding:26px;}
+    .tier{padding:28px 26px;}
+    .roinote{padding:28px;}
+    .topbar .pill.client{white-space:normal;text-align:center;}
+    .ask{grid-template-columns:1fr;}
+    .kgrid{grid-template-columns:1fr;}
+    .kgrid>div:nth-child(odd){border-right:0;}
+    .cols{gap:8px;padding:10px;}
+    .tk{padding:9px;}
+    .duo{gap:10px;}
+    .f2{display:none;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .tiers{grid-template-columns:repeat(3,1fr)!important;}
+    .pains,.yes{grid-template-columns:repeat(2,1fr)!important;}
+    .ms,.get{grid-template-columns:repeat(3,1fr)!important;}
+    .ask,.cols{grid-template-columns:repeat(4,1fr)!important;}
+    .samples{grid-template-columns:1.1fr 1fr!important;}
+    .trio{grid-template-columns:2.31fr 1fr .5625fr!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .tier.feat{transform:none;}
+    section{padding:34px 0;break-inside:avoid;}
+    .tier,.find,.roinote,.kit,.mail,.web,.cu,.get>div,.yes>div,.ask>div,.ms>div{break-inside:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+
+  /* LENTICULAR MOCKUPS (le-) */
+  .le-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:28px;align-items:start;}
+  .le-grid>div{min-width:0;}
+  .le-first{margin-top:50px;}
+  .le-card{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .le-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .le-bar b{font-size:14px;font-weight:800;}
+  .le-bar span{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .le-pad{padding:22px;}
+  .le-card svg{display:block;width:100%;height:auto;}
+  .le-pair{display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:760px;margin:0 auto;}
+  .le-pair>div{min-width:0;}
+  .le-cov{border-radius:6px;overflow:hidden;box-shadow:0 18px 36px rgba(10,10,10,.18);}
+  .le-cap{margin-top:14px;font-size:13.5px;color:var(--ink-soft);line-height:1.45;}
+  .le-cap b{display:block;color:var(--ink);font-weight:800;font-size:15px;margin-bottom:3px;}
+  .le-chip{display:flex;flex-wrap:wrap;gap:6px;padding:12px 18px;border-top:1px solid #ECEAE5;}
+  .le-chip span{font-family:'JetBrains Mono',monospace;font-size:9.5px;padding:2px 9px;border-radius:999px;background:#E6E6FF;color:var(--blue);}
+  .le-chip span.g{background:#E3F2E7;color:#2C7540;}
+  .le-reg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:center;background:#14161A;padding:20px;}
+  .le-reg svg{border-radius:6px;}
+  .le-reg ol{list-style:none;counter-reset:le;}
+  .le-reg li{counter-increment:le;position:relative;padding-left:28px;font-size:12.5px;color:rgba(232,229,222,.82);line-height:1.35;margin-bottom:9px;}
+  .le-reg li:before{content:counter(le);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;background:var(--yellow);color:var(--ink);font-weight:800;font-size:10px;display:flex;align-items:center;justify-content:center;}
+  .le-key{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;color:#A39D95;}
+  .le-key i{display:inline-block;width:18px;height:0;border-top:2px solid #E8E5DE;vertical-align:middle;margin-right:6px;}
+  .le-key i.b{border-top:2px dashed #6F8BFF;}
+  .le-tilt{background:#EFEBE2;}
+  .le-tt{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+  .le-tt>div{min-width:0;}
+  .le-tt .le-crop{border-radius:8px;overflow:hidden;border:1px solid rgba(10,10,10,.1);}
+  .le-tt small{display:block;margin-top:8px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);}
+  .le-thumbs{display:flex;align-items:flex-end;gap:14px;margin-top:20px;padding-top:18px;border-top:1px solid #ECEAE5;flex-wrap:wrap;}
+  .le-thumbs div{flex:none;border-radius:3px;overflow:hidden;box-shadow:0 4px 10px rgba(10,10,10,.18);}
+  .le-thumbs p{font-size:12.5px;color:var(--ink-soft);line-height:1.4;flex:1;min-width:150px;margin:0;}
+  .le-store{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:20px;align-items:start;}
+  .le-flat{aspect-ratio:5/8;border-radius:4px;overflow:hidden;box-shadow:0 12px 26px rgba(10,10,10,.2);}
+  .le-flat svg{width:100%;height:100%;}
+  .le-store h4{font-size:17px;font-weight:800;letter-spacing:-.02em;line-height:1.2;}
+  .le-store .le-by{font-size:13px;color:var(--muted);margin-top:4px;}
+  .le-store .le-fmt{display:inline-block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:10px;border:1px solid rgba(10,10,10,.18);border-radius:999px;padding:3px 10px;color:var(--ink-soft);}
+  .le-store p{font-size:13px;color:var(--ink-soft);margin-top:12px;line-height:1.45;}
+  .le-store .le-buy{display:inline-block;margin-top:14px;background:var(--ink);color:var(--cream);font-size:12px;font-weight:700;border-radius:999px;padding:7px 16px;}
+  .close .pill{white-space:normal;text-align:center;max-width:100%;}
+  .close .cta{align-items:stretch;}
+  .ms.le-two{grid-template-columns:repeat(3,1fr);}
+  @media(max-width:980px){
+    .le-grid{grid-template-columns:1fr;}
+  }
+  @media(max-width:900px){
+    .ms.le-two{grid-template-columns:1fr;}
+  }
+  @media(max-width:600px){
+    .le-pad{padding:16px;}
+    .le-pair{gap:12px;}
+    .le-reg{grid-template-columns:1fr;padding:16px;}
+    .le-reg svg{max-width:260px;margin:0 auto;}
+    .le-store{grid-template-columns:minmax(0,110px) minmax(0,1fr);gap:14px;}
+    .cta .pill{white-space:normal;text-align:center;}
+  }
+  @media print{
+    .le-grid{grid-template-columns:1fr 1fr!important;}
+    .ms.le-two{grid-template-columns:repeat(3,1fr)!important;}
+    .le-card{break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<linearGradient id="le-skyA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F9E3B8"/><stop offset=".75" stop-color="#F3B98A"/></linearGradient>
+<linearGradient id="le-skyB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D2D7CB"/><stop offset=".75" stop-color="#A9B3A4"/></linearGradient>
+<clipPath id="le-clipL"><rect x="0" y="0" width="80" height="330"/><rect x="80" y="0" width="5" height="330"/><rect x="90" y="0" width="5" height="330"/><rect x="100" y="0" width="5" height="330"/><rect x="110" y="0" width="5" height="330"/><rect x="120" y="0" width="5" height="330"/><rect x="130" y="0" width="5" height="330"/></clipPath>
+<clipPath id="le-clipDiag"><polygon points="300,0 300,450 0,450"/></clipPath>
+<clipPath id="le-clipBook"><rect x="0" y="0" width="220" height="330" rx="3"/></clipPath>
+<symbol id="le-bloom" viewBox="0 0 300 450">
+<rect width="300" height="450" fill="url(#le-skyA)"/>
+<circle cx="250" cy="182" r="22" fill="#FFF3CF"/>
+<path d="M0 330 Q75 314 150 326 T300 322 V450 H0Z" fill="#7FA855"/>
+<path d="M0 372 Q90 354 170 370 T300 362 V450 H0Z" fill="#6A9646"/>
+<polygon points="138,338 162,338 196,450 104,450" fill="#EAD2A4"/>
+<rect x="40" y="250" width="8" height="86" fill="#7A4E2E"/>
+<circle cx="44" cy="232" r="32" fill="#5E9A4A"/><circle cx="26" cy="248" r="19" fill="#6BA653"/><circle cx="62" cy="246" r="19" fill="#6BA653"/>
+<g fill="#F7B6C8"><circle cx="30" cy="222" r="3"/><circle cx="48" cy="212" r="3"/><circle cx="60" cy="232" r="3"/><circle cx="38" cy="242" r="3"/><circle cx="20" cy="250" r="3"/><circle cx="66" cy="252" r="3"/><circle cx="50" cy="232" r="3"/></g>
+<rect x="180" y="184" width="16" height="42" fill="#A5422A"/>
+<rect x="92" y="236" width="116" height="102" fill="#F6EAD3"/>
+<polygon points="76,238 150,172 224,238" fill="#C2523A"/>
+<circle cx="150" cy="212" r="9" fill="#FFE39A" stroke="#8A5A3A" stroke-width="1.5"/>
+<g stroke="#8A5A3A" stroke-width="1.5"><rect x="104" y="258" width="24" height="28" fill="#FFDC82"/><rect x="172" y="258" width="24" height="28" fill="#FFDC82"/>
+<path d="M116 258v28M104 272h24M184 258v28M172 272h24" fill="none"/></g>
+<g fill="#4F8A5B"><rect x="97" y="258" width="6" height="28"/><rect x="129" y="258" width="6" height="28"/><rect x="165" y="258" width="6" height="28"/><rect x="197" y="258" width="6" height="28"/></g>
+<rect x="102" y="287" width="28" height="6" fill="#8A5A3A"/><rect x="170" y="287" width="28" height="6" fill="#8A5A3A"/>
+<g><circle cx="107" cy="286" r="3.2" fill="#E8506A"/><circle cx="116" cy="285" r="3.2" fill="#F7E36B"/><circle cx="125" cy="286" r="3.2" fill="#C76BD1"/><circle cx="175" cy="286" r="3.2" fill="#F2A23A"/><circle cx="184" cy="285" r="3.2" fill="#E8506A"/><circle cx="193" cy="286" r="3.2" fill="#FFFFFF"/></g>
+<rect x="138" y="284" width="24" height="54" rx="2" fill="#7A4226"/><circle cx="157" cy="312" r="1.8" fill="#F5C842"/>
+<line x1="99.3" y1="373.8" x2="99.3" y2="352.7" stroke="#4E7F36" stroke-width="1.4"/><circle cx="99.3" cy="352.7" r="4.7" fill="#E8506A"/><circle cx="99.3" cy="352.7" r="1.3" fill="#7A4A1C"/><line x1="33.1" y1="396.3" x2="33.1" y2="371.6" stroke="#4E7F36" stroke-width="1.4"/><circle cx="33.1" cy="371.6" r="3.3" fill="#F2A23A"/><circle cx="33.1" cy="371.6" r="1.3" fill="#7A4A1C"/><line x1="40.9" y1="369.6" x2="40.9" y2="356.4" stroke="#4E7F36" stroke-width="1.4"/><circle cx="40.9" cy="356.4" r="3.3" fill="#C76BD1"/><circle cx="40.9" cy="356.4" r="1.3" fill="#7A4A1C"/><line x1="258.9" y1="415.3" x2="258.9" y2="394.4" stroke="#4E7F36" stroke-width="1.4"/><circle cx="258.9" cy="394.4" r="4.9" fill="#FFFFFF"/><circle cx="258.9" cy="394.4" r="1.3" fill="#7A4A1C"/><line x1="262.2" y1="386.6" x2="262.2" y2="361.0" stroke="#4E7F36" stroke-width="1.4"/><circle cx="262.2" cy="361.0" r="4.2" fill="#E8506A"/><circle cx="262.2" cy="361.0" r="1.3" fill="#7A4A1C"/><line x1="44.4" y1="387.8" x2="44.4" y2="368.2" stroke="#4E7F36" stroke-width="1.4"/><circle cx="44.4" cy="368.2" r="3.8" fill="#FFFFFF"/><circle cx="44.4" cy="368.2" r="1.3" fill="#7A4A1C"/><line x1="241.0" y1="375.4" x2="241.0" y2="355.3" stroke="#4E7F36" stroke-width="1.4"/><circle cx="241.0" cy="355.3" r="3.5" fill="#F27FA5"/><circle cx="241.0" cy="355.3" r="1.3" fill="#7A4A1C"/><line x1="34.1" y1="403.0" x2="34.1" y2="383.1" stroke="#4E7F36" stroke-width="1.4"/><circle cx="34.1" cy="383.1" r="3.6" fill="#FFFFFF"/><circle cx="34.1" cy="383.1" r="1.3" fill="#7A4A1C"/><line x1="202.0" y1="388.2" x2="202.0" y2="371.8" stroke="#4E7F36" stroke-width="1.4"/><circle cx="202.0" cy="371.8" r="4.9" fill="#FFFFFF"/><circle cx="202.0" cy="371.8" r="1.3" fill="#7A4A1C"/><line x1="110.1" y1="378.9" x2="110.1" y2="364.4" stroke="#4E7F36" stroke-width="1.4"/><circle cx="110.1" cy="364.4" r="3.3" fill="#F2A23A"/><circle cx="110.1" cy="364.4" r="1.3" fill="#7A4A1C"/><line x1="92.5" y1="391.7" x2="92.5" y2="374.9" stroke="#4E7F36" stroke-width="1.4"/><circle cx="92.5" cy="374.9" r="3.7" fill="#C76BD1"/><circle cx="92.5" cy="374.9" r="1.3" fill="#7A4A1C"/><line x1="288.3" y1="372.1" x2="288.3" y2="354.3" stroke="#4E7F36" stroke-width="1.4"/><circle cx="288.3" cy="354.3" r="3.5" fill="#F7E36B"/><circle cx="288.3" cy="354.3" r="1.3" fill="#7A4A1C"/><line x1="56.8" y1="368.0" x2="56.8" y2="346.7" stroke="#4E7F36" stroke-width="1.4"/><circle cx="56.8" cy="346.7" r="4.2" fill="#FFFFFF"/><circle cx="56.8" cy="346.7" r="1.3" fill="#7A4A1C"/><line x1="258.1" y1="382.3" x2="258.1" y2="360.6" stroke="#4E7F36" stroke-width="1.4"/><circle cx="258.1" cy="360.6" r="4.1" fill="#FFFFFF"/><circle cx="258.1" cy="360.6" r="1.3" fill="#7A4A1C"/><line x1="235.5" y1="369.6" x2="235.5" y2="356.3" stroke="#4E7F36" stroke-width="1.4"/><circle cx="235.5" cy="356.3" r="4.1" fill="#F7E36B"/><circle cx="235.5" cy="356.3" r="1.3" fill="#7A4A1C"/><line x1="197.3" y1="369.2" x2="197.3" y2="347.3" stroke="#4E7F36" stroke-width="1.4"/><circle cx="197.3" cy="347.3" r="4.2" fill="#F27FA5"/><circle cx="197.3" cy="347.3" r="1.3" fill="#7A4A1C"/><line x1="202.2" y1="389.2" x2="202.2" y2="367.1" stroke="#4E7F36" stroke-width="1.4"/><circle cx="202.2" cy="367.1" r="3.8" fill="#F27FA5"/><circle cx="202.2" cy="367.1" r="1.3" fill="#7A4A1C"/><line x1="276.9" y1="384.5" x2="276.9" y2="363.9" stroke="#4E7F36" stroke-width="1.4"/><circle cx="276.9" cy="363.9" r="3.3" fill="#C76BD1"/><circle cx="276.9" cy="363.9" r="1.3" fill="#7A4A1C"/><line x1="227.3" y1="372.7" x2="227.3" y2="357.3" stroke="#4E7F36" stroke-width="1.4"/><circle cx="227.3" cy="357.3" r="4.9" fill="#C76BD1"/><circle cx="227.3" cy="357.3" r="1.3" fill="#7A4A1C"/><line x1="59.0" y1="374.7" x2="59.0" y2="357.0" stroke="#4E7F36" stroke-width="1.4"/><circle cx="59.0" cy="357.0" r="4.8" fill="#F7E36B"/><circle cx="59.0" cy="357.0" r="1.3" fill="#7A4A1C"/><line x1="242.0" y1="410.9" x2="242.0" y2="395.0" stroke="#4E7F36" stroke-width="1.4"/><circle cx="242.0" cy="395.0" r="5.0" fill="#C76BD1"/><circle cx="242.0" cy="395.0" r="1.3" fill="#7A4A1C"/><line x1="202.6" y1="385.8" x2="202.6" y2="370.6" stroke="#4E7F36" stroke-width="1.4"/><circle cx="202.6" cy="370.6" r="3.5" fill="#E8506A"/><circle cx="202.6" cy="370.6" r="1.3" fill="#7A4A1C"/><line x1="72.8" y1="378.1" x2="72.8" y2="359.3" stroke="#4E7F36" stroke-width="1.4"/><circle cx="72.8" cy="359.3" r="3.5" fill="#FFFFFF"/><circle cx="72.8" cy="359.3" r="1.3" fill="#7A4A1C"/><line x1="87.2" y1="373.6" x2="87.2" y2="354.1" stroke="#4E7F36" stroke-width="1.4"/><circle cx="87.2" cy="354.1" r="4.2" fill="#FFFFFF"/><circle cx="87.2" cy="354.1" r="1.3" fill="#7A4A1C"/><line x1="280.5" y1="401.9" x2="280.5" y2="382.7" stroke="#4E7F36" stroke-width="1.4"/><circle cx="280.5" cy="382.7" r="4.4" fill="#FFFFFF"/><circle cx="280.5" cy="382.7" r="1.3" fill="#7A4A1C"/><line x1="219.1" y1="389.7" x2="219.1" y2="365.6" stroke="#4E7F36" stroke-width="1.4"/><circle cx="219.1" cy="365.6" r="4.6" fill="#F27FA5"/><circle cx="219.1" cy="365.6" r="1.3" fill="#7A4A1C"/><line x1="29.0" y1="386.7" x2="29.0" y2="373.3" stroke="#4E7F36" stroke-width="1.4"/><circle cx="29.0" cy="373.3" r="3.9" fill="#F27FA5"/><circle cx="29.0" cy="373.3" r="1.3" fill="#7A4A1C"/><line x1="60.9" y1="417.2" x2="60.9" y2="399.0" stroke="#4E7F36" stroke-width="1.4"/><circle cx="60.9" cy="399.0" r="3.8" fill="#E8506A"/><circle cx="60.9" cy="399.0" r="1.3" fill="#7A4A1C"/><line x1="21.1" y1="366.0" x2="21.1" y2="351.9" stroke="#4E7F36" stroke-width="1.4"/><circle cx="21.1" cy="351.9" r="4.9" fill="#E8506A"/><circle cx="21.1" cy="351.9" r="1.3" fill="#7A4A1C"/><line x1="272.8" y1="369.7" x2="272.8" y2="354.7" stroke="#4E7F36" stroke-width="1.4"/><circle cx="272.8" cy="354.7" r="3.5" fill="#C76BD1"/><circle cx="272.8" cy="354.7" r="1.3" fill="#7A4A1C"/><line x1="78.7" y1="384.1" x2="78.7" y2="367.0" stroke="#4E7F36" stroke-width="1.4"/><circle cx="78.7" cy="367.0" r="3.4" fill="#E8506A"/><circle cx="78.7" cy="367.0" r="1.3" fill="#7A4A1C"/><line x1="56.6" y1="416.8" x2="56.6" y2="398.1" stroke="#4E7F36" stroke-width="1.4"/><circle cx="56.6" cy="398.1" r="3.4" fill="#F7E36B"/><circle cx="56.6" cy="398.1" r="1.3" fill="#7A4A1C"/><line x1="35.4" y1="383.8" x2="35.4" y2="368.1" stroke="#4E7F36" stroke-width="1.4"/><circle cx="35.4" cy="368.1" r="3.5" fill="#F27FA5"/><circle cx="35.4" cy="368.1" r="1.3" fill="#7A4A1C"/><line x1="12.7" y1="415.5" x2="12.7" y2="396.1" stroke="#4E7F36" stroke-width="1.4"/><circle cx="12.7" cy="396.1" r="4.4" fill="#F2A23A"/><circle cx="12.7" cy="396.1" r="1.3" fill="#7A4A1C"/><line x1="269.3" y1="405.4" x2="269.3" y2="389.3" stroke="#4E7F36" stroke-width="1.4"/><circle cx="269.3" cy="389.3" r="4.8" fill="#F27FA5"/><circle cx="269.3" cy="389.3" r="1.3" fill="#7A4A1C"/><line x1="206.5" y1="379.6" x2="206.5" y2="362.4" stroke="#4E7F36" stroke-width="1.4"/><circle cx="206.5" cy="362.4" r="3.8" fill="#F2A23A"/><circle cx="206.5" cy="362.4" r="1.3" fill="#7A4A1C"/><line x1="70.2" y1="394.2" x2="70.2" y2="375.1" stroke="#4E7F36" stroke-width="1.4"/><circle cx="70.2" cy="375.1" r="3.6" fill="#F27FA5"/><circle cx="70.2" cy="375.1" r="1.3" fill="#7A4A1C"/><line x1="239.7" y1="417.2" x2="239.7" y2="393.3" stroke="#4E7F36" stroke-width="1.4"/><circle cx="239.7" cy="393.3" r="4.7" fill="#F2A23A"/><circle cx="239.7" cy="393.3" r="1.3" fill="#7A4A1C"/><line x1="219.1" y1="377.8" x2="219.1" y2="358.5" stroke="#4E7F36" stroke-width="1.4"/><circle cx="219.1" cy="358.5" r="4.5" fill="#F7E36B"/><circle cx="219.1" cy="358.5" r="1.3" fill="#7A4A1C"/><line x1="291.0" y1="407.1" x2="291.0" y2="388.5" stroke="#4E7F36" stroke-width="1.4"/><circle cx="291.0" cy="388.5" r="4.4" fill="#F2A23A"/><circle cx="291.0" cy="388.5" r="1.3" fill="#7A4A1C"/><line x1="281.5" y1="389.3" x2="281.5" y2="364.1" stroke="#4E7F36" stroke-width="1.4"/><circle cx="281.5" cy="364.1" r="4.9" fill="#F7E36B"/><circle cx="281.5" cy="364.1" r="1.3" fill="#7A4A1C"/><line x1="111.0" y1="377.5" x2="111.0" y2="362.3" stroke="#4E7F36" stroke-width="1.4"/><circle cx="111.0" cy="362.3" r="3.8" fill="#F2A23A"/><circle cx="111.0" cy="362.3" r="1.3" fill="#7A4A1C"/><line x1="55.0" y1="417.2" x2="55.0" y2="396.7" stroke="#4E7F36" stroke-width="1.4"/><circle cx="55.0" cy="396.7" r="4.1" fill="#E8506A"/><circle cx="55.0" cy="396.7" r="1.3" fill="#7A4A1C"/><line x1="194.1" y1="407.6" x2="194.1" y2="394.4" stroke="#4E7F36" stroke-width="1.4"/><circle cx="194.1" cy="394.4" r="3.4" fill="#F27FA5"/><circle cx="194.1" cy="394.4" r="1.3" fill="#7A4A1C"/><line x1="27.9" y1="403.0" x2="27.9" y2="388.2" stroke="#4E7F36" stroke-width="1.4"/><circle cx="27.9" cy="388.2" r="4.0" fill="#F2A23A"/><circle cx="27.9" cy="388.2" r="1.3" fill="#7A4A1C"/><line x1="189.1" y1="370.5" x2="189.1" y2="345.3" stroke="#4E7F36" stroke-width="1.4"/><circle cx="189.1" cy="345.3" r="3.9" fill="#F27FA5"/><circle cx="189.1" cy="345.3" r="1.3" fill="#7A4A1C"/><circle cx="64" cy="339.8" r="6.5" fill="#5E9A4A"/><circle cx="65.8" cy="335.8" r="2.6" fill="#F27FA5"/><circle cx="71" cy="338.1" r="6.5" fill="#5E9A4A"/><circle cx="73.0" cy="334.1" r="2.6" fill="#E8506A"/><circle cx="78" cy="338.1" r="6.5" fill="#5E9A4A"/><circle cx="79.6" cy="334.1" r="2.6" fill="#F27FA5"/><circle cx="85" cy="338.0" r="6.5" fill="#5E9A4A"/><circle cx="86.3" cy="334.0" r="2.6" fill="#C76BD1"/><circle cx="92" cy="341.6" r="6.5" fill="#5E9A4A"/><circle cx="91.4" cy="337.6" r="2.6" fill="#FFFFFF"/><circle cx="99" cy="340.8" r="6.5" fill="#5E9A4A"/><circle cx="97.1" cy="336.8" r="2.6" fill="#F27FA5"/><circle cx="106" cy="341.5" r="6.5" fill="#5E9A4A"/><circle cx="106.1" cy="337.5" r="2.6" fill="#F2A23A"/><circle cx="113" cy="340.0" r="6.5" fill="#5E9A4A"/><circle cx="114.5" cy="336.0" r="2.6" fill="#F2A23A"/><circle cx="120" cy="337.2" r="6.5" fill="#5E9A4A"/><circle cx="118.9" cy="333.2" r="2.6" fill="#FFFFFF"/><circle cx="127" cy="338.7" r="6.5" fill="#5E9A4A"/><circle cx="127.3" cy="334.7" r="2.6" fill="#F7E36B"/><circle cx="170" cy="340.8" r="6.5" fill="#5E9A4A"/><circle cx="171.3" cy="336.8" r="2.6" fill="#E8506A"/><circle cx="177" cy="343.4" r="6.5" fill="#5E9A4A"/><circle cx="176.4" cy="339.4" r="2.6" fill="#C76BD1"/><circle cx="184" cy="341.6" r="6.5" fill="#5E9A4A"/><circle cx="185.3" cy="337.6" r="2.6" fill="#FFFFFF"/><circle cx="191" cy="339.9" r="6.5" fill="#5E9A4A"/><circle cx="192.7" cy="335.9" r="2.6" fill="#FFFFFF"/><circle cx="198" cy="337.9" r="6.5" fill="#5E9A4A"/><circle cx="196.6" cy="333.9" r="2.6" fill="#FFFFFF"/><circle cx="205" cy="337.1" r="6.5" fill="#5E9A4A"/><circle cx="204.8" cy="333.1" r="2.6" fill="#F2A23A"/><circle cx="212" cy="341.3" r="6.5" fill="#5E9A4A"/><circle cx="213.1" cy="337.3" r="2.6" fill="#F2A23A"/><circle cx="219" cy="338.2" r="6.5" fill="#5E9A4A"/><circle cx="218.9" cy="334.2" r="2.6" fill="#F27FA5"/><circle cx="226" cy="337.8" r="6.5" fill="#5E9A4A"/><circle cx="224.2" cy="333.8" r="2.6" fill="#F27FA5"/><circle cx="233" cy="340.6" r="6.5" fill="#5E9A4A"/><circle cx="233.2" cy="336.6" r="2.6" fill="#E8506A"/>
+<g font-family="'Instrument Serif',Georgia,serif" font-size="28" text-anchor="middle" fill="#1E1A15">
+<text x="150" y="60">THE HOUSE</text><text x="150" y="91">THAT THOUGHT</text><text x="150" y="122">WAS EDEN</text></g>
+<text x="150" y="141" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="7" letter-spacing="2" fill="#1E1A15">AFTER THE FALL OF EDEN</text>
+<text x="150" y="434" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8" letter-spacing="3" fill="#FBF6EA">AUTHOR NAME</text>
+</symbol>
+<symbol id="le-ruin" viewBox="0 0 300 450">
+<rect width="300" height="450" fill="url(#le-skyB)"/>
+<circle cx="250" cy="182" r="22" fill="#E6E9DF"/>
+<path d="M0 330 Q75 314 150 326 T300 322 V450 H0Z" fill="#6C7860"/>
+<path d="M0 372 Q90 354 170 370 T300 362 V450 H0Z" fill="#59654F"/>
+<polygon points="138,338 162,338 196,450 104,450" fill="#8F8E7B"/>
+<rect x="40" y="250" width="8" height="86" fill="#4A4038"/>
+<g stroke="#4A4038" stroke-width="3" fill="none" stroke-linecap="round"><path d="M44 252 L30 222 L18 212M30 222 L34 204M44 252 L48 214 L40 200M48 214 L62 204M44 262 L64 238 L74 240M64 238 L66 222M44 268 L24 250 L14 252"/></g>
+<polygon points="180,226 180,200 185,205 190,195 196,202 196,226" fill="#7C5A4C"/>
+<polygon points="92,338 92,272 100,263 106,276 116,253 124,260 132,236 208,236 208,338" fill="#B4B2A0"/>
+<g stroke="#5A4A40" stroke-width="3" stroke-linecap="round" fill="none"><path d="M76 238 L150 172M100 238 V218M124 238 V196"/></g>
+<polygon points="150,172 224,238 166,238 161,221 154,227 148,200" fill="#7F5348"/>
+<circle cx="150" cy="212" r="9" fill="#3A3F38" stroke="#5A4A40" stroke-width="1.5"/>
+<g stroke="#5A5A4E" stroke-width="1.5"><rect x="104" y="258" width="24" height="28" fill="#343A33"/><rect x="172" y="258" width="24" height="28" fill="#343A33"/><path d="M116 258v13M104 272h10M184 272v14M186 272h10" fill="none"/></g>
+<rect x="197" y="258" width="6" height="28" fill="#5B6A58" transform="rotate(16 203 258)"/>
+<rect x="165" y="258" width="6" height="28" fill="#5B6A58"/>
+<rect x="138" y="284" width="24" height="54" rx="2" fill="#2C302B"/>
+<rect x="138" y="284" width="20" height="54" rx="2" fill="#5F5145" transform="rotate(-13 138 338)"/>
+<g stroke="#6C6B5E" stroke-width="1.2" fill="none"><path d="M200 240 l-6 14 l5 9 l-7 16M148 240 l4 12 l-5 10M96 300 l8 8 l-3 10"/></g>
+<g stroke="#4F6B3C" stroke-width="2.4" fill="none" stroke-linecap="round"><path d="M208 338 C200 316 212 300 202 282 S206 256 196 244M92 338 C100 322 90 306 100 294M170 338 C166 326 176 316 170 300"/></g>
+<g fill="#5C7A45"><circle cx="203" cy="300" r="3.4"/><circle cx="206" cy="270" r="3.4"/><circle cx="198" cy="250" r="3.4"/><circle cx="97" cy="310" r="3.4"/><circle cx="172" cy="318" r="3.4"/><circle cx="205" cy="320" r="3.4"/></g>
+<g fill="#9A9886"><polygon points="70,340 80,330 90,336 88,342"/><polygon points="212,342 220,332 232,338 228,344"/><polygon points="118,342 124,336 132,341"/></g>
+<path d="M265.0 363.8 q-1.6 -14.0 -8.2 -23.4" stroke="#4E6A3A" stroke-width="1.7" fill="none" stroke-linecap="round"/><path d="M168.5 410.2 q-0.2 -26.1 -1.0 -43.5" stroke="#5C7A45" stroke-width="1.9" fill="none" stroke-linecap="round"/><path d="M135.7 395.2 q1.6 -18.8 7.9 -31.4" stroke="#3F5631" stroke-width="2.1" fill="none" stroke-linecap="round"/><path d="M267.8 373.4 q-0.3 -18.3 -1.5 -30.5" stroke="#6B7F4A" stroke-width="1.6" fill="none" stroke-linecap="round"/><path d="M21.8 375.9 q0.6 -12.0 3.1 -20.0" stroke="#4E6A3A" stroke-width="2.1" fill="none" stroke-linecap="round"/><path d="M46.3 407.3 q-1.3 -21.9 -6.4 -36.5" stroke="#5C7A45" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M65.9 422.9 q-0.0 -17.5 -0.2 -29.2" stroke="#5C7A45" stroke-width="1.4" fill="none" stroke-linecap="round"/><path d="M129.5 394.0 q-1.1 -16.5 -5.5 -27.5" stroke="#3F5631" stroke-width="1.3" fill="none" stroke-linecap="round"/><path d="M109.8 382.3 q0.7 -18.5 3.7 -30.8" stroke="#6B7F4A" stroke-width="1.5" fill="none" stroke-linecap="round"/><path d="M187.2 393.8 q1.7 -11.9 8.7 -19.8" stroke="#5C7A45" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M31.4 377.5 q1.0 -11.5 5.0 -19.1" stroke="#3F5631" stroke-width="2.0" fill="none" stroke-linecap="round"/><path d="M245.9 416.1 q1.6 -22.2 8.0 -36.9" stroke="#6B7F4A" stroke-width="1.3" fill="none" stroke-linecap="round"/><path d="M275.8 397.7 q-1.5 -22.6 -7.4 -37.6" stroke="#4E6A3A" stroke-width="2.0" fill="none" stroke-linecap="round"/><path d="M55.0 419.1 q-1.7 -15.3 -8.7 -25.5" stroke="#4E6A3A" stroke-width="2.0" fill="none" stroke-linecap="round"/><path d="M25.1 416.5 q1.3 -11.9 6.5 -19.9" stroke="#6B7F4A" stroke-width="1.2" fill="none" stroke-linecap="round"/><path d="M298.3 387.6 q0.4 -26.2 2.2 -43.6" stroke="#4E6A3A" stroke-width="1.7" fill="none" stroke-linecap="round"/><path d="M71.5 367.2 q-1.6 -13.5 -8.1 -22.5" stroke="#5C7A45" stroke-width="2.1" fill="none" stroke-linecap="round"/><path d="M188.6 395.1 q-0.2 -14.3 -1.0 -23.8" stroke="#5C7A45" stroke-width="1.5" fill="none" stroke-linecap="round"/><path d="M241.1 425.6 q-1.7 -11.4 -8.7 -19.0" stroke="#5C7A45" stroke-width="1.7" fill="none" stroke-linecap="round"/><path d="M73.7 389.5 q0.5 -21.9 2.7 -36.4" stroke="#6B7F4A" stroke-width="1.7" fill="none" stroke-linecap="round"/><path d="M266.6 424.0 q-1.0 -16.0 -5.1 -26.6" stroke="#5C7A45" stroke-width="1.5" fill="none" stroke-linecap="round"/><path d="M249.7 406.6 q-0.3 -21.5 -1.7 -35.8" stroke="#3F5631" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M251.1 360.9 q1.4 -21.3 6.8 -35.5" stroke="#6B7F4A" stroke-width="1.4" fill="none" stroke-linecap="round"/><path d="M25.3 415.5 q0.6 -25.4 3.1 -42.4" stroke="#3F5631" stroke-width="1.8" fill="none" stroke-linecap="round"/><path d="M207.8 363.0 q-0.8 -13.9 -4.2 -23.2" stroke="#4E6A3A" stroke-width="1.5" fill="none" stroke-linecap="round"/><path d="M288.5 424.2 q-0.9 -20.0 -4.6 -33.3" stroke="#3F5631" stroke-width="1.4" fill="none" stroke-linecap="round"/><path d="M54.9 382.1 q-0.8 -12.2 -4.0 -20.3" stroke="#5C7A45" stroke-width="1.4" fill="none" stroke-linecap="round"/><path d="M232.9 366.0 q-1.3 -24.5 -6.4 -40.9" stroke="#4E6A3A" stroke-width="1.6" fill="none" stroke-linecap="round"/><path d="M89.9 401.6 q1.6 -12.2 8.2 -20.4" stroke="#5C7A45" stroke-width="1.9" fill="none" stroke-linecap="round"/><path d="M214.8 418.0 q-0.6 -17.3 -3.1 -28.9" stroke="#6B7F4A" stroke-width="1.3" fill="none" stroke-linecap="round"/><path d="M217.2 402.5 q1.2 -11.5 6.0 -19.2" stroke="#6B7F4A" stroke-width="1.9" fill="none" stroke-linecap="round"/><path d="M243.7 369.2 q0.0 -19.6 0.1 -32.7" stroke="#4E6A3A" stroke-width="2.0" fill="none" stroke-linecap="round"/><path d="M175.2 418.9 q0.7 -22.3 3.5 -37.1" stroke="#5C7A45" stroke-width="1.3" fill="none" stroke-linecap="round"/><path d="M12.6 402.0 q-0.4 -26.9 -2.2 -44.9" stroke="#6B7F4A" stroke-width="1.8" fill="none" stroke-linecap="round"/><path d="M188.3 401.3 q-0.0 -22.2 -0.2 -37.1" stroke="#4E6A3A" stroke-width="1.7" fill="none" stroke-linecap="round"/><path d="M21.0 421.5 q-1.5 -25.9 -7.3 -43.1" stroke="#4E6A3A" stroke-width="1.9" fill="none" stroke-linecap="round"/><path d="M142.2 413.4 q-1.0 -25.0 -4.8 -41.7" stroke="#5C7A45" stroke-width="1.4" fill="none" stroke-linecap="round"/><path d="M195.0 390.4 q-1.5 -25.0 -7.6 -41.7" stroke="#3F5631" stroke-width="2.0" fill="none" stroke-linecap="round"/><path d="M185.1 402.4 q-1.3 -12.1 -6.3 -20.2" stroke="#3F5631" stroke-width="1.9" fill="none" stroke-linecap="round"/><path d="M207.9 401.0 q-0.1 -13.0 -0.3 -21.7" stroke="#6B7F4A" stroke-width="1.5" fill="none" stroke-linecap="round"/><path d="M201.6 405.7 q-0.8 -22.2 -3.8 -36.9" stroke="#3F5631" stroke-width="1.7" fill="none" stroke-linecap="round"/><path d="M139.9 367.8 q-1.1 -25.8 -5.4 -43.0" stroke="#4E6A3A" stroke-width="2.1" fill="none" stroke-linecap="round"/><path d="M5.3 390.3 q1.7 -24.6 8.4 -41.0" stroke="#6B7F4A" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M116.1 420.5 q-1.5 -26.4 -7.7 -44.1" stroke="#4E6A3A" stroke-width="1.3" fill="none" stroke-linecap="round"/><path d="M157.2 422.9 q1.2 -13.0 5.8 -21.7" stroke="#3F5631" stroke-width="2.1" fill="none" stroke-linecap="round"/><path d="M211.0 375.3 q-0.0 -25.9 -0.2 -43.1" stroke="#4E6A3A" stroke-width="1.4" fill="none" stroke-linecap="round"/><path d="M285.0 405.0 q0.8 -17.6 4.1 -29.4" stroke="#6B7F4A" stroke-width="1.5" fill="none" stroke-linecap="round"/><path d="M94.8 415.5 q0.9 -10.8 4.5 -18.0" stroke="#6B7F4A" stroke-width="1.3" fill="none" stroke-linecap="round"/><path d="M277.9 407.1 q-0.8 -25.9 -3.8 -43.2" stroke="#3F5631" stroke-width="1.3" fill="none" stroke-linecap="round"/><path d="M117.0 417.4 q1.5 -12.1 7.7 -20.1" stroke="#3F5631" stroke-width="2.1" fill="none" stroke-linecap="round"/><path d="M84.2 363.4 q0.5 -21.9 2.4 -36.5" stroke="#5C7A45" stroke-width="1.4" fill="none" stroke-linecap="round"/><path d="M79.7 393.7 q-0.5 -14.0 -2.3 -23.3" stroke="#6B7F4A" stroke-width="2.1" fill="none" stroke-linecap="round"/><path d="M243.6 401.6 q1.6 -26.1 7.9 -43.6" stroke="#5C7A45" stroke-width="1.9" fill="none" stroke-linecap="round"/><path d="M14.8 408.3 q0.9 -18.4 4.5 -30.6" stroke="#3F5631" stroke-width="1.7" fill="none" stroke-linecap="round"/><path d="M273.6 396.3 q-0.3 -13.7 -1.5 -22.8" stroke="#3F5631" stroke-width="1.5" fill="none" stroke-linecap="round"/><path d="M221.7 424.4 q0.6 -15.2 2.8 -25.3" stroke="#3F5631" stroke-width="1.7" fill="none" stroke-linecap="round"/><path d="M200.7 367.9 q-1.5 -21.6 -7.6 -36.0" stroke="#6B7F4A" stroke-width="1.8" fill="none" stroke-linecap="round"/><path d="M135.9 382.0 q-0.3 -23.6 -1.3 -39.3" stroke="#5C7A45" stroke-width="1.4" fill="none" stroke-linecap="round"/><path d="M52.4 396.7 q-0.5 -16.2 -2.4 -26.9" stroke="#5C7A45" stroke-width="2.1" fill="none" stroke-linecap="round"/><path d="M224.9 387.2 q0.1 -17.8 0.4 -29.6" stroke="#6B7F4A" stroke-width="1.5" fill="none" stroke-linecap="round"/><path d="M225.6 392.9 q-0.5 -20.4 -2.5 -34.1" stroke="#5C7A45" stroke-width="1.3" fill="none" stroke-linecap="round"/><path d="M269.0 385.4 q-0.2 -21.6 -1.2 -36.1" stroke="#3F5631" stroke-width="2.0" fill="none" stroke-linecap="round"/><path d="M261.9 361.4 q0.8 -11.3 3.8 -18.9" stroke="#6B7F4A" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M146.9 364.8 q1.5 -26.4 7.7 -44.0" stroke="#6B7F4A" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M74.5 367.2 q0.1 -13.4 0.4 -22.3" stroke="#4E6A3A" stroke-width="2.1" fill="none" stroke-linecap="round"/><path d="M216.5 402.7 q-0.2 -23.6 -0.8 -39.4" stroke="#4E6A3A" stroke-width="1.2" fill="none" stroke-linecap="round"/><path d="M37.7 397.6 q0.8 -11.4 3.9 -19.1" stroke="#5C7A45" stroke-width="1.8" fill="none" stroke-linecap="round"/><path d="M158.5 388.9 q-1.4 -23.6 -7.2 -39.4" stroke="#3F5631" stroke-width="1.7" fill="none" stroke-linecap="round"/><path d="M174.9 385.6 q0.4 -14.6 1.8 -24.3" stroke="#4E6A3A" stroke-width="1.7" fill="none" stroke-linecap="round"/><path d="M298.9 378.4 q1.2 -16.1 6.1 -26.9" stroke="#5C7A45" stroke-width="1.7" fill="none" stroke-linecap="round"/><path d="M70.4 376.3 q0.7 -26.9 3.7 -44.9" stroke="#3F5631" stroke-width="1.3" fill="none" stroke-linecap="round"/><path d="M58.2 418.4 q-1.5 -21.7 -7.5 -36.1" stroke="#5C7A45" stroke-width="1.9" fill="none" stroke-linecap="round"/><path d="M277.5 375.0 q-0.6 -11.4 -2.9 -19.0" stroke="#6B7F4A" stroke-width="1.6" fill="none" stroke-linecap="round"/><path d="M118.9 360.4 q1.2 -15.7 6.2 -26.2" stroke="#4E6A3A" stroke-width="1.4" fill="none" stroke-linecap="round"/><path d="M291.0 380.6 q-1.0 -24.6 -4.8 -41.0" stroke="#5C7A45" stroke-width="1.5" fill="none" stroke-linecap="round"/><path d="M266.8 367.2 q0.4 -21.3 2.0 -35.5" stroke="#5C7A45" stroke-width="1.7" fill="none" stroke-linecap="round"/><path d="M273.1 363.7 q1.5 -20.8 7.6 -34.7" stroke="#4E6A3A" stroke-width="1.4" fill="none" stroke-linecap="round"/><path d="M292.2 369.4 q-1.6 -11.7 -7.9 -19.5" stroke="#6B7F4A" stroke-width="1.6" fill="none" stroke-linecap="round"/><path d="M213.6 380.7 q-1.5 -12.7 -7.6 -21.2" stroke="#5C7A45" stroke-width="1.5" fill="none" stroke-linecap="round"/><path d="M55.7 421.8 q-1.7 -23.3 -8.4 -38.9" stroke="#6B7F4A" stroke-width="2.0" fill="none" stroke-linecap="round"/><path d="M295.5 389.2 q-1.5 -12.6 -7.6 -21.1" stroke="#4E6A3A" stroke-width="1.6" fill="none" stroke-linecap="round"/><path d="M286.7 368.2 q-1.1 -27.0 -5.3 -45.0" stroke="#3F5631" stroke-width="2.0" fill="none" stroke-linecap="round"/><path d="M92.6 413.1 q0.7 -12.3 3.7 -20.5" stroke="#5C7A45" stroke-width="1.6" fill="none" stroke-linecap="round"/><path d="M275.9 372.7 q1.4 -16.9 7.1 -28.2" stroke="#4E6A3A" stroke-width="1.8" fill="none" stroke-linecap="round"/><path d="M74.4 401.3 q-0.4 -17.6 -2.2 -29.3" stroke="#6B7F4A" stroke-width="1.3" fill="none" stroke-linecap="round"/><path d="M276.0 377.0 q1.4 -23.4 7.2 -38.9" stroke="#3F5631" stroke-width="1.6" fill="none" stroke-linecap="round"/><path d="M100.5 422.9 q0.9 -11.5 4.4 -19.2" stroke="#3F5631" stroke-width="2.1" fill="none" stroke-linecap="round"/><path d="M89.2 407.6 q1.1 -20.8 5.5 -34.7" stroke="#4E6A3A" stroke-width="1.2" fill="none" stroke-linecap="round"/><path d="M70.2 391.4 q1.6 -26.9 8.2 -44.8" stroke="#6B7F4A" stroke-width="2.0" fill="none" stroke-linecap="round"/><path d="M274.1 413.8 q-0.0 -13.0 -0.1 -21.7" stroke="#4E6A3A" stroke-width="2.0" fill="none" stroke-linecap="round"/><path d="M221.5 414.3 q0.4 -23.8 1.9 -39.6" stroke="#3F5631" stroke-width="2.1" fill="none" stroke-linecap="round"/><path d="M138.2 411.7 q0.0 -20.8 0.2 -34.7" stroke="#6B7F4A" stroke-width="2.0" fill="none" stroke-linecap="round"/><path d="M74.2 364.3 q0.2 -11.4 0.9 -18.9" stroke="#3F5631" stroke-width="1.4" fill="none" stroke-linecap="round"/><path d="M128.0 366.9 q0.4 -12.0 2.2 -20.0" stroke="#5C7A45" stroke-width="1.3" fill="none" stroke-linecap="round"/><path d="M149.5 406.8 q-1.0 -18.3 -4.8 -30.5" stroke="#6B7F4A" stroke-width="1.7" fill="none" stroke-linecap="round"/><path d="M267.4 375.5 q1.0 -19.8 4.9 -33.1" stroke="#4E6A3A" stroke-width="2.0" fill="none" stroke-linecap="round"/><path d="M88.2 378.4 q-0.9 -15.3 -4.4 -25.5" stroke="#3F5631" stroke-width="1.4" fill="none" stroke-linecap="round"/><path d="M74.2 376.2 q1.4 -13.4 6.9 -22.3" stroke="#5C7A45" stroke-width="1.5" fill="none" stroke-linecap="round"/><path d="M118.8 425.5 q-1.0 -19.3 -4.8 -32.2" stroke="#4E6A3A" stroke-width="1.9" fill="none" stroke-linecap="round"/><path d="M297.3 366.8 q1.1 -18.8 5.7 -31.3" stroke="#6B7F4A" stroke-width="2.1" fill="none" stroke-linecap="round"/><path d="M12.1 379.4 q-1.1 -12.8 -5.6 -21.3" stroke="#5C7A45" stroke-width="2.1" fill="none" stroke-linecap="round"/><path d="M111.7 417.2 q-0.9 -18.3 -4.3 -30.6" stroke="#4E6A3A" stroke-width="1.3" fill="none" stroke-linecap="round"/><path d="M178.8 400.9 q-0.5 -14.5 -2.4 -24.1" stroke="#5C7A45" stroke-width="1.2" fill="none" stroke-linecap="round"/><path d="M300.0 362.5 q1.5 -23.1 7.5 -38.5" stroke="#4E6A3A" stroke-width="2.0" fill="none" stroke-linecap="round"/><path d="M122.7 384.5 q-1.5 -21.2 -7.6 -35.4" stroke="#4E6A3A" stroke-width="2.0" fill="none" stroke-linecap="round"/><path d="M164.4 364.2 q-0.4 -12.5 -1.9 -20.8" stroke="#5C7A45" stroke-width="1.8" fill="none" stroke-linecap="round"/><path d="M27.3 370.8 q-0.3 -22.5 -1.6 -37.5" stroke="#3F5631" stroke-width="1.9" fill="none" stroke-linecap="round"/><path d="M125.4 363.4 q1.4 -23.3 6.9 -38.9" stroke="#6B7F4A" stroke-width="1.6" fill="none" stroke-linecap="round"/><path d="M259.3 425.8 q-1.1 -16.9 -5.5 -28.2" stroke="#6B7F4A" stroke-width="1.4" fill="none" stroke-linecap="round"/><path d="M1.8 419.5 q1.2 -17.9 5.8 -29.9" stroke="#6B7F4A" stroke-width="1.8" fill="none" stroke-linecap="round"/><path d="M109.4 411.0 q-1.6 -13.0 -8.1 -21.6" stroke="#5C7A45" stroke-width="1.8" fill="none" stroke-linecap="round"/><path d="M272.9 365.9 q-0.5 -21.3 -2.3 -35.4" stroke="#5C7A45" stroke-width="1.3" fill="none" stroke-linecap="round"/><path d="M85.0 394.4 q-1.4 -26.3 -7.0 -43.9" stroke="#6B7F4A" stroke-width="2.0" fill="none" stroke-linecap="round"/><path d="M237.6 413.1 q1.2 -15.9 6.1 -26.4" stroke="#4E6A3A" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M144.8 363.5 q-0.4 -26.4 -2.0 -43.9" stroke="#5C7A45" stroke-width="1.8" fill="none" stroke-linecap="round"/><path d="M257.0 401.0 q-1.1 -21.1 -5.5 -35.2" stroke="#6B7F4A" stroke-width="1.4" fill="none" stroke-linecap="round"/><path d="M65.4 386.4 q-0.4 -19.5 -2.1 -32.5" stroke="#4E6A3A" stroke-width="1.3" fill="none" stroke-linecap="round"/><path d="M291.2 413.8 q1.4 -14.0 6.9 -23.4" stroke="#4E6A3A" stroke-width="1.9" fill="none" stroke-linecap="round"/><path d="M97.3 385.7 q1.3 -18.5 6.3 -30.8" stroke="#3F5631" stroke-width="1.8" fill="none" stroke-linecap="round"/><path d="M92.5 376.5 q-0.5 -17.3 -2.4 -28.9" stroke="#6B7F4A" stroke-width="1.4" fill="none" stroke-linecap="round"/><path d="M60.6 351.8 q-0.2 -15.7 -1.0 -26.1" stroke="#6B7F4A" stroke-width="2.0" fill="none" stroke-linecap="round"/><path d="M205.9 343.6 q-0.5 -9.4 -2.5 -15.7" stroke="#3F5631" stroke-width="1.3" fill="none" stroke-linecap="round"/><path d="M139.6 345.1 q0.5 -9.0 2.5 -15.1" stroke="#4E6A3A" stroke-width="2.1" fill="none" stroke-linecap="round"/><path d="M116.5 348.1 q0.9 -9.6 4.5 -16.1" stroke="#6B7F4A" stroke-width="1.9" fill="none" stroke-linecap="round"/><path d="M201.2 338.4 q0.4 -9.4 2.1 -15.7" stroke="#4E6A3A" stroke-width="1.4" fill="none" stroke-linecap="round"/><path d="M236.7 344.9 q1.5 -23.3 7.5 -38.9" stroke="#5C7A45" stroke-width="1.9" fill="none" stroke-linecap="round"/><path d="M189.8 341.1 q0.4 -21.4 2.0 -35.7" stroke="#3F5631" stroke-width="1.4" fill="none" stroke-linecap="round"/><path d="M221.4 341.8 q-1.3 -21.1 -6.4 -35.2" stroke="#6B7F4A" stroke-width="1.4" fill="none" stroke-linecap="round"/><path d="M107.3 345.1 q-1.7 -13.4 -8.3 -22.3" stroke="#5C7A45" stroke-width="1.6" fill="none" stroke-linecap="round"/><path d="M174.6 341.9 q-0.4 -13.5 -2.2 -22.5" stroke="#3F5631" stroke-width="1.3" fill="none" stroke-linecap="round"/><path d="M155.5 346.9 q1.3 -14.0 6.7 -23.4" stroke="#4E6A3A" stroke-width="1.5" fill="none" stroke-linecap="round"/><path d="M156.4 350.0 q-0.5 -19.9 -2.3 -33.2" stroke="#6B7F4A" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M163.9 343.0 q-0.2 -20.3 -1.0 -33.9" stroke="#5C7A45" stroke-width="1.8" fill="none" stroke-linecap="round"/><path d="M232.4 342.1 q-0.7 -16.5 -3.4 -27.4" stroke="#3F5631" stroke-width="1.9" fill="none" stroke-linecap="round"/><path d="M194.5 341.1 q0.5 -12.9 2.3 -21.6" stroke="#6B7F4A" stroke-width="1.7" fill="none" stroke-linecap="round"/><path d="M221.2 339.8 q0.6 -11.9 2.8 -19.9" stroke="#4E6A3A" stroke-width="1.3" fill="none" stroke-linecap="round"/><path d="M162.1 342.3 q0.1 -16.6 0.6 -27.6" stroke="#6B7F4A" stroke-width="1.8" fill="none" stroke-linecap="round"/><path d="M166.0 340.9 q-0.1 -18.1 -0.5 -30.2" stroke="#5C7A45" stroke-width="1.2" fill="none" stroke-linecap="round"/><path d="M204.3 347.9 q-1.6 -15.4 -7.9 -25.7" stroke="#5C7A45" stroke-width="2.1" fill="none" stroke-linecap="round"/><path d="M200.8 343.6 q-1.8 -12.5 -8.8 -20.9" stroke="#3F5631" stroke-width="1.8" fill="none" stroke-linecap="round"/><path d="M164.1 346.4 q-0.0 -16.5 -0.1 -27.5" stroke="#5C7A45" stroke-width="2.1" fill="none" stroke-linecap="round"/><path d="M67.9 345.4 q-0.9 -14.7 -4.7 -24.6" stroke="#4E6A3A" stroke-width="2.1" fill="none" stroke-linecap="round"/><path d="M78.9 346.6 q-1.1 -18.6 -5.4 -31.1" stroke="#6B7F4A" stroke-width="1.4" fill="none" stroke-linecap="round"/><path d="M169.5 345.1 q1.1 -18.4 5.6 -30.7" stroke="#5C7A45" stroke-width="1.7" fill="none" stroke-linecap="round"/><path d="M71.5 346.8 q0.8 -23.9 4.0 -39.8" stroke="#6B7F4A" stroke-width="1.9" fill="none" stroke-linecap="round"/><path d="M61.1 349.8 q-0.1 -20.0 -0.6 -33.4" stroke="#6B7F4A" stroke-width="1.4" fill="none" stroke-linecap="round"/><path d="M239.4 341.7 q-1.4 -18.4 -6.8 -30.7" stroke="#3F5631" stroke-width="1.9" fill="none" stroke-linecap="round"/><path d="M107.9 345.8 q1.0 -15.2 5.2 -25.3" stroke="#3F5631" stroke-width="1.5" fill="none" stroke-linecap="round"/><path d="M227.1 350.5 q0.0 -9.7 0.1 -16.2" stroke="#5C7A45" stroke-width="1.5" fill="none" stroke-linecap="round"/><path d="M102.5 348.4 q0.9 -23.1 4.4 -38.6" stroke="#3F5631" stroke-width="1.4" fill="none" stroke-linecap="round"/><path d="M130.0 346.4 q1.3 -14.3 6.3 -23.9" stroke="#6B7F4A" stroke-width="1.7" fill="none" stroke-linecap="round"/><path d="M155.5 338.1 q1.6 -8.8 8.2 -14.7" stroke="#5C7A45" stroke-width="1.8" fill="none" stroke-linecap="round"/><path d="M115.4 341.0 q-1.5 -18.1 -7.6 -30.2" stroke="#5C7A45" stroke-width="1.3" fill="none" stroke-linecap="round"/><path d="M64.8 339.5 q-0.6 -22.9 -2.8 -38.2" stroke="#5C7A45" stroke-width="1.9" fill="none" stroke-linecap="round"/><path d="M65.6 339.9 q-1.6 -18.4 -8.2 -30.7" stroke="#4E6A3A" stroke-width="1.9" fill="none" stroke-linecap="round"/><path d="M71.8 346.3 q1.1 -14.1 5.7 -23.4" stroke="#4E6A3A" stroke-width="2.1" fill="none" stroke-linecap="round"/><path d="M196.0 348.0 q-0.9 -14.4 -4.6 -24.0" stroke="#5C7A45" stroke-width="1.3" fill="none" stroke-linecap="round"/><path d="M66.2 349.9 q0.5 -21.1 2.4 -35.1" stroke="#3F5631" stroke-width="1.7" fill="none" stroke-linecap="round"/><path d="M83.9 349.1 q-0.7 -18.5 -3.7 -30.8" stroke="#3F5631" stroke-width="1.6" fill="none" stroke-linecap="round"/><path d="M63.8 341.6 q0.8 -12.8 3.9 -21.3" stroke="#3F5631" stroke-width="2.1" fill="none" stroke-linecap="round"/><path d="M198.5 346.4 q-0.8 -15.8 -3.8 -26.4" stroke="#4E6A3A" stroke-width="2.0" fill="none" stroke-linecap="round"/><path d="M65.6 345.3 q-0.1 -9.9 -0.6 -16.6" stroke="#4E6A3A" stroke-width="1.7" fill="none" stroke-linecap="round"/><path d="M99.0 350.1 q1.2 -9.8 5.8 -16.4" stroke="#5C7A45" stroke-width="1.6" fill="none" stroke-linecap="round"/><path d="M154.2 342.0 q-1.6 -20.1 -8.0 -33.5" stroke="#3F5631" stroke-width="1.7" fill="none" stroke-linecap="round"/><circle cx="147.6" cy="387.1" r="3" fill="#7A6A80"/><circle cx="61.7" cy="373.8" r="3" fill="#7A6A80"/><circle cx="107.2" cy="388.6" r="3" fill="#7A6A80"/><circle cx="83.0" cy="393.5" r="3" fill="#7A6A80"/><circle cx="89.4" cy="361.4" r="3" fill="#7A6A80"/><circle cx="205.9" cy="373.9" r="3" fill="#7A6A80"/><circle cx="40.8" cy="380.0" r="3" fill="#7A6A80"/><circle cx="32.6" cy="386.7" r="3" fill="#7A6A80"/><circle cx="205.2" cy="386.6" r="3" fill="#7A6A80"/><circle cx="185.8" cy="367.6" r="3" fill="#7A6A80"/><circle cx="122.4" cy="369.4" r="3" fill="#7A6A80"/><circle cx="259.3" cy="355.8" r="3" fill="#7A6A80"/>
+<g font-family="'Instrument Serif',Georgia,serif" font-size="28" text-anchor="middle" fill="#1E1A15">
+<text x="150" y="60">THE HOUSE</text><text x="150" y="91">THAT THOUGHT</text><text x="150" y="122">WAS EDEN</text></g>
+<text x="150" y="141" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="7" letter-spacing="2" fill="#1E1A15">AFTER THE FALL OF EDEN</text>
+<text x="150" y="434" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8" letter-spacing="3" fill="#FBF6EA">AUTHOR NAME</text>
+</symbol>
+<symbol id="le-keys" viewBox="0 0 300 450">
+<g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round">
+<path d="M0 330 Q75 314 150 326 T300 322"/>
+<polygon points="138,338 162,338 196,450 104,450"/>
+<rect x="92" y="236" width="116" height="102"/><polygon points="76,238 150,172 224,238"/>
+<rect x="180" y="184" width="16" height="42"/><circle cx="150" cy="212" r="9"/>
+<rect x="104" y="258" width="24" height="28"/><rect x="172" y="258" width="24" height="28"/><rect x="138" y="284" width="24" height="54"/>
+<path d="M44 250 V336"/><circle cx="44" cy="232" r="32"/><circle cx="250" cy="182" r="22"/>
+<rect x="38" y="36" width="224" height="112" stroke-dasharray="4 3"/>
+</g></symbol>
+</defs></svg>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Available to start this week</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Proposal for Russovoir LLC · Lenticular book cover, "The House That Thought Was Eden"</span>
+    <h1>Two houses.<br>One cover.<br>Draw both on a <span class="serif blue">shared keyline</span>,<br>so the flip <span class="serif coral">stays sharp</span>.</h1>
+    <p class="subhead">Hi Russovoir. You want a cover that shows a house in bloom from one angle and the same house in ruins from the other. A lenticular flip only reads when <strong>both pictures share one composition</strong>, line for line. So I build the bloom and the ruin on <strong>one keyline with pinned registration points</strong>, keep the title identical in both, and hand your lenticular printer <strong>separate layered files</strong> prepared to their spec. You also get a flat cover for ebook stores, where nothing tilts.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">See the cover mockups</a>
+      <a class="pill ghost" href="#invest">See the three options</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">2</div><div class="l">states of one house, bloom and ruin, drawn on a single composition</div></div>
+    <div class="stat"><div class="n">7</div><div class="l">pinned registration points that sit in the same place in both files</div></div>
+    <div class="stat"><div class="n">1</div><div class="l">title, identical in both states, so the lettering never flips or blurs</div></div>
+    <div class="stat"><div class="n">$95</div><div class="l">recommended option, inside the under US$100 budget on your post</div></div>
+  </div>
+
+  <div class="ask">
+    <div><div class="k">You asked · State one</div><b>The house in bloom</b><p>A beautiful house with flowers, in warm light. This is the state a reader sees first.</p></div>
+    <div><div class="k">You asked · State two</div><b>The same house, fallen</b><p>Torn down and overgrown with weeds, in the same position, at the same size, from the same viewpoint.</p></div>
+    <div><div class="k">You asked · The theme</div><b>"After the Fall of Eden"</b><p>The change itself tells the story: same walls, same path, same tree, with the life gone out of them.</p></div>
+    <div class="straight"><div class="k">The honest part</div><b>How the art and the print are made</b><p>The illustration is AI-assisted, then composited, aligned and corrected by me. Your lenticular printer does the interlacing and the printing; I prepare the files to their LPI and size. This would be my first book cover.</p></div>
+  </div>
+
+  <div class="divider"><span>BLOOM · RUIN · KEYLINE · TITLE · FLIP</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Your problem</span>
+    <h2>A flip cover has <span class="serif coral">four ways</span> to go wrong.</h2>
+    <div class="quote">
+      <p>"The cover should show a beautiful house with flowers when viewed from one angle, then reveal the same house torn down and overgrown with weeds when tilted the other way."</p>
+      <span>Your post on Behance</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Pain 01</div>
+        <h3>Two pictures that do not line up</h3>
+        <p>"The same house" is the hard part. If the bloom and the ruin are made as two separate illustrations, the roofline, horizon and door land in slightly different places, and the lens shows both at once.</p>
+        <div class="cost">Cost today: <b>a blurry double image</b> where a clean transformation should be.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 02</div>
+        <h3>Strong contrast ghosts through</h3>
+        <p>On a lenticular print, a very light area in one state sitting over a very dark area in the other leaves a faint trace of the hidden picture. A bright wall over a black ruin is the classic case.</p>
+        <div class="cost">Cost today: <b>a ghost of the ruin inside the bloom</b>, which gives the reveal away early.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 03</div>
+        <h3>The title has to read in both states</h3>
+        <p>"The House That Thought Was Eden" sits on both pictures. If the lettering moves, changes colour or sits on a busy area in one state, it shimmers or disappears as the book tilts.</p>
+        <div class="cost">Cost today: <b>a title readers cannot read</b> at the moment they pick the book up.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 04</div>
+        <h3>Online, nothing tilts</h3>
+        <p>On Amazon and other ebook stores the cover is a flat thumbnail. A lenticular design shown flat is only one of its two states, so half of "After the Fall of Eden" is missing.</p>
+        <div class="cost">Cost today: <b>a store listing that shows a pretty house</b> and none of the story.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · The fix</span>
+    <h2>One pain, <span class="serif blue">one answer</span>, no extras.</h2>
+    <div class="fix">
+      <div class="frow h"><div>What hurts</div><div></div><div>What removes it</div></div>
+      <div class="frow"><div class="p">Two pictures that do not line up<small>Pain 01</small></div><div class="ar">→</div><div class="s"><b>One keyline, two states.</b> I set the composition once: roofline, walls, door, path, tree, horizon. Both states are built on that drawing, with registration points pinned in the same place in each file.</div></div>
+      <div class="frow"><div class="p">Strong contrast ghosts through<small>Pain 02</small></div><div class="ar">→</div><div class="s"><b>Ghosting-aware contrast.</b> The big shapes (sky, walls, ground) stay in a close tonal range across both states. The change is carried by colour and detail: warm to grey-green, flowers to weeds, whole to broken.</div></div>
+      <div class="frow"><div class="p">The title has to read in both<small>Pain 03</small></div><div class="ar">→</div><div class="s"><b>One title, identical in both files.</b> Same letters, same position, same colour, placed over the sky where both states stay light. Because it does not change, it holds still while the house changes.</div></div>
+      <div class="frow"><div class="p">Online, nothing tilts<small>Pain 04</small></div><div class="ar">→</div><div class="s"><b>A flat ebook cover.</b> A separate version that shows both states in one still image, sized for store listings and tested at thumbnail size. The free animated tilt preview shows the flip in your marketing.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>ONE DRAWING · TWO STATES</span></div>
+
+  <section id="result">
+    <span class="label">04 · The end result</span>
+    <h2>What you get, <span class="serif blue">drawn out</span>.</h2>
+    <p class="lede">These are <strong>layout diagrams made for this proposal</strong>, not the finished illustration. They show the structure: where the house sits, what changes between states and what stays fixed. The final art is a full illustration in the style you choose. "Author name" is a placeholder.</p>
+
+    <div class="le-first">
+      <div class="mockcap">Lenticular cover · two states, one composition</div>
+      <div class="le-card">
+        <div class="le-bar"><b>The House That Thought Was Eden · front cover</b><span>State A / State B · same keyline</span></div>
+        <div class="le-pad">
+          <div class="le-pair">
+            <div><div class="le-cov"><svg viewBox="0 0 300 450" role="img" aria-label="Cover concept"><use href="#le-bloom" width="300" height="450"/></svg></div><div class="le-cap"><b>State A · Bloom</b>Warm light, whole roof, lit windows, flowers along the path.</div></div>
+            <div><div class="le-cov"><svg viewBox="0 0 300 450" role="img" aria-label="Cover concept"><use href="#le-ruin" width="300" height="450"/></svg></div><div class="le-cap"><b>State B · Ruin</b>Grey-green light, roof fallen in, door hanging, weeds over the path.</div></div>
+          </div>
+        </div>
+        <div class="le-chip"><span>Same horizon</span><span>Same roofline</span><span>Same door and path</span><span>Same tree</span><span class="g">Title identical in both</span></div>
+      </div>
+    </div>
+
+    <div class="le-grid">
+      <div>
+        <div class="mockcap">Registration overlay · aligned keylines</div>
+        <div class="le-card">
+          <div class="le-reg">
+            <div><svg viewBox="-14 -14 328 478" role="img" aria-label="Registration overlay with both keylines aligned">
+<rect x="-14" y="-14" width="328" height="478" fill="#14161A"/>
+<rect x="0" y="0" width="300" height="450" fill="none" stroke="#3B4048" stroke-width="1"/>
+<rect x="12" y="12" width="276" height="426" fill="none" stroke="#3B4048" stroke-width="1" stroke-dasharray="3 3"/>
+<g stroke="#8A9099" stroke-width="1"><path d="M-10 0H-3M0 -10V-3M310 0H303M300 -10V-3M-10 450H-3M0 460V453M310 450H303M300 460V453"/></g>
+<use href="#le-keys" width="300" height="450" style="color:#E8E5DE"/>
+<g fill="none" stroke="#6F8BFF" stroke-width="1.4" stroke-dasharray="3 2.5"><polyline points="92,272 100,263 106,276 116,253 124,260 132,236"/><polyline points="166,238 161,221 154,227 148,200 150,172"/><polyline points="180,200 185,205 190,195 196,202"/></g>
+<circle cx="150" cy="172" r="7.5" fill="#F5C842"/><text x="150" y="175.2" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="9" fill="#0A0A0A">1</text><circle cx="76" cy="238" r="7.5" fill="#F5C842"/><text x="76" y="241.2" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="9" fill="#0A0A0A">2</text><circle cx="224" cy="238" r="7.5" fill="#F5C842"/><text x="224" y="241.2" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="9" fill="#0A0A0A">3</text><circle cx="92" cy="338" r="7.5" fill="#F5C842"/><text x="92" y="341.2" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="9" fill="#0A0A0A">4</text><circle cx="208" cy="338" r="7.5" fill="#F5C842"/><text x="208" y="341.2" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="9" fill="#0A0A0A">5</text><circle cx="150" cy="338" r="7.5" fill="#F5C842"/><text x="150" y="341.2" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="9" fill="#0A0A0A">6</text><circle cx="150" cy="91" r="7.5" fill="#F5C842"/><text x="150" y="94.2" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="9" fill="#0A0A0A">7</text>
+</svg></div>
+            <div>
+              <ol>
+                <li>Roof apex</li>
+                <li>Left eave</li>
+                <li>Right eave</li>
+                <li>Wall base, left</li>
+                <li>Wall base, right</li>
+                <li>Door threshold</li>
+                <li>Title centre line</li>
+              </ol>
+              <div class="le-key"><span><i></i>Shared keyline</span><span><i class="b"></i>Ruin break lines</span></div>
+            </div>
+          </div>
+          <div class="le-chip"><span>Trim and safe area marked</span><span>Points pinned in both files</span><span class="g">Ruin breaks stay inside the bloom outline</span></div>
+        </div>
+      </div>
+      <div>
+        <div class="mockcap">Tilt mockup · the flip, half way</div>
+        <div class="le-card">
+          <div class="le-tilt"><svg viewBox="0 0 520 430" role="img" aria-label="Book tilted, showing half bloom and half ruin">
+<rect width="520" height="430" fill="#EFEBE2"/>
+<ellipse cx="270" cy="396" rx="170" ry="14" fill="#0A0A0A" opacity=".12"/>
+<g transform="translate(160,58) skewY(-7)">
+<polygon points="0,0 -20,10 -20,340 0,330" fill="#3A2A22"/>
+<polygon points="220,0 228,6 228,336 220,330" fill="#F6F2E8"/>
+<g clip-path="url(#le-clipBook)">
+<use href="#le-ruin" width="220" height="330"/>
+<use href="#le-bloom" width="220" height="330" clip-path="url(#le-clipL)"/>
+<g stroke="#FFFFFF" stroke-width=".6" opacity=".16"><line x1="4" y1="0" x2="4" y2="330"/><line x1="8" y1="0" x2="8" y2="330"/><line x1="12" y1="0" x2="12" y2="330"/><line x1="16" y1="0" x2="16" y2="330"/><line x1="20" y1="0" x2="20" y2="330"/><line x1="24" y1="0" x2="24" y2="330"/><line x1="28" y1="0" x2="28" y2="330"/><line x1="32" y1="0" x2="32" y2="330"/><line x1="36" y1="0" x2="36" y2="330"/><line x1="40" y1="0" x2="40" y2="330"/><line x1="44" y1="0" x2="44" y2="330"/><line x1="48" y1="0" x2="48" y2="330"/><line x1="52" y1="0" x2="52" y2="330"/><line x1="56" y1="0" x2="56" y2="330"/><line x1="60" y1="0" x2="60" y2="330"/><line x1="64" y1="0" x2="64" y2="330"/><line x1="68" y1="0" x2="68" y2="330"/><line x1="72" y1="0" x2="72" y2="330"/><line x1="76" y1="0" x2="76" y2="330"/><line x1="80" y1="0" x2="80" y2="330"/><line x1="84" y1="0" x2="84" y2="330"/><line x1="88" y1="0" x2="88" y2="330"/><line x1="92" y1="0" x2="92" y2="330"/><line x1="96" y1="0" x2="96" y2="330"/><line x1="100" y1="0" x2="100" y2="330"/><line x1="104" y1="0" x2="104" y2="330"/><line x1="108" y1="0" x2="108" y2="330"/><line x1="112" y1="0" x2="112" y2="330"/><line x1="116" y1="0" x2="116" y2="330"/><line x1="120" y1="0" x2="120" y2="330"/><line x1="124" y1="0" x2="124" y2="330"/><line x1="128" y1="0" x2="128" y2="330"/><line x1="132" y1="0" x2="132" y2="330"/><line x1="136" y1="0" x2="136" y2="330"/><line x1="140" y1="0" x2="140" y2="330"/><line x1="144" y1="0" x2="144" y2="330"/><line x1="148" y1="0" x2="148" y2="330"/><line x1="152" y1="0" x2="152" y2="330"/><line x1="156" y1="0" x2="156" y2="330"/><line x1="160" y1="0" x2="160" y2="330"/><line x1="164" y1="0" x2="164" y2="330"/><line x1="168" y1="0" x2="168" y2="330"/><line x1="172" y1="0" x2="172" y2="330"/><line x1="176" y1="0" x2="176" y2="330"/><line x1="180" y1="0" x2="180" y2="330"/><line x1="184" y1="0" x2="184" y2="330"/><line x1="188" y1="0" x2="188" y2="330"/><line x1="192" y1="0" x2="192" y2="330"/><line x1="196" y1="0" x2="196" y2="330"/><line x1="200" y1="0" x2="200" y2="330"/><line x1="204" y1="0" x2="204" y2="330"/><line x1="208" y1="0" x2="208" y2="330"/><line x1="212" y1="0" x2="212" y2="330"/><line x1="216" y1="0" x2="216" y2="330"/></g>
+<rect x="0" y="0" width="220" height="330" fill="none" stroke="#0A0A0A" stroke-opacity=".25"/>
+</g>
+</g>
+<g font-family="'JetBrains Mono',monospace" font-size="10" letter-spacing="1.2" fill="#7B7770">
+<text x="150" y="30">BLOOM</text><text x="252" y="22">FLIP ZONE</text><text x="352" y="12">RUIN</text></g>
+<g fill="none" stroke="#1B1BFF" stroke-width="2" stroke-linecap="round"><path d="M70 220 q-26 40 0 80"/><path d="M70 300 l-9 -5M70 300 l2 -10"/><path d="M450 190 q26 40 0 80"/><path d="M450 190 l9 5M450 190 l-2 10"/></g>
+<g font-family="'JetBrains Mono',monospace" font-size="10" letter-spacing="1.2" fill="#1B1BFF"><text x="34" y="330">TILT</text><text x="436" y="300">TILT</text></g>
+</svg></div>
+          <div class="le-chip"><span>Interlaced by your printer</span><span>Files prepared to their LPI and size</span><span class="g">Free animated tilt preview (GIF/MP4)</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="le-grid">
+      <div>
+        <div class="mockcap">Title placement test · both states</div>
+        <div class="le-card">
+          <div class="le-pad">
+            <div class="le-tt">
+              <div><div class="le-crop"><svg viewBox="0 0 300 156" role="img" aria-label="Title placement test"><use href="#le-bloom" width="300" height="450"/></svg></div><small>On the bloom sky</small></div>
+              <div><div class="le-crop"><svg viewBox="0 0 300 156" role="img" aria-label="Title placement test"><use href="#le-ruin" width="300" height="450"/></svg></div><small>On the ruin sky</small></div>
+            </div>
+            <div class="le-thumbs">
+              <div style="width:56px"><svg viewBox="0 0 300 450" role="img" aria-label="Cover concept"><use href="#le-bloom" width="300" height="450"/></svg></div>
+              <div style="width:56px"><svg viewBox="0 0 300 450" role="img" aria-label="Cover concept"><use href="#le-ruin" width="300" height="450"/></svg></div>
+              <p>Checked small as well as large. The title sits on the sky, the one zone kept light and calm in both states.</p>
+            </div>
+          </div>
+          <div class="le-chip"><span>Same letters</span><span>Same position</span><span>Same colour</span><span class="g">Nothing to ghost</span></div>
+        </div>
+      </div>
+      <div>
+        <div class="mockcap">Ebook thumbnail · flat, no tilt</div>
+        <div class="le-card">
+          <div class="le-bar"><b>Ebook store listing</b><span>Concept layout</span></div>
+          <div class="le-pad">
+            <div class="le-store">
+              <div class="le-flat"><svg viewBox="0 0 300 450" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Flat ebook cover with both states"><use href="#le-bloom" width="300" height="450"/><use href="#le-ruin" width="300" height="450" clip-path="url(#le-clipDiag)"/><line x1="300" y1="0" x2="0" y2="450" stroke="#FBF6EA" stroke-width="1.5"/></svg></div>
+              <div>
+                <h4>The House That Thought Was Eden</h4>
+                <div class="le-by">Author name</div>
+                <span class="le-fmt">Ebook edition</span>
+                <p>One still image carries both states: bloom on one side of the diagonal, ruin on the other, under the same title.</p>
+                <span class="le-buy">View the book</span>
+              </div>
+            </div>
+          </div>
+          <div class="le-chip"><span>Sized to the store's cover spec</span><span>Readable at thumbnail size</span><span class="g">Both states in one image</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="roi">
+      <div class="rrow h"><div>What changes</div><div>Two separate pictures</div><div>One shared keyline</div></div>
+      <div class="rrow"><div class="m">The flip on the printed cover<small>Roofline, horizon, door, path</small></div><div class="rv was">Double image</div><div class="rv now">Aligned<span>SAME COMPOSITION IN BOTH FILES</span></div></div>
+      <div class="rrow"><div class="m">High-contrast areas<small>Sky, walls and ground</small></div><div class="rv was">Ghosting</div><div class="rv now">Matched tone<span>CHANGE CARRIED BY COLOUR AND DETAIL</span></div></div>
+      <div class="rrow"><div class="m">The title<small>"The House That Thought Was Eden"</small></div><div class="rv was">Shimmers</div><div class="rv now">Holds still<span>IDENTICAL IN BOTH STATES</span></div></div>
+      <div class="rrow"><div class="m">Ebook and store listings<small>Where there is no tilt</small></div><div class="rv was">One state</div><div class="rv now">Both states<span>SEPARATE FLAT COVER</span></div></div>
+      <div class="rrow"><div class="m">Handover to the printer<small>What they receive for interlacing</small></div><div class="rv was">A flat JPG</div><div class="rv now">Layered files<span>PREPARED TO THEIR LPI AND SIZE</span></div></div>
+      <div class="rrow"><div class="m">Showing the effect online<small>Social posts, your site, the listing</small></div><div class="rv was">A still</div><div class="rv now">Animated tilt<span>GIF AND MP4, FREE ON OPTION 02</span></div></div>
+    </div>
+    <div class="roinote">
+      <div class="k">The maths against your own budget</div>
+      <p>Your post says <b>under US$100</b>. The recommended option is <b>$95</b>. It covers the two things your post lists, <b>the bloom artwork and the ruin artwork</b>, and adds what a lenticular cover needs to print well: <b>pinned registration, ghosting-aware contrast, a title that reads in both states and layered files for the printer</b>. The flat ebook cover and the animated tilt preview come with it, so one job covers the printed book, the store listing and the launch posts.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">You get 01</div><b>Both states, aligned</b><p>Bloom and ruin at print size, on one composition, with the registration points marked in both files.</p></div>
+      <div><div class="k">You get 02</div><b>Files your printer can use</b><p>Separate layered files for each state, prepared to the lenticular printer's LPI and size, ready for them to interlace.</p></div>
+      <div><div class="k">You get 03</div><b>A cover for every place it shows</b><p>The lenticular pair for print, a flat cover for ebook stores, and an animated tilt for marketing.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · How the work runs</span>
+    <h2>Sketch first. Final art <span class="serif blue">second</span>.</h2>
+    <p class="lede">You approve the composition of <strong>both states together</strong> before any final art is made. That is the cheapest moment to move a roofline or change the mood.</p>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Days 1 to 2 · composition sketch of both states</h3>
+        <p>I ask for your printer's spec (size, LPI, flip direction), the trim size and the author name, then set the keyline.</p>
+        <ul>
+          <li><b>One keyline</b> with the house, path, tree, horizon and title zone</li>
+          <li><b>Both states sketched</b> on it, side by side and overlaid</li>
+          <li><b>Title placement</b> shown on each state</li>
+          <li>You approve, or ask for changes, before the final art starts</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Days 3 to 5 · final art and title</h3>
+        <p>The two illustrations are made at print size on the approved keyline, then aligned and corrected by me.</p>
+        <ul>
+          <li><b>Bloom and ruin</b> at print size, AI-assisted, composited and corrected</li>
+          <li><b>Contrast check</b> between the states, area by area, to limit ghosting</li>
+          <li><b>Title typography</b> set once and placed identically in both</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>Days 6 to 7 · printer files, ebook cover, tilt preview</h3>
+        <p>Everything is packaged for the places the cover will be used.</p>
+        <ul>
+          <li><b>Separate layered files</b> for each state, to the printer's LPI and size</li>
+          <li><b>Flat ebook cover</b>, tested at thumbnail size</li>
+          <li><b>Animated tilt preview</b> as GIF and MP4</li>
+          <li>If your printer asks for an adjustment to the files, I make it</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>SKETCH · ART · FILES</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Why this is an easy yes</span>
+    <h2>Low risk by <span class="serif blue">design</span>, not by promise.</h2>
+    <div class="yes">
+      <div><div class="k">The value maths</div><b>Three covers from one job</b><p>At $95 you get the lenticular pair for print, a flat cover for ebook stores and an animated tilt for marketing, all from one composition and inside your budget.</p></div>
+      <div><div class="k">What you keep</div><b>Every file, layered</b><p>Both states, the keyline, the title layer and the flat cover are handed over as layered files. They are yours to use on the book, the listing and anything that promotes it.</p></div>
+      <div><div class="k">The milestone order</div><b>You see both states before the final art</b><p>The first $45 covers the composition sketch only. You see the bloom and the ruin lined up, with the title in place, before the larger part of the work begins.</p></div>
+      <div><div class="k">The stop rule</div><b>Stop after the sketch if it is not right</b><p>If the sketch is not the cover you had in mind, you stop there. You keep the sketch and the second milestone is never released.</p></div>
+      <div class="wide"><div class="k">Free with the recommended option</div><b>An animated tilt preview for marketing</b><p>A short loop that rocks the cover from bloom to ruin and back, as a GIF and an MP4. A lenticular cover cannot show its effect in a photo, so this is how readers online see what the printed book does. My portfolio of 47 projects, including AI video ads and brand work, is at behance.net/emeraldjnr.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Investment</span>
+    <h2>Three ways to do it. <span class="serif coral">Most people pick the middle.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Option 01</div>
+        <h3>Basic</h3>
+        <div class="who">The two pieces of artwork in your post, aligned to each other.</div>
+        <div class="amt">$50</div>
+        <div class="cur">USD · fixed</div>
+        <ul>
+          <li>Front cover art, bloom state</li>
+          <li>Front cover art, ruin state</li>
+          <li>Both states aligned to each other</li>
+          <li class="no">Print size with pinned registration points</li>
+          <li class="no">Ghosting-aware contrast</li>
+          <li class="no">Title typography that reads in both states</li>
+          <li class="no">Layered files for the lenticular printer</li>
+          <li class="no">Flat ebook cover</li>
+          <li class="no">Animated tilt preview</li>
+        </ul>
+        <a class="btn" href="#next">Choose Basic</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Option 02 · Recommended</div>
+        <h3>Print-ready flip</h3>
+        <div class="who">Both states built to print well as a lenticular, plus the flat ebook cover.</div>
+        <div class="amt">$95</div>
+        <div class="cur">USD · fixed · two milestones</div>
+        <ul>
+          <li>Both states at print size</li>
+          <li>Identical composition with pinned registration points</li>
+          <li>Ghosting-aware contrast between the states</li>
+          <li>Title typography that reads in both</li>
+          <li>Separate layered files for the lenticular printer to interlace</li>
+          <li>Flat ebook cover</li>
+          <li>Animated tilt preview, GIF and MP4 (free)</li>
+        </ul>
+        <a class="btn" href="#next">Choose Print-ready flip</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Option 03</div>
+        <h3>Premium</h3>
+        <div class="who">The recommended option, plus the full wrap and a short book trailer.</div>
+        <div class="amt">$180</div>
+        <div class="cur">USD · fixed</div>
+        <ul>
+          <li>Everything in Print-ready flip</li>
+          <li>Full wrap: spine and back cover</li>
+          <li>15 second book trailer made from the two states</li>
+        </ul>
+        <a class="btn" href="#next">Choose Premium</a>
+      </div>
+    </div>
+    <p class="note">Interlacing and lenticular printing are done by your printer and are not part of these amounts. <b>The recommended option is released in two milestones</b>, each one after you have seen the work:</p>
+    <div class="ms le-two">
+      <div><div class="k">MILESTONE 1 · $45</div><b>Composition sketch of both states</b><p>The keyline, both states sketched on it, and the title placed. Approved by you before the final art starts.</p></div>
+      <div><div class="k">MILESTONE 2 · $50</div><b>Final files</b><p>Both states at print size, layered printer files, the title in place and the flat ebook cover.</p></div>
+      <div><div class="k">INCLUDED · FREE</div><b>Animated tilt preview</b><p>GIF and MP4 of the flip for marketing, delivered with the final files.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Next step</span>
+    <h2>Send the printer's spec, and the sketch <span class="serif" style="color:var(--yellow)">starts</span>.</h2>
+    <p>Reply on Behance with the option you want, the trim size of the book and your lenticular printer's spec (size, LPI and flip direction) if you have it. <b>The composition sketch of both states</b> comes back within two days. If you have not chosen a printer yet, say so, and I keep the files layered so they can be resized to the spec later.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/589727/Lenticular-Book-Cover-Design-for-The-House-That-Thought-Was-Eden" target="_blank" rel="noopener">Reply on Behance</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Valid 14 days · All amounts in USD · Updated 27 December 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>
