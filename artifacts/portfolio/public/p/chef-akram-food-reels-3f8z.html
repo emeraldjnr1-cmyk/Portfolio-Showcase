@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Chef Akram · Food Reels editing proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+
+  /* END RESULT MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .samples .full{grid-column:1 / -1;}
+
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  .yes .wide b{color:var(--cream);}
+  .wrow .s{font-size:15px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+    .rq{grid-template-columns:1fr;}
+    .rq .doc{max-width:320px;}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .pains,.get,.yes,.proof,.report{grid-template-columns:1fr;}
+    .yes .wide,.pf.main{grid-column:auto;}
+    .pf .cols{grid-template-columns:1fr;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h,.prow.h,.mrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+    .prow{grid-template-columns:1fr;gap:6px;}
+    .mrow{grid-template-columns:1fr;gap:6px;}
+    .wrow{grid-template-columns:44px 1fr;gap:6px 16px;}
+    .wrow .s{grid-column:2;}
+    .rq .sig{grid-template-columns:1fr;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.pf{padding:26px;}
+    .roinote,.report{padding:28px;}
+    .erow{grid-template-columns:28px 1fr 60px;gap:12px;}
+    .erow .usd{display:none;}
+    .erow.h .usd-h{display:none;}
+    .rq{padding:18px;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .pains,.yes,.proof{grid-template-columns:repeat(2,1fr)!important;}
+    .get{grid-template-columns:repeat(3,1fr)!important;}
+    .samples{grid-template-columns:1.1fr 1fr!important;}
+    .rq{grid-template-columns:230px 1fr!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h,.prow.h,.mrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .report{grid-template-columns:1fr 1.3fr!important;}
+    section{padding:34px 0;}
+    .find,.roinote,.sl,.wd,.rq,.get>div,.yes>div,.pf,.sys,.frow,.rrow,.prow,.erow,.mrow,.wrow,.report,.close,.quote{break-inside:avoid;}
+    h2,.sub h3,.label{break-after:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  @media(max-width:900px){.tiers,.ms{grid-template-columns:1fr;}.tier.feat{transform:none;}.tier .who{min-height:0;}}
+  @media(max-width:600px){.tier{padding:28px 26px;}}
+  @media print{.tiers,.ms{grid-template-columns:repeat(3,1fr)!important;}.tier.feat{transform:none;}.tier,.ms>div{break-inside:avoid;}}
+  .ms div div{border-top:0;padding-top:0;}
+  .ask .straight div{color:var(--yellow);}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+  @media(max-width:900px){.ask{grid-template-columns:1fr 1fr;}}
+  @media(max-width:600px){.ask{grid-template-columns:1fr;}.ask div{padding:22px;}}
+  @media print{.ask{grid-template-columns:repeat(4,1fr)!important;}.ask div{break-inside:avoid;}}
+  .ask div div{background:none;padding:0;border-radius:0;}
+
+
+  /* ===== shared additions ===== */
+  .note{margin-top:28px;font-size:15px;color:var(--muted);max-width:820px;}
+  .note b{color:var(--ink);font-weight:600;}
+  .tiers + .note{margin-top:44px;}
+  h2 + .sys{margin-top:40px;}
+  .close .cta{margin-top:40px;}
+  .close .pill{white-space:normal;text-align:center;max-width:100%;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  .ask .duck{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:19px;line-height:1.3;color:var(--ink);}
+  .scrollx{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;}
+  @media(max-width:600px){.f2{display:none;}.topbar .pill{white-space:normal;text-align:left;}}
+
+  /* ===== Chef Akram mockups (ck-) ===== */
+  :root{--k1:#17110C;--k2:#C8732E;--k3:#F2E3C9;--k4:#7A2E1D;--k5:#2B2118;--k6:#E9A64B;}
+  .ck-stack{display:grid;gap:44px;margin-top:50px;}
+  .ck-stack>div{min-width:0;}
+  .ck-phones{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;max-width:900px;}
+  .ck-ph{min-width:0;}
+  .ck-shell{background:var(--ink);border-radius:30px;padding:9px;box-shadow:0 30px 60px -30px rgba(10,10,10,.45);}
+  .ck-scr{position:relative;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:var(--k1);color:#fff;}
+  .ck-ts{position:absolute;left:10px;top:10px;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;color:rgba(255,255,255,.85);background:rgba(0,0,0,.35);padding:2px 7px;border-radius:99px;z-index:3;}
+  .ck-tag{position:absolute;right:10px;top:10px;font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:700;letter-spacing:.08em;color:var(--ink);background:var(--yellow);padding:2px 7px;border-radius:99px;z-index:3;}
+  .ck-ui{position:absolute;right:8px;bottom:22%;display:grid;gap:9px;z-index:3;}
+  .ck-ui i{width:15px;height:15px;border-radius:50%;background:rgba(255,255,255,.5);display:block;}
+  .ck-capn{position:absolute;left:10px;right:34px;bottom:10px;z-index:3;font-size:10.5px;line-height:1.35;color:rgba(255,255,255,.92);}
+  .ck-capn b{display:block;font-size:11px;font-weight:700;}
+  /* frame 1: face */
+  .ck-face{background:radial-gradient(120% 70% at 50% 28%,#4A3323 0%,#241810 55%,var(--k1) 100%);}
+  .ck-face .head{position:absolute;left:50%;top:21%;width:42%;aspect-ratio:1/1.16;transform:translateX(-50%);border-radius:48% 48% 46% 46%;background:linear-gradient(180deg,var(--k6),var(--k2));}
+  .ck-face .eye{position:absolute;top:44%;width:13%;height:5%;border-radius:50%;background:var(--k1);}
+  .ck-face .eye.l{left:24%;} .ck-face .eye.r{right:24%;}
+  .ck-face .body{position:absolute;left:50%;top:51%;width:86%;height:40%;transform:translateX(-50%);border-radius:46% 46% 0 0 / 34% 34% 0 0;background:linear-gradient(180deg,#F5EFE4,#D9CDB8);}
+  .ck-face .body:after{content:"";position:absolute;left:50%;top:0;width:1.5px;height:100%;background:rgba(10,10,10,.18);}
+  .ck-face .pan{position:absolute;left:-6%;right:-6%;bottom:-9%;height:24%;border-radius:50%;background:radial-gradient(closest-side,#3A2C22 62%,#0E0A07 64%,#0E0A07 100%);}
+  .ck-face .skin{position:absolute;left:30%;bottom:1%;width:40%;height:9%;border-radius:46%;background:linear-gradient(180deg,var(--k3),#E0BE8A);transform:rotate(-4deg);z-index:2;}
+  .ck-face .shade{position:absolute;inset:auto 0 0 0;height:34%;background:linear-gradient(180deg,transparent,rgba(0,0,0,.62));z-index:2;}
+  /* frame 2: close-up */
+  .ck-close{background:var(--k1);}
+  .ck-close .panc{position:absolute;left:-18%;top:9%;width:136%;aspect-ratio:1/1;border-radius:50%;background:radial-gradient(closest-side,#4B3526 0%,#33241A 84%,#0E0A07 85%,#0E0A07 100%);}
+  .ck-close .breast{position:absolute;left:17%;top:25%;width:66%;height:42%;border-radius:52% 48% 50% 50% / 56% 54% 46% 44%;background:linear-gradient(160deg,#F0C98A 0%,var(--k2) 46%,#8A4418 100%);transform:rotate(-12deg);box-shadow:0 0 0 7px rgba(233,166,75,.16),0 0 34px 10px rgba(233,166,75,.2);overflow:hidden;}
+  .ck-close .breast:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(45deg,transparent 0 9px,rgba(60,24,6,.42) 9px 10.5px),repeating-linear-gradient(-45deg,transparent 0 9px,rgba(60,24,6,.42) 9px 10.5px);}
+  .ck-close .fat i{position:absolute;border-radius:50%;background:rgba(255,226,160,.75);display:block;}
+  .ck-close .cut{position:absolute;left:0;right:0;top:74%;border-top:1.5px dashed var(--yellow);z-index:3;}
+  .ck-close .cut span{position:absolute;left:10px;top:6px;font-family:'JetBrains Mono',monospace;font-size:9.5px;font-weight:700;letter-spacing:.08em;background:var(--yellow);color:var(--ink);padding:3px 8px;border-radius:99px;}
+  .ck-close .wave{position:absolute;left:10px;right:10px;bottom:10px;height:9%;display:flex;gap:2px;align-items:flex-end;z-index:3;}
+  .ck-close .wave i{flex:1;background:var(--yellow);border-radius:1px;display:block;opacity:.9;}
+  /* frame 3: cover + cost card */
+  .ck-cover{background:radial-gradient(120% 80% at 50% 30%,#3A2C22 0%,var(--k1) 100%);}
+  .ck-cover .plate{position:absolute;left:8%;top:11%;width:84%;aspect-ratio:1/1;border-radius:50%;background:radial-gradient(closest-side,#F5EFE4 0%,#EDE4D2 68%,#CFC2AA 70%,#E4D8C3 100%);}
+  .ck-cover .slice{position:absolute;top:27%;width:13%;height:15%;border-radius:40%;background:linear-gradient(90deg,var(--k2) 0 16%,#B9505A 16% 84%,var(--k2) 84%);transform:rotate(-18deg);}
+  .ck-cover .jus{position:absolute;left:30%;top:41%;width:44%;height:5%;border-radius:50%;background:var(--k4);opacity:.9;}
+  .ck-card{position:absolute;left:9%;right:9%;bottom:8%;background:var(--k3);color:var(--k1);border-radius:14px;padding:12px 13px;z-index:3;}
+  .ck-card small{display:block;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--k4);margin-bottom:7px;}
+  .ck-card .r{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:11.5px;font-weight:600;padding:4px 0;}
+  .ck-card .r + .r{border-top:1px solid rgba(23,17,12,.18);}
+  .ck-card .r b{font-size:21px;font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .ck-card .r.home b{color:var(--k4);}
+  .ck-phcap{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);text-align:center;margin-top:14px;letter-spacing:.04em;line-height:1.5;}
+  .ck-phcap b{display:block;font-family:'Inter',sans-serif;font-size:14px;font-weight:800;letter-spacing:-.01em;color:var(--ink);margin-bottom:3px;}
+  /* timeline */
+  .ck-tl{background:var(--ink);color:var(--cream);border-radius:20px;padding:22px 22px 18px;min-width:760px;}
+  .ck-tl .hd{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:16px;}
+  .ck-tl .hd b{font-size:15px;font-weight:800;letter-spacing:-.01em;}
+  .ck-tl .hd small{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:rgba(232,229,222,.6);}
+  .ck-shots{display:flex;gap:3px;}
+  .ck-shot{min-width:0;flex-basis:0;}
+  .ck-shot .clip{height:58px;border-radius:7px;padding:7px 8px;font-size:11px;font-weight:700;line-height:1.2;color:#fff;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;}
+  .ck-shot .clip em{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:9.5px;font-weight:500;opacity:.85;}
+  .ck-shot.a .clip{background:#6A4A2E;} .ck-shot.b .clip{background:var(--k2);} .ck-shot.c .clip{background:var(--k4);} .ck-shot.d .clip{background:#4C5A45;}
+  .ck-shot .mk{position:relative;margin-top:5px;padding:13px 0 0 0;font-family:'JetBrains Mono',monospace;font-size:9.5px;font-weight:700;letter-spacing:.06em;color:var(--yellow);text-transform:uppercase;white-space:nowrap;}
+  .ck-shot .mk:before{content:"";position:absolute;left:0;top:0;width:1.5px;height:11px;background:var(--yellow);}
+  .ck-lane{display:grid;grid-template-columns:78px 1fr;gap:10px;align-items:center;margin-top:10px;}
+  .ck-lane span{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:rgba(232,229,222,.7);}
+  .ck-lane i{display:block;border-radius:4px;}
+  .ck-lane.kit i{height:30px;background:repeating-linear-gradient(90deg,var(--yellow) 0 3px,transparent 3px 5px);-webkit-mask-image:linear-gradient(90deg,#000 0 4%,rgba(0,0,0,.45) 9%,#000 16%,rgba(0,0,0,.5) 24%,#000 31%,rgba(0,0,0,.4) 40%,#000 47%,rgba(0,0,0,.55) 58%,#000 66%,rgba(0,0,0,.45) 76%,#000 86%,rgba(0,0,0,.6) 100%);mask-image:linear-gradient(90deg,#000 0 4%,rgba(0,0,0,.45) 9%,#000 16%,rgba(0,0,0,.5) 24%,#000 31%,rgba(0,0,0,.4) 40%,#000 47%,rgba(0,0,0,.55) 58%,#000 66%,rgba(0,0,0,.45) 76%,#000 86%,rgba(0,0,0,.6) 100%);}
+  .ck-lane.mus i{height:9px;background:repeating-linear-gradient(90deg,rgba(232,229,222,.42) 0 3px,transparent 3px 5px);}
+  .ck-tl .ft{display:flex;gap:6px;flex-wrap:wrap;margin-top:16px;}
+  .ck-tl .ft span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 9px;border-radius:999px;background:rgba(232,229,222,.12);color:rgba(232,229,222,.85);}
+  /* weekly calendar */
+  .ck-cal{background:#fff;border-radius:20px;border:1px solid rgba(10,10,10,.1);overflow:hidden;min-width:700px;}
+  .ck-cal .bar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;}
+  .ck-cal .bar b{font-size:14.5px;font-weight:800;}
+  .ck-cal .bar small{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .ck-days,.ck-row{display:grid;grid-template-columns:96px repeat(7,1fr);}
+  .ck-days div{padding:9px 8px;font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid #F0EEE9;border-left:1px solid #F0EEE9;}
+  .ck-days div:first-child{border-left:0;}
+  .ck-row{padding:12px 0;border-bottom:1px solid #F0EEE9;align-items:stretch;}
+  .ck-row:last-of-type{border-bottom:0;}
+  .ck-row .nm{padding:0 8px 0 18px;font-size:13px;font-weight:800;line-height:1.25;}
+  .ck-row .nm small{display:block;font-family:'JetBrains Mono',monospace;font-size:9.5px;font-weight:400;color:var(--muted);}
+  .ck-blk{margin:0 3px;border-radius:8px;padding:8px 9px;font-size:11.5px;font-weight:700;line-height:1.25;min-width:0;}
+  .ck-blk small{display:block;font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:500;letter-spacing:.02em;opacity:.8;margin-top:2px;}
+  .ck-blk.in{background:#ECEAE5;color:var(--ink);}
+  .ck-blk.ed{background:#E6E6FF;color:var(--blue);}
+  .ck-blk.v1{background:var(--ink);color:var(--cream);}
+  .ck-blk.rv{background:#FCF1CF;color:#8A6A07;}
+  .ck-cal .ft{display:flex;gap:6px;flex-wrap:wrap;padding:12px 18px;border-top:1px solid #ECEAE5;background:#FAF9F6;}
+  .ck-cal .ft span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 8px;border-radius:999px;background:#ECEAE5;color:var(--ink-soft);}
+  @media(max-width:900px){
+    .ck-phones{gap:14px;}
+    .ck-stack{gap:36px;}
+  }
+  @media(max-width:600px){
+    .ck-phones{grid-template-columns:1fr;max-width:250px;margin:0 auto;gap:28px;}
+  }
+  @media print{
+    .ck-phones{grid-template-columns:repeat(3,1fr)!important;max-width:900px!important;margin:0!important;}
+    .ck-ph,.ck-tl,.ck-cal{break-inside:avoid;}
+    .scrollx{overflow:visible;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Available to start this week</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Proposal for Chef Akram, Main &amp; Sel · Food Reels Editor</span>
+    <h1>Dead seconds lose the viewer.<br>Give every dish a <span class="serif blue">sound-led cut</span>,<br>that <span class="serif coral">lands on the sizzle</span>.</h1>
+    <p class="subhead">Two dishes a week, each returned as <strong>a 45-55 s main video and a 20-30 s extract</strong>, cut to the rules in your post: Akram's face in the first 2 seconds, one gesture per shot, <strong>every cut on a kitchen sound</strong>, music under the knife and the pan, nothing on screen but the cooking. Straight answer first: I have no cooking Reels in my portfolio yet, so <strong>your $75 test on real footage is the proof</strong>, and I accept it exactly as you set it.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">See the cut, shot by shot</a>
+      <a class="pill ghost" href="#invest">See the three options</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">2 s</div><div class="l">to Akram's face, on every video, as your style rules ask</div></div>
+    <div class="stat"><div class="n">2.5 s</div><div class="l">longest shot (1.5-2.5 s each), one gesture per shot, every cut on a sound</div></div>
+    <div class="stat"><div class="n">48 h</div><div class="l">from footage to first version, inside your 3-day limit</div></div>
+    <div class="stat"><div class="n">$30</div><div class="l">per project on the recommended option: main video and extract</div></div>
+  </div>
+
+  <div class="ask">
+    <div class="straight"><div class="k">You asked · 2-3 cooking Reels</div><b>I have none to show you</b><p>No cooking Reels in my portfolio yet, and I will not send someone else's or pass off other work as food. The honest proof is your own test: one real project, your footage, $75.</p></div>
+    <div><div class="k">You asked · Price per project</div><b>$30 per project</b><p>Main video plus extract, two revision rounds included. Billed monthly: $240 for 8 projects, 2 a week. The other two options are in section 07.</p></div>
+    <div><div class="k">You asked · The duck breast open</div><b>One sentence</b><p class="duck">"Open on Akram's eyes on the lens as the scored skin goes down in the pan, cut on the first sizzle to a tight crop of the fat starting to render, and hold the crisp skin back until the last shot."</p></div>
+    <div><div class="k">Proof I do have</div><b>Short video, made weekly</b><p>I make AI video ads and short vertical story videos, cut to sound and paced for the first seconds. They sit among the 47 projects on <a href="https://www.behance.net/emeraldjnr" target="_blank" rel="noopener" style="color:var(--blue)">behance.net/emeraldjnr</a>.</p></div>
+  </div>
+
+  <div class="divider"><span>FACE · KNIFE · SIZZLE · POUR · PLATE</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Your problem</span>
+    <h2>A cooking video dies in <span class="serif coral">the seconds between</span> steps.</h2>
+    <div class="quote">
+      <p>"A Reels editor, not a film editor: short, fast, satisfying cooking videos that keep people watching to the end."</p>
+      <span>Your post, Behance, December 2026</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Pain 01</div>
+        <h3>Dead time between steps</h3>
+        <p>You wrote "one gesture per shot, 1.5-2.5 s per shot. No dead time." A film-style edit lets the pan sit, the hand reach and the camera settle. On a Reel, each of those moments is a chance to swipe.</p>
+        <div class="cost">Cost today: <b>viewers gone before the plate</b>, so the tasting shot you end on is never seen.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 02</div>
+        <h3>Music covering the knife and the pan</h3>
+        <p>There is no voice-over, so the kitchen is the voice. Your rule is "kitchen sounds are loud, music sits under them", around -14 LUFS with no clipping. A track mixed on top turns the video into any other food clip.</p>
+        <div class="cost">Cost today: <b>the satisfying sound, the reason people stay, buried</b> under a song.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 03</div>
+        <h3>A weekly schedule needs both files, on time</h3>
+        <p>Two projects a week means four files a week: a main video and an extract each, with a first version "within 48 h, 3 days max". One late edit pushes the next dish, and the posting rhythm goes with it.</p>
+        <div class="cost">Cost today: <b>a missed slot on three platforms</b> each time an edit runs late.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 04</div>
+        <h3>A different cut every week</h3>
+        <p>The channel has a feel: face first, tight hands, warm colour, the dish and what it costs at home. If the pace, the colour or the way the cost is shown changes from week to week, it stops looking like one chef's channel.</p>
+        <div class="cost">Cost today: <b>revision rounds spent on basics</b> instead of on the idea.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · The fix</span>
+    <h2>One pain, <span class="serif blue">one answer</span>, no extras.</h2>
+    <div class="fix">
+      <div class="frow h"><div>What hurts</div><div></div><div>What removes it</div></div>
+      <div class="frow"><div class="p">Dead time between steps<small>Pain 01</small></div><div class="ar">→</div><div class="s"><b>A shot list cut to 1.5-2.5 s.</b> One gesture per shot, in script order, with the reach, the wait and the settle removed. 4K is cropped in for tight hands and food, and the face is on screen inside the first 2 seconds.</div></div>
+      <div class="frow"><div class="p">Music over the kitchen<small>Pain 02</small></div><div class="ar">→</div><div class="s"><b>A sound-led edit.</b> Kitchen audio is laid first and every cut is placed on a knife, a sizzle or a pour. Your licensed music is mixed under it. Each export is measured: around -14 LUFS, true peak at -1 dBTP or below.</div></div>
+      <div class="frow"><div class="p">Both files, on time, weekly<small>Pain 03</small></div><div class="ar">→</div><div class="s"><b>A fixed delivery rhythm.</b> First version of the main video and the extract within 48 hours of the footage, as MP4 on your Google Drive, 1080x1920 at 30 fps, with a new file name for each version (v2, v3).</div></div>
+      <div class="frow"><div class="p">A different cut every week<small>Pain 04</small></div><div class="ar">→</div><div class="s"><b>One written edit sheet for the channel.</b> Shot length, hook, end shot, colour and white balance targets, sound levels and the cost-to-make card style are fixed after the test, then applied to every project.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>HOOK · CUT · MIX · DELIVER</span></div>
+
+  <section id="result">
+    <span class="label">04 · The end result</span>
+    <h2>What lands on your Drive, <span class="serif blue">drawn here</span> so you can judge it.</h2>
+    <p class="lede">Everything below is a <strong>diagram made for this proposal</strong>, not your footage and not past client work. The shapes stand in for Akram and the food. Yellow labels are editor's markers and <strong>never appear in the video</strong>: your rule is no text on screen, and the edit keeps to it.</p>
+
+    <div class="ck-stack">
+      <div>
+        <div class="mockcap">Three frames · 9:16 · the duck breast video</div>
+        <div class="ck-phones">
+          <div class="ck-ph">
+            <div class="ck-shell"><div class="ck-scr ck-face">
+              <span class="ck-ts">0:00</span><span class="ck-tag">HOOK</span>
+              <div class="head"><i class="eye l"></i><i class="eye r"></i></div>
+              <div class="body"></div>
+              <div class="pan"></div><div class="skin"></div><div class="shade"></div>
+              <div class="ck-ui"><i></i><i></i><i></i></div>
+              <div class="ck-capn"><b>@handandsalt</b>Duck breast</div>
+            </div></div>
+            <div class="ck-phcap"><b>Frame 1 · Face hook</b>Akram's eyes on the lens as the skin goes down. The dish title sits in the app's caption, not in the picture.</div>
+          </div>
+          <div class="ck-ph">
+            <div class="ck-shell"><div class="ck-scr ck-close">
+              <span class="ck-ts">0:02</span><span class="ck-tag">4K CROP</span>
+              <div class="panc"></div>
+              <div class="breast"></div>
+              <div class="fat"><i style="left:12%;top:30%;width:5%;aspect-ratio:1"></i><i style="left:80%;top:38%;width:4%;aspect-ratio:1"></i><i style="left:20%;top:64%;width:6%;aspect-ratio:1"></i><i style="left:72%;top:66%;width:4.5%;aspect-ratio:1"></i><i style="left:50%;top:19%;width:3.5%;aspect-ratio:1"></i></div>
+              <div class="cut"><span>CUT ON: SIZZLE</span></div>
+              <div class="wave"><i style="height:20%"></i><i style="height:30%"></i><i style="height:100%"></i><i style="height:86%"></i><i style="height:70%"></i><i style="height:92%"></i><i style="height:60%"></i><i style="height:74%"></i><i style="height:52%"></i><i style="height:66%"></i><i style="height:44%"></i><i style="height:58%"></i><i style="height:40%"></i><i style="height:50%"></i><i style="height:36%"></i><i style="height:46%"></i></div>
+            </div></div>
+            <div class="ck-phcap"><b>Frame 2 · Tight close-up</b>Cut on the first sizzle to the fat rendering. The marker and the waveform are for you, not the viewer.</div>
+          </div>
+          <div class="ck-ph">
+            <div class="ck-shell"><div class="ck-scr ck-cover">
+              <span class="ck-ts">COVER</span><span class="ck-tag">EXAMPLE</span>
+              <div class="plate"></div>
+              <i class="slice" style="left:26%"></i><i class="slice" style="left:38%"></i><i class="slice" style="left:50%"></i><i class="slice" style="left:62%"></i>
+              <div class="jus"></div>
+              <div class="ck-card"><small>Cost to make · example</small><div class="r"><span>Restaurant</span><b>$38</b></div><div class="r home"><span>Home</span><b>$9</b></div></div>
+            </div></div>
+            <div class="ck-phcap"><b>Frame 3 · Cost card</b>Example numbers, yours replace them. One fixed style, used on the cover frame or wherever you show the cost. Never burned into the video unless you ask.</div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="mockcap">Timeline · first 16 seconds · every cut on a sound</div>
+        <div class="scrollx">
+          <div class="ck-tl">
+            <div class="hd"><b>Duck breast · main video · example cut</b><small>8 shots · 1.5-2.5 s each · 30 fps</small></div>
+            <div class="ck-shots">
+              <div class="ck-shot a" style="flex-grow:18"><div class="clip">Face, skin down<em>1.8 s</em></div><div class="mk">Sizzle</div></div>
+              <div class="ck-shot b" style="flex-grow:22"><div class="clip">Fat rendering, tight<em>2.2 s</em></div><div class="mk">Sizzle</div></div>
+              <div class="ck-shot c" style="flex-grow:15"><div class="clip">Score the skin<em>1.5 s</em></div><div class="mk">Knife</div></div>
+              <div class="ck-shot d" style="flex-grow:16"><div class="clip">Salt from height<em>1.6 s</em></div><div class="mk">Salt hit</div></div>
+              <div class="ck-shot b" style="flex-grow:20"><div class="clip">The flip<em>2.0 s</em></div><div class="mk">Sizzle</div></div>
+              <div class="ck-shot a" style="flex-grow:24"><div class="clip">Butter baste<em>2.4 s</em></div><div class="mk">Spoon</div></div>
+              <div class="ck-shot c" style="flex-grow:18"><div class="clip">Slice, pink centre<em>1.8 s</em></div><div class="mk">Knife</div></div>
+              <div class="ck-shot d" style="flex-grow:25"><div class="clip">Sauce pour<em>2.5 s</em></div><div class="mk">Pour</div></div>
+            </div>
+            <div class="ck-lane kit"><span>Kitchen</span><i></i></div>
+            <div class="ck-lane mus"><span>Music</span><i></i></div>
+            <div class="ft"><span>Each yellow marker is the sound that cut lands on</span><span>Kitchen loud, music under</span><span>Around -14 LUFS · true peak -1 dBTP max</span><span>Shot order follows your script</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="mockcap">Weekly delivery · 2 projects a week · example days</div>
+        <div class="scrollx">
+          <div class="ck-cal">
+            <div class="bar"><b>One week · 2 projects · 4 files</b><small>Days move with your shoot</small></div>
+            <div class="ck-days"><div></div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div><div>Sun</div></div>
+            <div class="ck-row">
+              <div class="nm" style="grid-column:1;grid-row:1">Project A<small>dish 1</small></div>
+              <div class="ck-blk in" style="grid-column:2 / 3;grid-row:1">Footage<small>on Drive</small></div>
+              <div class="ck-blk ed" style="grid-column:3 / 4;grid-row:1">Edit<small>main + extract</small></div>
+              <div class="ck-blk v1" style="grid-column:4 / 5;grid-row:1">v1 back<small>within 48 h</small></div>
+              <div class="ck-blk rv" style="grid-column:5 / 7;grid-row:1">Your notes, then v2 and v3<small>2 rounds included</small></div>
+            </div>
+            <div class="ck-row">
+              <div class="nm" style="grid-column:1;grid-row:1">Project B<small>dish 2</small></div>
+              <div class="ck-blk in" style="grid-column:5 / 6;grid-row:1">Footage<small>on Drive</small></div>
+              <div class="ck-blk ed" style="grid-column:6 / 7;grid-row:1">Edit<small>main + extract</small></div>
+              <div class="ck-blk v1" style="grid-column:7 / 8;grid-row:1">v1 back<small>within 48 h</small></div>
+              <div class="ck-blk rv" style="grid-column:8 / 9;grid-row:1">Notes<small>v2, v3</small></div>
+            </div>
+            <div class="ft"><span>Main 1080x1920 · 45-55 s · 60 s max</span><span>Extract 20-30 s from the same edit</span><span>MP4 on your Google Drive</span><span>New file name per version</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="roi">
+      <div class="rrow h"><div>What changes</div><div>A film-style edit</div><div>This edit</div></div>
+      <div class="rrow"><div class="m">When the chef's face appears<small>The hook</small></div><div class="rv was">After the setup</div><div class="rv now">In 2 s<span>EYES ON THE LENS, EVERY VIDEO</span></div></div>
+      <div class="rrow"><div class="m">Length of a shot<small>One gesture each</small></div><div class="rv was">As filmed</div><div class="rv now">1.5-2.5 s<span>NO REACH, NO WAIT, NO SETTLE</span></div></div>
+      <div class="rrow"><div class="m">Where a cut lands<small>Knife, sizzle, sauce pour</small></div><div class="rv was">On the picture</div><div class="rv now">On a sound<span>KITCHEN AUDIO IS LAID FIRST</span></div></div>
+      <div class="rrow"><div class="m">Music against kitchen sound<small>The mix</small></div><div class="rv was">Music on top</div><div class="rv now">Music under<span>AROUND -14 LUFS, PEAK -1 DBTP</span></div></div>
+      <div class="rrow"><div class="m">Files back per project<small>On your Google Drive</small></div><div class="rv was">1 video</div><div class="rv now">2 files<span>MAIN 45-55 S + EXTRACT 20-30 S</span></div></div>
+      <div class="rrow"><div class="m">Week-to-week feel<small>Pace, colour, cost card</small></div><div class="rv was">Varies</div><div class="rv now">1 edit sheet<span>FIXED AFTER THE TEST, USED EVERY WEEK</span></div></div>
+    </div>
+    <div class="roinote">
+      <div class="k">The maths against your budget</div>
+      <p>Your post lists <b>US$100-250</b>. The recommended option is <b>$240 a month</b>, inside that range, for <b>8 projects: 2 a week</b>. That is <b>$30 per project</b>, and each project is two finished files, so <b>$15 per file</b> with two revision rounds included. The test you set stays as it is: <b>one real project, $75</b>, before any monthly work starts.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">You get 01</div><b>Two files per dish</b><p>A 45-55 s main video and a 20-30 s extract from the same edit, vertical 1080x1920, 30 fps, MP4, ready for Instagram, TikTok and YouTube Shorts.</p></div>
+      <div><div class="k">You get 02</div><b>The kitchen as the soundtrack</b><p>Cuts on the knife, the sizzle and the pour, with your licensed music under them. No clipping, and the loudness measured on every export.</p></div>
+      <div><div class="k">You get 03</div><b>The same feel every week</b><p>One edit sheet for the channel: hook, shot length, warm colour, white balance, end on the tasting or the plate. Your script order, always.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · How the work runs</span>
+    <h2>Test first, then <span class="serif blue">two dishes</span> a week.</h2>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>The test · one real project · first version in 48 hours</h3>
+        <p>Exactly as your post sets it: your footage, your script, your music, $75.</p>
+        <ul>
+          <li>I watch your four references first: @samseats, @pierreskitchen, @chef.clems, @meat.hanger</li>
+          <li>Main video and extract returned within 48 hours of the footage</li>
+          <li><b>Two revision rounds</b>, each version with a new file name</li>
+          <li>If I see a stronger open than the script's, I pitch it in one line before cutting it</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Weeks 1 and 2 · the first 4 projects</h3>
+        <p>The weekly rhythm starts, and the notes from the test become the channel's edit sheet.</p>
+        <ul>
+          <li>2 projects a week, each as a main video and an extract</li>
+          <li><b>Edit sheet written down</b>: shot length, hook, colour, sound levels, cost card style</li>
+          <li>A cover frame chosen for each video (free on the recommended option)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>Weeks 3 and 4 · the next 4 projects, then monthly</h3>
+        <p>Same rhythm, fewer notes, because the basics are already fixed.</p>
+        <ul>
+          <li>Projects 5 to 8 delivered on the same 48-hour clock</li>
+          <li>A short end-of-month note: what took revisions, and what I would change in the shoot or the edit</li>
+          <li>Month two runs the same way, on your word</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>SHORT · FAST · SATISFYING</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Why this is an easy yes</span>
+    <h2>Low risk by <span class="serif blue">design</span>, not by promise.</h2>
+    <div class="yes">
+      <div><div class="k">The value maths</div><b>$30 a project, two files each</b><p>$240 a month covers 8 projects and 16 finished files, inside the range on your post, with the two revision rounds you asked for included.</p></div>
+      <div><div class="k">What you keep</div><b>Every file, on your Drive</b><p>All versions of every main video, extract and cover frame, plus the edit sheet, stay on your Google Drive and belong to you. Nothing is held back.</p></div>
+      <div><div class="k">The order removes the risk</div><b>Your test comes first</b><p>You judge one real project, cut from your own footage, before a single month is agreed. The monthly work only starts if that edit works for you.</p></div>
+      <div><div class="k">The stop rule</div><b>Two clear places to stop</b><p>After the test, and again at mid-month once the first 4 projects are delivered. The second $120 is only due if you want projects 5 to 8.</p></div>
+      <div class="wide"><div class="k">Free on the recommended option</div><b>A cover frame for each video</b><p>For every project I pull the strongest still from the footage and deliver it as a cover frame beside the two videos, so the grid and the Shorts shelf look as considered as the cooking. With or without the cost card, your choice.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Investment</span>
+    <h2>Three ways to run it. <span class="serif coral">Most people pick the middle.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Option 01 · Basic</div>
+        <h3>One dish a week</h3>
+        <div class="who">For when you want to start slower than the post describes.</div>
+        <div class="amt">$120</div>
+        <div class="cur">USD · per month · 4 projects</div>
+        <ul>
+          <li>4 projects a month, 1 a week</li>
+          <li>Main video and extract for each</li>
+          <li>Cut to your style rules</li>
+          <li>2 revision rounds, MP4 on your Drive</li>
+          <li class="no">No second project each week</li>
+          <li class="no">No cover frames</li>
+          <li class="no">No fixed cost card style</li>
+        </ul>
+        <a class="btn" href="#next">Choose One dish a week</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Option 02 · Recommended</div>
+        <h3>Two dishes a week</h3>
+        <div class="who">The job as you posted it: 2 projects a week, both files, on a 48-hour clock.</div>
+        <div class="amt">$240</div>
+        <div class="cur">USD · per month · 8 projects · $30 each</div>
+        <ul>
+          <li>8 projects a month, 2 a week</li>
+          <li>Main video 45-55 s and a 20-30 s extract for each</li>
+          <li>Cut to your rules: face in 2 s, 1.5-2.5 s shots, tight close-ups</li>
+          <li>Sound-led edit: kitchen sound up, music under</li>
+          <li>Cost-to-make card styled the same way every time</li>
+          <li>Delivery within 48 hours of footage</li>
+          <li>2 revision rounds, MP4 on your Drive</li>
+          <li>A cover frame for each video (free)</li>
+        </ul>
+        <a class="btn" href="#next">Choose Two dishes a week</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Option 03 · Premium</div>
+        <h3>Two dishes + Shorts hooks + compilation</h3>
+        <div class="who">For when you want more out of the same footage on all three platforms.</div>
+        <div class="amt">$450</div>
+        <div class="cur">USD · per month · 8 projects + extras</div>
+        <ul>
+          <li>Everything in Two dishes a week</li>
+          <li>8 extra Shorts hooks, 10-15 s each, one per project</li>
+          <li>A YouTube long-form compilation once a month, built from the month's dishes</li>
+          <li>Same sound-led mix and colour across all of it</li>
+        </ul>
+        <a class="btn" href="#next">Choose Premium</a>
+      </div>
+    </div>
+    <p class="note"><b>The test is separate and stays as you set it:</b> one real project, $75. The first month of the recommended option is split in two, shown below, so half is only due once the first 4 projects are delivered. Filming, the script and licensed music stay with you; the edit, the mix, the colour and the exports are mine.</p>
+    <div class="ms">
+      <div><div class="k">BEFORE MONTH 1 · $75</div><b>Your test project</b><p>One real project from your footage: main video, extract, two revision rounds.</p></div>
+      <div><div class="k">MONTH 1 START · $120</div><b>Projects 1 to 4</b><p>Weeks 1 and 2, two dishes a week, the edit sheet written down, cover frames included.</p></div>
+      <div><div class="k">MID-MONTH · $120</div><b>Projects 5 to 8</b><p>Weeks 3 and 4 on the same 48-hour clock, plus the end-of-month note.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Next step</span>
+    <h2>Send one project and judge <span class="serif" style="color:var(--yellow)">the first cut</span>.</h2>
+    <p>Reply on Behance with the option you want and a Google Drive link to one project, with its script and music. The <b>main video and the extract</b> come back within 48 hours of the footage, for you to judge against your own rules.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/589309/Food-Reels-Editor-(Reels-TikTok-Shorts)-2-Cooking-Videos-a-Week-Ongoing" target="_blank" rel="noopener">Reply on Behance</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Valid 14 days · All amounts in USD · Updated 27 December 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>

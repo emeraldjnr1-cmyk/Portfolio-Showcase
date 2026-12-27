@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Jordyn Titcomb · Surface pattern collection proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask>div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+
+  /* END RESULT MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .samples .full{grid-column:1 / -1;}
+  .stack{display:flex;flex-direction:column;gap:26px;min-width:0;}
+  .stack>div{min-width:0;}
+  /* concept brand tokens: one markup, two kits */
+  .bA{--b-bg:#2B1B14;--b-paper:#F4EBDD;--b-acc:#E2672B;--b-soft:#7A5A44;--b-line:#E3D6C3;--b-font:'Inter',sans-serif;--b-w:900;--b-ls:-.045em;}
+  .bB{--b-bg:#23392F;--b-paper:#E7EBE2;--b-acc:#E9B9A5;--b-soft:#6F8A7B;--b-line:#CFD8CC;--b-font:'Instrument Serif',Georgia,serif;--b-w:400;--b-ls:-.01em;}
+  .bh{font-family:var(--b-font);font-weight:var(--b-w);letter-spacing:var(--b-ls);line-height:.98;}
+  .lg{font-family:var(--b-font);font-weight:var(--b-w);letter-spacing:var(--b-ls);display:inline-flex;align-items:baseline;gap:.08em;}
+  .lg i{display:inline-block;width:.32em;height:.32em;border-radius:50%;background:var(--b-acc);}
+  /* brand kit board */
+  .kit{background:#fff;border-radius:22px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .kbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .kbar b{font-size:14px;font-weight:800;}
+  .kbar span{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .kgrid{display:grid;grid-template-columns:1fr 1fr;}
+  .kgrid>div{padding:18px;border-bottom:1px solid #ECEAE5;min-width:0;}
+  .kgrid>div:nth-child(odd){border-right:1px solid #ECEAE5;}
+  .kk{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:10px;display:block;}
+  .klogo .lockups{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+  .klogo .lockups div{border-radius:12px;height:74px;display:flex;align-items:center;justify-content:center;font-size:24px;}
+  .klogo .lockups .d{background:var(--b-bg);color:var(--b-paper);}
+  .klogo .lockups .l{background:var(--b-paper);color:var(--b-bg);}
+  .klogo small{display:block;font-size:11.5px;color:var(--muted);margin-top:8px;line-height:1.4;}
+  .ktype .aa{font-size:54px;color:var(--b-bg);}
+  .ktype .tl{font-size:12px;color:var(--ink-soft);margin-top:6px;line-height:1.35;}
+  .ktype .tl b{color:var(--ink);font-weight:700;}
+  .scale{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px;}
+  .scale span{font-family:'JetBrains Mono',monospace;font-size:9.5px;background:var(--card);border-radius:999px;padding:2px 8px;color:var(--ink-soft);}
+  .sws{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;}
+  .sws div{min-width:0;}
+  .sws i{display:block;height:44px;border-radius:9px;border:1px solid rgba(10,10,10,.08);}
+  .sws b{display:block;font-size:10.5px;font-weight:700;margin-top:5px;line-height:1.2;}
+  .sws small{display:block;font-family:'JetBrains Mono',monospace;font-size:8.5px;color:var(--muted);overflow-wrap:anywhere;}
+  .krules ul{list-style:none;}
+  .krules li{position:relative;padding-left:16px;font-size:12px;color:var(--ink-soft);line-height:1.4;margin-bottom:6px;}
+  .krules li:before{content:"";position:absolute;left:0;top:7px;width:7px;height:1.5px;background:var(--b-acc);}
+  .krules li b{color:var(--ink);}
+  /* email */
+  .mail{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .mhead{display:grid;grid-template-columns:30px 1fr auto;gap:10px;align-items:center;padding:11px 14px;border-bottom:1px solid #ECEAE5;}
+  .mhead .av{width:30px;height:30px;border-radius:50%;background:var(--b-bg);color:var(--b-paper);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:13px;}
+  .mhead b{display:block;font-size:13px;font-weight:800;line-height:1.2;}
+  .mhead small{display:block;font-size:11.5px;color:var(--muted);line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .mhead div{min-width:0;}
+  .mhead em{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted);}
+  .em{container-type:inline-size;}
+  .em .in{aspect-ratio:600/260;background:var(--b-paper);display:grid;grid-template-columns:1.35fr 1fr;align-items:center;padding:0 6cqw;gap:3cqw;position:relative;overflow:hidden;}
+  .em small{font-family:'JetBrains Mono',monospace;font-size:2cqw;letter-spacing:.12em;color:var(--b-soft);display:block;margin-bottom:2cqw;}
+  .em .bh{font-size:6.6cqw;color:var(--b-bg);}
+  .em .c{display:inline-block;margin-top:3.2cqw;background:var(--b-acc);color:var(--b-bg);font-weight:800;font-size:2.3cqw;border-radius:99px;padding:1.4cqw 3.4cqw;}
+  .em .vis{position:relative;height:100%;display:flex;align-items:center;justify-content:center;}
+  .em .vis .disc{position:absolute;width:34cqw;height:34cqw;border-radius:50%;background:var(--b-acc);opacity:.9;right:-9cqw;top:50%;transform:translateY(-50%);}
+  .bag{position:relative;width:15cqw;height:21cqw;background:var(--b-bg);border-radius:1.6cqw 1.6cqw 2.2cqw 2.2cqw;display:flex;align-items:center;justify-content:center;box-shadow:0 2cqw 4cqw rgba(0,0,0,.18);}
+  .bag:before{content:"";position:absolute;top:2cqw;left:2cqw;right:2cqw;height:1px;background:rgba(255,255,255,.25);}
+  .bag span{background:var(--b-paper);color:var(--b-bg);font-family:'JetBrains Mono',monospace;font-size:1.6cqw;font-weight:700;letter-spacing:.1em;padding:.8cqw 1.4cqw;border-radius:.6cqw;}
+  /* square post + story */
+  .duo{display:grid;grid-template-columns:1.78fr 1fr;gap:12px;align-items:start;}
+  .post{container-type:inline-size;min-width:0;}
+  .post .in{aspect-ratio:1;background:var(--b-acc);color:var(--b-bg);border-radius:16px;padding:8cqw;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative;}
+  .post small{font-family:'JetBrains Mono',monospace;font-size:4cqw;letter-spacing:.1em;}
+  .post .bh{font-size:12.5cqw;position:relative;z-index:1;}
+  .post .ft{display:flex;justify-content:space-between;align-items:center;}
+  .post .ft .lg{font-size:7cqw;}
+  .post .ft .lg i{background:var(--b-paper);}
+  .post .dots{display:flex;gap:1.6cqw;}
+  .post .dots i{width:2.4cqw;height:2.4cqw;border-radius:50%;background:var(--b-bg);opacity:.3;}
+  .post .dots i.on{opacity:1;}
+  .post .ring{position:absolute;width:62cqw;height:62cqw;border-radius:50%;border:5cqw solid var(--b-paper);opacity:.35;right:-24cqw;top:-22cqw;}
+  .story{container-type:inline-size;min-width:0;}
+  .story .in{aspect-ratio:9/16;background:var(--b-bg);color:var(--b-paper);border-radius:16px;padding:7cqw;display:flex;flex-direction:column;overflow:hidden;position:relative;}
+  .story .pr{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;}
+  .story .pr i{height:1.4cqw;border-radius:9px;background:rgba(255,255,255,.3);}
+  .story .pr i.on{background:var(--b-paper);}
+  .story .who{display:flex;align-items:center;gap:3cqw;margin-top:5cqw;font-size:7.5cqw;}
+  .story .who small{font-family:'Inter',sans-serif;font-weight:400;font-size:5.4cqw;opacity:.65;letter-spacing:0;}
+  .story .cup{margin:auto auto 0;width:44cqw;height:36cqw;background:var(--b-paper);border-radius:0 0 18cqw 18cqw;position:relative;}
+  .story .cup:after{content:"";position:absolute;right:-12cqw;top:6cqw;width:12cqw;height:16cqw;border:3.4cqw solid var(--b-paper);border-left:0;border-radius:0 9cqw 9cqw 0;}
+  .story .cup:before{content:"";position:absolute;left:8cqw;right:8cqw;top:-10cqw;height:6cqw;border-radius:99px;background:var(--b-acc);opacity:.55;}
+  .story .cap{margin-top:9cqw;font-size:11cqw;text-align:center;}
+  .story .cap mark{-webkit-box-decoration-break:clone;box-decoration-break:clone;background:var(--b-acc);color:var(--b-bg);padding:0 1.6cqw;border-radius:2cqw;}
+  .story .sc{margin:6cqw auto 2cqw;background:var(--b-paper);color:var(--b-bg);font-weight:800;font-size:5.6cqw;border-radius:99px;padding:2.6cqw 7cqw;white-space:nowrap;}
+  .cut{margin-top:12px;background:#151312;border-radius:14px;padding:10px 12px 12px;font-family:'JetBrains Mono',monospace;font-size:10px;color:#A39D95;}
+  .cut .row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;}
+  .cut .trk{display:flex;gap:3px;margin-top:8px;height:22px;}
+  .cut .trk i{border-radius:4px;}
+  .cut .trk.t2{height:12px;margin-top:4px;}
+  /* website section */
+  .web{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .wbar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;}
+  .wbar i{width:9px;height:9px;border-radius:50%;background:#DAD7D0;flex:none;}
+  .wbar span{margin-left:10px;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);background:#fff;border:1px solid #ECEAE5;border-radius:99px;padding:2px 12px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-width:0;}
+  .wpage{container-type:inline-size;background:var(--b-paper);}
+  .wp{padding:0 5cqw 5cqw;}
+  .wnav{display:flex;align-items:center;justify-content:space-between;padding:3.6cqw 0;gap:3cqw;}
+  .wnav .lg{font-size:4cqw;color:var(--b-bg);}
+  .wnav .lk{display:flex;gap:3.4cqw;font-size:1.9cqw;color:var(--b-bg);font-weight:600;}
+  .wnav .ob{background:var(--b-bg);color:var(--b-paper);font-size:1.9cqw;font-weight:700;border-radius:99px;padding:1.2cqw 3cqw;}
+  .whero{display:grid;grid-template-columns:1.2fr 1fr;gap:4cqw;align-items:center;padding:3cqw 0 4cqw;}
+  .whero small{font-family:'JetBrains Mono',monospace;font-size:1.7cqw;letter-spacing:.14em;color:var(--b-soft);}
+  .whero .bh{font-size:6.8cqw;color:var(--b-bg);margin-top:1.6cqw;}
+  .whero p{font-size:2.1cqw;color:var(--b-soft);margin-top:2.2cqw;line-height:1.5;max-width:40ch;}
+  .whero .bt{display:flex;gap:1.6cqw;margin-top:3cqw;flex-wrap:wrap;}
+  .whero .bt span{font-size:1.9cqw;font-weight:700;border-radius:99px;padding:1.3cqw 3cqw;border:1.5px solid var(--b-bg);color:var(--b-bg);white-space:nowrap;}
+  .whero .bt span.p{background:var(--b-acc);border-color:var(--b-acc);}
+  .whero .vis{position:relative;height:34cqw;border-radius:2.4cqw;background:var(--b-bg);overflow:hidden;display:flex;align-items:center;justify-content:center;}
+  .whero .vis .disc{position:absolute;width:30cqw;height:30cqw;border-radius:50%;background:var(--b-acc);left:50%;top:50%;transform:translate(-50%,-50%);opacity:.95;}
+  .whero .vis .bag{z-index:1;width:14cqw;height:20cqw;background:var(--b-paper);}
+  .whero .vis .bag span{background:var(--b-bg);color:var(--b-paper);}
+  .wfeat{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;}
+  .wfeat div{background:#fff;border:1px solid var(--b-line);border-radius:1.8cqw;padding:2.2cqw 2.4cqw;}
+  .wfeat b{display:block;font-size:2.1cqw;font-weight:800;color:var(--b-bg);}
+  .wfeat span{display:block;font-size:1.7cqw;color:var(--b-soft);margin-top:.6cqw;line-height:1.35;}
+  .spec{display:flex;flex-wrap:wrap;gap:6px;padding:10px 14px;border-top:1px solid #ECEAE5;}
+  .spec span{font-family:'JetBrains Mono',monospace;font-size:9.5px;padding:2px 8px;border-radius:999px;background:#E6E6FF;color:var(--blue);}
+  .spec span.g{background:#E3F2E7;color:#2C7540;}
+  @container (max-width:520px){
+    .whero{grid-template-columns:1fr;}
+    .whero .bh{font-size:10cqw;}
+    .whero small{font-size:2.8cqw;}
+    .whero p{font-size:3.6cqw;}
+    .whero .bt span,.wnav .ob{font-size:3.2cqw;padding:2cqw 4.4cqw;}
+    .whero .vis{height:46cqw;}
+    .wnav .lk{display:none;}
+    .wnav .lg{font-size:6.4cqw;}
+    .wfeat{grid-template-columns:1fr;}
+    .wfeat b{font-size:3.6cqw;}
+    .wfeat span{font-size:3cqw;}
+    .wfeat div{padding:3cqw 3.6cqw;border-radius:2.6cqw;}
+  }
+  /* second brand row */
+  .trio{display:grid;grid-template-columns:2.31fr 1fr .5625fr;gap:14px;align-items:start;}
+  .trio>div{min-width:0;}
+  .trio .em .in{border-radius:16px;}
+  .kitnote{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;}
+  .kitnote span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 10px;border-radius:999px;background:#fff;border:1px solid rgba(10,10,10,.1);color:var(--ink-soft);}
+  .kitnote span b{color:var(--ink);font-weight:700;}
+  /* ClickUp board */
+  .cu{background:#fff;border-radius:18px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .cubar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .cubar b{font-size:14px;font-weight:800;}
+  .cubar .vw{display:flex;gap:6px;}
+  .cubar .vw span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 9px;border-radius:7px;color:var(--muted);border:1px solid #ECEAE5;}
+  .cubar .vw span.on{background:#7B68EE;color:#fff;border-color:#7B68EE;}
+  .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:14px;background:#F6F5F2;}
+  .col{min-width:0;}
+  .col .ch{display:flex;align-items:center;gap:7px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:9px;}
+  .col .ch i{width:9px;height:9px;border-radius:3px;flex:none;}
+  .col .ch em{font-style:normal;margin-left:auto;color:var(--muted);}
+  .tk{background:#fff;border:1px solid #E6E3DC;border-radius:10px;padding:10px 11px;margin-bottom:8px;}
+  .tk .bt{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:700;letter-spacing:.05em;padding:1px 7px;border-radius:999px;}
+  .bt.a{background:#FBE3D6;color:#9A3F10;}
+  .bt.b{background:#DDE6DA;color:#23392F;}
+  .bt.c{background:#E6E6FF;color:var(--blue);}
+  .tk b{display:block;font-size:12.5px;font-weight:700;line-height:1.3;margin-top:6px;}
+  .tk .mt{display:flex;justify-content:space-between;align-items:center;gap:6px;margin-top:8px;font-family:'JetBrains Mono',monospace;font-size:9.5px;color:var(--muted);}
+  .tk .mt .u{width:18px;height:18px;border-radius:50%;background:var(--ink);color:var(--cream);font-family:'Inter',sans-serif;font-weight:900;font-size:9px;display:flex;align-items:center;justify-content:center;flex:none;}
+  .tk .mt .u span{color:var(--yellow);}
+  .tk .cm{margin-top:7px;font-size:11px;color:var(--ink-soft);background:#FAF9F6;border-radius:6px;padding:5px 7px;line-height:1.35;}
+
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;line-height:1.15;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide b{color:var(--cream);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .note{margin-top:28px;font-size:15px;color:var(--muted);max-width:820px;}
+  .note b{color:var(--ink);font-weight:600;}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .close .cta{margin-top:40px;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .ask{grid-template-columns:1fr 1fr;}
+    .pains,.get,.yes,.tiers,.ms{grid-template-columns:1fr;}
+    .yes .wide{grid-column:auto;}
+    .tier.feat{transform:none;}
+    .tier .who{min-height:0;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+    .cols{grid-template-columns:1fr 1fr;}
+  }
+  @media(max-width:700px){
+    .trio{grid-template-columns:1.78fr 1fr;}
+    .trio>div:first-child{grid-column:1 / -1;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.ask>div{padding:26px;}
+    .tier{padding:28px 26px;}
+    .roinote{padding:28px;}
+    .topbar .pill.client{white-space:normal;text-align:center;}
+    .ask{grid-template-columns:1fr;}
+    .kgrid{grid-template-columns:1fr;}
+    .kgrid>div:nth-child(odd){border-right:0;}
+    .cols{gap:8px;padding:10px;}
+    .tk{padding:9px;}
+    .duo{gap:10px;}
+    .f2{display:none;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .tiers{grid-template-columns:repeat(3,1fr)!important;}
+    .pains,.yes{grid-template-columns:repeat(2,1fr)!important;}
+    .ms,.get{grid-template-columns:repeat(3,1fr)!important;}
+    .ask,.cols{grid-template-columns:repeat(4,1fr)!important;}
+    .samples{grid-template-columns:1.1fr 1fr!important;}
+    .trio{grid-template-columns:2.31fr 1fr .5625fr!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .tier.feat{transform:none;}
+    section{padding:34px 0;break-inside:avoid;}
+    .tier,.find,.roinote,.kit,.mail,.web,.cu,.get>div,.yes>div,.ask>div,.ms>div{break-inside:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+
+  /* LADYBUG COLLECTION MOCKUPS (lp-) */
+  .lp-defs{position:absolute;width:0;height:0;overflow:hidden;}
+  .lp-board{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:50px;}
+  .lp-sw{background:#fff;border-radius:20px;border:1px solid rgba(10,10,10,.1);overflow:hidden;min-width:0;}
+  .lp-sw svg{display:block;width:100%;height:auto;aspect-ratio:1;}
+  .lp-cap{padding:14px 16px 16px;}
+  .lp-cap b{display:block;font-size:15.5px;font-weight:800;letter-spacing:-.02em;line-height:1.25;}
+  .lp-cap small{display:block;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-top:6px;line-height:1.5;overflow-wrap:anywhere;}
+  .lp-sub{margin-top:44px;}
+  .lp-prods{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;}
+  .lp-prod{background:var(--card);border-radius:20px;padding:16px 16px 18px;min-width:0;}
+  .lp-prod svg{display:block;width:100%;height:auto;aspect-ratio:1;}
+  .lp-prod b{display:block;font-size:15px;font-weight:800;letter-spacing:-.02em;margin-top:10px;line-height:1.25;}
+  .lp-prod small{display:block;font-size:12.5px;color:var(--muted);margin-top:4px;line-height:1.4;}
+  .lp-two{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start;}
+  .lp-two>div{min-width:0;}
+  .lp-pad{padding:18px;}
+  .lp-pad + .lp-pad{border-top:1px solid #ECEAE5;}
+  .lp-note{font-size:12.5px;color:var(--ink-soft);line-height:1.5;}
+  .lp-note b{color:var(--ink);}
+  .lp-scales{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
+  .lp-scales>div{min-width:0;}
+  .lp-scales svg{display:block;width:100%;height:auto;aspect-ratio:1;border-radius:12px;border:1px solid rgba(10,10,10,.08);}
+  .lp-scales b{display:block;font-size:12px;font-weight:700;margin-top:7px;line-height:1.25;}
+  .lp-scales small{display:block;font-family:'JetBrains Mono',monospace;font-size:9.5px;color:var(--muted);margin-top:2px;overflow-wrap:anywhere;}
+  .lp-rows{font-size:12.5px;}
+  .lp-rows>div{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:10px;padding:8px 0;border-bottom:1px solid #ECEAE5;color:var(--ink-soft);}
+  .lp-rows>div:last-child{border-bottom:0;}
+  .lp-rows>div>span{min-width:0;overflow-wrap:anywhere;}
+  .lp-rows .h span{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  .lp-rows b{color:var(--ink);font-weight:700;}
+  .close .pill{white-space:normal;text-align:center;max-width:100%;}
+  .hero .cta .pill{white-space:normal;text-align:center;max-width:100%;}
+  .lp-tw{overflow-x:auto;}
+  .ms.lp-ms2{grid-template-columns:repeat(2,1fr);max-width:800px;}
+  @media(max-width:900px){
+    .lp-prods{grid-template-columns:repeat(2,1fr);}
+    .lp-two{grid-template-columns:1fr;}
+    .ms.lp-ms2{grid-template-columns:1fr;}
+  }
+  @media(max-width:600px){
+    .lp-board{grid-template-columns:1fr;}
+    .lp-sw svg{aspect-ratio:2/1;}
+    .lp-prods{gap:10px;}
+    .lp-prod{padding:12px 12px 14px;}
+    .sws{grid-template-columns:repeat(3,1fr);}
+  }
+  @media print{
+    .lp-board{grid-template-columns:repeat(3,1fr)!important;}
+    .lp-prods{grid-template-columns:repeat(4,1fr)!important;}
+    .lp-two{grid-template-columns:1fr 1fr!important;}
+    .ms.lp-ms2{grid-template-columns:repeat(2,1fr)!important;}
+    .lp-sw,.lp-prod,.lp-two>div{break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+<svg class="lp-defs" width="0" height="0" aria-hidden="true" focusable="false"><defs>
+<g id="lp-m-bug">
+<g stroke="#3B1418" stroke-width=".7" stroke-linecap="round" fill="none"><path d="M-4.6,-2.4 L-7,-3.8 M-5.4,.6 L-7.8,.8 M-4.6,3.4 L-6.8,5 M4.6,-2.4 L7,-3.8 M5.4,.6 L7.8,.8 M4.6,3.4 L6.8,5"/><path d="M-1,-7 C-1.6,-8.6 -2.8,-9.2 -3.8,-9 M1,-7 C1.6,-8.6 2.8,-9.2 3.8,-9"/></g>
+<circle cx="0" cy="-5.4" r="2.5" fill="#3B1418"/>
+<ellipse cx="0" cy=".4" rx="5.4" ry="5.8" fill="#C8242B"/>
+<path d="M0,-5.2 L0,6.2" stroke="#3B1418" stroke-width=".7"/>
+<g fill="#3B1418"><circle cx="-2.6" cy="-1.6" r="1"/><circle cx="2.6" cy="-1.6" r="1"/><circle cx="-2.3" cy="2.7" r=".9"/><circle cx="2.3" cy="2.7" r=".9"/></g>
+<ellipse cx="-2.3" cy="-3.1" rx="1.2" ry=".55" fill="#fff" opacity=".35" transform="rotate(-32 -2.3 -3.1)"/>
+</g>
+<path id="lp-m-heart" d="M0,3.5 C-5,-.2 -4.2,-3.6 -2,-3.6 C-.9,-3.6 -.2,-2.9 0,-2 C.2,-2.9 .9,-3.6 2,-3.6 C4.2,-3.6 5,-.2 0,3.5 Z" fill="#C8242B"/>
+<g id="lp-m-bow">
+<path d="M-.8,.8 C-2,4 -4,6.6 -5.6,8 L-3.2,8.4 C-2,6 -.6,3.8 .3,1.2 Z" fill="#7A1F2E"/>
+<path d="M.8,.8 C2,4 4,6.6 5.6,8 L3.2,8.4 C2,6 .6,3.8 -.3,1.2 Z" fill="#7A1F2E"/>
+<path d="M0,0 C-3,-5 -8.4,-5.6 -8.4,-1.5 C-8.4,2.6 -3,3 0,0 Z" fill="#7A1F2E"/>
+<path d="M0,0 C3,-5 8.4,-5.6 8.4,-1.5 C8.4,2.6 3,3 0,0 Z" fill="#7A1F2E"/>
+<path d="M-1.8,-.6 C-3.6,-2.8 -6.2,-3.4 -6.8,-1.6 M1.8,-.6 C3.6,-2.8 6.2,-3.4 6.8,-1.6" fill="none" stroke="#B4566A" stroke-width=".6" stroke-linecap="round"/>
+<ellipse cx="0" cy=".1" rx="1.6" ry="1.9" fill="#5E1522"/>
+</g>
+<g id="lp-t-bug"><use href="#lp-m-bug" transform="translate(16,17) rotate(-20) scale(1)"/><use href="#lp-m-bug" transform="translate(48,49) rotate(28) scale(1)"/></g>
+<g id="lp-t-heart"><path d="M10,0 V48 M30,0 V48" stroke="#FFF9F5" stroke-width="1" opacity=".75"/><use href="#lp-m-heart" transform="translate(20,12) rotate(0) scale(1)"/><use href="#lp-m-heart" transform="translate(0,36) rotate(0) scale(1)"/><use href="#lp-m-heart" transform="translate(40,36) rotate(0) scale(1)"/></g>
+<g id="lp-t-bow"><use href="#lp-m-bow" transform="translate(14,15) rotate(-8) scale(1)"/><use href="#lp-m-bow" transform="translate(42,43) rotate(8) scale(1)"/></g>
+<pattern id="lp-bug" patternUnits="userSpaceOnUse" width="64" height="64" viewBox="0 0 64 64"><use href="#lp-t-bug"/></pattern>
+<pattern id="lp-bug-s" patternUnits="userSpaceOnUse" width="30" height="30" viewBox="0 0 64 64"><use href="#lp-t-bug"/></pattern>
+<pattern id="lp-bug-m" patternUnits="userSpaceOnUse" width="46" height="46" viewBox="0 0 64 64"><use href="#lp-t-bug"/></pattern>
+<pattern id="lp-bug-l" patternUnits="userSpaceOnUse" width="92" height="92" viewBox="0 0 64 64"><use href="#lp-t-bug"/></pattern>
+<pattern id="lp-heart" patternUnits="userSpaceOnUse" width="40" height="48" viewBox="0 0 40 48"><use href="#lp-t-heart"/></pattern>
+<pattern id="lp-heart-m" patternUnits="userSpaceOnUse" width="30" height="36" viewBox="0 0 40 48"><use href="#lp-t-heart"/></pattern>
+<pattern id="lp-bow" patternUnits="userSpaceOnUse" width="56" height="56" viewBox="0 0 56 56"><use href="#lp-t-bow"/></pattern>
+<pattern id="lp-bow-m" patternUnits="userSpaceOnUse" width="40" height="40" viewBox="0 0 56 56"><use href="#lp-t-bow"/></pattern>
+</defs></svg>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Available to start this week</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Proposal for Jordyn Titcomb · Surface Pattern Designer for Lifestyle &amp; Baby Brand</span>
+    <h1>Three tiny prints.<br>One collection.<br>Give it a <span class="serif blue">repeat system</span>,<br>that <span class="serif coral">prints clean at every size</span>.</h1>
+    <p class="subhead">Hi Jordyn. A ladybug that looks right on a swaddle can turn into red dots on a romper and a blur on a wristlet keychain. This proposal covers your three prints, <strong>ladybugs on warm ivory, hearts on blush and burgundy bows on cream</strong>, built as one collection: <strong>seamless repeats</strong>, <strong>one shared palette with colour specs</strong>, <strong>a recommended print scale for each product</strong> and <strong>files a textile manufacturer can use</strong>. It starts with the ladybug signature print, as you asked.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">See the three prints</a>
+      <a class="pill ghost" href="#invest">See the three options</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">3</div><div class="l">seamless prints, designed together so they coordinate across the line</div></div>
+    <div class="stat"><div class="n">5</div><div class="l">shared colours, each with a HEX value and a suggested Pantone TCX to confirm with the mill</div></div>
+    <div class="stat"><div class="n">5</div><div class="l">products with a recommended print scale: keychain, Kindle sleeve, cosmetic bag, romper, swaddle</div></div>
+    <div class="stat"><div class="n">12</div><div class="l">days from your references to production files on the recommended option</div></div>
+  </div>
+
+  <div class="ask">
+    <div><div class="k">You asked · Pricing per design</div><b>$120 for one, $80 each for three</b><p>The ladybug signature print alone is $120. The full three-print collection is $240, which works out at $80 a print.</p></div>
+    <div><div class="k">You asked · Turnaround and revisions</div><b>12 days, one round per print</b><p>Ladybug concepts reach you by day 3. On the recommended option each print has one revision round, used before the files are exported.</p></div>
+    <div><div class="k">You asked · Copyright</div><b>Yours, in writing</b><p>On final release I assign every right I hold in the artwork to you in a signed note. The designs are never resold or licensed to another brand.</p></div>
+    <div class="straight"><div class="k">The honest part</div><b>Made digitally, and I do not print fabric</b><p>The motifs are made digitally: AI-assisted motif generation, then vector clean-up and repeat engineering. I prepare the artwork and files; your mill prints and confirms colour. I have no baby brand clients to show you, so the mockups below are the evidence.</p></div>
+  </div>
+
+  <div class="divider"><span>LADYBUGS · HEARTS · BOWS · IVORY · BLUSH · CREAM</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Your problem</span>
+    <h2>Tiny motifs are the <span class="serif coral">hardest</span> to print well.</h2>
+    <div class="quote">
+      <p>"I am seeking a surface pattern designer to develop an original, cohesive collection of three seamless textile prints with a vintage-inspired, feminine, minimal and timeless aesthetic."</p>
+      <span>Your post, Behance</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Pain 01</div>
+        <h3>One scale does not fit five products</h3>
+        <p>You listed "wristlet keychains, Kindle sleeves, cosmetic bags, baby rompers and swaddles". A tiny ladybug sized for a swaddle reads as red dots on a romper and as a blur on a keychain strap a few centimetres wide.</p>
+        <div class="cost">Cost today: <b>a sample run that has to be reprinted</b> because the motif was the wrong size for the product.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 02</div>
+        <h3>A weak repeat shows on a large swaddle</h3>
+        <p>You asked for "generous negative space". With that much open ground, any seam, stripe or clump of motifs is easy to see once the tile repeats across a full swaddle, and the print stops looking premium.</p>
+        <div class="cost">Cost today: <b>a print that looks cheap at full size</b>, on the product meant to feel the most premium.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 03</div>
+        <h3>Three prints, three slightly different reds</h3>
+        <p>You want "an emphasis on simplicity and cohesion". If the ladybug red, the heart red and the bow burgundy are each chosen on their own, the romper, the swaddle and the cosmetic bag will not sit together as one line.</p>
+        <div class="cost">Cost today: <b>products that look like three brands</b> when they are photographed side by side.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 04</div>
+        <h3>Manufacturers send back incomplete files</h3>
+        <p>You asked for "production-ready files in formats suitable for textile manufacturers" and "defined color palettes and color specifications". A picture of a pattern with no repeat tile, no size and no colour references comes straight back from the mill.</p>
+        <div class="cost">Cost today: <b>days lost to file questions</b> before a single metre is printed.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · The fix</span>
+    <h2>One pain, <span class="serif blue">one answer</span>, no extras.</h2>
+    <div class="fix">
+      <div class="frow h"><div>What hurts</div><div></div><div>What removes it</div></div>
+      <div class="frow"><div class="p">One scale for five products<small>Pain 01</small></div><div class="ar">→</div><div class="s"><b>A print scale guide per product.</b> Each print comes with a recommended motif size and repeat size for the keychain, Kindle sleeve, cosmetic bag, romper and swaddle, plus one alternative size for each, so you can sample two and choose.</div></div>
+      <div class="frow"><div class="p">Seams and clumps on a swaddle<small>Pain 02</small></div><div class="ar">→</div><div class="s"><b>Engineered half-drop or block repeats.</b> Every tile is built so motifs never sit on a seam, then checked tiled four across and four down at swaddle size for stripes, gaps and clumps before you see it.</div></div>
+      <div class="frow"><div class="p">Three reds that do not match<small>Pain 03</small></div><div class="ar">→</div><div class="s"><b>One shared palette.</b> Warm ivory, buttercream, blush pink, cherry red and muted burgundy are fixed once and used in all three prints. Each colour has a HEX value and a suggested Pantone TCX for you to confirm with the mill.</div></div>
+      <div class="frow"><div class="p">Files the mill sends back<small>Pain 04</small></div><div class="ar">→</div><div class="s"><b>A production file set.</b> Each print is exported as a TIFF at 300 dpi at repeat size and as an editable SVG vector, with the tile size, repeat type and colour specs written on a one-page sheet.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>SCALE · REPEAT · PALETTE · FILES</span></div>
+
+  <section id="result">
+    <span class="label">04 · The end result</span>
+    <h2>Your three prints, <span class="serif blue">drawn here</span> so you can judge.</h2>
+    <p class="lede">Everything below is a <strong>first concept drawn for this proposal</strong> from the words in your post, before I have seen your private references. The motifs are simplified for the web. The final prints follow your creative direction, with the softer, hand-painted-style finish you described.</p>
+
+    <div class="lp-board">
+      <div class="lp-sw"><svg viewBox="0 0 240 240" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Seamless repeat of tiny red ladybugs on warm ivory"><rect x="0" y="0" width="240" height="240" fill="#F6EFE2"/><rect x="0" y="0" width="240" height="240" fill="url(#lp-bug)" /><rect x="64.5" y="64.5" width="64" height="64" fill="none" stroke="#3B1418" stroke-opacity=".45" stroke-width="1" stroke-dasharray="4 3"/><rect x="66" y="131" width="58" height="13" rx="6.5" fill="#3B1418" fill-opacity=".85"/><text x="95" y="140.2" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="7.2" fill="#F6EFE2" letter-spacing=".6">1 REPEAT TILE</text></svg><div class="lp-cap"><b>Ladybug · signature print</b><small>Cherry red on warm ivory #F6EFE2 · half-drop repeat</small></div></div>
+      <div class="lp-sw"><svg viewBox="0 0 240 240" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Seamless repeat of miniature red hearts on blush pink with fine vertical lines"><rect x="0" y="0" width="240" height="240" fill="#F3D5D0"/><rect x="0" y="0" width="240" height="240" fill="url(#lp-heart)" /></svg><div class="lp-cap"><b>Hearts · with vertical detailing</b><small>Cherry red on blush pink #F3D5D0 · half-drop repeat</small></div></div>
+      <div class="lp-sw"><svg viewBox="0 0 240 240" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Seamless repeat of small burgundy ribbon bows on cream"><rect x="0" y="0" width="240" height="240" fill="#FBF4E4"/><rect x="0" y="0" width="240" height="240" fill="url(#lp-bow)" /></svg><div class="lp-cap"><b>Ribbon bows</b><small>Muted burgundy on cream #FBF4E4 · half-drop repeat</small></div></div>
+    </div>
+
+    <div class="lp-sub">
+      <div class="mockcap">Product mockups · the same repeats, scaled per product</div>
+      <div class="lp-prods">
+        <div class="lp-prod"><svg viewBox="0 0 240 270" role="img" aria-label="Baby romper in the ladybug print">
+<ellipse cx="120" cy="256" rx="70" ry="5" fill="rgba(10,10,10,.07)"/>
+<path d="M88,26 C100,42 140,42 152,26 L178,32 L224,64 L206,102 L178,88 L178,168 C178,200 168,224 152,244 L88,244 C72,224 62,200 62,168 L62,88 L34,102 L16,64 L62,32 Z" fill="#F6EFE2"/><path d="M88,26 C100,42 140,42 152,26 L178,32 L224,64 L206,102 L178,88 L178,168 C178,200 168,224 152,244 L88,244 C72,224 62,200 62,168 L62,88 L34,102 L16,64 L62,32 Z" fill="url(#lp-bug-m)" /><path d="M88,26 C100,42 140,42 152,26 L178,32 L224,64 L206,102 L178,88 L178,168 C178,200 168,224 152,244 L88,244 C72,224 62,200 62,168 L62,88 L34,102 L16,64 L62,32 Z" fill="none" stroke="rgba(59,20,24,.28)" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M88,26 C100,42 140,42 152,26" fill="none" stroke="#C8242B" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M34,102 L16,64" fill="none" stroke="#C8242B" stroke-width="3" stroke-linecap="round"/><path d="M206,102 L224,64" fill="none" stroke="#C8242B" stroke-width="3" stroke-linecap="round"/>
+<path d="M90,241 L150,241" stroke="#C8242B" stroke-width="3" stroke-linecap="round"/>
+<g fill="#fff" stroke="rgba(59,20,24,.4)" stroke-width=".8"><circle cx="104" cy="234" r="2.6"/><circle cx="120" cy="234" r="2.6"/><circle cx="136" cy="234" r="2.6"/></g>
+</svg><b>Baby romper</b><small>Ladybug print, medium scale, organic cotton pointelle</small></div>
+        <div class="lp-prod"><svg viewBox="0 0 240 240" role="img" aria-label="Muslin swaddle in the hearts print with one corner folded">
+<rect x="30" y="32" width="192" height="192" rx="4" fill="rgba(10,10,10,.06)"/>
+<path d="M24,24 H216 V150 L150,216 H24 Z" fill="#F3D5D0"/><path d="M24,24 H216 V150 L150,216 H24 Z" fill="url(#lp-heart-m)" /><path d="M24,24 H216 V150 L150,216 H24 Z" fill="none" stroke="rgba(59,20,24,.28)" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M216,150 L150,216 L150,150 Z" fill="#EBC6C0" stroke="rgba(59,20,24,.28)" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M30,30 H210 M30,30 V210" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="1" stroke-dasharray="3 3"/>
+</svg><b>Swaddle</b><small>Hearts print across a full muslin square</small></div>
+        <div class="lp-prod"><svg viewBox="0 0 240 240" role="img" aria-label="Cosmetic bag in the bows print">
+<ellipse cx="120" cy="214" rx="96" ry="6" fill="rgba(10,10,10,.07)"/>
+<path d="M34,84 L206,84 L224,188 Q226,206 208,206 L32,206 Q14,206 16,188 Z" fill="#FBF4E4"/><path d="M34,84 L206,84 L224,188 Q226,206 208,206 L32,206 Q14,206 16,188 Z" fill="url(#lp-bow-m)" /><path d="M34,84 L206,84 L224,188 Q226,206 208,206 L32,206 Q14,206 16,188 Z" fill="none" stroke="rgba(59,20,24,.28)" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="30" y="72" width="180" height="14" rx="4" fill="#7A1F2E"/>
+<path d="M38,79 H196" stroke="#D9B978" stroke-width="2" stroke-dasharray="2 2.5"/>
+<rect x="194" y="74" width="10" height="10" rx="2" fill="#D9B978"/>
+<path d="M204,79 C214,79 220,84 222,94" fill="none" stroke="#7A1F2E" stroke-width="3" stroke-linecap="round"/>
+</svg><b>Cosmetic bag</b><small>Bows print, woven cotton, burgundy zip</small></div>
+        <div class="lp-prod"><svg viewBox="0 0 240 240" role="img" aria-label="Wristlet keychain strap in the ladybug print at small scale">
+<path d="M120,34 C90,34 76,66 76,106 L76,140 C76,164 96,176 120,176 C144,176 164,164 164,140 L164,106 C164,66 150,34 120,34 Z" fill="none" stroke="rgba(59,20,24,.28)" stroke-width="26.4"/>
+<path d="M120,34 C90,34 76,66 76,106 L76,140 C76,164 96,176 120,176 C144,176 164,164 164,140 L164,106 C164,66 150,34 120,34 Z" fill="none" stroke="#F6EFE2" stroke-width="24"/>
+<path d="M120,34 C90,34 76,66 76,106 L76,140 C76,164 96,176 120,176 C144,176 164,164 164,140 L164,106 C164,66 150,34 120,34 Z" fill="none" stroke="url(#lp-bug-s)" stroke-width="24"/>
+<rect x="106" y="162" width="28" height="24" rx="4" fill="#D9B978" stroke="#B9975A" stroke-width="1"/>
+<path d="M106,170 H134 M106,178 H134" stroke="#B9975A" stroke-width=".8"/>
+<circle cx="120" cy="204" r="15" fill="none" stroke="#D9B978" stroke-width="4"/>
+<circle cx="120" cy="204" r="15" fill="none" stroke="#B9975A" stroke-width=".8"/>
+</svg><b>Wristlet keychain</b><small>Ladybug print at its smallest scale</small></div>
+      </div>
+    </div>
+
+    <div class="lp-sub lp-two">
+      <div>
+        <div class="mockcap">Palette card · one palette, three prints</div>
+        <div class="kit">
+          <div class="kbar"><b>Collection palette</b><span>5 colours · concept</span></div>
+          <div class="lp-pad">
+            <div class="sws">
+              <div><i style="background:#F6EFE2"></i><b>Warm ivory</b><small>#F6EFE2</small></div>
+              <div><i style="background:#F5E6B8"></i><b>Buttercream</b><small>#F5E6B8</small></div>
+              <div><i style="background:#F3D5D0"></i><b>Blush pink</b><small>#F3D5D0</small></div>
+              <div><i style="background:#C8242B"></i><b>Cherry red</b><small>#C8242B</small></div>
+              <div><i style="background:#7A1F2E"></i><b>Muted burgundy</b><small>#7A1F2E</small></div>
+            </div>
+          </div>
+          <div class="lp-pad">
+            <div class="lp-rows">
+              <div class="h"><span>Print</span><span>Ground</span><span>Motif</span></div>
+              <div><span><b>Ladybug</b></span><span>Warm ivory</span><span>Cherry red</span></div>
+              <div><span><b>Hearts</b></span><span>Blush pink</span><span>Cherry red</span></div>
+              <div><span><b>Bows</b></span><span>Cream</span><span>Muted burgundy</span></div>
+            </div>
+          </div>
+          <div class="lp-pad"><p class="lp-note"><b>Colour specs.</b> The HEX values here are concept values. The final card lists each colour's HEX and a suggested Pantone TCX. Screens and cotton show colour differently, so the TCX is confirmed against the mill's lab dip or strike-off before a full run.</p></div>
+        </div>
+      </div>
+      <div>
+        <div class="mockcap">Scale guide · one print, three sizes</div>
+        <div class="kit">
+          <div class="kbar"><b>Ladybug · print scale</b><span>Starting points · concept</span></div>
+          <div class="lp-pad">
+            <div class="lp-scales">
+              <div><svg viewBox="0 0 100 100" role="img" aria-label="Ladybug print at small scale"><rect x="0" y="0" width="100" height="100" fill="#F6EFE2"/><rect x="0" y="0" width="100" height="100" fill="url(#lp-bug-s)" /></svg><b>Small</b><small>Keychain strap</small></div>
+              <div><svg viewBox="0 0 100 100" role="img" aria-label="Ladybug print at medium scale"><rect x="0" y="0" width="100" height="100" fill="#F6EFE2"/><rect x="0" y="0" width="100" height="100" fill="url(#lp-bug-m)" /></svg><b>Medium</b><small>Romper, sleeve, bag</small></div>
+              <div><svg viewBox="0 0 100 100" role="img" aria-label="Ladybug print at large scale"><rect x="0" y="0" width="100" height="100" fill="#F6EFE2"/><rect x="0" y="0" width="100" height="100" fill="url(#lp-bug-l)" /></svg><b>Large</b><small>Swaddle</small></div>
+            </div>
+          </div>
+          <div class="lp-pad">
+            <div class="lp-rows">
+              <div class="h"><span>Product</span><span>Motif size</span><span>Fabric</span></div>
+              <div><span><b>Wristlet keychain</b></span><span>6 to 8 mm</span><span>Woven cotton</span></div>
+              <div><span><b>Kindle sleeve</b></span><span>10 to 12 mm</span><span>Woven cotton</span></div>
+              <div><span><b>Cosmetic bag</b></span><span>10 to 12 mm</span><span>Woven cotton</span></div>
+              <div><span><b>Baby romper</b></span><span>10 to 12 mm</span><span>Pointelle</span></div>
+              <div><span><b>Swaddle</b></span><span>15 to 18 mm</span><span>Muslin</span></div>
+            </div>
+          </div>
+          <div class="lp-pad"><p class="lp-note"><b>Why the sizes differ.</b> Pointelle has a knitted eyelet texture and muslin has an open, crinkled weave, so very fine lines can get lost on both. The motifs keep solid shapes and a minimum line weight there. These sizes are starting points, confirmed on your first printed sample.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="lp-tw">
+    <div class="roi">
+      <div class="rrow h"><div>What changes</div><div>A loose pattern image</div><div>This collection</div></div>
+      <div class="rrow"><div class="m">Motif size across products<small>Keychain, sleeve, bag, romper, swaddle</small></div><div class="rv was">One size</div><div class="rv now">Per product<span>SCALE GUIDE WITH AN ALTERNATIVE EACH</span></div></div>
+      <div class="rrow"><div class="m">The repeat on a full swaddle<small>Seams, stripes and clumps</small></div><div class="rv was">Visible</div><div class="rv now">Seamless<span>CHECKED TILED 4 BY 4 AT SWADDLE SIZE</span></div></div>
+      <div class="rrow"><div class="m">Three prints side by side<small>Romper, swaddle and cosmetic bag together</small></div><div class="rv was">3 palettes</div><div class="rv now">1 palette<span>5 SHARED COLOURS</span></div></div>
+      <div class="rrow"><div class="m">Colour for the mill<small>What the manufacturer matches to</small></div><div class="rv was">"Red"</div><div class="rv now">HEX + TCX<span>SUGGESTED PANTONE TCX TO CONFIRM</span></div></div>
+      <div class="rrow"><div class="m">Files for the manufacturer<small>What you send to print</small></div><div class="rv was">A picture</div><div class="rv now">TIFF + SVG<span>300 DPI AT REPEAT SIZE, EDITABLE VECTOR</span></div></div>
+      <div class="rrow"><div class="m">Seeing it before sampling<small>Before any fabric is ordered</small></div><div class="rv was">Guesswork</div><div class="rv now">Mockups<span>ROMPER, SWADDLE AND COSMETIC BAG</span></div></div>
+    </div>
+    </div>
+    <div class="roinote">
+      <div class="k">The maths against your own budget</div>
+      <p>You posted <b>US$100 to 250</b>. The recommended option is <b>$240</b>, inside that range, and it covers <b>all three prints at $80 each</b> with the shared palette, colour specs, print scales and production files. If you prefer to begin with the ladybug alone, the signature print is <b>$120</b>, and the first milestone of the recommended option is that same $120, so starting small costs you nothing extra.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">You get 01</div><b>Three prints that belong together</b><p>Ladybug, hearts and bows on one palette, with matching negative space, so the accessories and the baby pieces read as one line.</p></div>
+      <div><div class="k">You get 02</div><b>Repeats sized for each product</b><p>Seamless tiles with a recommended scale for the keychain, Kindle sleeve, cosmetic bag, romper and swaddle.</p></div>
+      <div><div class="k">You get 03</div><b>Files and rights in your name</b><p>TIFF at 300 dpi at repeat size, editable SVG, a colour spec sheet, and a written assignment of the rights I hold in the artwork.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · How the work runs</span>
+    <h2>Ladybug first, then <span class="serif blue">the collection</span>.</h2>
+    <p class="lede">The order follows your post: <strong>one signature ladybug print first</strong>, then the hearts and bows built on the palette and spacing you have already approved. Timings are for the recommended option.</p>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Days 1 to 4 · the ladybug signature print</h3>
+        <p>You share your creative direction, references and product concept mockups privately. I come back with the ladybug print for you to judge.</p>
+        <ul>
+          <li><b>Two ladybug motif directions</b> on warm ivory by day 3, in your vintage, minimal style</li>
+          <li><b>Seamless half-drop tile</b> of the direction you choose</li>
+          <li><b>Palette locked</b>: warm ivory, buttercream, blush pink, cherry red, muted burgundy</li>
+          <li><b>One revision round</b>, then you approve the print</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Days 5 to 9 · hearts and bows</h3>
+        <p>The second and third prints are built to sit beside the ladybug, with the same palette, line weight and negative space.</p>
+        <ul>
+          <li><b>Hearts on blush pink</b> with subtle vertical detailing</li>
+          <li><b>Burgundy ribbon bows on cream</b> in a painted style</li>
+          <li><b>Seamless half-drop or block repeat</b> for each, checked at swaddle size</li>
+          <li><b>One revision round per print</b></li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>Days 10 to 12 · files, specs and mockups</h3>
+        <p>Everything a manufacturer asks for, packed in one folder you own.</p>
+        <ul>
+          <li><b>Production files</b>: TIFF at 300 dpi at repeat size and editable SVG for each print</li>
+          <li><b>Colour spec sheet</b>: HEX and suggested Pantone TCX, to confirm with the mill</li>
+          <li><b>Print scale guide</b> per product, with an alternative size for each</li>
+          <li><b>Product mockups</b> of all three prints on a romper, a swaddle and a cosmetic bag</li>
+          <li><b>Written rights assignment</b> and confirmation that the designs go to no other brand</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>LADYBUG · HEARTS · BOWS · FILES</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Why this is an easy yes</span>
+    <h2>Low risk by <span class="serif blue">design</span>, not by promise.</h2>
+    <div class="yes">
+      <div><div class="k">The value maths</div><b>Three prints for $80 each</b><p>The recommended option is $240, inside the US$100 to 250 you posted. That covers three seamless prints, a shared palette with colour specs, print scales and production files.</p></div>
+      <div><div class="k">What you keep</div><b>The files and the rights</b><p>Every approved print is delivered as TIFF and editable SVG, with a written assignment of the rights I hold. The designs are yours alone and are never resold or licensed elsewhere.</p></div>
+      <div><div class="k">The milestone order</div><b>The ladybug proves the style first</b><p>The first $120 covers only the ladybug signature print, and it is released after you approve it. The hearts and bows begin once you have seen that the style, scale and repeat are right.</p></div>
+      <div><div class="k">The stop rule</div><b>Stop after the ladybug if you wish</b><p>If the ladybug print is not what you want to build a brand on, you stop there. You keep the approved ladybug files and rights, and nothing further is due.</p></div>
+      <div><div class="k">Real proof</div><b>Samples you can open now</b><p>A kids apparel character system with a repeat pattern: denvernocode.com/p/fariha-kids-apparel.html. A linen collection with flats and a tech pack: denvernocode.com/p/the-long-afternoon.html. 47 projects on behance.net/emeraldjnr. These are samples, not baby brand client work.</p></div>
+      <div><div class="k">Growing together</div><b>Seasonal collections reuse the system</b><p>You mentioned future seasonal collections. The palette card, tile sizes and scale guide are set up once, so a new season adds motifs and colourways to a system that already works.</p></div>
+      <div class="wide"><div class="k">Free with the recommended option</div><b>Product mockups of all three prints</b><p>Choose the collection and you get mockups of the ladybug, hearts and bows prints on a romper, a swaddle and a cosmetic bag, at no extra cost. Use them to judge scale before sampling, and to show the line to manufacturers and early customers.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Investment</span>
+    <h2>Three ways to start. <span class="serif coral">Most people pick the middle.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Option 01</div>
+        <h3>Signature print</h3>
+        <div class="who">The ladybug print alone, to test the style before the collection.</div>
+        <div class="amt">$120</div>
+        <div class="cur">USD · fixed · 1 print</div>
+        <ul>
+          <li>The ladybug signature print</li>
+          <li>Seamless repeat tile</li>
+          <li>2 colourways</li>
+          <li>Scale guide</li>
+          <li class="no">Hearts and bows prints</li>
+          <li class="no">Shared collection palette with colour specs</li>
+          <li class="no">Free product mockups</li>
+        </ul>
+        <a class="btn" href="#next">Choose Signature print</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Option 02 · Recommended</div>
+        <h3>The collection</h3>
+        <div class="who">All three prints as one coordinated collection, ready for a manufacturer.</div>
+        <div class="amt">$240</div>
+        <div class="cur">USD · fixed · 3 prints · 2 milestones</div>
+        <ul>
+          <li>All three prints: ladybug, hearts and bows, as a coordinated collection</li>
+          <li>Seamless half-drop or block repeats</li>
+          <li>Shared palette with colour specs: HEX and suggested Pantone TCX, to confirm with the mill</li>
+          <li>Recommended print scales per product</li>
+          <li>Production files: TIFF at 300 dpi at repeat size, plus SVG</li>
+          <li>One revision round per print</li>
+          <li>Free: product mockups of all 3 prints on a romper, a swaddle and a cosmetic bag</li>
+        </ul>
+        <a class="btn" href="#next">Choose the collection</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Option 03</div>
+        <h3>Collection + blenders</h3>
+        <div class="who">The collection, plus supporting prints and a seasonal colour set.</div>
+        <div class="amt">$450</div>
+        <div class="cur">USD · fixed · 6 prints</div>
+        <ul>
+          <li>Everything in the collection</li>
+          <li>3 coordinating blender prints</li>
+          <li>A seasonal colourway set</li>
+        </ul>
+        <a class="btn" href="#next">Choose Collection + blenders</a>
+      </div>
+    </div>
+    <p class="note">Every option ends with a written assignment of the rights I hold in the artwork, and the designs are never resold or licensed to another brand. <b>The recommended option is released in two milestones</b>, each one after you have approved the work:</p>
+    <div class="ms lp-ms2">
+      <div><div class="k">MILESTONE 1 · $120</div><b>Ladybug print approved</b><p>The ladybug signature print as a seamless tile on the locked palette, approved by you.</p></div>
+      <div><div class="k">MILESTONE 2 · $120</div><b>Hearts, bows and files</b><p>The hearts and bows prints, colour specs, print scales, production files and the free product mockups.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Next step</span>
+    <h2>Start with the <span class="serif" style="color:var(--yellow)">ladybug</span>.</h2>
+    <p>Reply on Behance with the option you want and share your references and product concept mockups. <b>Two ladybug directions on warm ivory</b> reach you by day 3, and the hearts and bows follow once you approve the signature print.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/592467/Surface-Pattern-Designer-for-Lifestyle-Baby-Brand-Needed" target="_blank" rel="noopener">Reply on Behance</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Valid 14 days · All amounts in USD · Updated 27 December 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>

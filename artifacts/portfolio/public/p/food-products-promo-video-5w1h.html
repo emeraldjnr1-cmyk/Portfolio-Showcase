@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Seif Sleem · Food products promo video proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#E8E5DE;--ink:#0A0A0A;--ink-soft:#4A4A4A;--muted:#7B7770;--blue:#1B1BFF;--coral:#E85445;--green:#4A9F5F;--card:#F1EEE7;--yellow:#F5C842;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;}
+  .blue{color:var(--blue);} .coral{color:var(--coral);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .mark{font-weight:900;font-size:26px;letter-spacing:-.03em;}
+  .brand-dot{color:var(--blue);}
+  .status{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(10,10,10,.18);border-radius:100px;padding:7px 15px;font-size:12.5px;color:var(--ink-soft);}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;}
+  .pill{display:inline-block;background:var(--ink);color:var(--cream);border-radius:100px;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+  .pill.blue-fill{background:var(--blue);color:#fff;}
+  .pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .pill.client{display:inline-flex;align-items:center;gap:10px;}
+  .pill.client i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block;}
+  .hero{padding:70px 0 60px;position:relative;}
+  .label{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:26px;display:block;}
+  h1{font-weight:900;letter-spacing:-.045em;line-height:.93;font-size:clamp(46px,7.6vw,98px);}
+  h1 .serif{font-weight:400;letter-spacing:-.02em;}
+  .subhead{max-width:680px;margin-top:34px;font-size:18.5px;color:var(--ink-soft);}
+  .subhead strong{color:var(--ink);font-weight:600;}
+  .cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap;}
+  .flourish{position:absolute;border-radius:50%;pointer-events:none;}
+  .f1{width:13px;height:13px;background:var(--yellow);top:120px;right:8%;}
+  .f2{width:9px;height:9px;background:var(--blue);top:250px;right:16%;}
+  .f3{width:11px;height:11px;background:var(--coral);bottom:80px;right:5%;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:56px 0;border-top:1px solid rgba(10,10,10,.14);}
+  .stat .n{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4;}
+  .divider{overflow:hidden;padding:26px 0;white-space:nowrap;}
+  .divider span{font-weight:900;font-size:clamp(52px,11vw,150px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px rgba(10,10,10,.28);}
+  section{padding:76px 0;}
+  h2{font-weight:900;letter-spacing:-.04em;line-height:1;font-size:clamp(36px,5.6vw,66px);max-width:16ch;}
+  h2 .serif{font-weight:400;}
+  .lede{max-width:680px;margin-top:26px;font-size:18px;color:var(--ink-soft);}
+  .lede strong{color:var(--ink);font-weight:600;}
+  p + p{margin-top:16px;}
+  .quote{margin-top:40px;max-width:880px;border-left:3px solid var(--coral);padding:6px 0 6px 26px;}
+  .quote p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;color:var(--ink);}
+  .quote span{display:block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;}
+  .find{background:var(--card);border-radius:22px;padding:34px;}
+  .find .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;}
+  .find h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px;line-height:1.2;}
+  .find p{font-size:15.5px;color:var(--ink-soft);}
+  .pains .find .cost{margin-top:16px;padding-top:14px;border-top:1px solid rgba(10,10,10,.1);font-size:14.5px;color:var(--ink);}
+  .pains .find .cost b{color:var(--coral);font-weight:700;}
+  .fix{margin-top:46px;border-top:2px solid var(--ink);max-width:1000px;}
+  .frow{display:grid;grid-template-columns:1fr 36px 1.25fr;gap:22px;padding:22px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .frow.h{padding:12px 0;}
+  .frow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .frow .p{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink);}
+  .frow .p small{display:block;font-weight:400;font-size:13.5px;color:var(--coral);margin-top:4px;}
+  .frow .ar{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:18px;text-align:center;}
+  .frow .s{font-size:15.5px;color:var(--ink-soft);}
+  .frow .s b{color:var(--ink);font-weight:700;}
+
+  /* END RESULT MOCKUPS */
+  .mockcap{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .samples{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .samples .full{grid-column:1 / -1;}
+
+  .roi{margin-top:48px;border-top:2px solid var(--ink);}
+  .rrow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(10,10,10,.12);align-items:center;}
+  .rrow.h{padding:12px 0;}
+  .rrow.h div{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .rrow .m{font-weight:700;font-size:16px;letter-spacing:-.01em;}
+  .rrow .m small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:0;}
+  .rv{font-weight:900;letter-spacing:-.04em;line-height:1;}
+  .rv.was{font-size:clamp(22px,2.8vw,30px);color:var(--muted);}
+  .rv.now{font-size:clamp(26px,3.4vw,40px);color:var(--blue);}
+  .rv span{display:block;font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+  .roinote{margin-top:32px;background:var(--ink);color:var(--cream);border-radius:24px;padding:36px 38px;max-width:900px;}
+  .roinote .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;}
+  .roinote p{font-size:17px;color:rgba(232,229,222,.82);}
+  .roinote b{color:var(--cream);font-weight:700;}
+  .get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;}
+  .get>div{background:var(--card);border-radius:20px;padding:28px;}
+  .get .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .get b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+  .get p{font-size:14.5px;color:var(--ink-soft);}
+  .lede + .sys{margin-top:40px;}
+  .sys{display:grid;grid-template-columns:88px 1fr;gap:28px;padding:38px 0;border-top:1px solid rgba(10,10,10,.14);align-items:start;}
+  .sys .num{font-weight:900;font-size:52px;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9;}
+  .sys h3{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px;}
+  .sys p{font-size:16.5px;color:var(--ink-soft);max-width:720px;}
+  .sys ul{margin-top:18px;list-style:none;max-width:720px;}
+  .sys li{position:relative;padding-left:24px;font-size:15.5px;color:var(--ink-soft);margin-bottom:9px;}
+  .sys li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:1.5px;background:var(--blue);}
+  .sys li b{color:var(--ink);font-weight:600;}
+  .yes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:46px;}
+  .yes>div{background:var(--card);border-radius:22px;padding:30px 32px;}
+  .yes .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;}
+  .yes b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+  .yes p{font-size:15px;color:var(--ink-soft);}
+  .yes .wide{grid-column:1 / -1;background:var(--ink);color:var(--cream);}
+  .yes .wide .k{color:var(--yellow);}
+  .yes .wide p{color:rgba(232,229,222,.82);}
+  .yes .wide b{color:var(--cream);}
+  .wrow .s{font-size:15px;color:var(--ink-soft);}
+  .close{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(44px,7vw,84px);margin:30px 0 90px;}
+  .close h2{max-width:18ch;color:var(--cream);}
+  .close p{max-width:660px;margin-top:26px;font-size:18px;color:rgba(232,229,222,.72);}
+  .close p b{color:var(--cream);}
+  .valid{margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  @media(max-width:980px){
+    .samples{grid-template-columns:1fr;}
+    .rq{grid-template-columns:1fr;}
+    .rq .doc{max-width:320px;}
+  }
+  @media(max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .pains,.get,.yes,.proof,.report{grid-template-columns:1fr;}
+    .yes .wide,.pf.main{grid-column:auto;}
+    .pf .cols{grid-template-columns:1fr;}
+    .sys{grid-template-columns:1fr;gap:12px;}
+    .frow{grid-template-columns:1fr;gap:8px;}
+    .frow .ar,.frow.h,.rrow.h,.prow.h,.mrow.h{display:none;}
+    .rrow{grid-template-columns:1fr 1fr;gap:16px;}
+    .rrow .m{grid-column:1 / -1;}
+    .prow{grid-template-columns:1fr;gap:6px;}
+    .mrow{grid-template-columns:1fr;gap:6px;}
+    .wrow{grid-template-columns:44px 1fr;gap:6px 16px;}
+    .wrow .s{grid-column:2;}
+    .rq .sig{grid-template-columns:1fr;}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 16px;}
+    .find,.get>div,.yes>div,.pf{padding:26px;}
+    .roinote,.report{padding:28px;}
+    .erow{grid-template-columns:28px 1fr 60px;gap:12px;}
+    .erow .usd{display:none;}
+    .erow.h .usd-h{display:none;}
+    .rq{padding:18px;}
+  }
+  @media print{
+    @page{size:A3;margin:14mm;}
+    body{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .pains,.yes,.proof{grid-template-columns:repeat(2,1fr)!important;}
+    .get{grid-template-columns:repeat(3,1fr)!important;}
+    .samples{grid-template-columns:1.1fr 1fr!important;}
+    .rq{grid-template-columns:230px 1fr!important;}
+    .frow{grid-template-columns:1fr 36px 1.25fr!important;}
+    .frow.h,.rrow.h,.prow.h,.mrow.h{display:grid!important;}
+    .rrow{grid-template-columns:1.35fr 1fr 1fr!important;}
+    .report{grid-template-columns:1fr 1.3fr!important;}
+    section{padding:34px 0;}
+    .find,.roinote,.sl,.wd,.rq,.get>div,.yes>div,.pf,.sys,.frow,.rrow,.prow,.erow,.mrow,.wrow,.report,.close,.quote{break-inside:avoid;}
+    h2,.sub h3,.label{break-after:avoid;}
+    .divider,.flourish{display:none;}
+    .pill,.btn{display:none!important;}
+  }
+  /* Tiers and milestones */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;align-items:start;}
+  .tier{background:var(--card);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;height:100%;}
+  .tier.feat{background:var(--ink);color:var(--cream);transform:translateY(-16px);}
+  .tier .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+  .tier.feat .tag{color:var(--yellow);}
+  .tier h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px;line-height:1.15;}
+  .tier .who{font-size:14.5px;color:var(--muted);margin-bottom:26px;min-height:66px;}
+  .tier.feat .who{color:rgba(232,229,222,.66);}
+  .tier .amt{font-size:clamp(40px,5.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1;}
+  .tier .cur{font-size:13px;color:var(--muted);margin-top:9px;margin-bottom:28px;font-family:'JetBrains Mono',monospace;}
+  .tier.feat .cur{color:rgba(232,229,222,.6);}
+  .tier ul{list-style:none;flex:1;}
+  .tier li{position:relative;padding-left:23px;font-size:14.5px;margin-bottom:11px;color:var(--ink-soft);line-height:1.45;}
+  .tier.feat li{color:rgba(232,229,222,.86);}
+  .tier li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:1.5px;background:var(--blue);}
+  .tier.feat li:before{background:var(--yellow);}
+  .tier li.no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(232,84,69,.6);}
+  .tier li.no:before{background:var(--coral);}
+  .tier .btn{margin-top:30px;display:block;text-align:center;border-radius:100px;padding:14px;font-size:14.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);}
+  .tier.feat .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink);}
+  .ms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;}
+  .ms>div{border-top:2px solid var(--ink);padding-top:18px;}
+  .ms .k{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.13em;color:var(--blue);margin-bottom:10px;}
+  .ms b{display:block;font-size:16.5px;font-weight:700;margin-bottom:7px;letter-spacing:-.01em;}
+  .ms p{font-size:14.5px;color:var(--ink-soft);}
+  @media(max-width:900px){.tiers,.ms{grid-template-columns:1fr;}.tier.feat{transform:none;}.tier .who{min-height:0;}}
+  @media(max-width:600px){.tier{padding:28px 26px;}}
+  @media print{.tiers,.ms{grid-template-columns:repeat(3,1fr)!important;}.tier.feat{transform:none;}.tier,.ms>div{break-inside:avoid;}}
+  .ms div div{border-top:0;padding-top:0;}
+  .ask .straight div{color:var(--yellow);}
+  .ask{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 0 56px;}
+  .ask div{background:var(--card);border-radius:20px;padding:24px;}
+  .ask .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;}
+  .ask b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25;}
+  .ask p{font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .ask .straight{background:var(--ink);color:var(--cream);}
+  .ask .straight .k{color:var(--yellow);}
+  .ask .straight p{color:rgba(232,229,222,.8);}
+  @media(max-width:900px){.ask{grid-template-columns:1fr 1fr;}}
+  @media(max-width:600px){.ask{grid-template-columns:1fr;}.ask div{padding:22px;}}
+  @media print{.ask{grid-template-columns:repeat(4,1fr)!important;}.ask div{break-inside:avoid;}}
+  .ask div div{background:none;padding:0;border-radius:0;}
+
+
+  /* ===== fp- mockups (food promo video) ===== */
+  :root{--fp1:#1E120C;--fp2:#C2371D;--fp3:#F2A93B;--fp4:#FFF4DF;--fp5:#3F6B3A;}
+  .note{font-size:15.5px;color:var(--ink-soft);max-width:860px;}
+  .note b{color:var(--ink);}
+  .pains .find.fp-wide{grid-column:1 / -1;}
+  .fp-top{display:grid;grid-template-columns:1.55fr 1fr;gap:28px;margin-top:50px;align-items:start;}
+  .fp-top>div,.fp-block{min-width:0;}
+  .fp-block{margin-top:34px;}
+  .fp-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:6px;}
+  .fp-phones{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;min-width:540px;}
+  .fp-ph{background:var(--ink);border-radius:26px;padding:7px;box-shadow:0 26px 50px -28px rgba(10,10,10,.5);}
+  .fp-scr{aspect-ratio:9/16;border-radius:20px;overflow:hidden;position:relative;}
+  .fp-cap{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);text-align:center;margin-top:12px;letter-spacing:.04em;line-height:1.5;}
+  .fp-ts{position:absolute;left:10px;top:10px;font-family:'JetBrains Mono',monospace;font-size:8.5px;color:rgba(255,255,255,.85);z-index:3;}
+  .fp-ts.dk{color:rgba(30,18,12,.6);}
+  /* hook frame */
+  .fp-hook{background:radial-gradient(circle at 50% 58%,#8E2A14 0%,var(--fp1) 72%);}
+  .fp-glow{position:absolute;left:50%;top:58%;width:125%;aspect-ratio:1;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(245,200,66,.7) 0%,rgba(245,200,66,0) 60%);}
+  .fp-hl{position:absolute;left:10%;right:14%;top:13%;font-weight:900;font-size:17px;line-height:1.02;letter-spacing:-.03em;color:#fff;z-index:2;}
+  .fp-hl span{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;color:var(--fp3);font-size:21px;}
+  .fp-jar{position:absolute;left:50%;top:60%;transform:translate(-50%,-50%);width:44%;z-index:2;}
+  .fp-jar .lid{height:9px;width:72%;margin:0 auto;background:var(--fp3);border-radius:3px 3px 0 0;}
+  .fp-jar .bd{aspect-ratio:3/4;background:linear-gradient(160deg,#FFF9EC,#EFD3A2);border-radius:9px 9px 13px 13px;display:flex;align-items:center;box-shadow:0 14px 22px -10px rgba(0,0,0,.6);}
+  .fp-jar .lb{background:var(--fp2);color:#fff;font-size:7.5px;font-weight:900;padding:7px 2px;width:100%;text-align:center;letter-spacing:.06em;line-height:1.25;}
+  .fp-steam{position:absolute;left:50%;top:31%;transform:translateX(-50%);display:flex;gap:9px;z-index:2;}
+  .fp-steam i{display:block;width:6px;height:30px;border-radius:99px;background:linear-gradient(to top,rgba(255,255,255,.65),rgba(255,255,255,0));filter:blur(1.5px);}
+  .fp-steam i:nth-child(2){height:40px;margin-top:-10px;}
+  .fp-sp{position:absolute;width:7px;height:7px;background:#fff;transform:rotate(45deg);border-radius:1px;z-index:2;}
+  .fp-ui{position:absolute;right:6%;bottom:22%;display:grid;gap:7px;z-index:3;}
+  .fp-ui i{width:12px;height:12px;border-radius:50%;background:rgba(255,255,255,.5);display:block;}
+  .fp-ln{position:absolute;left:9%;right:24%;bottom:7%;display:grid;gap:4px;z-index:3;}
+  .fp-ln i{height:4px;border-radius:2px;background:rgba(255,255,255,.5);display:block;}
+  /* offer card */
+  .fp-offer{background:var(--fp4);color:var(--fp1);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:14% 10%;}
+  .fp-offer small{font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:.14em;text-transform:uppercase;color:var(--fp2);}
+  .fp-offer .big{font-weight:900;font-size:27px;line-height:.95;letter-spacing:-.04em;margin:8px 0 4px;}
+  .fp-offer .big span{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;color:var(--fp2);display:block;font-size:29px;}
+  .fp-offer p{font-size:9.5px;line-height:1.35;color:#6A5243;}
+  .fp-minis{display:flex;gap:7px;justify-content:center;margin:12px 0;}
+  .fp-minis i{display:block;width:24px;height:32px;border-radius:5px 5px 7px 7px;background:var(--fp2);border-top:5px solid var(--fp3);}
+  .fp-minis i:nth-child(2){background:var(--fp5);}
+  .fp-minis i:nth-child(3){background:var(--fp3);border-top-color:var(--fp2);}
+  .fp-btn{display:inline-block;background:var(--fp1);color:var(--fp4);border-radius:99px;font-size:9.5px;font-weight:700;padding:6px 13px;}
+  /* end card */
+  .fp-end{background:var(--fp1);color:var(--fp4);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:14% 10%;}
+  .fp-logo{width:58px;height:58px;border-radius:50%;border:2px solid var(--fp3);display:flex;align-items:center;justify-content:center;font-size:7.5px;font-weight:900;letter-spacing:.08em;line-height:1.2;color:var(--fp3);}
+  .fp-end b{display:block;font-size:14px;font-weight:900;letter-spacing:-.02em;margin-top:12px;line-height:1.15;}
+  .fp-end p{font-size:9.5px;color:rgba(255,244,223,.7);margin-top:5px;line-height:1.4;}
+  .fp-end .fp-btn{background:var(--fp3);color:var(--fp1);margin-top:12px;}
+  /* export spec card */
+  .fp-spec{background:#fff;border-radius:20px;border:1px solid rgba(10,10,10,.1);overflow:hidden;}
+  .fp-spec .bar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid #ECEAE5;background:#FAF9F6;flex-wrap:wrap;}
+  .fp-spec .bar b{font-size:14.5px;font-weight:800;}
+  .fp-spec .bar small{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);}
+  .fp-file{display:grid;grid-template-columns:34px 1fr auto;gap:12px;align-items:center;padding:13px 18px;border-bottom:1px solid #F0EEE9;}
+  .fp-file .sh{display:flex;align-items:center;justify-content:center;height:34px;}
+  .fp-file .sh i{display:block;background:var(--fp2);border-radius:3px;}
+  .fp-file .sh .v{width:17px;height:30px;}
+  .fp-file .sh .s{width:24px;height:24px;background:var(--fp3);}
+  .fp-file .sh .w{width:32px;height:18px;background:var(--fp5);}
+  .fp-file .nm{min-width:0;}
+  .fp-file .nm b{display:block;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:700;overflow-wrap:anywhere;}
+  .fp-file .nm span{display:block;font-size:12px;color:var(--muted);line-height:1.4;}
+  .fp-chip{font-family:'JetBrains Mono',monospace;font-size:9.5px;font-weight:700;letter-spacing:.06em;padding:2px 7px;border-radius:999px;white-space:nowrap;}
+  .fp-chip.ok{background:#E3F2E7;color:#2C7540;}
+  .fp-chip.ty{background:#E6E6FF;color:var(--blue);}
+  .fp-mets{display:flex;gap:6px;flex-wrap:wrap;padding:13px 18px;background:#FAF9F6;}
+  .fp-mets span{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 8px;border-radius:999px;background:#ECEAE5;color:var(--ink-soft);}
+  /* storyboard strip */
+  .fp-board{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;min-width:760px;}
+  .fp-shot{background:#fff;border:1px solid rgba(10,10,10,.1);border-radius:16px;padding:12px;}
+  .fp-th{aspect-ratio:9/12;border-radius:9px;position:relative;overflow:hidden;margin-bottom:11px;}
+  .fp-th .n{position:absolute;left:7px;top:7px;font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:700;background:rgba(255,255,255,.9);color:var(--ink);border-radius:4px;padding:1px 5px;}
+  .fp-th .c{position:absolute;left:50%;top:54%;transform:translate(-50%,-50%);}
+  .fp-th.a{background:radial-gradient(circle at 50% 55%,var(--fp3) 0%,#8E2A14 45%,var(--fp1) 80%);}
+  .fp-th.a .c{width:30%;height:36%;background:var(--fp4);border-radius:5px 5px 8px 8px;border-top:6px solid var(--fp3);}
+  .fp-th.b{background:var(--fp2);}
+  .fp-th.b .c{width:92%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 40% 40%,var(--fp4),var(--fp3) 70%);}
+  .fp-th.d{background:var(--fp4);}
+  .fp-th.d .c{display:flex;gap:6%;width:76%;height:34%;align-items:flex-end;}
+  .fp-th.d .c i{flex:1;display:block;height:100%;border-radius:4px 4px 6px 6px;background:var(--fp2);}
+  .fp-th.d .c i:nth-child(2){background:var(--fp5);height:82%;}
+  .fp-th.d .c i:nth-child(3){background:var(--fp3);height:92%;}
+  .fp-th.e{background:var(--fp3);}
+  .fp-th.e .c{font-weight:900;font-size:20px;letter-spacing:-.04em;color:var(--fp1);white-space:nowrap;}
+  .fp-th.f{background:var(--fp1);}
+  .fp-th.f .c{width:38%;aspect-ratio:1;border-radius:50%;border:2px solid var(--fp3);}
+  .fp-shot .tc{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.06em;color:var(--blue);}
+  .fp-shot b{display:block;font-size:14px;font-weight:800;letter-spacing:-.02em;margin:3px 0 5px;line-height:1.2;}
+  .fp-shot p{font-size:12.5px;color:var(--ink-soft);line-height:1.45;}
+  .close .cta .pill{white-space:normal;text-align:center;max-width:100%;}
+  @media(max-width:980px){
+    .fp-top{grid-template-columns:1fr;}
+  }
+  @media(max-width:600px){
+    .pill.client{white-space:normal;padding:11px 20px;font-size:13px;line-height:1.3;}
+    .fp-file{padding:12px 14px;gap:10px;}
+    .fp-spec .bar,.fp-mets{padding:12px 14px;}
+  }
+  @media print{
+    .fp-top{grid-template-columns:1.55fr 1fr!important;}
+    .fp-phones{grid-template-columns:repeat(3,1fr)!important;}
+    .fp-board{grid-template-columns:repeat(5,1fr)!important;}
+    .fp-scroll{overflow:visible;}
+    .fp-ph,.fp-spec,.fp-shot,.fp-top,.fp-board{break-inside:avoid;}
+  }
+  .tiers + .note{margin-top:44px;}
+  h2 + .sys{margin-top:40px;}
+  .close .cta{margin-top:40px;}
+  .close .pill.ghost{color:var(--cream);border-color:rgba(232,229,222,.45);}
+  @media(max-width:600px){.f2{display:none;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">D<span class="brand-dot">.</span></div>
+      <div class="status"><span class="dot"></span> Available to start this week</div>
+    </div>
+    <a class="pill client" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener"><i></i>Message me to be added to my client base</a>
+  </div>
+
+  <div class="hero">
+    <span class="flourish f1"></span><span class="flourish f2"></span><span class="flourish f3"></span>
+    <span class="label">01 · Proposal for Seif Sleem · Video for Food Products</span>
+    <h1>Food sells in the first second.<br>Give it a <span class="serif blue">30-second promo</span>,<br>that <span class="serif coral">opens on appetite</span>.</h1>
+    <p class="subhead">Hi Seif. You asked for one polished, engaging video for your food products, on a budget of $100. My answer is <strong>a 30-second promo built from the product photos or phone footage you already have</strong>: motion graphics, appetite close-ups, a clear offer card and your logo at the end. It is delivered as <strong>a vertical master for Reels and TikTok</strong>, with square and landscape versions added free. Straight answer first: I do not film on location, and at this budget you do not need a shoot.</p>
+    <div class="cta">
+      <a class="pill blue-fill" href="#result">See the frames and the storyboard</a>
+      <a class="pill ghost" href="#invest">See the three options</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">30 s</div><div class="l">one promotional video, cut to the length that suits Reels, TikTok and paid placements</div></div>
+    <div class="stat"><div class="n">5</div><div class="l">shots on a storyboard you approve before any editing starts</div></div>
+    <div class="stat"><div class="n">3</div><div class="l">shapes of the same video: 9:16, 1:1 and 16:9, on the recommended option</div></div>
+    <div class="stat"><div class="n">0</div><div class="l">shoot days: the video is built from photos or phone clips you already have</div></div>
+  </div>
+
+  <div class="ask">
+    <div><div class="k">You asked · Showcasing food products</div><b>The product is the hero</b><p>Every shot is one of your products, large and well lit on screen, with its name. Nothing generic stands in for it.</p></div>
+    <div><div class="k">You asked · Engaging and polished</div><b>Motion, not a slideshow</b><p>Slow push-ins, close-up zooms, steam and sparkle effects, animated text and music, timed to the beat.</p></div>
+    <div><div class="k">You asked · Suitable for promotion</div><b>Offer and logo on screen</b><p>A price or offer card and a logo end card that says where to order, so the video works as an ad without a caption.</p></div>
+    <div class="straight"><div class="k">The honest part</div><b>Built, not filmed</b><p>I do not shoot on location. The video is made from your photos or phone footage, with motion graphics and AI-assisted visuals. Your product and its label stay exactly as they are in your photos.</p></div>
+  </div>
+
+  <div class="divider"><span>HOOK · CLOSE-UPS · RANGE · OFFER · LOGO</span></div>
+
+  <section id="problem">
+    <span class="label">02 · Your problem</span>
+    <h2>A good product, and <span class="serif coral">one second</span> to prove it.</h2>
+    <div class="quote">
+      <p>"I'm looking for a video showcasing food products, with a budget of $100. The video should present the products in an engaging, polished way suitable for promotion."</p>
+      <span>Your post, Behance · Video for Food Products</span>
+    </div>
+    <div class="pains">
+      <div class="find">
+        <div class="k">Pain 01</div>
+        <h3>Flat product shots get scrolled past</h3>
+        <p>You asked for "engaging". Food is bought on appetite, and in a feed that decision is made in the first second. A still pack shot on a plain background gives the thumb no reason to stop, however good the product is.</p>
+        <div class="cost">Cost today: <b>people who would enjoy the product never look long enough to want it</b>.</div>
+      </div>
+      <div class="find">
+        <div class="k">Pain 02</div>
+        <h3>$100 does not cover a film crew</h3>
+        <p>You set "a budget of $100". A filmed food shoot needs a camera, lights, a stylist and a day on set, which is far beyond that figure. A video that depends on a shoot either goes over budget or never gets made.</p>
+        <div class="cost">Cost today: <b>no promotional video at all</b>, while the photos you already have sit unused.</div>
+      </div>
+      <div class="find fp-wide">
+        <div class="k">Pain 03</div>
+        <h3>One landscape file does not fit Reels or TikTok</h3>
+        <p>You asked for a "final video file suitable for promotional use". Promotion now happens mostly in vertical feeds. A single 16:9 file plays there as a small strip with empty bars above and below, and cropping it by hand cuts off the product or the text.</p>
+        <div class="cost">Cost today: <b>a video that looks right in one place and wrong in the others</b>, or a second round of editing for each platform.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fix">
+    <span class="label">03 · The fix</span>
+    <h2>One pain, <span class="serif blue">one answer</span>, no extras.</h2>
+    <div class="fix">
+      <div class="frow h"><div>What hurts</div><div></div><div>What removes it</div></div>
+      <div class="frow"><div class="p">Flat shots get scrolled past<small>Pain 01</small></div><div class="ar">→</div><div class="s"><b>A hook frame in the first second.</b> The video opens on your hero product, large, with a warm glow, a slow push-in and one short headline. Appetite close-ups follow: zooms on texture, with steam or sparkle effects added in motion.</div></div>
+      <div class="frow"><div class="p">$100 does not cover a crew<small>Pain 02</small></div><div class="ar">→</div><div class="s"><b>Built from what you already have.</b> Your product photos or phone clips are cut out, lit and animated with motion graphics and AI-assisted visuals. If one shot is missing, I send a simple phone shot list: one product, by a window, ten seconds.</div></div>
+      <div class="frow"><div class="p">One file does not fit every feed<small>Pain 03</small></div><div class="ar">→</div><div class="s"><b>A 9:16 master, laid out for vertical first.</b> Text and product sit inside the safe zones, clear of the app buttons. On the recommended option the 1:1 and 16:9 versions are re-laid out and included free, so nothing is cropped by hand.</div></div>
+    </div>
+  </section>
+
+  <div class="divider"><span>YOUR PHOTOS · IN MOTION</span></div>
+
+  <section id="result">
+    <span class="label">04 · The end result</span>
+    <h2>The video, <span class="serif blue">frame by frame</span>, before you commit.</h2>
+    <p class="lede">Everything below is a <strong>concept drawn for this proposal</strong>, not past client work and not your product. I have not seen your products yet, so the jar, the colours, the headline and the offer are placeholders. Your real photos, product names, price and logo replace them at the storyboard stage.</p>
+
+    <div class="fp-top">
+      <div>
+        <div class="mockcap">Three key frames · 9:16 master</div>
+        <div class="fp-scroll">
+          <div class="fp-phones">
+            <div>
+              <div class="fp-ph"><div class="fp-scr fp-hook">
+                <span class="fp-ts">0:01 / 0:30</span>
+                <div class="fp-glow"></div>
+                <div class="fp-hl">You can almost <span>taste it.</span></div>
+                <div class="fp-steam"><i></i><i></i><i></i></div>
+                <span class="fp-sp" style="left:18%;top:46%"></span><span class="fp-sp" style="right:17%;top:52%;width:5px;height:5px"></span><span class="fp-sp" style="left:24%;top:74%;width:5px;height:5px"></span>
+                <div class="fp-jar"><div class="lid"></div><div class="bd"><div class="lb">YOUR<br>PRODUCT</div></div></div>
+                <div class="fp-ui"><i></i><i></i><i></i></div>
+                <div class="fp-ln"><i></i><i style="width:65%"></i></div>
+              </div></div>
+              <div class="fp-cap">Hook frame<br>hero product, glow, headline</div>
+            </div>
+            <div>
+              <div class="fp-ph"><div class="fp-scr fp-offer">
+                <span class="fp-ts dk">0:19 / 0:30</span>
+                <small>Example offer</small>
+                <div class="big">Buy two,<span>get one free</span></div>
+                <div class="fp-minis"><i></i><i></i><i></i></div>
+                <p>Your real price or offer goes here, large enough to read on a phone.</p>
+                <span class="fp-btn" style="margin-top:12px">Order today</span>
+              </div></div>
+              <div class="fp-cap">Offer card<br>price or offer, readable at a glance</div>
+            </div>
+            <div>
+              <div class="fp-ph"><div class="fp-scr fp-end">
+                <span class="fp-ts">0:27 / 0:30</span>
+                <div class="fp-logo">YOUR<br>LOGO</div>
+                <b>Your brand name</b>
+                <p>Your shop link<br>Your social handle</p>
+                <span class="fp-btn">Order now</span>
+              </div></div>
+              <div class="fp-cap">End card<br>logo and where to order</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="mockcap">Export pack · what lands in your folder</div>
+        <div class="fp-spec">
+          <div class="bar"><b>Final files · 30 s promo</b><small>Recommended option</small></div>
+          <div class="fp-file"><div class="sh"><i class="v"></i></div><div class="nm"><b>promo_9x16.mp4</b><span>1080 x 1920 · Reels, TikTok, Shorts, Stories</span></div><span class="fp-chip ty">MASTER</span></div>
+          <div class="fp-file"><div class="sh"><i class="s"></i></div><div class="nm"><b>promo_1x1.mp4</b><span>1080 x 1080 · feed posts and ads</span></div><span class="fp-chip ok">FREE</span></div>
+          <div class="fp-file"><div class="sh"><i class="w"></i></div><div class="nm"><b>promo_16x9.mp4</b><span>1920 x 1080 · YouTube, website, screens</span></div><span class="fp-chip ok">FREE</span></div>
+          <div class="fp-mets"><span>MP4 · H.264</span><span>30 fps</span><span>30 seconds</span><span>Music licensed for promotional use</span><span>Text inside safe zones</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="fp-block">
+      <div class="mockcap">Storyboard · five shots, approved before the edit</div>
+      <div class="fp-scroll">
+        <div class="fp-board">
+          <div class="fp-shot"><div class="fp-th a"><span class="n">01</span><span class="c"></span></div><div class="tc">0:00 to 0:03</div><b>Hook</b><p>Hero product, warm glow, slow push-in, one short headline.</p></div>
+          <div class="fp-shot"><div class="fp-th b"><span class="n">02</span><span class="c"></span></div><div class="tc">0:03 to 0:10</div><b>Appetite close-ups</b><p>Zooms on texture, with steam or sparkle effects in motion.</p></div>
+          <div class="fp-shot"><div class="fp-th d"><span class="n">03</span><span class="c"><i></i><i></i><i></i></span></div><div class="tc">0:10 to 0:18</div><b>The range</b><p>Each product slides in with its name and one selling point.</p></div>
+          <div class="fp-shot"><div class="fp-th e"><span class="n">04</span><span class="c">OFFER</span></div><div class="tc">0:18 to 0:25</div><b>Offer card</b><p>Your price or offer, large, on screen long enough to read.</p></div>
+          <div class="fp-shot"><div class="fp-th f"><span class="n">05</span><span class="c"></span></div><div class="tc">0:25 to 0:30</div><b>End card</b><p>Logo, brand name and where to order.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="roi">
+      <div class="rrow h"><div>What changes</div><div>Today</div><div>With this video</div></div>
+      <div class="rrow"><div class="m">What you have to promote with<small>Your products, online</small></div><div class="rv was">Photos</div><div class="rv now">30 s promo<span>MOTION, MUSIC, OFFER, LOGO</span></div></div>
+      <div class="rrow"><div class="m">The first second in the feed<small>Where the scroll is decided</small></div><div class="rv was">Flat shot</div><div class="rv now">Hook frame<span>HERO PRODUCT, GLOW, HEADLINE</span></div></div>
+      <div class="rrow"><div class="m">Shoot days needed<small>Camera, lights, set</small></div><div class="rv was">Out of budget</div><div class="rv now">0<span>BUILT FROM YOUR PHOTOS OR PHONE CLIPS</span></div></div>
+      <div class="rrow"><div class="m">Where the video fits<small>Reels, TikTok, feed, YouTube, website</small></div><div class="rv was">One shape</div><div class="rv now">3 shapes<span>9:16 MASTER, 1:1 AND 16:9 FREE</span></div></div>
+      <div class="rrow"><div class="m">Price and where to buy<small>What the viewer needs to act</small></div><div class="rv was">In a caption</div><div class="rv now">On screen<span>OFFER CARD AND LOGO END CARD</span></div></div>
+    </div>
+    <div class="roinote">
+      <div class="k">The maths against your own budget</div>
+      <p>You set a budget of <b>$100</b>. The recommended option is <b>$100</b>, exactly that figure. It covers <b>one 30-second promo with motion graphics, appetite close-ups, offer card, logo end card and music</b>, delivered as a 9:16 master, with the 1:1 and 16:9 versions added free. That is three ready-to-post files, about <b>$33 each</b>, and no shoot to fund on top.</p>
+    </div>
+    <div class="get">
+      <div><div class="k">You get 01</div><b>A promo that opens on the product</b><p>Thirty seconds built around your food, with a hook in the first second and movement in every shot.</p></div>
+      <div><div class="k">You get 02</div><b>A video that works as an ad</b><p>Price or offer on screen, your logo and where to order at the end. It makes sense with the sound off and without a caption.</p></div>
+      <div><div class="k">You get 03</div><b>One file for each placement</b><p>Vertical, square and landscape, each laid out for its shape, so you post the same video anywhere without cropping.</p></div>
+    </div>
+  </section>
+
+  <section id="build">
+    <span class="label">05 · How the work runs</span>
+    <h2>Three steps, <span class="serif blue">five days</span>, two approvals.</h2>
+    <p class="lede">Timing is for the recommended option and starts the day your photos or clips arrive.</p>
+    <div class="sys">
+      <div class="num">01</div>
+      <div>
+        <h3>Days 1 to 2 · your assets and the storyboard</h3>
+        <p>You send what you have. I plan the video on one page and you approve it before any editing starts.</p>
+        <ul>
+          <li>You send product photos or phone clips, your logo, product names and the price or offer</li>
+          <li><b>Five-shot storyboard</b> with the headline, on-screen text and music direction</li>
+          <li>If a shot is missing, a short phone shot list so you can capture it in minutes</li>
+          <li>One round of changes on the storyboard, then your approval</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">02</div>
+      <div>
+        <h3>Days 3 to 4 · the first cut</h3>
+        <p>The approved storyboard becomes the 9:16 video.</p>
+        <ul>
+          <li>Products cut out, lit and animated: push-ins, close-up zooms, steam and sparkle effects</li>
+          <li><b>Offer card and logo end card</b> in your colours</li>
+          <li>Music added and the cuts timed to it</li>
+          <li>You watch the first cut and send your changes in one list</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sys">
+      <div class="num">03</div>
+      <div>
+        <h3>Day 5 · final video and export pack</h3>
+        <p>Your changes go in and the final files are exported.</p>
+        <ul>
+          <li>Two rounds of changes on the cut</li>
+          <li><b>9:16 master</b> in MP4, 1080 x 1920</li>
+          <li>1:1 and 16:9 versions, re-laid out for each shape, included free</li>
+          <li>All three files sent in one folder, ready to post</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><span>STORYBOARD · CUT · EXPORT</span></div>
+
+  <section id="yes">
+    <span class="label">06 · Why this is an easy yes</span>
+    <h2>Low risk by <span class="serif blue">design</span>, not by promise.</h2>
+    <div class="yes">
+      <div><div class="k">The value maths</div><b>Your exact budget, three files</b><p>$100 is the figure in your post. It covers the full 30-second promo in three shapes, with no shoot, studio or travel to add on top.</p></div>
+      <div><div class="k">What you keep</div><b>The storyboard and every final file</b><p>The approved storyboard and all three MP4 files are yours to post, boost and reuse wherever you promote the products.</p></div>
+      <div><div class="k">Milestone order</div><b>You see every shot before the edit</b><p>The first $50 is for the storyboard: all five shots, the headline and the offer text on one page. The second $50 is released only when you have the final video.</p></div>
+      <div><div class="k">The stop rule</div><b>Stop after the storyboard if it is wrong</b><p>If the storyboard is not the video you want after one round of changes, you stop there. The second $50 is never due, and the storyboard is yours to keep.</p></div>
+      <div class="wide"><div class="k">Free on the recommended option</div><b>1:1 and 16:9 versions of the promo</b><p>Pick the 30-second promo and the square and landscape versions are included at no charge. Each one is re-laid out for its shape, not cropped, so the product and the text stay in frame on feed posts, YouTube and your website. For proof of the style, my AI video ads are on behance.net/emeraldjnr, among the 47 projects there.</p></div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <span class="label">07 · Investment</span>
+    <h2>Three ways to make it. <span class="serif coral">Most people pick the middle.</span></h2>
+    <div class="tiers">
+      <div class="tier">
+        <div class="tag">Option 01 · Basic</div>
+        <h3>15-second product video</h3>
+        <div class="who">A short, clean video from your photos, for a single post.</div>
+        <div class="amt">$50</div>
+        <div class="cur">USD · fixed · 3 days</div>
+        <ul>
+          <li>15-second product video from your photos</li>
+          <li>On-screen text: product names and one line</li>
+          <li>Music</li>
+          <li>One 9:16 file, one round of changes</li>
+          <li class="no">Appetite close-ups with steam and sparkle effects</li>
+          <li class="no">Price and offer cards</li>
+          <li class="no">Logo end card</li>
+          <li class="no">1:1 and 16:9 versions</li>
+        </ul>
+        <a class="btn" href="#next">Choose the 15-second video</a>
+      </div>
+      <div class="tier feat">
+        <div class="tag">Option 02 · Recommended</div>
+        <h3>The 30-second promo</h3>
+        <div class="who">The video in your post, at the budget in your post, in three shapes.</div>
+        <div class="amt">$100</div>
+        <div class="cur">USD · fixed · 5 days</div>
+        <ul>
+          <li>30-second promo built from your product photos or phone footage</li>
+          <li>Motion graphics throughout</li>
+          <li>Appetite close-ups: zooms, steam and sparkle effects</li>
+          <li>Price and offer cards</li>
+          <li>Logo end card</li>
+          <li>Music</li>
+          <li>9:16 master file</li>
+          <li>Storyboard approved before the edit, two rounds of changes on the cut</li>
+          <li>1:1 and 16:9 versions (free)</li>
+        </ul>
+        <a class="btn" href="#next">Choose the 30-second promo</a>
+      </div>
+      <div class="tier">
+        <div class="tag">Option 03 · Premium</div>
+        <h3>Promo + three product spots</h3>
+        <div class="who">The promo, plus a short video for each of three products, for a run of posts.</div>
+        <div class="amt">$190</div>
+        <div class="cur">USD · fixed · 7 days</div>
+        <ul>
+          <li>Everything in the 30-second promo</li>
+          <li>Three 10-second product spots, one product each</li>
+          <li>Same look, music style and end card as the promo</li>
+          <li>Four videos to post across a launch week</li>
+        </ul>
+        <a class="btn" href="#next">Choose promo + three spots</a>
+      </div>
+    </div>
+    <p class="note">The recommended option is released in <b>two parts</b>, each one after you have seen the work. Filming stays with you: I do not shoot on location, and the video is built from the photos or phone footage you send.</p>
+    <div class="ms">
+      <div><div class="k">MILESTONE 1 · $50</div><b>Storyboard</b><p>Five shots, headline, offer text and music direction on one page, approved by you. Days 1 to 2.</p></div>
+      <div><div class="k">MILESTONE 2 · $50</div><b>Final video</b><p>The finished 30-second promo as a 9:16 master, after your changes. Days 3 to 5.</p></div>
+      <div><div class="k">INCLUDED · $0</div><b>1:1 and 16:9 versions</b><p>Square and landscape versions, delivered with the final video at no charge.</p></div>
+    </div>
+  </section>
+
+  <div class="close" id="next">
+    <span class="label" style="color:var(--yellow)">08 · Next step</span>
+    <h2>Pick an option and send your <span class="serif" style="color:var(--yellow)">product photos</span>.</h2>
+    <p>Reply on Behance with the option you want, your product photos or phone clips, your logo and the price or offer to show. <b>The five-shot storyboard</b> comes back within two days, before any editing starts.</p>
+    <div class="cta">
+      <a class="pill" style="background:var(--yellow);color:var(--ink)" href="https://www.behance.net/joblist/freelance/591371/Video-for-Food-Products" target="_blank" rel="noopener">Reply on Behance</a>
+      <a class="pill ghost" href="https://wa.me/2348143046516?text=Hi%20Emerald%2C%20add%20me%20to%20your%20client%20base" target="_blank" rel="noopener">Message me to be added to my client base</a>
+    </div>
+    <div class="valid">Valid 14 days · All amounts in USD · Updated 27 December 2026 · Emerald, Denver No Code</div>
+  </div>
+
+</div>
+</body>
+</html>
